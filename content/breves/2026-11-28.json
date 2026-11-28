@@ -552,5 +552,23 @@
     "titres_sources": [
       "EN DIRECT - Lyon-Toulouse : le LOU écope d’un carton rouge, remontée à venir des Toulousains ?"
     ]
+  },
+  {
+    "titre": "PSG en tête du classement de Ligue 1, Lille chute, Nice gagne",
+    "texte": "Le PSG aurait battu Lorient au Parc des Princes, creusant ainsi son avance en tête du classement de Ligue 1. Lille aurait chuté tandis que Nice et Le Mans ont enregistré des victoires.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-28T21:54:48+00:00",
+    "titres_sources": [
+      "Ligue 1 : Le PSG fait le break en tête du classement, Lille au tapis, Nice cartonne"
+    ]
+  },
+  {
+    "titre": "Séisme magnitude 5 à Los Angeles, aucune victime signalée",
+    "texte": "Les pompiers de Los Angeles auraient confirmé qu’aucune victime n’a été recensée après le séisme de magnitude 5, les dégâts étant jugés insignifiants. Ils ont indiqué que les procédures d’urgence s’étaient achevées.",
+    "rubrique": "international",
+    "publie_le": "2026-11-28T21:54:48+00:00",
+    "titres_sources": [
+      "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée"
+    ]
   }
 ]
