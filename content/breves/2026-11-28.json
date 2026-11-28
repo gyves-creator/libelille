@@ -461,5 +461,24 @@
     "titres_sources": [
       "Basket : Limoges et son entraîneur, c’est terminé"
     ]
+  },
+  {
+    "titre": "Interdiction des mortiers d'artifice prolongée jusqu'au 12 déc",
+    "texte": "Le gouvernement a prolongé l'interdiction de vente et d'utilisation des mortiers d'artifice jusqu'au 12 décembre. Cette mesure fait suite à l'interdiction partielle du 14 au 27 novembre, après plus de six mille tirs signalés contre les forces de l'ordre depuis le 17 octobre.",
+    "rubrique": "societe",
+    "publie_le": "2026-11-28T19:36:18+00:00",
+    "titres_sources": [
+      "L'interdiction de vente et d'utilisation de mortiers d'artifice prolongée jusqu'au 12 décembre",
+      "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre"
+    ]
+  },
+  {
+    "titre": "Marine Le Pen dit aux jeunes du RN de ne pas se poser en victimes",
+    "texte": "Lors d'un meeting à l'est de Paris, la candidate du Rassemblement national a demandé aux jeunes militants de ne jamais se poser en victimes. Elle s'adressait à environ six cents participants du mouvement de jeunesse.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-11-28T19:36:18+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\""
+    ]
   }
 ]
