@@ -516,5 +516,23 @@
     "titres_sources": [
       "EN DIRECT – Ligue 1 : Dembélé et le PSG affamés, Lille bousculé, le HAC dépassé… Suivez le multiplex"
     ]
+  },
+  {
+    "titre": "Pogacar et Vollering couronnés Vélo d’or 2026 à Monaco",
+    "texte": "Le Slovène Tadej Pogacar et la Néerlandaise Demi Vollering ont reçu le trophée Vélo d’or 2026, désignant les meilleurs coureurs de la saison. La remise a eu lieu samedi soir lors d’une cérémonie à Monaco.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-28T20:56:11+00:00",
+    "titres_sources": [
+      "Cyclisme : Tadej Pogacar et Demi Vollering remportent le trophée du Vélo d'or 2026"
+    ]
+  },
+  {
+    "titre": "Emmanuelle Piet critique la prescription pour les crimes sexuels",
+    "texte": "L’avocate Emmanuelle Piet a déclaré que la prescription n’a aucun sens pour les crimes sexuels, lors des mobilisations du samedi dans plusieurs villes françaises. Ces actions s’inscrivent dans le suivi de la loi intégrale, adoptée à l’Assemblée et prochainement examinée au Sénat.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-28T20:56:11+00:00",
+    "titres_sources": [
+      "Emmanuelle Piet : \"la prescription n'a aucun sens pour les crimes sexuels\""
+    ]
   }
 ]
