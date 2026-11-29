@@ -1,0 +1,38 @@
+{
+  "slug": "exhumation-du-corps-de-l-ancien-ministre-robert-boulin-pour-une-nouvelle-autopsi",
+  "titre": "Exhumation du corps de l'ancien ministre Robert Boulin pour une nouvelle autopsie",
+  "chapeau": "Le parquet de Nanterre a procédé à une seconde exhumation du corps de l'ancien ministre du Travail, Robert Boulin, plus de quatre décennies après son décès. Les résultats de l’autopsie et des analyses toxicologiques sont attendus.",
+  "corps": "## Une seconde exhumation\nLe pôle dédié aux affaires non résolues du parquet de Nanterre a annoncé que le corps de Robert Boulin a été exhumé une nouvelle fois, afin de réaliser une autopsie complémentaire. Cette opération intervient plus de 45 ans après le décès du ministre, dont les circonstances restent à ce jour inexpliquées. Une première exhumation avait déjà eu lieu en 1983, mais les investigations n’avaient pas permis d’éclaircir le mystère entourant sa mort.\n\n## Autopsie et analyses en cours\nL’autopsie a été pratiquée le vendredi précédant l’annonce officielle. Les autorités judiciaires attendent désormais les résultats des expertises toxicologiques qui devront être communiqués dans les prochains jours. Aucun détail supplémentaire n’a été rendu public concernant les conclusions préliminaires de l’examen médical.\n\n## Réactions de la famille\nMe Didier Seban, avocat représentant la famille Boulin, a déclaré que « le scénario de la mort de Robert Boulin se précise de plus en plus ». Cette remarque reflète l’espoir de la famille que les nouvelles investigations puissent enfin apporter des réponses à une affaire qui demeure l’une des plus énigmatiques de la politique française.\n\n## Contexte de l’affaire\nRobert Boulin, qui a occupé le poste de ministre du Travail à la fin des années 1970, est décédé dans des circonstances qui ont suscité de nombreuses interrogations depuis lors. L’ouverture d’un « cold case » par le parquet de Nanterre témoigne de la volonté des autorités de revisiter les dossiers anciens lorsque de nouveaux éléments ou techniques d’investigation sont disponibles. La publication des résultats d’autopsie et des analyses toxicologiques devrait permettre de préciser les circonstances du décès, voire d’orienter d’éventuelles suites judiciaires.",
+  "mots_cles": [
+    "Robert Boulin",
+    "exhumation",
+    "autopsie",
+    "affaire non résolue",
+    "parquet de Nanterre"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-11-29T16:57:23+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Robert-boulin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Msusu40",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert-boulin.jpg",
+    "legende": "Robert Boulin",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Robert-boulin.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
+      "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
+      "url": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
