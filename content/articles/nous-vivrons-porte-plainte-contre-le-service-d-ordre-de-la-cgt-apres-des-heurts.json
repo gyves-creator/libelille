@@ -1,0 +1,38 @@
+{
+  "slug": "nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts",
+  "titre": "Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts à la manifestation féministe",
+  "chapeau": "Le collectif Nous vivrons, engagé contre l’antisémitisme, a déposé une plainte contre le service d’ordre de la CGT suite à des tensions lors d’une marche contre les violences faites aux femmes à Paris. La préfecture de Paris indique que plusieurs dizaines d’individus se sont opposés à leur intégration au cortège.",
+  "corps": "## Contexte de la manifestation\nSamedi, Paris a été le théâtre d’une manifestation nationale contre les violences faites aux femmes. L’appel à manifester a été lancé par plusieurs organisations, dont le syndicat CGT, qui a également organisé un service d’ordre pour encadrer le rassemblement. Le collectif Nous vivrons, connu pour son combat contre l’antisémitisme, a souhaité rejoindre le cortège, malgré l’absence d’invitation officielle de la part des organisateurs.\n\n## Heurts et départ du collectif\nDes membres de Nous vivrons ont tenté d’intégrer le défilé, mais ont rapidement été confrontés à des tensions avec d’autres participants et les forces de l’ordre. Selon les informations disponibles, le groupe a quitté le cortège après ces affrontements, entouré par les agents chargés du maintien de l’ordre. La préfecture de Paris a précisé que « quelques dizaines d’individus antagonistes » s’étaient opposés à leur présence.\n\n## La plainte déposée contre le service d’ordre CGT\nFace à ces incidents, le collectif a décidé de porter plainte contre le service d’ordre du syndicat CGT, qu’il accuse d’avoir contribué à l’escalade des tensions. Aucun détail supplémentaire n’a été communiqué sur le contenu de la plainte ni sur les suites juridiques envisagées.\n\n## Réactions et perspectives\nLes organisateurs de la manifestation n’ont pas commenté publiquement les faits, et aucune déclaration officielle du CGT n’a été rendue publique à ce jour. La préfecture, qui a fourni les chiffres concernant le nombre d’individus opposés, n’a pas indiqué de mesures supplémentaires prises après les heurts. L’affaire met en lumière les difficultés de coordination entre les différents acteurs d’une même mobilisation, ainsi que les enjeux liés à la présence de groupes aux objectifs parfois divergents au sein d’un même rassemblement.",
+  "mots_cles": [
+    "manifestation",
+    "violences faites aux femmes",
+    "Nous vivrons",
+    "CGU",
+    "plainte"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-11-29T15:54:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/B%C3%A2timent_de_la_CGT%2C_33_rue_de_la_Grange-aux-belles_-_btv1b532252555.jpg/1280px-B%C3%A2timent_de_la_CGT%2C_33_rue_de_la_Grange-aux-belles_-_btv1b532252555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Agence Rol",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_de_la_CGT,_33_rue_de_la_Grange-aux-belles_-_btv1b532252555.jpg",
+    "legende": "Sujet : Paris (France) -- Arrondissement (10e) Maison des syndicats (Paris) Confédération générale du travail (France) Portraits -- 1870-1913 Référence bibliographique : K263098 Appartient à l’ensembl",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bâtiment de la CGT, 33 rue de la Grange-aux-belles - btv1b532252555.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui lutte contre l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+      "url": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT, après des heurts en manifestation",
+      "url": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

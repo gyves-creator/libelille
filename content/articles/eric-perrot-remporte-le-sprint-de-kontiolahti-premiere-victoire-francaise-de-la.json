@@ -1,0 +1,43 @@
+{
+  "slug": "eric-perrot-remporte-le-sprint-de-kontiolahti-premiere-victoire-francaise-de-la",
+  "titre": "Éric Perrot remporte le sprint de Kontiolahti, première victoire française de la saison",
+  "chapeau": "Le biathlète français Éric Perrot a décroché sa première victoire de la saison en Coupe du monde en s’imposant sur le sprint de 10 km à Kontiolahti, en Finlande, dimanche 29 novembre 2026. Il a réalisé un tir parfait et affiché le deuxième meilleur temps au ski.",
+  "corps": "## Une performance quasi parfaite\nLe Français, âgé de 25 ans et originaire de Savoie, a dominé le sprint de Kontiolahti en affichant un score de tir impeccable, dix tirs réussis sur dix. Cette précision a été combinée à un temps de ski parmi les meilleurs, le plaçant au deuxième rang sur la partie ski du parcours. Cette combinaison a suffi à le placer en tête du classement final, lui assurant ainsi sa première victoire de la saison et la première victoire française de l’hiver en Coupe du monde de biathlon.\n\n## Un départ prometteur pour la saison\nCette victoire ouvre le compteur de points d’Éric Perrot en Coupe du monde pour l’année 2026‑2027. Le sprint, qui couvre une distance de 10 kilomètres et comprend deux séances de tir (prone puis standing), est souvent décisif pour établir le rythme des compétitions à venir. En réussissant un sans-faute derrière la carabine, Perrot s’est démarqué des autres concurrents et a établi un niveau de performance élevé dès le premier week‑end de la saison.\n\n## Un soutien français notable\nLe même jour, le compatriote Gaëtan Paturel s’est classé septième, réalisant ainsi la meilleure performance de sa carrière en Coupe du monde. Cette place dans le top‑10 confirme la montée en puissance de la sélection française, qui voit plusieurs de ses athlètes se positionner parmi les meilleurs du circuit.\n\n## Contexte du sprint de Kontiolahti\nLe sprint de Kontiolahti fait partie du circuit de la Coupe du monde de biathlon, qui réunit chaque année les meilleurs tireurs‑skieurs du monde sur différents sites européens. Le format du sprint exige à la fois vitesse et précision, chaque erreur de tir entraînant une pénalité de boucle supplémentaire, ce qui rend le tir parfait d’Éric Perrot d’autant plus décisif. La réussite de ce biathlète français à Kontiolahti place la France parmi les nations en lice pour les titres globaux de la saison.",
+  "mots_cles": [
+    "Éric Perrot",
+    "biathlon",
+    "sprint Kontiolahti",
+    "Coupe du monde",
+    "tir parfait"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-11-29T15:54:52+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/PERROT_wiki_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ervin GRE",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:PERROT_wiki_1.png",
+    "legende": "Eric PERROT en 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:PERROT wiki 1.png"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Biathlon : Magnifique Eric Perrot, le Français s’offre le sprint de Kontiolahti",
+      "url": "https://www.lefigaro.fr/sports/autres-sports/biathlon-eric-perrot-s-offre-le-sprint-de-kontiolahti-20261129"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Biathlon : Eric Perrot s’impose sur le sprint et décroche la première victoire française de la saison de Coupe du monde",
+      "url": "https://www.lemonde.fr/sport/article/2026/11/29/biathlon-eric-perrot-s-impose-sur-le-sprint-et-decroche-la-premiere-victoire-francaise-de-la-saison-de-coupe-du-monde_6816349_3242.html"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Eric Perrot décroche la première victoire française de l'hiver en Coupe du monde de biathlon sur le sprint de Kontiolahti",
+      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot/premiere-victoire-d-eric-perrot-cette-saison-sur-le-sprint-de-kontiolahti_8305731.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
