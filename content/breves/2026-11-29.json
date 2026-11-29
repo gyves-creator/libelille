@@ -348,5 +348,25 @@
     "titres_sources": [
       "Championnat des nations: l'Argentine prend le dessus sur l'Écosse et s’empare de la 7e place"
     ]
+  },
+  {
+    "titre": "Justice israélienne : première demande de peine capitale",
+    "texte": "Le parquet militaire israélien devrait déposer un acte d’inculpation contre un Palestinien présumé d’avoir tué un colon, première demande de peine de mort depuis l’adoption d’une loi en mars. Cette loi, adoptée sous l’impulsion du ministre d’extrême droite Itamar Ben Gvir, prévoit la peine capitale.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T16:27:53+00:00",
+    "titres_sources": [
+      "La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d'un colon, une première",
+      "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première"
+    ]
+  },
+  {
+    "titre": "Élections espagnoles : participation record, la droite vise le pouvoir",
+    "texte": "Le dimanche 29 novembre, le président Pedro Sanchez a lancé des élections législatives anticipées, avec crise du logement, grève générale, catastrophe ferroviaire d’Urda et enquêtes judiciaires. Le ministère de l’Intérieur relevait 45,7 % de participation à 14 h, contre 40,84 % à la même heure en 2023.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T16:27:53+00:00",
+    "titres_sources": [
+      "Élections en Espagne en direct : participation record, la droite espère un retour au pouvoir",
+      "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur"
+    ]
   }
 ]
