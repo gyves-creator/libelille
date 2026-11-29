@@ -1,0 +1,37 @@
+{
+  "slug": "defile-a-lyon-contre-les-violences-sexistes-plusieurs-milliers",
+  "titre": "Défilé à Lyon contre les violences sexistes, plusieurs milliers",
+  "chapeau": "Le 29 novembre, un défilé a rassemblé plusieurs milliers de personnes dans les rues de Lyon pour dénoncer les violences sexistes et sexuelles. Le cortège, organisé par le collectif Droits des femmes 69, est parti de la place Bellecour et s’est achevé à la place Jean-Macé, sans incident signalé.",
+  "corps": "## Un rassemblement massif\nLe collectif \"Droits des femmes 69\" a indiqué que la manifestation a réuni entre six mille et dix mille participants, dont des habitant·e·s, des associations et des acteurs du secteur éducatif. Les manifestants ont défilé en scandant des slogans féministes et en brandissant des pancartes appelant à la fin des violences sexistes et sexuelles. Aucun trouble à l’ordre public n’a été signalé, les forces de l’ordre déclarant que le déroulement du cortège s’est fait \"quasiment sans encombre\". La forte affluence témoigne d’une mobilisation locale importante autour d’un sujet qui fait l’objet d’un débat national depuis plusieurs années.\n\n## Parcours du défilé\nLe point de départ du rassemblement était la place Bellecour, cœur historique et commercial de la ville, d’où le cortège a emprunté les avenues principales pour rejoindre la place Jean-Macé, quartier universitaire et résidentiel. Le trajet a permis aux habitants des deux secteurs de suivre le passage des manifestants, sans indication d’interruption de la circulation ou de perturbation des transports en commun dans les dépêches consultées. Les organisateurs ont rappelé que la marche visait à sensibiliser le plus grand nombre possible de Lyonnais·es aux conséquences des violences basées sur le genre.\n\n## Contexte et suite\nLes violences sexistes et sexuelles constituent un enjeu majeur de santé publique et de droits humains en France. Le mouvement \"Droits des femmes 69\" s’inscrit dans une dynamique plus large de mobilisation citoyenne, qui se décline chaque année à travers des actions de sensibilisation, des ateliers éducatifs et des campagnes de prévention. Les autorités municipales et préfectorales, bien que non citées explicitement dans les informations disponibles, sont généralement sollicitées pour assurer la sécurité lors de ce type d’événement et pour coordonner les éventuelles mesures de déviation ou d’information du public.\n\nPour les habitants souhaitant obtenir des renseignements complémentaires sur les éventuelles perturbations de la voirie ou les dispositifs de sécurité mis en place, le site internet de la mairie de Lyon propose une rubrique d’actualités locales. En cas d’urgence ou de besoin d’assistance, le numéro du service de police de la ville reste disponible 24 heures sur 24.",
+  "mots_cles": [
+    "Lyon",
+    "manifestation",
+    "violences sexistes",
+    "Droits des femmes 69"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-11-29T09:59:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_%28Lyon%29%2C_mai_2019.jpg/1280px-Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_%28Lyon%29%2C_mai_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_(Lyon),_mai_2019.jpg",
+    "legende": "Vue du Rhône depuis le Pont Wilson (Lyon), mai 2019.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue du Rhône depuis le Pont Wilson (Lyon), mai 2019.jpg"
+  },
+  "sources": [
+    {
+      "media": "Anadolu Ajansı",
+      "titre": "France : des milliers de personnes défilent à Lyon contre les violences sexistes et sexuelles",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd3BZMEtWc0JQMFBRd2ZFQ2psNlM3ZWF0cEdXZ3lkVEIxWXZndU9qSEt2NFRiVGJmV3kyTERydURiSTJxbkhSNzV0aUEweF9fUWtkUTNycWU1VDRWdXdlem4wSGNCbEhaendXNkJoV3diTHNZc1Fycl9kUnUtVnlxSG1Oenh4YWRyb3VaV1RpSkZpR2Mwb3N0Z0Zid0FCd2FnTjZyUmZyN0hPYUVwQkxLUllPZThkRXRiTnRQYjB3OGhzRXFQNHljSG12a296Zy1NXzljTVp6dWk?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Lyon. « Le combat de notre vie » : entre 6 000 et 10 000 personnes dans les rues contre les violences sexistes et sexuelles",
+      "url": "https://www.leprogres.fr/societe/2026/11/29/entre-6-000-et-10-000-personnes-dans-les-rues-de-lyon-contre-les-violences-sexistes-et-sexuelles"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
