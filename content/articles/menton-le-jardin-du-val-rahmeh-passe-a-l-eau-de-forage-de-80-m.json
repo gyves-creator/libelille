@@ -1,0 +1,33 @@
+{
+  "slug": "menton-le-jardin-du-val-rahmeh-passe-a-l-eau-de-forage-de-80-m",
+  "titre": "Menton : le jardin du Val Rahmeh passe à l'eau de forage de 80 m",
+  "chapeau": "Un forage de 80 m a été mis en service pour alimenter le jardin du Val Rahmeh en eau non potable. Cette installation permettra d’arrêter l’arrosage du site avec de l’eau destinée à la consommation humaine.",
+  "corps": "## Un forage de 80 m pour le jardin du Val Rahmeh\nUn puits de profondeur, creusé à 80 m, vient d’être mis en place à proximité du jardin du Val Rahmeh, quartier de la ville de Menton. Ce forage fournit désormais une source d’eau souterraine destinée exclusivement à l’arrosage du parc, remplaçant ainsi l’usage antérieur d’eau potable. L’objectif affiché est de préserver les réserves d’eau de consommation en réservant l’eau de boisson à des usages domestiques et sanitaires.\n\n## Conséquences pour les habitants de Menton\nPour les riverains, la mise en service du forage signifie que le jardin public continuera à être entretené sans impacter la facture d’eau des foyers. Aucun changement de circulation ou de service public n’est prévu à proximité du site. Les autorités municipales invitent les usagers à rester attentifs aux éventuelles consignes d’arrosage saisonnières, qui restent sous la responsabilité du service des espaces verts.\n\n## Contexte de la gestion de l’eau dans la région\nDans les zones côtières du sud‑est de la France, la pression sur les ressources en eau potable est accrue chaque été en raison du climat méditerranéen et de la fréquentation touristique. Les collectivités locales encouragent donc le recours à des sources alternatives, comme les forages profonds, pour les besoins d’irrigation des espaces verts. Cette pratique vise à réduire la consommation d’eau potable, à limiter les prélèvements sur les nappes phréatiques superficielles et à répondre aux exigences de la réglementation environnementale.\n\n## Informations pratiques\nLes habitants souhaitant obtenir davantage d’informations sur le fonctionnement du nouveau système d’arrosage peuvent consulter le site internet de la mairie de Menton ou appeler le service des espaces verts. Les numéros de contact et les horaires d’ouverture sont disponibles sur la page officielle de la commune.",
+  "mots_cles": [
+    "Menton",
+    "forage",
+    "eau non potable",
+    "jardin Val Rahmeh",
+    "gestion de l'eau"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-11-29T11:56:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Menton_P1010343.jpg/1280px-Menton_P1010343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Miniwark",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Menton_P1010343.jpg",
+    "legende": "Rue de Menton.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Menton P1010343.jpg"
+  },
+  "sources": [
+    {
+      "media": "www.nicemag.fr",
+      "titre": "Menton : grâce à un forage de 80 mètres, le jardin du Val Rahmeh n'arrosera plus à l'eau potable",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXFJeldJZ3pXMEQwaDQyUEhmZWltdmNINDVUYzRoQjV3N2NhX1EyY1RRVnNLZUR2cFlWY3NySVo0RmpIXzByLV9SQWtka2EzNjJDdTVKXzRUcGVWUHgxbEFUcFBsSnhNd0dWWXBzX0hPZ21GdjJVQWlGZFVseHl2NE1xU2RwVGFGaVVnTTNOcEsxVXVfcVlfbmI0NUZma3pyY1JmMUMwanVmRXIwVUhYcDVpWTU5YlZEbG5hMXE2OUE0T2ExcVZRYw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

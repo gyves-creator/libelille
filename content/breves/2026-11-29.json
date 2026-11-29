@@ -202,5 +202,23 @@
     "titres_sources": [
       "Le loup mal-aimé d’Intermarché est de retour : découvrez le teaser de la publicité de Noël 2026"
     ]
+  },
+  {
+    "titre": "Exhumation du corps de Robert Boulin pour une nouvelle autopsie",
+    "texte": "Le parquet de Nanterre aurait annoncé l’exhumation du corps de l’ancien ministre Robert Boulin, décédé il y a 45 ans, afin de procéder à une nouvelle autopsie. L’autopsie, réalisée le lendemain, attend les résultats des expertises toxicologiques.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-29T11:56:58+00:00",
+    "titres_sources": [
+      "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 45 ans après son décès"
+    ]
+  },
+  {
+    "titre": "Le CRIF qualifie le RN de parti refuge pour les identitaires",
+    "texte": "Yonathan Arfi, président du CRIF, aurait déclaré que le Rassemblement national constitue un parti refuge pour les identitaires. Il estime que le parti met la dénonciation de l’antisémitisme au service d’un agenda politique.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-29T11:56:58+00:00",
+    "titres_sources": [
+      "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France"
+    ]
   }
 ]

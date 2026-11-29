@@ -1,0 +1,38 @@
+{
+  "slug": "douze-interpellations-et-un-policier-blesse-lors-des-heurts-autour-du-rn",
+  "titre": "Douze interpellations et un policier blessé lors des heurts autour du RN",
+  "chapeau": "Une douzaine de personnes ont été interpellées suite à des affrontements survenus aux abords de la convention des jeunes du Rassemblement national à Paris. Un policier, blessé à la mâchoire, a été hospitalisé, tandis que deux membres du service de sécurité du parti et d’autres personnes ont reçu des blessures légères, indique la préfecture de police.",
+  "corps": "## Déroulement des faits\nLe samedi, des heurts ont éclaté aux alentours du lieu où se tenait la convention des jeunes du Rassemblement national, à Paris. Les forces de l’ordre sont intervenues pour rétablir l’ordre et sécuriser le site. Au cours de l’intervention, un policier a été touché à la mâchoire ; il a été transporté d’urgence à l’hôpital où il a reçu les soins nécessaires. Deux membres du service de sécurité du parti ont également été légèrement blessés, tout comme plusieurs participants aux affrontements, sans que la gravité de leurs blessures ne soit précisée.\n\n## Conséquences immédiates\nLa préfecture de police a confirmé que douze personnes ont été placées en garde à vue à la suite des faits. Les motifs exacts des interpellations n’ont pas été détaillés, mais ils sont liés aux troubles constatés lors de la manifestation. Le policier blessé a été hospitalisé, mais son état de santé n’a pas été rendu public au-delà de la mention de la blessure à la mâchoire. Les deux agents de sécurité du Rassemblement national, ainsi que les autres personnes légèrement blessées, ont reçu des soins sur place et n’ont pas été hospitalisées.\n\n## Contexte et cadre général\nLa convention des jeunes du Rassemblement national, à laquelle participe la dirigeante du parti, Marine Le Pen, attire régulièrement l’attention des autorités en raison du risque d’affrontements entre partisans et opposants. Les rassemblements politiques en France sont soumis à des dispositifs de sécurité renforcés, notamment lorsqu’ils sont susceptibles de susciter des tensions. Les incidents de ce type, bien que ponctuels, sont suivis de près par les services de police qui veillent à la protection des participants, des forces de l’ordre et du public.\n\nCes événements s’inscrivent dans une dynamique où les manifestations autour de réunions politiques peuvent dégénérer, entraînant des interventions policières et, parfois, des blessures parmi les agents et les manifestants. La préfecture de police continue de surveiller la situation et de prendre les mesures nécessaires pour éviter de nouvelles escalades.",
+  "mots_cles": [
+    "Rassemblement national",
+    "interpellations",
+    "police",
+    "Paris",
+    "heurs"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-11-29T11:56:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/RN_Group.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Groupe Rassemblement national",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RN_Group.png",
+    "legende": "Logo of the National Rally parliamentary group in the French National Assembly",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:RN Group.png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
+      "url": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
