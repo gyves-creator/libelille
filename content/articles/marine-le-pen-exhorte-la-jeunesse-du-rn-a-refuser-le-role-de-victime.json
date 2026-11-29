@@ -1,0 +1,33 @@
+{
+  "slug": "marine-le-pen-exhorte-la-jeunesse-du-rn-a-refuser-le-role-de-victime",
+  "titre": "Marine Le Pen exhorte la jeunesse du RN à refuser le rôle de victime",
+  "chapeau": "Lors d’une réunion à l’est de Paris, la candidate du Rassemblement National a adressé un message ferme à ses jeunes militants. Environ six cents membres du mouvement de jeunesse ont entendu la consigne de ne jamais se présenter comme des victimes.",
+  "corps": "## Discours à la jeunesse du RN\nSamedi, Marine Le Pen s’est exprimée devant une assemblée d’une soixantaine de dizaines de militants et responsables locaux du mouvement de jeunesse du Rassemblement National, rassemblés dans le quartier est‑parisien. L’intervention a eu lieu dans le cadre d’une série de rencontres locales organisées à l’approche de la campagne présidentielle de 2027. Le public présent était composé essentiellement de jeunes actifs du parti, engagés dans les actions de terrain et les campagnes de sensibilisation.\n\n## Un appel à ne pas se poser en victime\nAu cœur de son allocution, la candidate a lancé un avertissement clair : « Ne vous présentez jamais comme des victimes ». Cette formule, courte mais marquante, visait à inciter les membres du mouvement à adopter une posture d’action et de responsabilité, plutôt que de se placer dans une posture de plainte. Le discours a souligné l’importance, selon elle, de se concentrer sur les projets concrets du parti et de répondre aux défis sociétaux sans recourir à un discours de victimisation.\n\n## Le rôle de la jeunesse dans la campagne 2027\nLe Rassemblement National mise sur sa base jeune pour dynamiser sa campagne présidentielle. Les structures de jeunesse, souvent mobilisées pour les porte‑voix sur les réseaux sociaux et les actions de terrain, sont considérées comme un levier essentiel pour toucher les électeurs de la génération du millénaire. En rappelant aux militants de ne pas se présenter comme des victimes, Marine Le Pen cherche à renforcer la cohésion interne et à projeter une image d’assurance et de détermination, éléments jugés cruciaux dans la compétition électorale.\n\n## Contexte électoral et modalités de vote\nL’élection présidentielle de 2027 se déroulera selon le calendrier fixé par le Conseil constitutionnel, avec un premier tour prévu en avril et, si nécessaire, un second tour deux semaines plus tard. Les modalités d’inscription sur les listes électorales et les conditions de vote restent les mêmes que lors des précédentes échéances, et les informations détaillées sont disponibles sur le site officiel du service public. Les candidats, dont Marine Le Pen, devront ainsi concilier leurs messages de campagne avec les exigences légales et les attentes d’un électorat diversifié.",
+  "mots_cles": [
+    "Marine Le Pen",
+    "Rassemblement National",
+    "élection présidentielle 2027",
+    "jeunesse",
+    "Paris"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-11-29T05:15:18+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Marine_Le_Pen_speaking_at_1st_Patriots%27_Grand_Assembly_-_Budapest.jpg/1280px-Marine_Le_Pen_speaking_at_1st_Patriots%27_Grand_Assembly_-_Budapest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Elekes Andor",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_speaking_at_1st_Patriots%27_Grand_Assembly_-_Budapest.jpg",
+    "legende": "Marine Le Pen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marine Le Pen speaking at 1st Patriots' Grand Assembly - Budapest.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+      "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
