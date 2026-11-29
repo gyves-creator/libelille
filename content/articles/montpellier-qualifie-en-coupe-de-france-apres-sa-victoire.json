@@ -1,0 +1,38 @@
+{
+  "slug": "montpellier-qualifie-en-coupe-de-france-apres-sa-victoire",
+  "titre": "Montpellier qualifié en Coupe de France après sa victoire",
+  "chapeau": "Le club de Montpellier a remporté son match de Coupe de France, assurant sa place au tour suivant. L'équipe adverse, Puissalicon-Magalas, est éliminée de la compétition.",
+  "corps": "## Un succès qui prolonge la campagne\nLe club montpelliérain a confirmé sa progression dans la Coupe de France en s'imposant face à Puissalicon-Magalas. Cette victoire place l'équipe dans le tableau du tour suivant, ouvrant la voie à de nouveaux défis nationaux. Aucun détail de score n’a été communiqué, mais l’essentiel est que la qualification a été obtenue et que l’adversaire est désormais sorti de la compétition.\n\n## Le cadre de la compétition\nLa Coupe de France est le tournoi à élimination directe le plus suivi du pays, rassemblant clubs amateurs et professionnels. Chaque victoire permet d’avancer vers les phases finales, où les clubs de Ligue 1 rejoignent généralement le dispositif. Pour les supporters montpelliérains, le maintien dans l’épreuve représente une occasion supplémentaire de suivre leur équipe dans des rencontres souvent très disputées.\n\n## Conséquences pour les habitants\nAucun changement immédiat d’infrastructure ou de circulation n’a été annoncé à la suite du match. Les supporters peuvent toutefois se préparer aux prochains déplacements, en consultant les horaires de transport en commun ou les éventuelles zones de stationnement autour du stade. Les autorités locales n’ont pas indiqué de mesures particulières à prendre pour les prochains matchs.\n\n## Perspectives et prochains rendez‑vous\nL’équipe de Montpellier devra désormais se préparer pour le prochain affrontement, dont la date et le lieu seront précisés par les organisateurs de la Coupe de France. Les supporters sont invités à suivre les communications officielles du club et de la fédération pour connaître les modalités d’accès aux stades et les éventuelles consignes de sécurité. En attendant, la ville reste attentive aux retombées sportives et à l’engouement que suscite cette qualification.",
+  "mots_cles": [
+    "Coupe de France",
+    "Montpellier",
+    "football",
+    "qualification",
+    "Puissalicon-Magalas"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-11-29T13:10:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Montpellier_HSC_League_Performance.png/1280px-Montpellier_HSC_League_Performance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sviraman",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_HSC_League_Performance.png",
+    "legende": "Historical chart of end-season table rankings of Montpellier HSC in the football league system of France. Data sources: wiki, RSSSF, fff.fr, statfootballclubfrance.fr, pari-et-gagne.com, footballdatab",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier HSC League Performance.png"
+  },
+  "sources": [
+    {
+      "media": "DZfoot",
+      "titre": "Coupe de France : Benhattab délivre Montpellier ! (Vidéo)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0FwdlAwNXV4bkVrMzN4MXZwRDZ4YzVaV1hYNmxoSy13NVVDQmdIRHc2RUlONVF6MXRVdjU4NXBEVW5GRFh1TFpnaEhycTIyd19jUUZQc1BNN0trYXhvcUFNT1BoblBuXzRIamoxOWpJT2VaQ0JKWWJ5MGhwUFA0eUlpd1RJdnF3bEhqTnh5NllWSUxNUVZhN2xucDNmcWVUQUE?oc=5"
+    },
+    {
+      "media": "ici.fr",
+      "titre": "Coupe de France de foot : Montpellier qualifié, Puissalicon-Magalas éliminé",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGhrd01VNnU2aFNlX0tITVh5ZmphVHpqS2EzbzBJVWsxWldzZ1dRaVlMeDhpTmQxRG9HTDF1MTJDcjVtTGhGWUFlQnZjOWRPcEtXbkZIY3U0OXJEZVN2MVliSkxxYmpuNHFOTl9OYzNfemdtUlpjTkxacjVjbWZseW51ZXVDelRlV2RRLTNnb1lKWmtmclJTUTNlcDAzNWN2QlM4WUJLWkFKMHZEWjJkcE1Dek9aLVMwSW9Vdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
