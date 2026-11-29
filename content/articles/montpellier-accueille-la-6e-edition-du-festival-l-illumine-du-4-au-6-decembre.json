@@ -1,0 +1,37 @@
+{
+  "slug": "montpellier-accueille-la-6e-edition-du-festival-l-illumine-du-4-au-6-decembre",
+  "titre": "Montpellier accueille la 6e édition du festival L’Illuminé du 4 au 6 décembre",
+  "chapeau": "La ville de Montpellier accueille du vendredi 4 au dimanche 6 décembre la sixième édition du festival L’Illuminé, dédié au cinéma d’animation. Le programme comprend une soirée complète de projections et la présence du réalisateur français Sébastien Laudenbach, offrant aux habitants un accès privilégié à la création animée.",
+  "corps": "## Un rendez‑vous annuel dédié à l’animation\nLe festival L’Illuminé, qui en est à sa sixième édition, se déroule cette année dans plusieurs lieux de Montpellier du 4 au 6 décembre. Il s’agit d’un événement culturel qui met à l’honneur le cinéma d’animation, un secteur artistique en pleine expansion et reconnu pour sa capacité à mêler narration et techniques visuelles variées. L’édition actuelle s’inscrit dans la continuité des précédentes, qui ont permis chaque année de faire découvrir au public montpelliérain des œuvres tant françaises qu’internationales.\n\n## Programme et invités\nParmi les temps forts annoncés, une nuit entière de projections est prévue, offrant aux spectateurs la possibilité de visionner une sélection de courts et longs métrages d’animation. Le festival accueille également le réalisateur français Sébastien Laudenbach, dont la présence a été confirmée. Sa participation doit permettre d’éclairer le public sur les processus créatifs et les enjeux du cinéma d’animation contemporain.\n\n## Impacts pour les habitants\nPour les habitants du quartier et de la métropole, le festival représente une occasion de profiter d’activités culturelles gratuites ou à tarif réduit, selon les modalités habituelles du dispositif. Les organisateurs ont indiqué que les séances seront accessibles à tous les publics, y compris aux familles et aux jeunes, afin de favoriser la diffusion de la culture animée. Les rues avoisinantes aux lieux de projection pourraient connaître une affluence accrue, mais aucune modification de la circulation n’a été annoncée.\n\n## Informations pratiques\nLes habitants souhaitant se rendre aux projections sont invités à consulter le site officiel de la mairie de Montpellier ou à appeler le service culturel de la ville pour connaître les horaires précis, les lieux exacts et les modalités d’inscription éventuelle. En cas de besoin, le numéro d’information de la mairie reste disponible pour répondre aux questions relatives à l’accès aux salles et aux mesures sanitaires en vigueur.",
+  "mots_cles": [
+    "Montpellier",
+    "festival L’Illuminé",
+    "cinéma d'animation",
+    "Sébastien Laudenbach"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-11-29T14:14:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Accueil_du_G%C3%A9n%C3%A9ral_de_Gaulle_%C3%A0_la_facult%C3%A9_de_m%C3%A9decine_de_Montpellier_le_28_f%C3%A9vrier_1960.jpg/1280px-Accueil_du_G%C3%A9n%C3%A9ral_de_Gaulle_%C3%A0_la_facult%C3%A9_de_m%C3%A9decine_de_Montpellier_le_28_f%C3%A9vrier_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hypercrate",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Accueil_du_G%C3%A9n%C3%A9ral_de_Gaulle_%C3%A0_la_facult%C3%A9_de_m%C3%A9decine_de_Montpellier_le_28_f%C3%A9vrier_1960.jpg",
+    "legende": "Accueil du Général de Gaulle à la faculté de médecine de Montpellier le 28 février 1960",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Accueil du Général de Gaulle à la faculté de médecine de Montpellier le 28 février 1960.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "6e édition du festival L’Illuminé à Montpellier : quand le cinéma d’animation tient enfin le haut du pavé !",
+      "url": "https://www.midilibre.fr/2026/11/29/6e-edition-du-festival-lillumine-a-montpellier-quand-le-cinema-danimation-tient-enfin-le-haut-du-pave-13672621.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "6e édition du festival L’Illuminé à Montpellier : quand le cinéma d’animation tient enfin le haut du pavé",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR2V5LWR5b09sVHRTYVlQeUlzMFhkRUVVc1BESEtibmxLVW5EN1pxVnMzbEtqUEJWaHUwYjByU3ZpREIyWjQ4bkpRMHJRZkNkR0NELVlseXdtQWRBcVlSSmI1Z3dFWjJKa1RPdjU0NUxaTDJFdzdqSHZJSTBtSDJPcnpXQy1UVHhXUzN6MjU2TTl5Z1Z5c0ZzTWxFb2Z5eENqVVJzTkZGZTd3YmZZekNKRGRVanpaVWFBX1gxVWhZVERmSnBEQTF5LU5zU1JFTnE0ckNHYnJSQ1NGOFZ3UjlobVpuVnY?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -274,5 +274,24 @@
     "titres_sources": [
       "La ministre de l'Apprentissage veut concentrer les allègements de cotisations patronales sur les secteurs qui recrutent"
     ]
+  },
+  {
+    "titre": "Référendum suisse approuve l’allègement des règles d’exportation d’armes",
+    "texte": "Les électeurs ont validé dimanche, par référendum, un assouplissement des règles encadrant les exportations d’armes en Suisse. Selon leurs partisans, cette mesure vise à préserver la compétitivité de l’industrie de défense, le pays se classant au 20ᵉ rang des exportateurs, principalement vers l’Europe.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T14:14:34+00:00",
+    "titres_sources": [
+      "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
+      "Les Suisses approuvent par referendum la facilitation des exportations d'armes"
+    ]
+  },
+  {
+    "titre": "Haute fonction publique s’interroge sur le RN face à une possible victoire 2027",
+    "texte": "L’appareil d’État se dit totalement résigné face à la perspective d’une victoire de Marine Le Pen à l’élection présidentielle de 2027. Des hauts fonctionnaires, soupçonnés d’être infiltrés par le RN, s’interrogent sur les moyens dont le parti pourrait disposer pour imposer ses décisions.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-11-29T14:14:34+00:00",
+    "titres_sources": [
+      "«La haute fonction publique est totalement résignée» : comment l’appareil d’État anticipe une élection de Marine Le Pen en 2027"
+    ]
   }
 ]

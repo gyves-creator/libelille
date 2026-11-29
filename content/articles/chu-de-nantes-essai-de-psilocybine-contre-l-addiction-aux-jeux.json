@@ -1,0 +1,37 @@
+{
+  "slug": "chu-de-nantes-essai-de-psilocybine-contre-l-addiction-aux-jeux",
+  "titre": "CHU de Nantes : essai de psilocybine contre l'addiction aux jeux",
+  "chapeau": "Le Centre Hospitalier Universitaire de Nantes a lancé un essai clinique associant psilocybine et psychothérapie pour les personnes dépendantes aux jeux d’argent. Il s’agit d’une première démarche ciblant les addictions comportementales avec un psychédélique reconnu dans d’autres études.",
+  "corps": "## Un protocole inédit au cœur de Nantes\nLe service de psychiatrie du CHU de Nantes a mis en place, à la fin du mois de novembre 2026, un protocole expérimental visant à évaluer l’efficacité de la psilocybine, substance extraite de certains champignons, lorsqu’elle est administrée en complément d’une prise en charge psychothérapeutique. Le dispositif cible spécifiquement les patients présentant une dépendance aux jeux d’argent, une forme d’addiction comportementale qui touche un nombre croissant de personnes en France.\n\n## Un cadre scientifique déjà exploré\nLa psilocybine est étudiée depuis plusieurs années dans le cadre d’essais cliniques portant sur la dépression, le trouble de stress post‑traumatique et d’autres formes d’addiction, notamment à la nicotine ou à l’alcool. Le projet nantais constitue la première utilisation de ce psychédélique pour les jeux d’argent, ouvrant ainsi la voie à de nouvelles approches thérapeutiques. Les participants seront suivis pendant plusieurs mois afin de mesurer les effets sur les comportements de jeu, le bien‑être psychologique et les éventuels effets indésirables.\n\n## Implications pour les habitants de la région\nPour les résidents de Nantes et des environs, le lancement de cet essai signifie la mise à disposition d’un traitement novateur au sein même de la ville. Les personnes concernées pourront se présenter au service de psychiatrie du CHU, où une équipe pluridisciplinaire assure le suivi. Aucun changement d’accès aux services de santé n’est annoncé, mais le dispositif pourra être élargi si les premiers résultats s’avèrent concluants.\n\n## Informations pratiques\nLes personnes souhaitant s’informer sur les critères d’inclusion ou prendre rendez‑vous peuvent contacter le secrétariat du service de psychiatrie du CHU de Nantes au 02 40 04 40 40 ou consulter le site officiel du centre hospitalier. Les autorités sanitaires rappellent que la participation à l’essai reste volontaire et que les traitements sont administrés dans un cadre strictement médicalisé.",
+  "mots_cles": [
+    "psilocybine",
+    "addiction jeux",
+    "CHU Nantes",
+    "essai clinique"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-11-29T14:14:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Centre_hospitalier_universitaire_de_Nantes%2C_Logo.png/1280px-Centre_hospitalier_universitaire_de_Nantes%2C_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Centre hospitalier universitaire de Nantes",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_hospitalier_universitaire_de_Nantes,_Logo.png",
+    "legende": "Logo du Centre hospitalier universitaire de Nantes.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre hospitalier universitaire de Nantes, Logo.png"
+  },
+  "sources": [
+    {
+      "media": "Ouest France.fr - L'actualité en direct, en continu et en images",
+      "titre": "Addictions aux jeux d’argent : le CHU de Nantes explore la piste de la psilocybine, une substance hallucinogène",
+      "url": "https://www.ouest-france.fr/sante/addictions/addictions-aux-jeux-dargent-le-chu-de-nantes-explore-la-piste-de-la-psilocybine-une-substance-hallucinogene-4f98a69c-e998-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Addictions aux jeux d’argent : le CHU de Nantes explore la piste de la psilocybine, une substance hallucinogène",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQYXlwOFJ4UzZ5MTZrX1JkN2psMGYxMGdON0FIdGNiM1IxQ01OazlWQkJ2M2Zja3o4bkQ3YU1yX3FySU9qbzJiOTZBQnRLcml0MXlxVnJMS0RJNEtqR0NaUmJzVVdyUVZRNGt2cnJQQ2VMR21pVmRYLUtvcVdHYmRTSWZWRU14ekNlZlJkZlJTSDZtT00yMGZXUC1PQ2NlT05OTlc3QlN5UmozQ0xuSlppZ042UlFIS1FHOGRobDdBdFRjVTlIU2lmZEJtTDREME5JV0gyaURDQlAzUnU4RURVQnNQazIxSERPTk1VTnJsSE04TjdkNlVsMC1vQVpYMkg3ZTY1QlpaRTNsT1p5OFotcnk4ZjVwbjls?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
