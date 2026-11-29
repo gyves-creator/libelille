@@ -1,0 +1,32 @@
+{
+  "slug": "eric-zemmour-affirme-etre-le-seul-a-proner-l-union-des-droites",
+  "titre": "Éric Zemmour affirme être le seul à prôner l'union des droites",
+  "chapeau": "Le candidat de Reconquête, Éric Zemmour, a déclaré être le seul à vouloir rassembler les forces de droite pour l'élection présidentielle de 2027. Il a exprimé cette position lors de son intervention dans l'émission Grand Enjeu.",
+  "corps": "## Position affichée lors de Grand Enjeu\nÉric Zemmour, porte-parole du parti Reconquête, a indiqué lors de son passage dans l'émission Grand Enjeu que « le seul à vouloir l’union des droites ». Cette affirmation a été faite le dimanche 29 novembre, dans le cadre d'un débat consacré aux perspectives de la prochaine échéance présidentielle.\n\n## Contexte de la course à la présidence 2027\nL'élection présidentielle de 2027 s'annonce comme une échéance marquée par la présence de plusieurs candidats issus de la droite française. Outre le parti Reconquête, d'autres formations politiques se positionnent également comme porte-voix de leurs électorats respectifs. Dans ce paysage, la question de l'union des forces de droite est régulièrement évoquée comme un enjeu stratégique, chaque acteur cherchant à mobiliser un électorat large.\n\n## Réactions et enjeux\nLe propos de Zemmour, qui se veut distinctif, place la question de l'unité au cœur de son programme. Il suggère que les divisions actuelles entre les différentes tendances de droite constituent un obstacle à la victoire aux élections. Aucun autre candidat n'a été cité dans les informations disponibles pour confirmer ou contester cette affirmation. En l'absence d'autres déclarations, il n'est pas possible de déterminer si cette position suscite un consensus ou une opposition au sein des partis de droite.\n\n## Perspectives pour les électeurs\nLes électeurs qui s'identifient à la droite devront suivre les développements de la campagne pour évaluer les propositions d'union avancées par les différents candidats. Le programme de Zemmour, présenté comme le seul à viser une convergence des forces de droite, reste à être confronté aux programmes des autres prétendants. Les modalités d'inscription sur les listes électorales et les conditions de vote sont détaillées sur le site officiel du service public.",
+  "mots_cles": [
+    "Éric Zemmour",
+    "union des droites",
+    "Présidentielle 2027",
+    "Reconquête"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-11-29T19:02:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%C3%89ric_Zemmour_%2852074749433%29.jpg/1280px-%C3%89ric_Zemmour_%2852074749433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anh De France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89ric_Zemmour_(52074749433).jpg",
+    "legende": "Éric Zemmour",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Éric Zemmour (52074749433).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
