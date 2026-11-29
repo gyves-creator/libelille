@@ -312,5 +312,23 @@
     "titres_sources": [
       "EN DIRECT - Auxerre-OM : but du break et carton rouge, l’AJA plombée juste avant la mi-temps"
     ]
+  },
+  {
+    "titre": "Manuel Neuer prévoit de prendre sa retraite à la fin de saison",
+    "texte": "Manuel Neuer, gardien légendaire et champion du monde 2014, aurait indiqué vouloir se retirer à l'issue de la saison. Il a fait cette annonce dimanche alors qu'il souffre d'une blessure au pied.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T15:26:00+00:00",
+    "titres_sources": [
+      "Gardien de légende, Manuel Neuer annonce son intention de prendre sa retraite à l'issue de la saison"
+    ]
+  },
+  {
+    "titre": "Premier sénateur noir élu au Mississippi depuis 150 ans",
+    "texte": "Les électeurs du Mississippi auraient choisi, lors d'une élection historique, le premier sénateur noir depuis cent cinquante ans. Ce résultat est perçu comme un séisme politique dans cet État traditionnellement conservateur.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T15:26:00+00:00",
+    "titres_sources": [
+      "Dans les terres rouges du Mississippi, le réveil inattendu des démocrates dans l’ombre de l’histoire"
+    ]
   }
 ]
