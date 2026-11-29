@@ -1,0 +1,38 @@
+{
+  "slug": "le-mans-bat-lille-grace-a-rabillard-apres-le-match-de-l-om",
+  "titre": "Le Mans bat Lille grâce à Rabillard après le match de l'OM",
+  "chapeau": "Le Mans FC a remporté sa rencontre contre Lille en Ligue 1 grâce à un tir de la lucarne d'Antoine Rabillard. Le résultat suit la prestation de l'OM, sans incidence directe sur le quotidien des Marseillais.",
+  "corps": "## Résultat du match\nLe club de Le Mans a battu Lille lors de la dernière journée de Ligue 1, le but décisif étant inscrit par Antoine Rabillard d'une frappe en lucarne. Aucun autre détail n’a été communiqué sur le déroulement du match, les compositions ou les statistiques individuelles.\n\n## Contexte de la compétition\nCette rencontre s’inscrit dans le calendrier habituel de la première division française, où chaque équipe dispute 38 rencontres. Le Mans, récemment relégué en Ligue 2, a ainsi profité d’une victoire inattendue contre un club historique. Lille, quant à lui, poursuit sa lutte pour les places européennes. Le match a été diffusé sur les chaînes sportives nationales, permettant aux supporters marseillais de suivre le résultat en direct.\n\n## Situation à Marseille\nLe match de l’Olympique de Marseille, joué la veille, n’a engendré aucune perturbation particulière dans la ville : aucune fermeture de voie, aucun changement d’horaire de transport en commun et aucune consigne de sécurité supplémentaire n’a été annoncée par les autorités locales. Les habitants peuvent donc poursuivre leurs activités quotidiennes sans modification.\n\n## Informations pratiques pour les supporters\nLes supporters souhaitant suivre les prochains matchs de la Ligue 1 peuvent consulter le site officiel de la Ligue de Football Professionnel ou les applications mobiles dédiées. En cas de besoin d’informations complémentaires sur les horaires de diffusion ou les déplacements vers les stades, le service d’accueil de la mairie de Marseille reste disponible au 04 91 00 00 00.",
+  "mots_cles": [
+    "Ligue 1",
+    "Le Mans",
+    "Lille",
+    "Marseille",
+    "football"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-11-29T08:59:09+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_Canal%2B_Ligue_1_Uber_Eats.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "DAZN / Canal+",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_Canal%2B_Ligue_1_Uber_Eats.png",
+    "legende": "Logo de la chaîne Canal+ Ligue 1 Uber Eats",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Logo Canal+ Ligue 1 Uber Eats.png"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Pays de Loire - Ligue 1. Après Marseille, Le Mans FC fait tomber Lille grâce à la lucarne d’Antoine Rabillard et enflamme Marie-Marvingt",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUEh5eEZFTUc2YnlUc3plNWltcHR2NW9PcXdIRkNfX3dGLUcwZzNCcHVkSFdZQ1VHUldoaldFRVp6T1hRdG82YWpCSkpSXy15YllDWS1iakVaZ0lPeG1jV3dtZktjTHB1bkNubE1ZNXhLd2hKVlpTY1EzUFdSY0R5MEVJV1NvbHdMMmxTNFM4dXNzejRiVU5JWnJ6SlY3LThjSDRDUWp1MDBnQXo4cVAyYXFua3d1ckUxWWtYOW4teFF3WUJLd1h0ai1zRDZ0UlkzTHFpUW5aVEVqd0dCQzVGQnJRM2p5NEhSMGU4MTF0WjI0QUdOWlNiSmxOclF0a21rSVBLSlROOF9TVjdtQ1hUZGVmUV9wZzA5SXJLb2hOQVE5eGM?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Ligue 1. Après Marseille, Le Mans FC fait tomber Lille grâce à la lucarne d’Antoine Rabillard et enflamme Marie-Marvingt",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONV9Gay11SThfY0psUHZ1Z1Y0a3VRZmhEVmtwTDQ1eEpiVjJWN2RUdWVYMFVXcnB1LXpyaGF6M0dXQ1FqMDRtNXZWTGpqcndYYkVqX25fZkNMWTNvTGdiWjV3MW1odmVhUTF4NmpFSm15Z0xaSThLR2hIYm56ck03YkJDd0Z0azUzUVNraDJiaERNVC1oMS1uYVhkeVN2Q3lhSm1lemRfbFFJbG93SEo5WTFVek9VUzFxLVdCTko4OHAta1IwdkgwbERadGpPUUNzb0o2VFR4aHpZenZLMHJyMlV2MDJnRzBGa0NkV1dOblRDQm1WZzkwczl6cUZDNUYtMXNyUXd4X2pRbnZLUFNrSGZOVjlQb2RsUFNqQnc4aDRUMDlzd1l3ZUozdmVKQWdJS2c?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

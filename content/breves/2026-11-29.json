@@ -89,5 +89,23 @@
     "titres_sources": [
       "Le paradoxe français : BYD, d’ennemie à sauveur de l’automobile nationale"
     ]
+  },
+  {
+    "titre": "Black Friday : promotions prolongées en ligne jusqu'au Cyber Monday",
+    "texte": "Les promotions du Black Friday se poursuivent tout le week-end en ligne. Amazon, la Fnac, Boulanger et Cdiscount maintiennent leurs offres jusqu'au Cyber Monday du 30 novembre.",
+    "rubrique": "tech",
+    "publie_le": "2026-11-29T08:59:15+00:00",
+    "titres_sources": [
+      "Black Friday : les meilleures offres du week-end, avant le Cyber Monday (EN DIRECT)"
+    ]
+  },
+  {
+    "titre": "Alexis Corbière réclame une trêve générale à gauche d'ici 2027",
+    "texte": "Alexis Corbière aurait appelé à une trêve générale à gauche jusqu'à la victoire totale en 2027. Il estime que l'unité est indispensable pour contrer la menace d'une victoire du Rassemblement national.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-29T08:59:15+00:00",
+    "titres_sources": [
+      "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\" en 2027"
+    ]
   }
 ]

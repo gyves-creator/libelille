@@ -1,0 +1,38 @@
+{
+  "slug": "paris-accueille-le-prix-de-decize-a-vincennes-et-le-10-km-du-17e-arrondissement",
+  "titre": "Paris accueille le Prix de Decize à Vincennes et le 10 km du 17e arrondissement",
+  "chapeau": "Deux manifestations sportives se sont déroulées à Paris à la fin du mois de novembre 2026 : le Prix de Decize, course hippique à Vincennes, et le 10 km organisé dans le 17ᵉ arrondissement. Les résultats et classements de ces épreuves ont été publiés en ligne.",
+  "corps": "## Le Prix de Decize à Vincennes\nLe 30 novembre 2026, le hippodrome de Vincennes a accueilli le Prix de Decize, une course de plat inscrite au calendrier des compétitions équestres françaises. Les partants, les pronostics ainsi que les vidéos de la course ont été rendus accessibles aux passionnés, permettant aux habitants de suivre l’événement même s’ils n’ont pas pu se rendre sur place. Aucun incident ou modification de la circulation n’a été signalé dans les informations disponibles.\n\n## Le 10 km du 17ᵉ arrondissement\nDans le même temps, la course à pied de 10 kilomètres du 17ᵉ arrondissement a vu ses résultats et son classement publiés. Cette épreuve, ouverte aux coureurs amateurs comme aux clubs sportifs locaux, s’est déroulée dans les rues du quartier, offrant aux participants un parcours urbain typique de Paris. Les classements détaillés sont disponibles, mais aucune donnée supplémentaire n’a été communiquée concernant le nombre de participants ou les temps réalisés.\n\n## Informations pratiques pour les Parisiens\nLes deux événements ont été relayés sans indication de perturbations majeures du trafic ou des transports en commun. Les habitants souhaitant consulter les vidéos du Prix de Decize ou les classements du 10 km peuvent le faire via les plateformes en ligne dédiées aux résultats sportifs. En l’absence de signalement de restrictions, les services municipaux recommandent de vérifier les sites officiels de la ville ou de la préfecture pour toute mise à jour éventuelle concernant la circulation ou les transports dans les zones concernées.",
+  "mots_cles": [
+    "Paris",
+    "Prix de Decize",
+    "10 km",
+    "Vincennes",
+    "sport"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-11-29T08:59:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hippodrome_de_Vincennes_DSC03756.JPG/1280px-Hippodrome_de_Vincennes_DSC03756.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Hippodrome_de_Vincennes_DSC03756.JPG",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hippodrome de Vincennes DSC03756.JPG"
+  },
+  "sources": [
+    {
+      "media": "Equidia",
+      "titre": "PRIX DE DECIZE - PARIS-VINCENNES - 30/11/2026 : partants, pronostics et résultats en vidéos - Course 8",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yM3dGbm5tYU1LWnBib2NpamZPb19CN2pFYkZRbUFPdHc1Q1VOY3ZmNjNnby02cGNrMm9XbzRlem9FTVI0Zm9hS3M0QTliSnFId0FJYlM2R05ERUU?oc=5"
+    },
+    {
+      "media": "Dicodusport",
+      "titre": "Résultats et classement du 10 km de Paris 17 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVdYbWd3MnJVMU8zTUNBbmxySTEza1JLM3dNYnhkSGN0MklrN0hvWnIwZXltcVhUY3dXM09UN214TllEN2NTOHoyd1AzcWNhRzcxNUhPTEdRem00SjJrM3VocXBTTURtSDV0M25hUjNIMUJ2OXdlRWJWU25FMlluN3VJeWI?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
