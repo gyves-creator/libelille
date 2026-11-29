@@ -145,5 +145,24 @@
     "titres_sources": [
       "«On ne voit presque plus notre ami» : quand la musculation devient une addiction dévorante et la salle de sport une «prison»"
     ]
+  },
+  {
+    "titre": "Élections espagnoles du 29 novembre : pari de Pedro Sánchez",
+    "texte": "Pedro Sánchez se présente aux législatives du 29 novembre, espérant contrecarrer les sondages favorisant le Parti populaire, qui pourrait gouverner avec Vox. Sa gestion est critiquée pour la crise du logement, deux accidents ferroviaires et la politique migratoire.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T10:37:39+00:00",
+    "titres_sources": [
+      "EN DIRECT, élections en Espagne : l’ère Pedro Sanchez, au pouvoir depuis huit ans, touche-t-elle à sa fin ? Suivez les législatives anticipées",
+      "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales"
+    ]
+  },
+  {
+    "titre": "L'Ukraine restreint la diffusion d'informations sur les frappes russes",
+    "texte": "Les autorités ukrainiennes limitent la diffusion de données sur les dégâts et la localisation des frappes russes. Elles estiment que ces informations pourraient aider l’armée russe à cibler de futures attaques.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T10:37:39+00:00",
+    "titres_sources": [
+      "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes"
+    ]
   }
 ]
