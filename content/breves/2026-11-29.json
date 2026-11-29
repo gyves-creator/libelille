@@ -517,5 +517,23 @@
     "titres_sources": [
       "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa"
     ]
+  },
+  {
+    "titre": "Antoine Dupont provoque la colère des Sud-Africains après la victoire",
+    "texte": "Après la victoire de la France, le capitaine Antoine Dupont a imité une personne en pleurs en direction du camp sud-africain, geste qui a suscité la colère des Sud-Africains. Les deux équipes restent en compétition lors du tournoi.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T20:57:43+00:00",
+    "titres_sources": [
+      "France-Afrique du Sud : «C’est enfantin», le chambrage d’Antoine Dupont qui énerve les Sud-Africains"
+    ]
+  },
+  {
+    "titre": "Teddy Riner confirme son ambition présidentielle après polémique sur l’aide à l’Ukraine",
+    "texte": "Le judoka Teddy Riner a déclaré vouloir mener à terme sa candidature à l’élection présidentielle, affirmant ne jamais abandonner un combat. Cette annonce intervient après la polémique de la semaine précédente, lorsqu’il a suggéré de supprimer l’aide financière à l’Ukraine.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-11-29T20:57:43+00:00",
+    "titres_sources": [
+      "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »"
+    ]
   }
 ]
