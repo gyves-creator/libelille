@@ -554,5 +554,23 @@
     "titres_sources": [
       "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien"
     ]
+  },
+  {
+    "titre": "Le gouvernement annonce le remplacement de Parcoursup",
+    "texte": "Le Premier ministre a déclaré la fin de Parcoursup, plateforme d'orientation post-bac, au profit d'un nouveau dispositif. Cette décision vise à apaiser les protestations des lycéens qui dénonçaient une sélection jugée impossible.",
+    "rubrique": "societe",
+    "publie_le": "2026-11-29T21:56:53+00:00",
+    "titres_sources": [
+      "Abandon de Parcoursup : l’impossible sélection après le bac « pour tous »"
+    ]
+  },
+  {
+    "titre": "Lyon s’incline 0-3 face à Monaco, reste deuxième",
+    "texte": "L’Olympique lyonnais a perdu 0-3 contre l’AS Monaco lors de la 12e journée de Ligue 1, conservant la deuxième place derrière le Paris FC. Le club lyonnais espère rester dans la course au titre malgré la crise post‑Filipe Luís.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T21:56:53+00:00",
+    "titres_sources": [
+      "Lyon-Monaco : revivez la soirée cauchemardesque de l’OL, crucifié par des Monégasques dominants"
+    ]
   }
 ]
