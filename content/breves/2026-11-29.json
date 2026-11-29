@@ -16,5 +16,23 @@
     "titres_sources": [
       "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer"
     ]
+  },
+  {
+    "titre": "Mahmoud Abbas, désormais nonagénaire, critiqué pour son héritage politique",
+    "texte": "Selon la source, Mahmoud Abbas serait devenu le président d’une faction palestinienne qui refuse les élections. Nonagénaire, il aurait largement dilapidé l’héritage politique de Yasser Arafat, dont il a succédé en 2005.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T06:10:20+00:00",
+    "titres_sources": [
+      "« Mahmoud Abbas est devenu le président de la division palestinienne et du refus des élections »"
+    ]
+  },
+  {
+    "titre": "Sarkozy attend la décision de la cour d'appel de Paris",
+    "texte": "La cour d'appel de Paris doit rendre son arrêt lundi après-midi, prévoyant quatre issues possibles – retour en prison, peine aménageable ou relaxe – dans l’affaire de soupçons de financement libyen. Nicolas Sarkozy avait écopé d’une peine de cinq ans de prison ferme en première instance.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-29T06:10:20+00:00",
+    "titres_sources": [
+      "Retour en prison, peine aménageable, relaxe... Pour Nicolas Sarkozy, quatre scénarios avant la décision de la cour d'appel sur les soupçons de financement libyen"
+    ]
   }
 ]
