@@ -463,5 +463,23 @@
     "titres_sources": [
       "Canon français : Mathilde Panot, cheffe de file des députés LFI prône l’interdiction de ces banquets"
     ]
+  },
+  {
+    "titre": "Victoire 40-34 du XV de France contre l'Afrique du Sud à Twickenham",
+    "texte": "Le XV de France aurait battu les Springboks 40-34 à Twickenham. Cette victoire donnerait au XV son premier titre dans la nouvelle compétition, à moins d’un an de la Coupe du monde en Australie.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T19:37:21+00:00",
+    "titres_sources": [
+      "EN DIRECT – France-Afrique du Sud : «Quel honneur pour le rugby français de porter ce maillot» savoure Galthié, après l’incroyable succès du XV de France face à l’Afrique du Sud"
+    ]
+  },
+  {
+    "titre": "Lyon affronte Rennes, l'OL vise la deuxième place derrière le PSG",
+    "texte": "L’Olympique Lyonnais affronterait Rennes en clôture de la 12e journée, cherchant à s’imposer pour doubler le Paris FC à la deuxième place derrière le PSG. Rennes, confrontée à une crise suite au départ de Franck Haise, espérerait rebondir.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T19:37:21+00:00",
+    "titres_sources": [
+      "EN DIRECT - Lyon-Rennes : l’OL ne veut pas lâcher le PSG face à des Bretons en pleine crise"
+    ]
   }
 ]
