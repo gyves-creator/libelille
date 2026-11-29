@@ -71,5 +71,23 @@
     "titres_sources": [
       "Les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce"
     ]
+  },
+  {
+    "titre": "Refoulement de la rapporteuse de l'ONU au Costa Rica, critiques pour accusations de génocide",
+    "texte": "La rapporteuse de l'ONU pour les Palestiniens, Francesca Albanese, aurait été refoulée au Costa Rica et aurait dénoncé des pressions. Ces déclarations auraient suscité de vives attaques après qu'elle a qualifié les actions d'Israël de génocide à Gaza et en Cisjordanie.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T07:56:20+00:00",
+    "titres_sources": [
+      "Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens dénonce des \"pressions\""
+    ]
+  },
+  {
+    "titre": "BYD en Moselle : 900 emplois potentiels, mais souveraineté en jeu",
+    "texte": "L’usine de BYD en Moselle pourrait permettre de sauver environ 900 emplois, selon une analyse publiée dans la newsletter Watt Else du 26 novembre 2026. Cependant, cet investissement soulèverait des interrogations quant à son impact sur la souveraineté industrielle française.",
+    "rubrique": "tech",
+    "publie_le": "2026-11-29T07:56:20+00:00",
+    "titres_sources": [
+      "Le paradoxe français : BYD, d’ennemie à sauveur de l’automobile nationale"
+    ]
   }
 ]
