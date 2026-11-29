@@ -256,5 +256,23 @@
     "titres_sources": [
       "REPORTAGE. \"Il y a de beaux espaces et on s'y sent bien\" : le maire de Grigny veut recevoir des influenceurs et redorer l'image de sa ville"
     ]
+  },
+  {
+    "titre": "OM à Auxerre, victoire nécessaire pour viser le podium de Ligue 1",
+    "texte": "Lors de la 12e journée de Ligue 1 à Auxerre, l’OM affronte le club local. Une victoire permettrait aux Marseillais de remonter au classement et de viser le podium.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T13:50:22+00:00",
+    "titres_sources": [
+      "EN DIRECT - Auxerre-OM : après les violences en Ligue Europa, les Marseillais visent le podium de L1"
+    ]
+  },
+  {
+    "titre": "La ministre de l'Apprentissage veut concentrer les allègements sur les secteurs recruteurs",
+    "texte": "Sabrina Roubache a indiqué qu’il fallait cibler les réductions de cotisations patronales sur les métiers qui recrutent, en particulier ceux du grand âge. Cette mesure viserait à soutenir l’emploi dans ces secteurs.",
+    "rubrique": "economie",
+    "publie_le": "2026-11-29T13:50:22+00:00",
+    "titres_sources": [
+      "La ministre de l'Apprentissage veut concentrer les allègements de cotisations patronales sur les secteurs qui recrutent"
+    ]
   }
 ]
