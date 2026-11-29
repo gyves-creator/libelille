@@ -427,5 +427,23 @@
     "titres_sources": [
       "Le Sénat donne un premier feu vert au budget, à l'aube d'une semaine de négociations politiques pour trouver un compromis"
     ]
+  },
+  {
+    "titre": "Antonelli, champion du monde, l'emporte au Grand Prix du Qatar",
+    "texte": "Il aurait remporté la victoire du Grand Prix du Qatar, avant son coéquipier George Russell et Oscar Piastri. Ce succès, l'avant-dernier de la saison, viendrait renforcer son titre de champion du monde.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T18:25:49+00:00",
+    "titres_sources": [
+      "Formule 1 : déjà champion du monde, Antonelli s’impose au Qatar"
+    ]
+  },
+  {
+    "titre": "Barcelone s'impose 5-1 face à La Corogne, Raphinha réalise un triplé",
+    "texte": "Le FC Barcelone aurait battu La Corogne 5-1, grâce à un triplé de Raphinha et à la participation de Lamine Yamal sur trois réalisations. Le résultat placerait le club à six points d'avance sur le Real Madrid.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-29T18:25:49+00:00",
+    "titres_sources": [
+      "Liga : triplé de Raphinha, festival de Lamine Yamal… le Barça fait le show face à La Corogne et creuse l’écart avec le Real"
+    ]
   }
 ]
