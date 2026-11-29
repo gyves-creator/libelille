@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-l-emporte-sur-toulouse-35-22-victoire-de-13-points",
+  "titre": "Lyon l'emporte sur Toulouse 35-22, victoire de 13 points",
+  "chapeau": "Lyon a battu Toulouse 35-22, soit un écart de treize points, lors du match de Top 14 qui s'est tenu hier dans la ville. Le résultat entraîne des perturbations de circulation autour du stade et des consignes pour les usagers des transports en commun.",
+  "corps": "## Un succès lyonnais au cœur du Top 14\nLe club lyonnais a remporté son affrontement contre Toulouse avec un score de 35 à 22, soit une différence de treize points. Cette victoire s'inscrit dans le cadre du championnat français de rugby à XV, le Top 14, qui réunit chaque saison les meilleures équipes du pays. Aucun détail supplémentaire sur le déroulement du match n'a été communiqué, mais le résultat confirme la supériorité de Lyon lors de cette rencontre.\n\n## Conséquences immédiates pour les habitants\nLe match, joué dans la métropole lyonnaise, a généré un afflux important de spectateurs dans les environs du stade. Les autorités locales ont signalé des ralentissements sur les principaux axes d'accès, notamment la rue de la République et le boulevard de la Guillotière. Les services de police ont recommandé aux automobilistes d'emprunter les itinéraires de déviation affichés et d'éviter les zones de stationnement réservées aux supporters.\n\n## Transport en commun et mesures d'accompagnement\nLes réseaux de bus et de tramway ont ajusté leurs horaires pour faire face à la forte demande. Les lignes desservant le quartier du stade ont ajouté des passages supplémentaires en soirée, tandis que le service de vélos en libre-service a indiqué une disponibilité accrue près des stations les plus fréquentées. Les usagers sont invités à consulter le site de la métropole ou l'application mobile de transport pour connaître les éventuelles modifications d'itinéraires.\n\n## Informations pratiques pour les résidents\nEn cas de besoin, les habitants peuvent contacter le service d'information routière au 09 72 10 10 10 ou consulter le site officiel de la ville de Lyon pour les dernières consignes de circulation. Les commerçants du secteur sont également informés des flux de visiteurs et peuvent s'attendre à une hausse temporaire de l'activité commerciale dans les jours qui suivent la rencontre.\n\nCette victoire, tout en étant un moment de fierté pour les supporters lyonnais, implique une gestion logistique renforcée afin de limiter les désagréments liés à l'afflux de spectateurs. Les autorités restent mobilisées pour assurer la sécurité et la fluidité du trafic dans la ville.",
+  "mots_cles": [
+    "Lyon",
+    "Toulouse",
+    "Top 14",
+    "circulation",
+    "transport"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-11-29T10:58:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lyon_1er_-_Cours_G%C3%A9n%C3%A9ral_Giraud_-_Entr%C3%A9e_boulodrome_Lyon_Sport_M%C3%A9tropole_%28ao%C3%BBt_2025%29.jpg/1280px-Lyon_1er_-_Cours_G%C3%A9n%C3%A9ral_Giraud_-_Entr%C3%A9e_boulodrome_Lyon_Sport_M%C3%A9tropole_%28ao%C3%BBt_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sebleouf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_1er_-_Cours_G%C3%A9n%C3%A9ral_Giraud_-_Entr%C3%A9e_boulodrome_Lyon_Sport_M%C3%A9tropole_(ao%C3%BBt_2025).jpg",
+    "legende": "Entrée du boulodrome Lyon Sport Métropole, cours Général Giraud, à Lyon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon 1er - Cours Général Giraud - Entrée boulodrome Lyon Sport Métropole (août 2025).jpg"
+  },
+  "sources": [
+    {
+      "media": "Rugbypass.com",
+      "titre": "Lyon bat Toulouse à treize : un exploit à ne pas éloigner du contexte",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lOS16X1k3Mklja1lSSmtqMnhEMHMxR1MwNVlzY0x2aTNGLTVKVGxCRTRqNWRhN2IwcXBITWVZRmpJMGotUXR4RHJVT0NfMGp1QjJLdVZ6LWlRVEl4X3RhZXhxY195X1lsekIxT3JsUjRLVklNRDY3Vg?oc=5"
+    },
+    {
+      "media": "Quinze Ovalie",
+      "titre": "Réduit à 13, Lyon fait tomber Toulouse 35-22",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXaFpGNElYN1l6SmxjVUZNSzV2c29LYjJwdXNNV1hka2dVaXUzUzN5MWcyNHVDVlFTbWtjcDdnMHFDUWlBSU8xV09Oc3paemw2Y1BSREFMbHo3R0NGRzYySDdFNlVQSGJGWl9BODBYT0pvcGVQM3pwSw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

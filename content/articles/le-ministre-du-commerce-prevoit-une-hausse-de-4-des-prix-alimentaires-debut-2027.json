@@ -1,0 +1,38 @@
+{
+  "slug": "le-ministre-du-commerce-prevoit-une-hausse-de-4-des-prix-alimentaires-debut-2027",
+  "titre": "Le ministre du Commerce prévoit une hausse de 4 % des prix alimentaires début 2027",
+  "chapeau": "Le ministre du Commerce, Serge Papin, a indiqué que les prix des produits alimentaires pourraient augmenter d'environ 4 % au début de l'année 2027. Cette estimation a été confirmée lors d'un entretien récent.",
+  "corps": "## Prévisions du ministre\nSerge Papin a rappelé, lors d'une déclaration publique, que les prix des produits alimentaires étaient susceptibles de connaître une progression de l'ordre de quatre pour cent dès les premiers mois de 2027. Il a souligné que cette évolution était attendue dans le cadre d'une tendance générale à la hausse, sans préciser les facteurs sous‑jacents. Dans un entretien accordé à La Tribune Dimanche, le ministre a réaffirmé cette perspective, qualifiant la hausse comme inévitable et confirmant ainsi la même fourchette de variation annoncée précédemment.\n\n## Contexte du phénomène\nLes prévisions de hausse s'inscrivent dans un contexte où les coûts de production, les conditions climatiques et les dynamiques de marché influencent régulièrement les prix des denrées alimentaires. Les autorités économiques surveillent ces paramètres afin d'anticiper les impacts sur le pouvoir d'achat des ménages. Bien que le ministre n'ait pas détaillé les mesures d'accompagnement envisagées, il a indiqué que le gouvernement restait attentif aux évolutions du secteur.\n\n## Réactions et perspectives\nAucun chiffre officiel supplémentaire n'a été communiqué pour préciser l'ampleur exacte de la hausse attendue ni les catégories de produits les plus concernées. Les acteurs du commerce et les consommateurs sont ainsi invités à suivre les évolutions à venir. Le ministère du Commerce n'a pas encore annoncé de dispositifs spécifiques pour atténuer les effets de cette augmentation prévue.\n\n## Enjeux pour 2027\nSi la prévision de 4 % se confirme, elle pourrait impacter les budgets des ménages, notamment ceux aux revenus modestes, et influencer les stratégies commerciales des distributeurs. Le suivi de ces indicateurs sera crucial pour évaluer la nécessité d'éventuelles interventions politiques ou économiques au cours de l'année prochaine.",
+  "mots_cles": [
+    "prix alimentaires",
+    "inflation",
+    "Serge Papin",
+    "ministre du Commerce",
+    "prévision 2027"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-11-29T10:58:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg/1280px-Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Serge_Papin,_French_Minister_for_Small_and_Medium-sized_Enterprises,_Trade,_Crafts,_Tourism_and_Purchasing_Power,_to_the_EC_-_2025_(03).jpg",
+    "legende": "Michael McGrath , European Commissioner for Democracy, Justice the Rule of Law, and Consumer Protection, receives Serge Papin , French Minister for Small and Medium-sized Enterprises, Trade, Crafts, T",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Visit of Serge Papin, French Minister for Small and Medium-sized Enterprises, Trade, Crafts, Tourism and Purchasing Power, to the EC - 2025 (03).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce",
+      "url": "https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "«C’est inévitable» : les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce",
+      "url": "https://www.lefigaro.fr/conjoncture/c-est-inevitable-les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce-20261128"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

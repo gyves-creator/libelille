@@ -164,5 +164,23 @@
     "titres_sources": [
       "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes"
     ]
+  },
+  {
+    "titre": "Douze interpellations et blessures lors du meeting Le Pen à Paris",
+    "texte": "Douze personnes ont été interpellées samedi lors du meeting de Marine Le Pen à Paris. Un policier a été blessé à la mâchoire et deux agents de sécurité du RN légèrement blessés, selon la préfecture de police.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-29T10:59:17+00:00",
+    "titres_sources": [
+      "Douze personnes ont été interpellées samedi en marge du meeting de Marine Le Pen"
+    ]
+  },
+  {
+    "titre": "Des milliers manifestent à Tbilissi pour le 2e anniversaire",
+    "texte": "Des dizaines de milliers de partisans pro‑européens ont défilé samedi dans les rues de la capitale géorgienne, Tbilissi. Le rassemblement commémore le deuxième anniversaire des manifestations déclenchées par la suspension des pourparlers d’adhésion à l’Union européenne, selon les organisateurs.",
+    "rubrique": "international",
+    "publie_le": "2026-11-29T10:59:17+00:00",
+    "titres_sources": [
+      "Des dizaines de milliers de pro-européens ont manifesté dans les rues de la capitale géorgienne"
+    ]
   }
 ]

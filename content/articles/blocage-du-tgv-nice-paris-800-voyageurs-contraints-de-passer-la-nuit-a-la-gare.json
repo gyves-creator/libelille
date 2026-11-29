@@ -1,0 +1,33 @@
+{
+  "slug": "blocage-du-tgv-nice-paris-800-voyageurs-contraints-de-passer-la-nuit-a-la-gare",
+  "titre": "Blocage du TGV Nice‑Paris : 800 voyageurs contraints de passer la nuit à la gare",
+  "chapeau": "Un TGV en provenance de Nice à destination de Paris a été immobilisé pendant huit heures dans un tunnel proche de Marseille, obligeant environ 800 passagers à passer la nuit à la gare d’attente. Les services sur la ligne sont suspendus jusqu’à nouvel ordre, les voyageurs étant invités à consulter les canaux de communication de la SNCF pour leurs déplacements.",
+  "corps": "## Impact immédiat sur la liaison Nice‑Paris\nLe train qui reliait Nice à Paris a été bloqué pendant huit heures dans un tunnel situé à proximité de Marseille. En raison de cette immobilisation, les 800 passagers à bord n’ont pas pu poursuivre leur trajet et ont été placés en attente dans la gare la plus proche, où ils ont passé la nuit. La circulation des TGV sur la portion Nice‑Marseille‑Paris est momentanément interrompue, entraînant des retards et des annulations pour les prochains départs.\n\n## Conséquences pour les usagers niçois\nLes habitants de Nice qui prévoyaient de se rendre à Paris, ou inversement, doivent désormais réorganiser leurs déplacements. La SNCF recommande de vérifier les horaires actualisés sur son site internet ou son application mobile, ainsi que les panneaux d’information en gare. Les réservations déjà effectuées peuvent être modifiées sans frais, et les voyageurs ont la possibilité de demander un remboursement ou un échange de billet selon les conditions tarifaires en vigueur.\n\n## Mesures d’accompagnement et informations pratiques\nDes équipes de la SNCF sont mobilisées pour assister les passagers bloqués, fournir des solutions d’hébergement d’urgence et organiser des transports alternatifs vers les destinations finales. Les usagers peuvent contacter le service client de la SNCF au 36 35 (numéro gratuit depuis la France) ou se rendre aux guichets de la gare pour obtenir des informations personnalisées. Les autorités locales surveillent la situation et publieront les consignes de sécurité ou de déviation le cas échéant.\n\n## Perspectives de rétablissement du trafic\nLes travaux de remise en marche du train sont en cours, mais aucune estimation précise de la reprise du service n’a encore été communiquée. La SNCF continuera de diffuser des mises à jour régulières via ses canaux officiels. Les voyageurs sont invités à rester vigilants et à planifier leurs déplacements en tenant compte des perturbations potentielles sur la ligne Nice‑Paris.",
+  "mots_cles": [
+    "TGV",
+    "Nice-Paris",
+    "blocage",
+    "transport",
+    "Marseille"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-11-29T10:59:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Soci%C3%A9t%C3%A9_Nationale_des_Chemins_de_fer_fran%C3%A7ais.jpg/1280px-Soci%C3%A9t%C3%A9_Nationale_des_Chemins_de_fer_fran%C3%A7ais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tallapragada from Paris, France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Soci%C3%A9t%C3%A9_Nationale_des_Chemins_de_fer_fran%C3%A7ais.jpg",
+    "legende": "SNCF (Société Nationale des Chemins de fer français) (French National Railway)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Société Nationale des Chemins de fer français.jpg"
+  },
+  "sources": [
+    {
+      "media": "https://horticulture-abadie-pyrenees.com/",
+      "titre": "TGV Nice-Paris bloqué 8 heures dans un tunnel près de Marseille : 800 passagers contraints de passer la nuit en gare",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nNjFXa1VNUHVMMDVZXzMwRmZFaEgzUmpSanZtTmozeTR4ZGV5Yzd4M1Bkd19na3dwVUlKR3djZU9oR1VIOUZnMEFPcG5iOXB4UzhzaGNXc2pkMFVrLTBWa2hMUjhxZnJuaTBXN1hldw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

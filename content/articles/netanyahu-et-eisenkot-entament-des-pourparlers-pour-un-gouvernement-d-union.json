@@ -1,0 +1,38 @@
+{
+  "slug": "netanyahu-et-eisenkot-entament-des-pourparlers-pour-un-gouvernement-d-union",
+  "titre": "Netanyahu et Eisenkot entament des pourparlers pour un gouvernement d’union",
+  "chapeau": "Le Premier ministre israélien Benjamin Netanyahu a rencontré dimanche son rival Gadi Eisenkot afin d’entamer des négociations. Les deux hommes discutent d’une possible alternance à la tête du futur gouvernement.",
+  "corps": "## Contexte politique\nBenjamin Netanyahu, figure dominante de la droite israélienne, et Gadi Eisenkot, chef du parti opposé, évoluent dans un paysage parlementaire fragmenté où aucune formation n’a encore obtenu la majorité requise. Cette situation pousse les dirigeants à envisager des coalitions élargies, parfois qualifiées d’« union nationale », afin d’assurer la stabilité du pouvoir exécutif.\n\n## Négociations en cours\nLe dimanche matin, les deux responsables se sont réunis pour négocier les modalités d’une éventuelle coalition. Cette rencontre fait suite à une proposition inattendue formulée par Netanyahu le samedi soir, qui aurait offert à Eisenkot le rôle de premier ministre, suivi d’une rotation où les deux hommes se succéderaient à la tête du gouvernement. Cette offre vise à concilier les exigences de leurs partis respectifs tout en préservant un partage du pouvoir.\n\n## Positions antérieures\nAvant ces pourparlers, Eisenkot avait publiquement déclaré son refus de partager le pouvoir avec son rival, soulignant ainsi la difficulté d’une éventuelle entente. Cette position a été mise à l’épreuve par la proposition de Netanyahu, qui introduit l’idée d’une succession alternée, un dispositif rarement utilisé dans la politique israélienne.\n\n## Perspectives\nLes discussions sont encore à leurs débuts et aucun accord définitif n’a été annoncé. Si les deux parties parviennent à un compromis, cela pourrait aboutir à la formation d’un gouvernement d’union nationale, susceptible de stabiliser le Parlement et de répondre aux attentes d’une population confrontée à des enjeux sécuritaires et économiques. Dans le cas contraire, le risque d’élections anticipées ou de gouvernements minoritaires persisterait, prolongeant l’incertitude politique en Israël.",
+  "mots_cles": [
+    "Israël",
+    "gouvernement",
+    "Netanyahu",
+    "Eisenkot",
+    "coalition"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-29T10:58:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Avi Ohayon",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "legende": "Official portrait of Israel's 9th Prime Minister, Benjamin Netanyahu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Benjamin Netanyahu, February 2023.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "En Israël, Benyamin Nétanyahou rencontre Gadi Eisenkot dimanche pour négocier en vue de former un gouvernement",
+      "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
