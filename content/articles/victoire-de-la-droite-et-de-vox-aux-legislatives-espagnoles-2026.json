@@ -1,0 +1,48 @@
+{
+  "slug": "victoire-de-la-droite-et-de-vox-aux-legislatives-espagnoles-2026",
+  "titre": "Victoire de la droite et de Vox aux législatives espagnoles 2026",
+  "chapeau": "Le scrutin législatif du 29 novembre 2026 a placé la coalition formée du Parti populaire et de Vox en tête des votes. Le taux de participation a atteint son plus haut niveau depuis plus de quarante ans.",
+  "corps": "## Résultats chiffrés\nLes premiers chiffres, issus des résultats quasi définitifs, indiquent que le Parti populaire aurait obtenu 132 sièges à l'Assemblée générale, tandis que le parti d'extrême droite Vox en aurait remporté 52. Cette configuration dépasse les 176 sièges requis pour la majorité absolue. Le Parti socialiste ouvrier espagnol, mené par le président sortant Pedro Sánchez, aurait quant à lui obtenu 116 places.\n\n## Formation du gouvernement\nAvec ces majorités, le chef du Parti populaire, Alberto Núñez Feijóo, se trouve en position de former un gouvernement. La logique parlementaire impose une alliance avec Vox afin de consolider la majorité, ce qui marquerait la première coalition officielle entre un parti de droite traditionnelle et un parti d'extrême droite depuis la fin du franquisme. Cette perspective met fin à l'ère Sánchez, qui dirigeait le pays depuis 2018.\n\n## Contexte politique\nLe Parti populaire, parti conservateur et gestionnaire avisé selon les analyses, a longtemps cherché à regagner la confiance des électeurs après plusieurs années d'alternance avec le socialisme. La percée de Vox, parti d'extrême droite, se traduit par une progression notable du nombre de sièges, reflétant une évolution de l'électorat vers des positions plus nationalistes et anti-immigration. L'alliance envisagée suscite à la fois des attentes de stabilité gouvernementale et des inquiétudes quant à l'influence d'une formation politique historiquement marginale.\n\n## Participation électorale\nLe taux de participation, record depuis plus de quarante ans, souligne un intérêt citoyen renouvelé pour les enjeux nationaux. Ce phénomène pourrait être interprété comme une mobilisation accrue face aux changements de cap politiques attendus, ou comme une réponse à la polarisation croissante entre les forces de gauche et de droite.\n\nCes éléments laissent entrevoir une nouvelle configuration du paysage politique espagnol, où la droite, épaulée par l'extrême droite, s'apprête à gouverner le pays pour le prochain mandat législatif.",
+  "mots_cles": [
+    "Élections législatives",
+    "Parti populaire",
+    "Vox",
+    "Alberto Núñez Feijóo",
+    "majorité absolue"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-30T07:45:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/1280px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Partido Popular PP",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg",
+    "legende": "Alberto Núñez Feijóo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:ALBERTO NÚÑEZ FEIJÓO.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Espagne : la droite et l'extrême droite remportent les élections législatives",
+      "url": "https://www.franceinfo.fr/monde/espagne/espagne-la-droite-et-l-extreme-droite-remportent-les-elections-legislatives_8306544.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, élections en Espagne : après la victoire de la droite aux législatives, les dernières informations et réactions",
+      "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html"
+    },
+    {
+      "media": "Le Figaro - International : Actualité internationale en direct",
+      "titre": "Législatives en Espagne : conservateur, gestionnaire avisé, l’itinéraire d’Alberto Núñez Feijóo de la Galice à Madrid",
+      "url": "https://www.lefigaro.fr/international/legislatives-en-espagne-conservateur-gestionnaire-avise-l-itineraire-d-alberto-nunez-feijoo-de-la-galice-a-madrid-20261129"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Élections en Espagne : la droite obtient la majorité absolue avec l'extrême droite de Vox",
+      "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

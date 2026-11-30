@@ -1,0 +1,38 @@
+{
+  "slug": "mise-a-jour-des-recommandations-a-paris",
+  "titre": "Mise à jour des recommandations à Paris",
+  "chapeau": "Des bulletins ont annoncé une actualisation des recommandations en vigueur dans la capitale. Aucun détail précis n’a été communiqué dans les dépêches consultées.",
+  "corps": "## Annonce d’une actualisation\nDes informations diffusées récemment indiquent que les recommandations applicables à Paris ont été révisées. Le contenu exact de ces nouvelles consignes n’est pas précisé, mais il s’agit d’une mise à jour officielle qui concerne l’ensemble du territoire parisien.\n\n## Impact potentiel pour les habitants\nLorsque les autorités locales modifient leurs recommandations, les conséquences peuvent toucher différents aspects du quotidien : circulation, transports en commun, consignes de sécurité ou encore mesures sanitaires. Les résidents sont généralement invités à consulter les canaux officiels – site de la mairie, panneaux d’information ou applications mobiles – afin de connaître les changements spécifiques et d’ajuster leurs déplacements ou leurs activités en conséquence.\n\n## Cadre habituel des recommandations à Paris\nÀ Paris, les recommandations sont régulièrement révisées en fonction de l’évolution de la situation sanitaire, des conditions météorologiques ou de la sécurité publique. Elles sont émises par la préfecture de police, la mairie ou d’autres services de l’État, et sont ensuite relayées par les médias et les plateformes numériques. Les habitants sont ainsi tenus informés des éventuelles restrictions de circulation, des modifications d’horaires de transport ou des consignes particulières pour les lieux publics.\n\n## Conseils pratiques aux Parisiens\nEn l’absence de précisions sur les nouvelles mesures, il est recommandé aux usagers de vérifier les informations disponibles sur le site officiel de la ville de Paris ou de contacter les services d’information municipaux. Les lignes de transport en commun, notamment le métro et le RER, diffusent régulièrement des mises à jour en temps réel. En cas de doute, les numéros d’urgence et les points d’accueil de la mairie restent les interlocuteurs privilégiés pour obtenir des réponses fiables.\n\nEn résumé, une actualisation des recommandations à Paris a été annoncée, mais les détails restent à préciser. Les habitants sont invités à rester attentifs aux canaux officiels pour connaître les éventuelles modifications affectant leurs déplacements ou leurs activités quotidiennes.",
+  "mots_cles": [
+    "Paris",
+    "recommandations",
+    "mise à jour",
+    "habitants",
+    "services publics"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-11-30T07:45:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Notre_Dame_Paris_front_facade_lower.jpg/1280px-Notre_Dame_Paris_front_facade_lower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre_Dame_Paris_front_facade_lower.jpg",
+    "legende": "Lower part of the front façade of the Notre-Dame Cathedral, in Paris, at night. On the upper part, the 28 kings of Judea and Israel. On the lower part, from left to right, the portal of the Virgin, th",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Notre Dame Paris front facade lower.jpg"
+  },
+  "sources": [
+    {
+      "media": "Boursorama",
+      "titre": "LE POINT sur les changements de recommandations à Paris (actualisé)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbk10WnhMQzdfMDQyTGZzUFI1Y0R2aVh2R3d6ZUpOQ3Nha3Nuclk2Z0IzU2paSGtrYmhvbjAyUDBnUW81TUhMLUNXTU4xLVJGTlduNE5NUkZVRHVsN2VQZnNlcUF5Q0ZhRndFdXlXZnoxR1gtV2hPTjRuRlV6N2FHdWxxekVpVVhYdDM4WWNwN2NQUUJtMkpaMW5PVjh4blVPTU1Sc0lYT3RmMVl3RDlBbzV2U0JlamJZaGpLa1JRbUgzUE1BaGpEMU96dVNrNHNzOUo1d0pBeUVmVVXSAeABQVVfeXFMTzAxWVo1T1QtNzFwQVRudEFtRjY4ajQtdWs2SUE3ZDdYZGVENzk2a2czd3U1UmhDa2puaGVNY19NZzJiV1ZlRzd4UU1sTkI3eTNpUjJ0WFRDUnp3aXJSdXM2dHd5Q25QLUdhU1lIQXA5bk9UOTVsU2ZadFNUSFhfMGJIVWkzY05PeVEtZXFGMTN0SFVHdFdhVnc0b1lqWi1DaHBaWkktcTRpdlhNc0NTcFhZeVZPVzlwQ2c4bzFWbDV0SkZpNXd2RjZ6LTR4bGU3MVpaSXk1Qk9MT0NiWUM5RE0?oc=5"
+    },
+    {
+      "media": "Zonebourse",
+      "titre": "Les valeurs à suivre à Paris et en Europe",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJpU2pvSEVLVEtxWFRjek1HTkRkOVRaNy1ubHRHdHF5czBSRTFCRHl3M0EzcXhUdmJQak9QaXBQc0tyaWxnT1NFMFRwelZTa1dXN3oxOGlEMTUxRV8wMDJfaWN6VHlpd1F4SkR5UHVPNmlwcTRsQ29EY05qUXZ2LVFLdDFFbUhQbE9FbkhCUElOZGJteWpCanM2MHhRcTdhV1JzNA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

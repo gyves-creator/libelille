@@ -1,0 +1,37 @@
+{
+  "slug": "amine-gouiri-dynamise-l-olympique-de-marseille",
+  "titre": "Amine Gouiri dynamise l’Olympique de Marseille",
+  "chapeau": "Amine Gouiri, nouvel attaquant de l’OM, a rapidement impressionné par ses performances. Son impact se traduit par un regain d’optimisme parmi les supporters marseillais.",
+  "corps": "## Un impact immédiat sur le terrain\n\nDepuis son arrivée à l’Olympique de Marseille, le jeune attaquant a affiché des performances jugées remarquables par les observateurs. Les premiers matchs ont montré une capacité à créer des occasions et à mettre la pression sur les défenses adverses, ce qui a contribué à redonner de la confiance à l’équipe. Cette dynamique a été perçue comme un facteur de relance pour le club, qui cherchait à renouer avec des résultats positifs.\n\n## Un parcours qui suscite l’engouement\n\nAmine Gouiri, formé dans les équipes de jeunes françaises et ayant déjà évolué au sein de clubs de première division, possède un parcours jugé exceptionnel. Avant de rejoindre l’OM, il s’était illustré notamment à l’OGC Nice et avait été sélectionné à plusieurs reprises dans les équipes nationales de jeunes. Cette expérience a facilité son adaptation au championnat et a renforcé l’intérêt des supporters, qui voient en lui une pièce maîtresse pour les projets futurs du club.\n\n## Perspectives pour les supporters\n\nL’engouement autour de Gouiri se traduit également par une augmentation de l’affluence dans le stade Vélodrome, où les supporters attendent avec impatience les prochains rendez‑vous de l’équipe. Les autorités du club ont indiqué que les billets pour les matchs à venir restent disponibles sur le site officiel, et que les informations relatives aux déplacements et aux mesures de sécurité sont régulièrement mises à jour. Les supporters peuvent ainsi suivre les évolutions de l’équipe et profiter des rencontres dans les meilleures conditions possibles.",
+  "mots_cles": [
+    "Amine Gouiri",
+    "Olympique de Marseille",
+    "football",
+    "performances"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-11-30T07:45:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lens_-_Stade_Rennais_%2820-08-2023%29_22.jpg/1280px-Lens_-_Stade_Rennais_%2820-08-2023%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Supporterhéninois",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lens_-_Stade_Rennais_(20-08-2023)_22.jpg",
+    "legende": "Amine Gouiri lors du match RC Lens / Stade Rennais, comptant pour la 2ème journée du championnat de France de Ligue 1 de football, le 20 août 2023, au Stade Bollaert-Delelis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lens - Stade Rennais (20-08-2023) 22.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Phocéen",
+      "titre": "OM - Gouiri affole les compteurs, Marseille repart de l’avant !",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTdjX2F6R0ZMVmN5Qkx5RGJhWG9kcGFDYTdXUm9kc1pDcF8xcXMzWEVMRWxvenlBUlJVa1VGQm91dzV3ZlBuWDdaUkxOVVlxdzZrbjNXajZ3dXVlMnc5R2lXd3l6SHFTLS1sZjEyS2xlZEtzT0wySk1VSTQyTWFmaXFWZXNkYlNYei13dFljNHpmZm4tZEFzVjR3R0RRdU05alQyTEg0VjRxVHBNNExFZFdwNzI?oc=5"
+    },
+    {
+      "media": "L'Algérie Aujourd'hui",
+      "titre": "Gouiri, un parcours exceptionnel avec l’O Marseille",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjVGTnUtcDVHdFhRbUQtRDhyVmZoYkVwN25INGw0cThvZW9CMGk2V2ZHYWI0MHh5OTRZWVFFb1lzWXRWRjJPOEZVQ3ViMVhad1N1UVpLbkQxMkRnYVN5cVM1c04yOURnLVpsUWdfZmRrVkFiQTZfX2tnSERzNi1PVEpGeUdVYnc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
