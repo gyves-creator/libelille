@@ -365,5 +365,26 @@
     "titres_sources": [
       "\"Impossible de faire autrement\" : la police intervient pour débloquer les facs"
     ]
+  },
+  {
+    "titre": "Les écologistes et LFI signent un accord de coalition pour la présidentielle",
+    "texte": "Marine Tondelier a indiqué que les écologistes ont conclu un projet d’accord avec La France Insoumise, visant à soutenir la candidature de Jean‑Luc Mélenchon. Le texte sera soumis au vote des adhérents entre le 10 et le 13 décembre.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-11-30T21:37:57+00:00",
+    "titres_sources": [
+      "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+      "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+      "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents"
+    ]
+  },
+  {
+    "titre": "Galthié évoque la victoire historique des Bleus contre les Springboks",
+    "texte": "Invité au journal de 20 heures, le sélectionneur Fabien Galthié a rappelé que les joueurs sont conditionnés à croire jusqu’au bout, après le triomphe du XV de France sur les Springboks au Championnat des nations.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-30T21:37:57+00:00",
+    "titres_sources": [
+      "XV de France : «On est formaté pour y croire jusqu’à la fin», Fabien Galthié revient sur le sacre historique des Bleus",
+      "Fabien Galthié revient sur le sacre historique des Bleus"
+    ]
   }
 ]
