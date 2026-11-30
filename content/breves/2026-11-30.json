@@ -52,5 +52,23 @@
     "titres_sources": [
       "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse"
     ]
+  },
+  {
+    "titre": "Euro 7 impose une capacité minimale aux batteries des voitures électriques",
+    "texte": "Depuis le 29 novembre 2026, la norme Euro 7 s’applique aux modèles neufs et exige une capacité minimale de batterie ainsi qu’une limitation des particules émises par les freins, modifiant les exigences techniques des constructeurs.",
+    "rubrique": "tech",
+    "publie_le": "2026-11-30T09:12:42+00:00",
+    "titres_sources": [
+      "Voiture électrique : la norme Euro 7 impose-t-elle vraiment une batterie qui dure ?"
+    ]
+  },
+  {
+    "titre": "Commentateur anglais enflammé après la victoire de la France sur l’Afrique du Sud",
+    "texte": "Il semblerait qu’un commentateur britannique se soit laissé emporter en criant « Dupont, Ramos, Attissogbe ! » lors de la fin du match, une séquence qui aurait touché plusieurs de ses collègues anglophones.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-30T09:12:42+00:00",
+    "titres_sources": [
+      "«Dupont, Ramos, Attissogbe !» : la vibrante séquence d’un commentateur anglais qui s’enflamme sur l’essai victorieux des Bleus contre l’Afrique du Sud"
+    ]
   }
 ]
