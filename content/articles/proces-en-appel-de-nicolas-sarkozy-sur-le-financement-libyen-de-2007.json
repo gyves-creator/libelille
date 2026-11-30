@@ -1,0 +1,32 @@
+{
+  "slug": "proces-en-appel-de-nicolas-sarkozy-sur-le-financement-libyen-de-2007",
+  "titre": "Procès en appel de Nicolas Sarkozy sur le financement libyen de 2007",
+  "chapeau": "La cour d'appel doit rendre sa décision le 30 novembre concernant le procès de Nicolas Sarkozy pour soupçons de financement libyen de sa campagne présidentielle de 2007. Cette affaire, qui interroge le respect des règles de financement électoral, se déroule alors que la prochaine présidentielle se profile à l'horizon 2027.",
+  "corps": "## Contexte du procès\nNicolas Sarkozy, ancien président de la République et candidat à l'élection présidentielle de 2007, fait l'objet d'une procédure judiciaire portant sur des accusations de financement libyen de sa campagne. Le droit français interdit tout financement étranger d'une campagne électorale, afin de garantir la transparence et l'indépendance du processus démocratique. Les faits reprochés concernent, selon les autorités judiciaires, la réception de fonds provenant de la Libye pour soutenir la candidature de 2007.\n\n## Calendrier de la décision\nL'affaire a été portée en appel et la décision de la cour d'appel est attendue pour le 30 novembre. Cette échéance constitue le point culminant du second degré de la procédure, après le jugement initial qui a donné lieu à la présente voie de recours. Aucun détail supplémentaire n'a été communiqué quant au contenu du jugement attendu, ni quant aux éventuelles sanctions envisagées.\n\n## Implications pour le paysage politique\nMême si le procès porte sur des faits datant de plus d'une décennie, il intervient dans un contexte où la prochaine élection présidentielle, prévue en 2027, suscite déjà un intérêt croissant. Les procédures judiciaires touchant d'anciens dirigeants sont souvent perçues comme des éléments du débat public, rappelant les exigences de conformité aux règles de financement. Aucun parti ou candidat n'a encore exprimé de position officielle concernant l'issue du jugement, et aucune déclaration de la part de Nicolas Sarkozy n'est disponible dans les informations communiquées.\n\n## Rappel des règles de financement\nEn France, la loi encadre strictement le financement des campagnes présidentielles : les contributions doivent provenir de sources nationales, être plafonnées et déclarées auprès de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP). Tout manquement à ces obligations peut entraîner des sanctions pénales et la nullité du financement concerné. Le suivi de cette affaire permet ainsi de réaffirmer le principe de légalité qui sous-tend le système électoral français.\n\nL'issue du jugement de la cour d'appel, attendue à la fin du mois de novembre, restera donc un point d'observation pour les observateurs du droit et de la politique, sans qu'aucune prédiction ne puisse être formulée quant à son impact sur le déroulement de la campagne présidentielle de 2027.",
+  "mots_cles": [
+    "Sarkozy",
+    "financement libyen",
+    "procès appel",
+    "élection présidentielle"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-11-30T05:23:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nicolas_Sarkozy_20220927.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "首相官邸",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_20220927.jpg",
+    "legende": "Nicolas Sarkozy",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nicolas Sarkozy 20220927.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
+      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
