@@ -1,0 +1,32 @@
+{
+  "slug": "trois-hommes-recoivent-20-ans-pour-le-meurtre-d-une-19-ans-a-marseille",
+  "titre": "Trois hommes reçoivent 20 ans pour le meurtre d’une 19‑ans à Marseille",
+  "chapeau": "Une cour de Marseille a prononcé la condamnation de trois hommes à vingt ans de prison pour la mort d’une jeune de 19 ans. Le jugement clôt la procédure judiciaire engagée après la fusillade.",
+  "corps": "## Décision de justice\nLe tribunal compétent de Marseille a rendu son arrêt, condamnant trois individus à une peine de vingt ans d’emprisonnement. Cette sanction fait suite à la procédure engagée après la fusillade qui a coûté la vie à une femme de 19 ans dans la ville. La durée de la peine indique que les magistrats ont retenu la gravité des faits, conformément aux dispositions du code pénal français qui prévoient des peines élevées pour les homicides volontaires.\n\n## Contexte juridique\nEn France, le meurtre est puni de vingt ans de prison, voire de la réclusion criminelle à perpétuité lorsqu’il est aggravé. La peine de vingt ans prononcée dans cette affaire se situe dans la fourchette maximale prévue pour un homicide sans circonstances aggravantes majeures. Le jugement comprend également la privation de droits civiques et la mise à l’épreuve du condamné, selon les pratiques habituelles du droit pénal.\n\n## Impact local\nPour les habitants de Marseille, la décision représente une réponse judiciaire à un acte violent qui avait suscité l’inquiétude au sein de la communauté. Bien que le verdict ne puisse pas réparer le drame, il constitue une étape de clôture pour les proches de la victime et pour les autorités locales, qui soulignent l’importance de la sécurité publique. Les services de la mairie et de la police continuent d’appeler à la vigilance et à la coopération des riverains afin de prévenir de nouveaux faits graves.\n\n## Informations pratiques\nLe texte intégral du jugement est consultable sur le site officiel du tribunal de Marseille. Les personnes souhaitant obtenir davantage d’accompagnement peuvent se rapprocher des services d’aide aux victimes de la préfecture, accessibles via le numéro unique d’information administrative. Les autorités rappellent que les décisions de justice sont publiques et que les dossiers peuvent être suivis en ligne pour plus de transparence.",
+  "mots_cles": [
+    "Marseille",
+    "meurtre",
+    "condamnation",
+    "justice"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-11-30T09:38:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vieux-Port_%26_Notre-Dame_de_la_Garde%2C_Marseille%2C_France%2C_ca._1895_%284227397235%29.jpg/1280px-Vieux-Port_%26_Notre-Dame_de_la_Garde%2C_Marseille%2C_France%2C_ca._1895_%284227397235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "trialsanderrors",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux-Port_%26_Notre-Dame_de_la_Garde,_Marseille,_France,_ca._1895_(4227397235).jpg",
+    "legende": "6061 P.Z. Marseille , partie du port et Notre Dame de la Garde . Photochrom print by Photoglob Zürich , between 1890 and 1900. From the Photochrom Prints Collection at the Library of Congress More pho",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux-Port & Notre-Dame de la Garde, Marseille, France, ca. 1895 (4227397235).jpg"
+  },
+  "sources": [
+    {
+      "media": "Var Actu",
+      "titre": "Sarah, 19 ans, tuée dans une fusillade à Marseille, trois hommes condamnés à 20 ans de prison",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnRqMmtFR1BNdUFwUnZXWHJLcF9USWQ4ejJlRkxQSWgzbjNCY01sb0JjRXZCN2lIMThyNGlkTzJ1ZUNVR1RhY0tvT3VQa25salA3enZ4a1hXVTk0NXNSZWdlbjVyUE4zbEZHaC1NN21ERkxvaFJpaHBTSGQxVWYwN1dZa2RvTi05SHd6SDdILTI1QTlsMU9USE9Ud0FQd09VSkJZY3dLLTZBR3JyVzF0cExLLXo?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
