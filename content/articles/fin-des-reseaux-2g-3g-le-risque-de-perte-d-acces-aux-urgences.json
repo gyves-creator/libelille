@@ -1,0 +1,33 @@
+{
+  "slug": "fin-des-reseaux-2g-3g-le-risque-de-perte-d-acces-aux-urgences",
+  "titre": "Fin des réseaux 2G‑3G : le risque de perte d’accès aux urgences",
+  "chapeau": "Le régulateur des télécommunications a alerté sur les conséquences de l’arrêt des réseaux 2G et 3G. Certains terminaux pourraient ne plus permettre d’appeler les services d’urgence lorsque seules la 4G et la 5G seront disponibles.",
+  "corps": "## La fin programmée des réseaux 2G et 3G\nLe processus de désactivation progressive des réseaux 2G et 3G, déjà engagé depuis plusieurs années, s’inscrit dans la modernisation des infrastructures mobiles. Cette évolution vise à libérer du spectre pour les technologies 4G et 5G, jugées plus performantes en termes de débit et d’efficacité énergétique. Le régulateur des télécommunications a rappelé que, lorsque les réseaux 2G et 3G seront totalement coupés, les appareils ne supportant que ces générations ne pourront plus se connecter aux réseaux cellulaires.\n\n## Impact potentiel sur les appels d’urgence\nSelon l’avertissement du régulateur, les terminaux limités à la 2G ou à la 3G risquent de ne plus pouvoir composer les numéros d’urgence (pompiers, SAMU, police) si les seules connexions disponibles sont la 4G ou la 5G. Cette situation concernerait surtout les modèles anciens ou les téléphones basiques qui n’ont pas été mis à jour pour les standards plus récents. Le problème réside dans le fait que les services d’appel d’urgence sont généralement routés via le réseau mobile le plus disponible, et un appareil incapable d’accéder à la 4G/5G ne pourra pas établir la liaison.\n\n## Recommandations et mesures préventives\nLe régulateur invite les utilisateurs à vérifier la compatibilité de leurs appareils avec les réseaux 4G et 5G. Il suggère également aux opérateurs de communiquer largement sur les démarches à suivre pour remplacer ou mettre à jour les terminaux concernés. En l’absence de données précises sur le nombre d’appareils affectés, il est recommandé aux usagers de se rapprocher de leur fournisseur ou de consulter les sites officiels afin d’obtenir des informations actualisées.\n\n## Contexte plus large de la sécurité des communications\nLa capacité à joindre les services d’urgence est un enjeu de sécurité publique reconnu. Les autorités de régulation veillent habituellement à ce que les réseaux mobiles assurent une couverture suffisante pour les appels d’urgence, même lors de la transition vers de nouvelles technologies. Toutefois, la dépendance à des équipements compatibles reste un facteur critique, d’où l’importance d’une sensibilisation du public avant la suppression définitive des réseaux 2G et 3G.",
+  "mots_cles": [
+    "2G",
+    "3G",
+    "appels d'urgence",
+    "télécoms",
+    "ARCEP"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-11-30T17:13:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Image_ARCEP_Togo_01.jpg/1280px-Image_ARCEP_Togo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Manamarthe",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Image_ARCEP_Togo_01.jpg",
+    "legende": "Siège ARCEP Togo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Image ARCEP Togo 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Avec la fin des réseaux 2G et 3G, des abonnés risquent de ne plus pouvoir passer d’appels d’urgence",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/30/avec-la-fin-des-reseaux-2g-et-3g-des-abonnes-risquent-de-ne-plus-pouvoir-passer-d-appels-d-urgence_6816666_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
