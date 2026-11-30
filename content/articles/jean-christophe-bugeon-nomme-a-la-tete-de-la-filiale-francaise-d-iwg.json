@@ -1,0 +1,33 @@
+{
+  "slug": "jean-christophe-bugeon-nomme-a-la-tete-de-la-filiale-francaise-d-iwg",
+  "titre": "Jean-Christophe Bugeon nommé à la tête de la filiale française d'IWG",
+  "chapeau": "Jean-Christophe Bugeon, 63 ans, prend la direction de la branche française du groupe IWG, spécialisé dans les espaces de travail flexibles. Fort de plus de trente ans d’expérience à des postes de direction, il succède à la précédente direction pour piloter le développement du coworking en France.",
+  "corps": "## Un parcours de plus de trente ans dans la direction\nJean-Christophe Bugeon, âgé de 63 ans, possède une longue carrière dans la gestion d’entreprises. Son expérience, qui s’étend sur plus de trois décennies, comprend divers postes de direction, bien que les détails de ces fonctions ne soient pas précisés dans les informations disponibles. Cette solide expertise a été mise en avant lors de son recrutement à la tête de la filiale française d’IWG.\n\n## IWG, un acteur majeur du coworking\nIWG, groupe international d’espaces de travail flexibles, opère sous plusieurs marques, dont Regus, et développe des solutions de bureaux partagés et de location à la demande. Présent dans de nombreux pays, le groupe s’est implanté en France depuis plusieurs années, proposant aux entreprises et aux indépendants des environnements de travail modulables. Le nouveau dirigeant français devra assurer la continuité de cette offre et soutenir la croissance du réseau dans le contexte actuel où la demande de flexibilité des espaces de travail reste élevée.\n\n## Les enjeux de la nouvelle direction\nLa nomination de Bugeon intervient à un moment où le secteur du coworking fait face à des évolutions rapides, notamment en matière de digitalisation et de nouvelles attentes des salariés. Sa mission consistera à renforcer la présence d’IWG sur le territoire national, à optimiser la gestion des sites existants et à explorer de nouvelles opportunités d’implantation. Aucun chiffre précis n’a été communiqué concernant les objectifs de chiffre d’affaires ou d’expansion pour la filiale française.\n\n## Perspectives pour le marché français du travail flexible\nLe marché français du travail flexible continue de se développer, porté par la montée du télétravail et la recherche d’espaces de travail adaptés aux besoins changeants des entreprises. L’arrivée d’un dirigeant expérimenté comme Bugeon pourrait contribuer à consolider la position d’IWG face à la concurrence et à répondre aux exigences des clients en matière de services personnalisés et d’infrastructures modernes. Les prochains mois permettront d’évaluer l’impact de cette prise de fonction sur la dynamique du secteur.",
+  "mots_cles": [
+    "Jean-Christophe Bugeon",
+    "IWG",
+    "coworking",
+    "direction française",
+    "espace de travail flexible"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-11-30T15:18:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Regus_logo15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Regus_logo15.png",
+    "legende": "Logo of Regus .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Regus logo15.png"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "«Je vends une possibilité que j’aurais aimé acheter» : un dirigeant aguerri nommé à la tête de la filiale française de l’entreprise de coworking IWG",
+      "url": "https://www.lefigaro.fr/decideurs/je-vends-une-possibilite-que-j-aurais-aime-acheter-un-dirigeant-aguerri-nomme-a-la-tete-de-la-filiale-francaise-de-l-entreprise-de-coworking-iwg-20261130"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

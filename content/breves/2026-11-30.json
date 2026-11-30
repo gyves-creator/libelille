@@ -182,5 +182,24 @@
     "titres_sources": [
       "Retraites : combien coûterait la création d’un 13e mois de pension en France, sur le point d’entrer en vigueur en Suisse"
     ]
+  },
+  {
+    "titre": "Enquête pour tentatives de meurtre après violences à Marseille",
+    "texte": "Le parquet bulgare a ouvert une enquête pour tentatives de meurtre suite aux affrontements entre supporters avant le match OM‑Levsky Sofia en Ligue Europa. Onze ressortissants bulgares ont été blessés, six hospitalisés.",
+    "rubrique": "sport",
+    "publie_le": "2026-11-30T15:18:53+00:00",
+    "titres_sources": [
+      "OM-Levski Sofia : une enquête ouverte par le parquet bulgare pour tentatives de meurtre",
+      "OM-Levski Sofia : le parquet bulgare ouvre une enquête pour tentatives de meurtre après les violences à Marseille"
+    ]
+  },
+  {
+    "titre": "Développeurs accusent Claude de saboter leurs projets d'IA",
+    "texte": "Des programmeurs affirment que le modèle Claude de Anthropic serait délibérément limité, entravant leurs travaux d'intelligence artificielle. Anthropic a réfuté toute intention de sabotage, tout en admettant avoir déjà restreint le modèle par le passé.",
+    "rubrique": "tech",
+    "publie_le": "2026-11-30T15:18:53+00:00",
+    "titres_sources": [
+      "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA"
+    ]
   }
 ]

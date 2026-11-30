@@ -1,0 +1,33 @@
+{
+  "slug": "proces-de-gilles-delignac-a-bordeaux-accusations-de-viols-sur-plusieurs-dizaines",
+  "titre": "Procès de Gilles Delignac à Bordeaux : accusations de viols sur plusieurs dizaines d'élèves",
+  "chapeau": "Le procès de l’ancien instituteur Gilles Delignac s’est ouvert lundi devant la cour criminelle de la Gironde. Accusé de viols, d’agressions sexuelles et de voyeurisme sur au moins trente‑six anciennes élèves d’une école catholique, il fait face à un nombre important de victimes qui se sont exprimées.",
+  "corps": "## Un procès très suivi\nLe lundi 30 novembre, la salle d’audience de la cour criminelle de la Gironde a accueilli le premier jour du procès de Gilles Delignac, ancien professeur de l’école catholique Saint‑Genès à Bordeaux. Les faits reprochés s’étalent sur une période d’environ quinze ans et concernent des actes de viol, d’agressions sexuelles et de voyeurisme commis sur des élèves de l’établissement. Le nombre de victimes identifiées dépasse les trente, avec un dénombrement précis de trente‑six anciennes élèves selon les informations communiquées.\n\n## Les victimes s’expriment\nDes victimes, dont certaines ont choisi de rester anonymes, ont pris la parole pour décrire les abus subis. Elles évoquent notamment des incidents survenus lors de sorties scolaires ou d’ateliers dits « jeu du goût », moments où les agressions auraient été perpétrées. Le caractère « hors norme » du dossier, souligné par les autorités judiciaires, reflète l’ampleur et la gravité des accusations, ainsi que l’impact durable sur les survivantes.\n\n## Divergences dans les rapports\nLes informations disponibles présentent une légère incohérence concernant la date d’ouverture du procès : deux sources indiquent le 30 novembre, tandis qu’une autre mentionne le 30 septembre. En l’absence de confirmation officielle supplémentaire, la date du 30 novembre demeure la plus largement citée.\n\n## Contexte judiciaire\nLa cour criminelle de la Gironde, compétente pour les affaires les plus graves, conduit ce procès dans le cadre du droit pénal français. Les faits reprochés relèvent du Code pénal, notamment les articles relatifs aux viols et aux agressions sexuelles sur des mineurs. Le déroulement de la procédure, incluant l’audition des victimes et la présentation des preuves, sera suivi de près par les autorités et les associations de défense des droits des victimes.\n\nLe jugement final, qui interviendra après l’instruction complète du dossier, déterminera la responsabilité pénale de Gilles Delignac et les sanctions éventuelles. En attendant, le procès continue d’alimenter le débat public sur la protection des enfants dans les établissements scolaires, notamment au sein d’institutions privées.",
+  "mots_cles": [
+    "procès",
+    "viol",
+    "Bordeaux",
+    "Gilles Delignac",
+    "école catholique"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-11-30T15:18:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Chars_d%C3%A9cor%C3%A9s%2C_entour%C3%A9s_d%27une_foule%2C_rue_de_Paris._PH59803.jpg/1280px-Chars_d%C3%A9cor%C3%A9s%2C_entour%C3%A9s_d%27une_foule%2C_rue_de_Paris._PH59803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anonyme, photographe amateur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Chars_d%C3%A9cor%C3%A9s,_entour%C3%A9s_d%27une_foule,_rue_de_Paris._PH59803.jpg",
+    "legende": "Auteur(s): Anonyme, photographe amateur Datation en siècle: 19e-20e siècle Type(s) d'objet(s): Photographie, Arts graphiques Dénomination(s): Photographie Dimensions - Image: Hauteur : 6 cm Largeur : ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Chars décorés, entourés d'une foule, rue de Paris. PH59803.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "\"C'était un secret, il ne fallait rien dire\" : des victimes de Gilles Delignac, ex-instituteur jugé pour viols à Bordeaux, se confient alors que le procès s'ouvre lundi",
+      "url": "https://www.franceinfo.fr/societe/pedocriminalite/c-etait-un-secret-il-ne-fallait-rien-dire-des-victimes-presumees-de-gilles-delignac-ex-instituteur-juge-pour-17-viols-a-bordeaux-se-confient-avant-le-proces-ce-lundi_8307000.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
