@@ -256,5 +256,23 @@
     "titres_sources": [
       "Disparition de Marion Wagon : des fouilles en cours dans le Lot-et-Garonne"
     ]
+  },
+  {
+    "titre": "Pedro Sanchez se retire de la vie politique après la défaite électorale",
+    "texte": "Le premier ministre sortant aurait annoncé qu’il quitte la direction du PSOE, la présidence de l’Internationale socialiste et son mandat de député. Cette décision fait suite à la défaite législative du 29 novembre.",
+    "rubrique": "international",
+    "publie_le": "2026-11-30T17:43:15+00:00",
+    "titres_sources": [
+      "En Espagne, Pedro Sanchez, l’éternel combattant, se retire de la vie politique"
+    ]
+  },
+  {
+    "titre": "Livre de Frédéric Vidal : dix ans d’enquête après condamnation Sarkozy",
+    "texte": "Police commander Frédéric Vidal publie un livre relatant dix ans d’enquête sur l’affaire Sarkozy‑Kadhafi, après la condamnation à cinq ans de prison ferme de l’ancien président pour association de malfaiteurs. Le récit décrit les procédures et les révélations de l’enquête.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-30T17:43:15+00:00",
+    "titres_sources": [
+      "« Thierry Herzog fait semblant de ne pas comprendre d’où sort ce téléphone qu’il vient d’extraire de sa poche » : le policier de l’affaire Sarkozy-Kadhafi raconte dix ans d’enquête dans un livre"
+    ]
   }
 ]
