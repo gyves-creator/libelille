@@ -329,5 +329,23 @@
     "titres_sources": [
       "Agnès Buzyn : « Ne pas donner de faux espoirs aux couples engagés dans la PMA »"
     ]
+  },
+  {
+    "titre": "Affrontements à Biarritz lors du banquet du « Canon français »",
+    "texte": "Des affrontements ont éclaté en marge d’un banquet organisé par le « Canon français » à Biarritz le samedi 28 novembre. Des manifestants se sont opposés à l’événement, l’accusant de diffuser des idées d’extrême droite.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-30T19:47:30+00:00",
+    "titres_sources": [
+      "Le \"Canon français\" est-il un banquet politique, comme l'affirme La France insoumise ?"
+    ]
+  },
+  {
+    "titre": "Le procureur réclame des peines contre Paris et le syndic",
+    "texte": "Le procureur adjoint Christian de Rocquigny a demandé des peines contre la Ville de Paris et le syndic dans le procès de l’explosion de la rue de Trévise. Ils sont poursuivis pour homicides et blessures involontaires ainsi que pour destruction par explosion ou incendie.",
+    "rubrique": "societe",
+    "publie_le": "2026-11-30T19:47:30+00:00",
+    "titres_sources": [
+      "Procès de l’explosion de la rue de Trévise : le ministère public requiert des peines contre la Ville de Paris et le syndic de copropriété"
+    ]
   }
 ]
