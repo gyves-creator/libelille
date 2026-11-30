@@ -1,0 +1,38 @@
+{
+  "slug": "sept-jihadistes-francais-condamnes-a-perpetuite-en-irak-total-45-depuis-septembr",
+  "titre": "Sept jihadistes français condamnés à perpétuité en Irak, total 45 depuis septembre",
+  "chapeau": "Sept ressortissants français, dont Adrien Guihal, ont été condamnés à la réclusion à perpétuité par la justice irakienne. Ces décisions portent à quarante‑cinq le nombre de Français condamnés depuis septembre dernier.",
+  "corps": "## Un nouveau verdict dans le cadre d’un procès collectif\nLundi, la justice irakienne a rendu son jugement contre sept islamistes radicaux français, parmi lesquels Adrien Guihal. Les condamnations à perpétuité s’inscrivent dans le déroulement d’un procès qui porte sur quarante‑sept ressortissants français, tous transférés d’un camp en Syrie l’année précédente. Le tribunal irakien a ainsi poursuivi la procédure engagée après le rapatriement de ces combattants, jugés pour leur participation à des activités terroristes.\n\n## Un bilan qui s’alourdit depuis l’été\nAvec ces sept nouvelles peines, le nombre total de Français condamnés par les juridictions irakiennes s’élève désormais à quarante‑cinq depuis le mois de septembre. Les condamnations s’ajoutent à celles déjà prononcées au cours des derniers mois, reflétant la continuité d’une politique judiciaire visant à poursuivre les citoyens français impliqués dans des groupes djihadistes à l’étranger. Aucun détail supplémentaire n’a été communiqué concernant les chefs d’accusation précis ou les peines complémentaires éventuelles.\n\n## Contexte du transfert depuis la Syrie\nLes quarante‑sept individus jugés ont été transférés d’un territoire syrien contrôlé par des groupes armés vers l’Irak, où ils ont été placés sous la responsabilité des autorités locales. Ce transfert, effectué l’an passé, faisait suite à des accords bilatéraux visant à faciliter le rapatriement de combattants étrangers et à permettre leur mise en jugement sur le sol irakien. Le processus judiciaire en cours montre la coopération entre les services de renseignement français et les institutions judiciaires irakiennes pour poursuivre les actes de terrorisme commis à l’étranger.\n\n## Perspectives et suites possibles\nAucun communiqué officiel n’a indiqué si d’autres ressortissants français restent en attente de jugement ou si des appels seront interjetés contre les décisions rendues. Le suivi de ces dossiers reste à la charge des autorités judiciaires irakiennes, tandis que la France continue de surveiller la situation de ses citoyens condamnés à l’étranger. Le bilan actuel souligne l’importance accordée par les deux pays à la lutte contre le terrorisme transnational et à la responsabilité juridique des individus impliqués.",
+  "mots_cles": [
+    "jihadistes français",
+    "justice irakienne",
+    "condamnation perpétuité",
+    "transfert Syrie",
+    "Adrien Guihal"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-11-30T11:20:23+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Coronelli_globe_terrestre.jpg/1280px-Coronelli_globe_terrestre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Myrabella",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coronelli_globe_terrestre.jpg",
+    "legende": "Coronelli Terrestrial Globe (1681-1683), Bibliothèque nationale de France, François-Mitterrand site, Paris, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Coronelli globe terrestre.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Sept nouveaux jihadistes français, dont Adrien Guihal, condamnés à la prison à perpétuité en Irak",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-dont-adrien-guihal-condamnes-a-la-prison-a-perpetuite-en-irak_8306577.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Adrien Guihal et six autres djihadistes français condamnés à la perpétuité en Irak",
+      "url": "https://www.lemonde.fr/international/article/2026/11/30/adrien-guihal-et-six-autres-djihadistes-francais-condamnes-a-la-perpetuite-en-irak-dans-le-cadre-du-proces-de-47-islamistes-radicaux_6816609_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

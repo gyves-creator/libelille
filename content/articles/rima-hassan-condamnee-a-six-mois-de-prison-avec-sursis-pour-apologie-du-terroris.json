@@ -1,0 +1,38 @@
+{
+  "slug": "rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terroris",
+  "titre": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+  "chapeau": "L'eurodéputée de La France insoumise, Rima Hassan, a été condamnée à six mois de prison avec sursis, sans perte de ses droits d'éligibilité. La décision du tribunal correctionnel de Paris fait suite à un tweet diffusé fin mars, citant Kozo Okamoto, survivant d'un attentat de 1972 à l'aéroport de Tel‑Aviv.",
+  "corps": "## Faits reprochés\n\nFin mars, l'eurodéputée Rima Hassan a publié sur le réseau social X une citation attribuée à Kozo Okamoto, le seul survivant d'un commando suicide qui a fait 26 victimes à l'aéroport de Tel‑Aviv en 1972. Cette diffusion a été retenue comme une apologie du terrorisme, infraction prévue par le code pénal français.\n\n## Décision judiciaire\n\nLe tribunal correctionnel de Paris, le 30 novembre 2026, a prononcé une peine de six mois de prison avec sursis à l'égard de l'eurodéputée, tout en précisant qu'aucune interdiction d'exercer une fonction élective ne serait appliquée. La condamnation repose sur l'interprétation du texte publié comme une glorification d'un acte terroriste.\n\n## Contexte juridique et politique\n\nEn droit français, l'apologie du terrorisme est punissable même lorsqu'elle s'exprime sur les réseaux sociaux. La peine de prison avec sursis signifie que l'incarcération ne sera effective que si une nouvelle infraction est commise pendant la période de mise à l'épreuve. L'absence de peine d’inéligibilité permet à Mme Hassan de conserver son mandat au Parlement européen, ce qui suscite des débats quant à la portée dissuasive de la sanction.\n\n## Réactions et implications\n\nL'affaire rappelle la sensibilité accrue autour des discours relatifs aux conflits au Moyen‑Orient et la vigilance des juridictions françaises face aux contenus perçus comme légitimant la violence. Aucun autre élément n'a été communiqué quant à d'éventuelles procédures complémentaires ou appels prévus.",
+  "mots_cles": [
+    "Rima Hassan",
+    "apologie du terrorisme",
+    "condamnation",
+    "eurodéputée",
+    "Kozo Okamoto"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-11-30T11:20:18+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rima_Hassan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Frank Barat",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rima_Hassan.jpg",
+    "legende": "Rima Hassan",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rima Hassan.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "L'eurodéputée La France insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité",
+      "url": "https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
+      "url": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
