@@ -1,0 +1,38 @@
+{
+  "slug": "satin-rouge-talons-hauts-le-cabaret-burlesque-revient-a-la-scene-le-12-decembre",
+  "titre": "Satin rouge & talons hauts : le cabaret burlesque revient à La Scène le 12 décembre",
+  "chapeau": "Le spectacle burlesque « Satin rouge & talons hauts » sera présenté samedi 12 décembre à 20 h 30 à La Scène, dans le centre de Strasbourg. L’événement promet un décor scintillant et des performances en talons hauts pour le public local.",
+  "corps": "## Un retour très attendu\nAprès une première édition qui avait séduit le public, le cabaret « Satin rouge & talons hauts » reprend la scène strasbourgeoise. Le programme, présenté comme un show burlesque, mise sur des costumes en satin rouge, des chorégraphies en talons hauts et une ambiance pailletée. La mise en scène vise à offrir aux spectateurs une soirée de divertissement mêlant humour, danse et esthétique rétro.\n\n## Le lieu et la programmation\nLe spectacle se tiendra à La Scène, salle située en plein cœur de Strasbourg, reconnue pour accueillir des productions variées, du théâtre à la musique en passant par le cabaret. La représentation est prévue pour le samedi 12 décembre à 20 h 30. Aucun détail supplémentaire n’a été communiqué concernant la durée du spectacle ou le nombre de représentations.\n\n## Informations pratiques pour les habitants\nLes habitants de Strasbourg souhaitant assister à la soirée peuvent se rendre à La Scène en transports en commun, la salle étant desservie par plusieurs lignes de bus et tramway. Pour connaître les modalités de réservation, les tarifs ou les éventuelles mesures sanitaires, il est recommandé de consulter le site internet officiel de La Scène ou de contacter directement la billetterie. Aucun renseignement n’a été fourni sur des restrictions de stationnement ou des déviations spécifiques liées à l’événement.\n\n## Contexte du cabaret à Strasbourg\nLe cabaret, forme de spectacle mêlant chant, danse et théâtre, possède une longue tradition en Europe, notamment dans les milieux urbains où il sert souvent de lieu d’expression artistique libre. À Strasbourg, les spectacles de ce type contribuent à la vie culturelle locale en proposant des alternatives aux programmations classiques. Le retour de « Satin rouge & talons hauts » s’inscrit ainsi dans la dynamique de diversification de l’offre culturelle de la ville.",
+  "mots_cles": [
+    "cabaret",
+    "Strasbourg",
+    "La Scène",
+    "spectacle burlesque",
+    "Satin rouge & talons hauts"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-11-30T13:32:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg/1280px-Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cayambe",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg",
+    "legende": "Strasbourg : Lycée international des pontonniers in the centre of the city. The building, which was erected in 1902, is listed as 'monument historique'.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg Lycée int pontonniers 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "dna.fr",
+      "titre": "Strasbourg. Satin rouge et talons hauts : La Clandestine monte en Scène pour son show burlesque",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlJkRC1TZHFwTmJaaDRSbnlEX2NMdXViOGt5eW9WNWxoLUUtdTJjMEM1VFNXaWpzalB1MFVpYXhPX3pRWXA4V2hJVmFLQXVObEJ0Y2tYeGMtdmNvbEMzT2FJVVVlbFdEQW1lRGpaVllHTG5pV1lGVjYyQzFXaHdqdEU1Z1djdU45VF9yelQ4azhLRVJhYXhFYktRV1V2ZG1KZVpVYzJn?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Satin rouge et talons hauts : La Clandestine monte en Scène pour son show burlesque",
+      "url": "https://www.dna.fr/culture-loisirs/2026/11/30/satin-rouge-et-talons-hauts-la-clandestine-monte-en-scene"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

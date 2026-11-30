@@ -145,5 +145,23 @@
     "titres_sources": [
       "Un astronaute de la Nasa photographie une magnifique aurore polaire depuis l’ISS avec un iPhone"
     ]
+  },
+  {
+    "titre": "8 Français sur 10 auraient connu le chômage au cours de leur vie",
+    "texte": "Selon l’assurance-chômage, environ huit Français sur dix auraient été inscrits au moins une fois à France Travail. Cette donnée, issue d’une année témoin, montre que le chômage toucherait la quasi‑majorité des actifs au cours de leur carrière.",
+    "rubrique": "economie",
+    "publie_le": "2026-11-30T13:32:19+00:00",
+    "titres_sources": [
+      "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude"
+    ]
+  },
+  {
+    "titre": "Référendum suisse rejette la hausse de TVA pour financer un 13e mois",
+    "texte": "Le référendum du 29 novembre aurait rejeté la proposition du gouvernement d’augmenter la TVA afin de financer un 13e mois de retraite. Le résultat accentue les tensions entre les générations et les partis politiques suisses.",
+    "rubrique": "economie",
+    "publie_le": "2026-11-30T13:32:19+00:00",
+    "titres_sources": [
+      "«Est-ce que le pays entre en gérontocratie ?» : en Suisse, le référendum sur le 13e mois de retraite avive les fractures entre générations"
+    ]
   }
 ]

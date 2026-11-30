@@ -1,0 +1,38 @@
+{
+  "slug": "olivier-faure-avertit-d-une-possible-censure-du-budget-2027",
+  "titre": "Olivier Faure avertit d’une possible censure du budget 2027",
+  "chapeau": "Le premier secrétaire du Parti socialiste se rendra lundi à Matignon pour débattre du projet de budget 2027. Il indique que, « en l’état », le texte serait régressif et réclame davantage de justice fiscale.",
+  "corps": "## Une réunion à Matignon avant le vote du budget\nLe parti socialiste a été convié, avec les présidents de ses groupes parlementaires, à une entrevue avec le Premier ministre ce lundi soir. Cette rencontre, prévue avant la discussion officielle du budget 2027, vise à exposer les positions du PS sur le texte en cours d’élaboration.\n\n## Des réserves fortes exprimées par le premier secrétaire\nOlivier Faure a clairement indiqué que, tel que présenté, le projet de loi de finances comportait des éléments qu’il qualifierait de régressifs. « En l’état, je ne vois pas comment nous ne censurerions pas », a-t-il déclaré, soulignant la nécessité d’une révision du contenu. Le dirigeant du parti a également mentionné son intention de demander « de la justice fiscale », insistant sur le fait que le budget doit mieux répartir les charges entre les différents acteurs économiques.\n\n## Un questionnement sur la volonté de négociation du gouvernement\nAu cours de son entretien, le secrétaire du PS a exprimé des doutes quant à la disposition du gouvernement à engager un dialogue constructif. Il a interrogé la capacité de l’exécutif à répondre aux exigences du parti en matière d’équité fiscale, sans toutefois préciser les concessions attendues. Cette attitude reflète la position du PS, qui cherche à influer sur le texte avant son adoption finale.\n\n## Implications pour le débat parlementaire\nLa réunion à Matignon intervient à un moment critique du calendrier législatif, alors que le projet de budget 2027 doit être examiné tant à l’Assemblée nationale qu’au Sénat. Si le PS décide de censurer le texte, cela pourrait entraîner des débats plus intenses et potentiellement retarder l’adoption du budget. La demande de justice fiscale formulée par Olivier Faure pourrait également influencer les amendements proposés par d’autres groupes parlementaires.\n\nLe déroulement de la rencontre et les suites de ces revendications restent à observer, mais la position ferme du Parti socialiste indique une volonté de jouer un rôle actif dans la construction du budget de l’année prochaine.",
+  "mots_cles": [
+    "budget 2027",
+    "Olivier Faure",
+    "justice fiscale",
+    "censure",
+    "Matignon"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-11-30T13:31:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png/1280px-OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "KimiRaikkonen3",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:OF_MATIGNON_-_MAXIME_CLAM_(cropped).png",
+    "legende": "Olivier Faure à Matignon le 8 octobre 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:OF MATIGNON - MAXIME CLAM (cropped).png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
