@@ -310,5 +310,24 @@
     "titres_sources": [
       "Le député Eric Bothorel proposé par Emmanuel Macron pour être président de l'ARCEP, gendarme des télécoms"
     ]
+  },
+  {
+    "titre": "Sarkozy privé du droit de vote et de fonctions publiques 5 ans",
+    "texte": "Nicolas Sarkozy a perdu dès aujourd’hui son droit d’éligibilité, de vote et d’exercer une fonction publique pour cinq ans. Il pourra toutefois continuer à parler politique, mais ne pourra pas voter à l’élection présidentielle de 2027.",
+    "rubrique": "politique",
+    "publie_le": "2026-11-30T19:22:33+00:00",
+    "titres_sources": [
+      "Guillaume Tabard : « Nicolas Sarkozy privé de bulletin de vote mais pas de parole »",
+      "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027"
+    ]
+  },
+  {
+    "titre": "Agnès Buzyn s’inquiète du projet de loi sur le diagnostic embryonnaire",
+    "texte": "L’ancienne ministre de la Santé, Agnès Buzyn, a exprimé de vives inquiétudes concernant un projet de loi visant à autoriser le diagnostic des anomalies chromosomiques chez l’embryon. Elle estime que cela pourrait créer de faux espoirs chez les couples recourant à la procréation médicalement assistée.",
+    "rubrique": "societe",
+    "publie_le": "2026-11-30T19:22:33+00:00",
+    "titres_sources": [
+      "Agnès Buzyn : « Ne pas donner de faux espoirs aux couples engagés dans la PMA »"
+    ]
   }
 ]

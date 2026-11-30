@@ -1,0 +1,33 @@
+{
+  "slug": "reservations-anticipees-de-noms-de-domaine-pour-la-presidentielle-2027",
+  "titre": "Réservations anticipées de noms de domaine pour la présidentielle 2027",
+  "chapeau": "Des personnalités politiques françaises ont enregistré des adresses web en 2027.fr avant même d'annoncer officiellement leur candidature. Ces achats, relevés dans les registres de l'Afnic, concernent aussi bien des candidats confirmés que des figures encore indécises.",
+  "corps": "## Des réservations précoces révélées par les registres Afnic\nLes bases de données de l'Afnic, l'organisme chargé de la gestion des noms de domaine en France, montrent que plusieurs figures de la scène politique ont sécurisé des adresses en 2027.fr bien avant le lancement officiel de la campagne présidentielle. Parmi les noms identifiés, on retrouve des personnalités de l'extrême gauche à la droite du spectre, du leader de La France insoumise à l'ancien porte-parole du gouvernement. L'analyse détaillée de ces sites a été menée par le journaliste Victor Matet, qui a étudié chaque domaine individuellement.\n\n## Un phénomène qui dépasse les candidats déclarés\nOutre les candidats déjà connus, d'autres acteurs politiques ont également procédé à ces réservations sans avoir encore exprimé leur intention de se présenter. Des noms comme David Lisnard et Mathieu Pigasse apparaissent parmi ceux qui ont acheté des domaines plusieurs années ou quelques mois avant le scrutin. Cette pratique, qui consiste à sécuriser une adresse web avant de la rendre publique, permet de préparer une communication digitale sans précipiter l'annonce officielle.\n\n## Implications pour la stratégie de campagne\nL'achat anticipé de noms de domaine constitue une étape de préparation logistique souvent négligée dans le débat public. Il offre la possibilité de créer rapidement un site de campagne, de diffuser des programmes et de mobiliser des soutiens en ligne dès le premier jour de la campagne officielle. Le fait que ces réservations soient déjà visibles dans les registres publics peut toutefois susciter des spéculations sur les intentions réelles des personnalités concernées, même si aucune déclaration officielle n'a été faite à ce stade.\n\n## Un aperçu du paysage numérique préélectoral\nL'ensemble des domaines enregistrés reflète la diversité des acteurs qui envisagent une candidature à l'élection présidentielle de 2027. Si certains ont déjà confirmé leur intention de se présenter, d'autres restent dans l'ombre, laissant le public et les observateurs politiques deviner leurs projets futurs. Cette situation souligne l'importance croissante du numérique dans la préparation des campagnes électorales en France.",
+  "mots_cles": [
+    "présidentielle",
+    "nom de domaine",
+    "Afnic",
+    "candidature",
+    "politique"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-11-30T19:22:07+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Association_Fran%C3%A7aise_pour_le_Nommage_Internet_en_Coop%C3%A9ration_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "AFNIC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Association_Fran%C3%A7aise_pour_le_Nommage_Internet_en_Coop%C3%A9ration_logo.jpg",
+    "legende": "Association Française pour le Nommage Internet en Coopération",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Association Française pour le Nommage Internet en Coopération logo.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Présidentielle : Les noms de domaines des candidats",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-les-noms-de-domaines-des-candidats_8307375.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
