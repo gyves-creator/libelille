@@ -17,5 +17,25 @@
     "titres_sources": [
       "La condamnation de Nicolas Sarkozy est \"évidemment très lourde, mais il faut respecter l'État de droit\", réagit Jordan Bardella"
     ]
+  },
+  {
+    "titre": "Ventes de voitures neuves : l’électrique atteint 47 % en novembre",
+    "texte": "En novembre, les véhicules électriques ont représenté 47 % des immatriculations de voitures neuves en France, dépassant les hybrides à 40 %. Le marché est mené par le Tesla Model Y, la Renault Twingo IV, la Renault 5, le Renault Scenic V et la Peugeot 208 II.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-01T07:53:26+00:00",
+    "titres_sources": [
+      "Les voitures électriques ont dominé les ventes de véhicules neufs pour la première fois en France au mois de novembre",
+      "Automobile : en novembre, l’électrique a dominé les ventes de voitures neuves pour la première fois en France"
+    ]
+  },
+  {
+    "titre": "L’Estonie ferme sa frontière avec la Russie pour six mois",
+    "texte": "Les autorités estoniennes ont annoncé la fermeture de la frontière avec la Russie pour six mois, effective depuis lundi soir. Cette décision, motivée par une tentative de sabotage d’une usine de drones près de Tallinn, intervient alors que l’Estonie appartient à l’UE et à l’OTAN.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T07:53:26+00:00",
+    "titres_sources": [
+      "« Cette décision n’a pas été prise sur un coup de tête » : pourquoi l’Estonie ferme sa frontière avec la Russie",
+      "Pourquoi l'Estonie décide de fermer sa frontière avec la Russie"
+    ]
   }
 ]
