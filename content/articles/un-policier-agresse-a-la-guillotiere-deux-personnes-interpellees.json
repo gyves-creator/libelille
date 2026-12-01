@@ -1,0 +1,43 @@
+{
+  "slug": "un-policier-agresse-a-la-guillotiere-deux-personnes-interpellees",
+  "titre": "Un policier agressé à la Guillotière, deux personnes interpellées",
+  "chapeau": "Un agent de police a été victime d’une agression violente dans le quartier de la Guillotière à Lyon, le 1er décembre 2026. Deux personnes ont été placées en garde à vue dans le cadre de l’enquête.",
+  "corps": "## Déroulement de l’incident\n\nDans le quartier de la Guillotière, situé au cœur de la ville de Lyon, un policier en service a été agressé. Les faits se sont produits le 1er décembre 2026. Les circonstances exactes de l’attaque n’ont pas été communiquées, de même que le degré de blessures de l’agent. Deux individus ont été appréhendés rapidement après les faits et conduits au poste de police pour être placés en garde à vue. Aucun autre détail concernant les motifs de l’agression ou l’identité des personnes interpellées n’a été rendu public.\n\n## Enquête et suites\n\nLes services de police ont ouvert une enquête afin de déterminer les circonstances de l’incident et d’établir les responsabilités. Les deux personnes interpellées bénéficient de la présomption d’innocence tant que la procédure judiciaire n’a pas abouti. Aucun élément supplémentaire n’a été communiqué par les autorités, et aucune mesure particulière n’a été annoncée concernant la sécurité du quartier à la suite de cet événement.\n\n## Informations pratiques pour les habitants\n\nLes riverains et les usagers du quartier sont invités à rester vigilants et à signaler tout comportement suspect aux forces de l’ordre. En cas de témoinage ou de renseignement utile à l’enquête, il est possible de contacter le commissariat de Lyon au numéro d’urgence national : 17, ou de se rendre directement au poste de police le plus proche. Le site internet de la mairie de Lyon propose également des informations actualisées sur la sécurité publique et les contacts utiles.\n\nLes habitants de la Guillotière peuvent ainsi suivre les évolutions de la situation via les canaux officiels et prendre les précautions d’usage sans que des perturbations majeures ne soient annoncées à ce stade.",
+  "mots_cles": [
+    "agression",
+    "police",
+    "La Guillotière",
+    "Lyon",
+    "interpellations"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-01T12:25:19+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Panoramic_view_of_Lyon_03.jpg/1280px-Panoramic_view_of_Lyon_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Lyon_03.jpg",
+    "legende": "Panoramic view of Lyon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panoramic view of Lyon 03.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon : un policier roué de coups à la Guillotière, deux interpellations",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY29yY3pka3FqdWhzTm5NeDE5TU5NTTQ5UnZPclh5RUNFVldJN1pOZUNueHJ1QXphdFJoTkxSWlEyYWZVWUptbVJiM3Z0NkF4V2RrdDA5SDJJQ0xEZ2hxOFd4V3BBUXV6ZE90cU9fanlWdFBCb1d3MUlRc3dGcjljRG5Sam43cEZIaHVLQlpCeEszWTQtUjFJX0RCRDB5LTE1NU93aVlNalA4ZXM?oc=5"
+    },
+    {
+      "media": "Lyon Capitale",
+      "titre": "Lyon : un policier agressé à la Guillotière, deux individus interpellés",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZU9BOG84cWNkaHpHcDRXSEF5dVhmeFhxMmhwX1M5RGtHWlJSSVF3YnFYV2Rma3VBNGtBdndEUk5SV21kTDdWOU9hNnFsTXRvOUt3R1BjTjRmS3UxQ25vV19xbkRVdUUwZWtGa2FBUWthMTFhM3pmM0VwY0Y0ZTlmOUlYV2tVYXNSV3RjVGFqYUlOeHVRcExPUzBGdzJnRTRkWEdSV2g2Y1JqQQ?oc=5"
+    },
+    {
+      "media": "Radio Espace",
+      "titre": "Lyon : un policier violemment agressé à la Guillotière, deux suspects interpellés",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY09ZZl8yWktsTEgwUXFhWmR4QWlyUjY2SVp2QU96emdXeHNPa1A1YmRnX0FTcUtJeTZuX290eGN1WjF5OURHQ2tlOEhtRHZvSV9KOUNOU0FvLUZMQWN5UGpqRzBabnZXYmM4Y09DRmJFR0gxbWxHQ0E1SmQ2b2xWdms2Ynlwbm1vQTNSM29LOUZIQzBkZk84TlJibTdmQjN3ODBZQU85b2Z5VFpvRFZTV0p5NmNudl9hWXZyOC0wbW1TeHli?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

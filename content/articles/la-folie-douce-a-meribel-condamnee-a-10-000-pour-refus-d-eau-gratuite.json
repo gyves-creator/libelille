@@ -1,0 +1,38 @@
+{
+  "slug": "la-folie-douce-a-meribel-condamnee-a-10-000-pour-refus-d-eau-gratuite",
+  "titre": "La Folie Douce à Méribel condamnée à 10 000 € pour refus d’eau gratuite",
+  "chapeau": "Le restaurant d’altitude La Folie Douce, installé à Méribel en Savoie, a été verbalisé d’une amende de 10 000 euros par la Répression des fraudes. Cette sanction intervient suite au manquement de l’établissement à l’obligation légale de fournir de l’eau potable gratuite aux clients qui la demandent.",
+  "corps": "## Faits reprochés à l’établissement\n\nDans le cadre d’une vérification effectuée par la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), il a été constaté que La Folie Douce, restaurant situé en haute montagne, refusait de mettre à disposition de ses convives de l’eau ordinaire lors du service d’un repas. Le refus a été jugé contraire aux obligations qui incombent aux professionnels de la restauration en matière de mise à disposition d’une boisson non alcoolisée gratuite. En conséquence, l’autorité a infligé à l’établissement une amende de 10 000 euros.\n\n## Cadre juridique de l’obligation d’eau gratuite\n\nLe Code de la consommation impose à tout établissement de restauration ou de débit de boissons de proposer, sans frais, de l’eau du robinet aux clients qui en font la demande. Cette disposition vise à garantir l’accès à une boisson saine et à prévenir les pratiques commerciales abusives. La DGCCRF, chargée de veiller au respect de ces règles, peut recourir à des contrôles inopinés et sanctionner les manquements constatés. Le montant de la sanction appliqué à La Folie Douce s’inscrit dans la fourchette prévue pour les infractions de ce type.\n\n## Réaction du secteur et perspectives\n\nL’affaire met en lumière la vigilance accrue des services de répression des fraudes à l’égard des pratiques commerciales dans le secteur de la restauration, même dans des établissements de prestige situés en zone touristique. Les professionnels du métier sont rappelés à leurs obligations légales, notamment en matière d’information et de service aux consommateurs. Aucun commentaire officiel de la direction du restaurant n’a été publié à ce jour, et il n’est pas indiqué si une procédure de recours a été engagée.\n\n## Contexte économique local\n\nMéribel, station de ski de la vallée de la Tarentaise, attire chaque saison un flux important de touristes recherchant des services de restauration haut de gamme. Le respect des règles de consommation contribue à la réputation de la destination et à la confiance des visiteurs. La sanction infligée à La Folie Douce rappelle que les exigences légales s’appliquent de manière uniforme, quel que soit le standing ou la localisation de l’établissement.",
+  "mots_cles": [
+    "La Folie Douce",
+    "Méribel",
+    "DGCCRF",
+    "eau gratuite",
+    "sanction"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-01T12:24:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/La_Folie_Douce%2C_Mont_Joux%2C_Saint-Gervais-les-Bains%2C_2025.jpg/1280px-La_Folie_Douce%2C_Mont_Joux%2C_Saint-Gervais-les-Bains%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DimiTalen",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Folie_Douce,_Mont_Joux,_Saint-Gervais-les-Bains,_2025.jpg",
+    "legende": "La Folie Douce, Mont Joux, Saint-Gervais-les-Bains, 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Folie Douce, Mont Joux, Saint-Gervais-les-Bains, 2025.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Il refuse de servir de l’eau gratuitement à ses clients : le restaurant d’altitude La Folie Douce sanctionné de 10.000 euros d’amende",
+      "url": "https://www.lefigaro.fr/conso/il-refuse-de-servir-de-l-eau-gratuitement-a-ses-clients-le-restaurant-d-altitude-la-folie-douce-sanctionne-de-10-000-euros-d-amende-20261201"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Un restaurant d'altitude en Savoie sanctionné d'une amende de 10 000 euros pour avoir refusé de servir de l'eau gratuite à ses clients",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/restauration-hotellerie-sports-loisirs/un-restaurant-d-altitude-en-savoie-sanctionne-d-une-amende-de-10-000-euros-pour-avoir-refuse-de-servir-de-l-eau-gratuite-a-ses-clients_8308281.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -76,5 +76,25 @@
       "Un nouveau couple de pandas chinois arrivera en France en janvier 2027, annonce le zoo de Beauval",
       "Un nouveau couple de pandas chinois arrivera en janvier 2027 au zoo de Beauval"
     ]
+  },
+  {
+    "titre": "L'ONU accuse Israël de crimes contre l'humanité au Liban",
+    "texte": "L'ONU a dénoncé des faits qu'elle estime constituer des crimes contre l'humanité et de guerre commis par Israël au Liban. Elle a aussi relevé des attaques du Hezbollah contre des civils dans le nord d'Israël, jugées crimes de guerre, et a demandé une action internationale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T12:25:26+00:00",
+    "titres_sources": [
+      "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
+      "L’ONU dénonce de probables « crimes contre l’humanité » commis par Israël au Liban"
+    ]
+  },
+  {
+    "titre": "World Rugby dévoile le XV de l'année 2026 avec cinq Bleus",
+    "texte": "World Rugby a publié le XV de l'année 2026, intégrant cinq joueurs du XV de France. Le capitaine Antoine Dupont, Mathieu Jalibert, Louis Bielle-Biarrey, Florian Verhaeghe et Thomas Ramos figurent parmi les sélectionnés.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-01T12:25:26+00:00",
+    "titres_sources": [
+      "XV de France : Antoine Dupont et quatre autres Bleus dans l’équipe de l’année World Rugby",
+      "Cinq Bleus dans l'équipe de l'année World Rugby"
+    ]
   }
 ]

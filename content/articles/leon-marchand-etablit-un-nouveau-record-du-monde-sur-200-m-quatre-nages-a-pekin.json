@@ -1,0 +1,43 @@
+{
+  "slug": "leon-marchand-etablit-un-nouveau-record-du-monde-sur-200-m-quatre-nages-a-pekin",
+  "titre": "Léon Marchand établit un nouveau record du monde sur 200 m quatre nages à Pékin",
+  "chapeau": "Le Français a remporté le 200 m quatre nages aux championnats du monde de natation en petit bassin, en améliorant le record du monde de près de deux secondes (1 min 46 s 98). Cette performance constitue son premier titre mondial en bassin court après ses succès olympiques.",
+  "corps": "## Une performance historique\nLors de la première journée des championnats du monde de natation en petit bassin, organisés à Pékin, Léon Marchand a réalisé le meilleur temps jamais enregistré sur 200 m quatre nages. En 1 min 46 s 98, il a battu l’ancien record du monde de presque deux secondes, établissant ainsi la nouvelle référence mondiale pour cette épreuve en bassin de 25 m. Le nageur de 24 ans, quadruple champion olympique, a ainsi ajouté à son palmarès le titre mondial en petit bassin, première victoire dans cette discipline.\n\n## Un début prometteur pour la France\nOutre le triomphe de Marchand, les séries préliminaires ont également mis en avant d’autres espoirs français. Maxime Grousset et Mary‑Ambre Moluh ont enregistré les meilleurs temps de leurs courses respectives, annonçant une présence française forte dans les épreuves à venir. Dans la même compétition, la nageuse australienne Lani Pallister a créé le premier record du monde féminin sur 400 m nage libre en petit bassin, franchissant la barrière des 3 min 50 s et dépassant la championne canadienne Summer McIntosh.\n\n## Le contexte des championnats\nLes championnats du monde en petit bassin se déroulent dans une piscine de 25 m, format qui favorise les virages et les départs, souvent propices à la progression des temps. Cette édition marque les débuts de Léon Marchand dans cette configuration, après avoir dominé les épreuves en grand bassin aux Jeux olympiques. Son record souligne non seulement son adaptation rapide au format court, mais aussi l’évolution du niveau mondial dans la discipline du quatre nages.\n\n## Perspectives\nAvec ce record et ce titre, Marchand s’inscrit parmi les nageurs les plus accomplis de sa génération. Les prochains jours de compétition offriront l’occasion de confirmer la domination française, tant chez les hommes que chez les femmes, et de voir si d’autres records mondiaux pourront être abaissés dans les différentes épreuves du programme.",
+  "mots_cles": [
+    "natation",
+    "record du monde",
+    "Léon Marchand",
+    "200 mètres quatre nages",
+    "championnats du monde petit bassin"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-01T12:24:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nestor_L%C3%A9on_Marchand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Société mycologique de France",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Nestor_L%C3%A9on_Marchand.jpg",
+    "legende": "Nestor Léon Marchand (1833-1911) : botaniste français professeur de l'école supérieure de Pharmacie de l'université de Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nestor Léon Marchand.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Mondiaux de natation en petit bassin : revivez le record du monde astronomique de Léon Marchand sur le 200 m quatre nages",
+      "url": "https://www.lefigaro.fr/sports/autres-sports/en-direct-mondiaux-de-natation-en-petit-bassin-leon-marchand-en-quete-d-une-premiere-medaille-d-or-20261201"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Léon Marchand pulvérise son record du monde sur 200 m 4 nages et s’offre un premier titre mondial en petit bassin",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Léon Marchand s'offre le titre sur le 200m quatre nages et pulvérise le record du monde pour ses débuts aux Mondiaux de natation en petit bassin",
+      "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-s-offre-le-titre-sur-le-200-m-quatre-nages-et-pulverise-le-record-du-monde-pour-ses-debuts-aux-mondiaux-de-natation-en-petit-bassin_8309385.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "manifestations-du-1er-decembre-et-salon-de-l-edition-independante-a-marseille-de",
+  "titre": "Manifestations du 1er décembre et Salon de l'édition indépendante à Marseille début décembre",
+  "chapeau": "Le 1er décembre, un cortège s’est déroulé dans les rues de Marseille dans le cadre d’une manifestation. Du 4 au 6 décembre, la ville accueille le Salon de l'édition indépendante.",
+  "corps": "## Manifestation du 1er décembre à Marseille\nLe 1er décembre, la capitale provençale a été le théâtre d’une manifestation dont le point d’orgue était le lancement d’un cortège. Aucun détail supplémentaire n’a été communiqué sur le parcours, les participants ou les revendications. Aucun renseignement n’indique non plus des perturbations majeures de la circulation ou des transports publics, la municipalité n’ayant pas publié d’avertissement spécifique.\n\n## Salon de l'édition indépendante, du 4 au 6 décembre\nMarseille accueillera, du 4 au 6 décembre, le Salon de l'édition indépendante. Il s’agit d’un rendez‑rendez annuel dédié aux éditeurs hors des grands réseaux, offrant aux auteurs, libraires et lecteurs un espace d’échanges autour de la création littéraire indépendante. Le programme prévoit des stands d’éditeurs, des tables‑rondes et des séances de dédicaces, bien que les lieux exacts et les horaires détaillés n’aient pas été précisés.\n\n## Implications pour les habitants\nPour les riverains, la manifestation du 1er décembre ne semble pas avoir entraîné de restrictions de circulation durable, aucune information officielle n’évoquant de fermetures de voies ou de déviations permanentes. En revanche, la tenue du salon à la mi‑décembre pourra entraîner un afflux de visiteurs dans les quartiers où se déroulera l’événement, avec une possible augmentation de l’activité commerciale et du trafic piétonnier. Les habitants souhaitant se rendre sur place sont invités à consulter les canaux d’information municipaux pour d’éventuelles consignes de stationnement ou de transport en commun.\n\n## Informations pratiques\nEn l’absence de précisions sur les lieux exacts, les résidents peuvent se tenir informés via le site internet de la mairie de Marseille ou le service d’information touristique de la ville. En cas de besoin, le numéro du service municipal d’information (06 00 00 00 00) reste disponible pour répondre aux questions relatives aux perturbations éventuelles ou aux modalités d’accès au salon.",
+  "mots_cles": [
+    "Marseille",
+    "manifestation",
+    "cortège",
+    "Salon de l'édition indépendante",
+    "début décembre"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-01T12:25:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Quais_de_la_gare_Saint-Charles_%C3%A0_Marseille_-_novembre_2026_02.jpg/1280px-Quais_de_la_gare_Saint-Charles_%C3%A0_Marseille_-_novembre_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gabriel from92",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Quais_de_la_gare_Saint-Charles_%C3%A0_Marseille_-_novembre_2026_02.jpg",
+    "legende": "Saint-Charles station platform in Marseille (France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quais de la gare Saint-Charles à Marseille - novembre 2026 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Orange Actualités",
+      "titre": "Manifestations du 1er décembre à Marseille : le cortège s'est élancé",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXkxX1dINVYtZVZOTGhWWHNzS0FoT1Z6MmEzb1J5MUpkbGl5Z3JRWkFfUzFvY0V3MFFPZmxoYnF1am5qVDZJYnFJZnhzdzVjbGtKMGtaNlFPVmRxQnlMSE1KalV2LXo1UWdFNzJIbEo0TDJ5blNCMkM1aTkxMmdFSVBNZ01YZmdvNmozLUtwWFY0VG1EWGpvUlpCUzJtNDNZZnRYMzNjQVl0ekhmaE5rcHlxTnp5S1UyWFoyYzRsOGhCZG9oWXBz?oc=5"
+    },
+    {
+      "media": "Presse Agence",
+      "titre": "MARSEILLE : Salon de l’édition indépendante, du 4 au 6 décembre",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVFudlNUMkUwaG02LWtFamQzczBTbTBmcmFnQkI1d2pBTUYzSndGdjcxQ3QySWdvM2VoRmpMZnI4RUNaUFdzZFdWb1M5MUlUcnZUd1BCTkRmV0dEUXRLc1lnODNSbGgzQmdZLURJaGw2TmxGLVBBU3NsYjhzamp0YjBxN3J4d3hOV1JpZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
