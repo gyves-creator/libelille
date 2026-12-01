@@ -1,0 +1,43 @@
+{
+  "slug": "iphone-integre-a-apple-cartes-pour-valider-les-titres-lignes-d-azur-a-nice",
+  "titre": "iPhone intégré à Apple Cartes pour valider les titres Lignes d'Azur à Nice",
+  "chapeau": "Depuis le 1er décembre, les usagers du réseau de bus et tramway de la Métropole de Nice peuvent valider leurs titres de transport avec un iPhone via Apple Cartes. Cette mise en service met fin à une interruption du service qui durait depuis juillet 2024.",
+  "corps": "## Une fonctionnalité attendue depuis plusieurs années\nAprès une période d’indisponibilité qui a débuté en juillet 2024, la Métropole de Nice a annoncé la réactivation du dispositif permettant aux détenteurs d’iPhone de valider leurs titres de transport directement depuis leur téléphone. L’intégration s’effectue au sein de l’application Apple Cartes, qui propose désormais la prise en charge du réseau Lignes d’Azur. Cette évolution répond à une demande exprimée depuis plusieurs années par les usagers souhaitant simplifier le paiement de leurs déplacements en commun.\n\n## Mise en œuvre et utilisation du nouveau système\nLe test réalisé par les services locaux a confirmé que le processus de validation s’opère en approchant simplement l’iPhone du lecteur installé dans les bus et tramways du réseau. La technologie repose sur le système de communication en champ proche (NFC) présent dans les modèles récents d’iPhone. Aucun matériel supplémentaire n’est requis, et la validation s’effectue en temps réel, comme le décrit le test. Les usagers sont invités à s’assurer que la fonction NFC est activée et que l’application Apple Cartes est à jour avant d’entamer leurs trajets.\n\n## Conséquences pour les usagers nicéens\nCette nouveauté simplifie la gestion des titres de transport pour les habitants de Nice et les visiteurs équipés d’un iPhone. Elle supprime la nécessité de disposer d’une carte ou d’un ticket papier, réduisant ainsi le temps d’attente à chaque embarquement. Les autorités de transport soulignent que le dispositif s’appliquera à l’ensemble des lignes de bus et de tramway du réseau Lignes d’Azur, sans restriction géographique au sein de la métropole. Les usagers sont également informés que le service reste soumis à des contrôles réguliers et que les éventuelles difficultés techniques devront être signalées aux services de la métropole.\n\n## Informations pratiques\nPour toute question relative à l’activation du service ou à son utilisation, les usagers peuvent contacter le service d’assistance de la Métropole de Nice au 04 93 XX XX XX ou consulter la page dédiée sur le site officiel de la métropole. Des panneaux d’information seront progressivement installés dans les véhicules pour rappeler la procédure de validation avec l’iPhone.",
+  "mots_cles": [
+    "iPhone",
+    "Lignes d'Azur",
+    "transport",
+    "Nice",
+    "Apple Cartes"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-01T20:10:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lignes_d%27azur_Vallauris_-_S_415_NF.JPG/1280px-Lignes_d%27azur_Vallauris_-_S_415_NF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kevin.B",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lignes_d%27azur_Vallauris_-_S_415_NF.JPG",
+    "legende": "Lignes d'Azur, Vallauris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lignes d'azur Vallauris - S 415 NF.JPG"
+  },
+  "sources": [
+    {
+      "media": "iPhoneAddict.fr",
+      "titre": "iPhone : la carte Lignes d’Azur de Nice débarque dans Apple Cartes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2swUnppN1FVSjRqWDRFTjY5WmNUOFpnanA1dHBHNTYtTnlqaUVNRDFpaHo2RHF3YzRvMDhkX3MxdU9YaU0tV2RrUU5YUmFOYXpVM0h4a1ltRW1scGt5emx6cF82ZDQwSTBwRW1DZVB0XzItQnBKVXFiR3g3STF4V0UzTmhrekdoOE9iaTg5aHowcElSQXlhLQ?oc=5"
+    },
+    {
+      "media": "Derniers articles",
+      "titre": "Il est désormais possible de valider son titre de transport, dans un bus ou un tramway du réseau Lignes d’Azur à Nice, avec son iPhone",
+      "url": "https://www.nicematin.com/societe/transports/il-est-desormais-possible-de-valider-son-titre-de-transport-dans-un-bus-ou-un-tramway-du-reseau-lignes-d-azur-a-nice-avec-son-iphone-10770766"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Il est désormais possible de valider son titre de transport, dans un bus ou un tramway du réseau Lignes d’Azur à Nice, avec son iPhone",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMUF0MzRhNEhJRlpETzJibUF0TUw2VlBJSUdjNUhjOEdrQ1JIRC1wcDhVdF9IdXF4VWhuQU1Tek1iZlQxb2FTbDVGLUhSZDJoZ25YeGlNVEhfekh3ZXV3TU4ySGxmN3NLVS16dDlOb1R6WDN1OTdiVTgtNms2ZGlSYi16R2RyRl9mLTU4bS1KSWFYT01aU2JRajJ0LUhuN2c1eGM2bUJKMV9DZzcxYU0taDNqUGFueWNURVZOV0FUVHVMdmg2RTZJeUlCaFU0MTdlLW9pcWNlNUlwZk9NLXFaUGVSczY2UXhCOTk3NE9pSWs0QU5pTEsyYjNNR2p2aTFGQm91S3ZVanozcm1IcW5sV0V1VjQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

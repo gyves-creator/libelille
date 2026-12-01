@@ -1,0 +1,38 @@
+{
+  "slug": "exposition-d-upcycling-robes-en-sachets-de-the-a-colomiers",
+  "titre": "Exposition d'upcycling : robes en sachets de thé à Colomiers",
+  "chapeau": "Du 1er au 30 décembre 2026, la Maison des transitions écologiques de Colomiers accueille une exposition consacrée aux créations de Christelle Garrigue, alias La Libellude. L’artiste y présente des robes et accessoires de haute couture confectionnés à partir de sachets de thé usagés.",
+  "corps": "## Une exposition engagée au cœur de la Haute‑Garonne\nLa Maison des transitions écologiques, située à Colomiers, ouvre ses portes pendant tout le mois de décembre pour exposer les pièces réalisées par la créatrice française Christelle Garrigue, connue sous le nom de La Libellude. Les œuvres, issues d’un processus de récupération et de transformation de sachets de thé usagés, illustrent une démarche d’up‑cycling appliquée à la haute couture.\n\n## Un travail déjà reconnu au Festival de Cannes\nLes créations présentées ont d’abord été dévoilées lors du Festival de Cannes, où elles ont suscité l’intérêt du public et des professionnels du secteur de la mode. Cette reconnaissance a permis à la Maison des transitions écologiques de proposer une exposition locale, offrant aux habitants de la région une occasion de découvrir une approche innovante de la mode durable.\n\n## Informations pratiques pour les visiteurs\nL’exposition se déroule du 1er au 30 décembre 2026, dans les locaux de la Maison des transitions écologiques de Colomiers, accessible depuis la voie principale du quartier. Aucun détail n’a été communiqué concernant les horaires d’ouverture ou les conditions d’accès ; il est recommandé de consulter le site internet de la structure ou de contacter la mairie de Colomiers pour obtenir les informations les plus récentes. Aucun impact direct sur la circulation ou les transports en commun n’a été signalé.\n\n## Contexte de l’up‑cycling dans la mode\nL’up‑cycling consiste à transformer des matériaux destinés à être jetés en nouveaux produits à plus forte valeur ajoutée. Dans le domaine de la mode, cette pratique vise à réduire l’empreinte environnementale en limitant la production de textiles neufs. L’exposition de La Libellude s’inscrit ainsi dans une dynamique plus large de recherche d’alternatives écologiques au sein de l’industrie du vêtement.",
+  "mots_cles": [
+    "upcycling",
+    "mode durable",
+    "Colomiers",
+    "exposition",
+    "sachets de thé"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-01T20:10:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Colomiers_OSM_01.png/1280px-Colomiers_OSM_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Description Colomiers OSM 01.png This map was created from OpenStreetMap project data, collected by the OpenStreetMap co",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colomiers_OSM_01.png",
+    "legende": "Carte OSM de Colomiers, Haute-Garonne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Colomiers OSM 01.png"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Elle transforme des sachets de thé utilisés en robes de haute couture, un travail présenté au Festival de Cannes et à découvrir au fil d'une exposition près de Toulouse",
+      "url": "https://www.ladepeche.fr/2026/12/01/elle-transforme-des-sachets-de-the-utilises-en-robes-de-haute-couture-un-travail-presente-au-festival-de-cannes-et-a-decouvrir-au-fil-dune-exposition-13681302.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Elle transforme des sachets de thé utilisés en robes de haute couture, un travail présenté au Festival de Cannes et à découvrir au fil d'une exposition près de Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTlRrcGhwSTB0cFBhMHoxQ3IzRnJycnowZTUzaW5HQ19uTWJPSkhxQk9OMnQ5eTNwVl9sMzRqazVEVWVFNzU0STltZjljOERhY3lOZEU5RUhaODFhaTV4VGlTaFRyYUxGNERiMy1KNlVwVzZqcF92SUFpMXY1TkRQa1hkTTdxc1FwMUFaM2IxczRTQzFSN29rUVZlaXJ0ck1NLTk2Z1BmSEdyQWJFcVgteGhoS0NGeGJxSE1PN2V5U2FNTTB3MGNsQW1DaGlvc0RCMnMxUlo5NWYya2JpZ1d0OG9mNjd0ei1lX3hvbG1FZnRsQWkydmpFdDZqa2Y1emZ4a29uLXdUdmFFQnh1ZVZZMGdmMl9yeWcxMy1NajhZTEtMSUM4?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

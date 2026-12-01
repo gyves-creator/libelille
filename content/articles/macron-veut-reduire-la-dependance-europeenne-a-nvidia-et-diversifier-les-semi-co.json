@@ -1,0 +1,38 @@
+{
+  "slug": "macron-veut-reduire-la-dependance-europeenne-a-nvidia-et-diversifier-les-semi-co",
+  "titre": "Macron veut réduire la dépendance européenne à Nvidia et diversifier les semi-conducteurs",
+  "chapeau": "Le président français a réaffirmé l'absence de risque de sécurité pour la France malgré le scandale qui touche le PDG de Nvidia. Il a appelé à diminuer la forte dépendance de l’Europe envers le géant américain et à élargir les sources d’approvisionnement en puces.",
+  "corps": "## Sécurité et souveraineté technologique\nLors d’une intervention publique, le chef de l’État a souligné que la France ne courait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ». Cette affirmation intervient alors que le dirigeant de Nvidia, Jensen Huang, est au cœur d’une affaire mêlant adultère, contrebande et accusations d’espionnage. Le président a toutefois choisi de ne pas commenter les faits entourant le PDG, se concentrant sur les enjeux stratégiques pour l’Europe.\n\n## Une dépendance jugée excessive\nL’Europe s’appuie largement sur les technologies de calcul intensif développées par Nvidia, notamment dans les domaines de l’intelligence artificielle et du cloud computing. Cette concentration des capacités de production de semi-conducteurs aux États‑Unis rend le continent vulnérable aux fluctuations du marché et aux décisions politiques étrangères. Le gouvernement français propose ainsi de réduire cette dépendance en encourageant la diversification des fournisseurs et le développement de capacités locales.\n\n## Diversification des approvisionnements\nLe plan évoqué comprend le soutien à la recherche et à l’innovation dans le secteur des puces, ainsi que le renforcement des partenariats avec d’autres acteurs mondiaux, notamment en Asie et en Europe. L’objectif est de créer un écosystème plus résilient, capable de répondre aux besoins croissants en matériel informatique sans être tributaire d’un seul fournisseur. Des mesures incitatives pourraient être mises en place pour attirer des investissements dans la production de semi-conducteurs sur le sol européen.\n\n## Contexte géopolitique\nLe débat sur la souveraineté technologique s’inscrit dans un contexte plus large de tensions commerciales et de préoccupations sécuritaires entre les grandes puissances. La France, tout comme d’autres États membres de l’Union européenne, cherche à concilier ouverture économique et protection des intérêts nationaux. La réduction de la dépendance à Nvidia s’inscrit donc dans une stratégie globale visant à renforcer l’autonomie industrielle du continent.",
+  "mots_cles": [
+    "Emmanuel Macron",
+    "Nvidia",
+    "semi-conducteurs",
+    "dépendance",
+    "sécurité"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-01T20:10:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Emmanuel_Macron_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Arno Mikkor, EU2017EE Estonian Presidency",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_(cropped).jpg",
+    "legende": "Emmanuel Macron, Tallinn Digital Summit, 2017",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html"
+    },
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+      "url": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
