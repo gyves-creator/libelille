@@ -116,5 +116,25 @@
       "« Slopaganda », la propagande générée par l’IA, mot de l’année 2026 pour Oxford",
       "Oxford choisit « slopaganda » en mot de l’année : des oies armées de mitraillettes pour influencer l’opinion, c’est ça 2026"
     ]
+  },
+  {
+    "titre": "Mobilisation du 1er décembre : moins de 2 % des fonctionnaires en grève",
+    "texte": "À la mi-journée du 1er décembre, moins de 2 % des 5,8 millions d’agents de la fonction publique d’État étaient en grève. Deux syndicats majeurs ont également invité le secteur privé, ainsi que lycéens et étudiants, à rejoindre les manifestations pour la revalorisation des grilles indiciaires.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-01T15:24:36+00:00",
+    "titres_sources": [
+      "DIRECT. Mobilisation du 1er décembre : moins de 2% de grévistes dans la fonction publique d'Etat à la mi-journée",
+      "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les raisons de la colère restent intactes », assurent les syndicats de la fonction publique : suivez les manifestations avec nos envoyés spéciaux"
+    ]
+  },
+  {
+    "titre": "Jensen Huang auditionné par le Congrès, nie toute fuite d’informations sensibles",
+    "texte": "Jensen Huang, PDG de Nvidia, a comparu mardi devant deux commissions de la Chambre des représentants au sujet d’un scandale d’adultère, d’espionnage et de contrebande. Il nie avoir transmis d’informations sensibles à sa maîtresse chinoise et rejette les accusations concernant les ventes de puces.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-01T15:24:36+00:00",
+    "titres_sources": [
+      "Devant le Congrès, Jensen Huang assure ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise",
+      "Nvidia : Jensen Huang se défend sur sa liaison avec Alice Huang et sur les ventes de puces"
+    ]
   }
 ]

@@ -1,0 +1,42 @@
+{
+  "slug": "nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-pour-association-de-malfaite",
+  "titre": "Nicolas Sarkozy condamné à cinq ans de prison ferme pour association de malfaiteurs",
+  "chapeau": "Le tribunal d'appel de Paris a confirmé la peine de cinq ans de prison ferme infligée à l'ex‑président Nicolas Sarkozy pour association de malfaiteurs, dans le cadre de l'affaire de financement libyen de sa campagne de 2007. Des responsables politiques ont réagi, soulignant le respect de l'État de droit et les répercussions sur l'image du pays.",
+  "corps": "## Décision de la cour d'appel\nLe 1er décembre 2026, la cour d'appel de Paris a rendu son arrêt confirmant la condamnation de Nicolas Sarkozy, ancien président de la République, à cinq ans de prison ferme pour le chef d'accusation d'association de malfaiteurs. Cette infraction est liée à l'affaire du financement libyen de sa campagne présidentielle de 2007. En parallèle, le jugement a relaxé l’ex‑président de trois autres chefs d'accusation, sans préciser leur nature. La peine, qualifiée de moins sévère sur le plan pénal mais plus lourde sur le plan moral, a été prononcée au nom du peuple, rappelant que la justice doit s'appliquer indépendamment des fonctions politiques occupées.\n\n## Contexte de l'affaire\nL'enquête porte sur des versements d'argent provenant de la Libye à la campagne de 2007, soupçonnés d'avoir été utilisés pour financer la candidature de Nicolas Sarkozy. Les faits remontent à plusieurs années et ont donné lieu à de multiples procédures judiciaires. L'arrêt de la cour d'appel s'inscrit dans la continuité d'une première condamnation, confirmant la responsabilité de l'ancien chef de l'État dans le montage d'une structure de financement illicite.\n\n## Réactions politiques\nJordan Bardella, en campagne aux Antilles, a déclaré : \"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\". Cette remarque souligne l'importance accordée au respect des institutions judiciaires, même lorsqu'elles concernent des personnalités de premier plan.\n\nJean‑Noël Barrot a quant à lui commenté : \"C'est dur pour le pays et pour son image à l'international\". Cette prise de position met en avant les conséquences potentielles de la décision sur la réputation de la France à l'étranger, tout en reconnaissant la gravité du verdict.\n\n## Portée de la décision\nLe jugement confirme que les responsabilités politiques ne confèrent aucune immunité face aux procédures pénales. En rappelant que la justice agit « au nom du peuple », la cour d'appel réaffirme le principe de l'égalité devant la loi. Les réactions des responsables politiques, bien que divergentes dans leur tonalité, convergent sur le respect du processus judiciaire et sur la nécessité de préserver la crédibilité de la France sur la scène internationale.",
+  "mots_cles": [
+    "Nicolas Sarkozy",
+    "condamnation",
+    "association de malfaiteurs",
+    "affaire libyenne"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-01T15:24:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Palais_Justice_Paris.jpg/1280px-Palais_Justice_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Justice_Paris.jpg",
+    "legende": "Court of Justice of Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais Justice Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - France : Toute l'actualité en France",
+      "titre": "Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral",
+      "url": "https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Condamnation de Nicolas Sarkozy : la justice passe",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/01/condamnation-de-nicolas-sarkozy-la-justice-passe_6817179_3232.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "\"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)",
+      "url": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-jordan-bardella_8308251.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

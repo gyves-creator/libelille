@@ -1,0 +1,38 @@
+{
+  "slug": "robert-menard-maire-de-beziers-condamne-a-une-amende-et-a-un-an-d-ineligibilite",
+  "titre": "Robert Ménard, maire de Béziers, condamné à une amende et à un an d’inéligibilité",
+  "chapeau": "Le tribunal correctionnel de Montpellier a infligé au maire de Béziers, Robert Ménard, une amende de 10 000 euros ainsi qu’une interdiction d’exercer ses fonctions pendant un an. La décision fait suite à son refus de célébrer le mariage d’un ressortissant algérien placé sous obligation de quitter le territoire français.",
+  "corps": "## Faits et décision de justice\nLe mardi 1 décembre 2026, le tribunal correctionnel de Montpellier a rendu un jugement à l’encontre de Robert Ménard, 73 ans, maire de Béziers. Il a été condamné à une amende de 10 000 euros et à une période d’inéligibilité d’un an pour avoir refusé de célébrer le mariage d’un homme algérien soumis à une obligation de quitter le territoire français (OQTF). Le verdict a été plus sévère que les réquisitions formulées par le procureur.\n\n## Réaction de l’élu et procédure d’appel\nMénard a immédiatement annoncé son intention de faire appel de la décision, ce qui suspend l’exécution de la peine d’inéligibilité dans l’attente du jugement d’appel. Dans un premier temps, il a déclaré être « sidéré de ce verdict ». Cette déclaration indique son désaccord avec la qualification juridique retenue par le tribunal.\n\n## Enjeux juridiques et contexte\nLe refus de célébrer un mariage lorsqu’un des futurs époux est sous OQTF soulève la question du respect des obligations légales liées au droit de la famille et à la procédure d’éloignement. En France, le refus d’un officier d’état civil d’accomplir son devoir, sans motif légal valable, peut être sanctionné pénalement. Le tribunal a ainsi considéré que le refus de Ménard constituait une infraction passible d’une amende et d’une interdiction d’exercer des fonctions électives.\n\n## Perspectives\nL’appel prévu par le maire ouvrira la voie à une nouvelle audience devant la cour d’appel, où la pertinence de la sanction et la conformité du refus aux dispositions légales seront réexaminées. En attendant, la suspension de la peine d’inéligibilité maintient Ménard dans ses fonctions municipales, tandis que l’amende reste exigible dès que le jugement deviendra définitif.",
+  "mots_cles": [
+    "Robert Ménard",
+    "Béziers",
+    "condamnation",
+    "mariage",
+    "OQTF"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-01T15:24:13+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Robert_M%C3%A9nard_Meeting_-0664_%28cropped%29.jpg/1280px-Robert_M%C3%A9nard_Meeting_-0664_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pablo029",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_M%C3%A9nard_Meeting_-0664_(cropped).jpg",
+    "legende": "Robert Ménard (Front National mayor of Béziers) conference in Toulouse (France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Robert Ménard Meeting -0664 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Robert Ménard, le maire de Béziers, condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de célébrer le mariage d’un homme sous OQTF",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Le maire de Béziers Robert Ménard, jugé pour avoir refusé de célébrer le mariage d'un étranger sous OQTF, condamné à 10 000 euros d'amende et un an d'inéligibilité",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

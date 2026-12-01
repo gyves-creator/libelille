@@ -1,0 +1,38 @@
+{
+  "slug": "paris-la-mairie-soutient-43-livreurs-sans-papiers-dans-leurs-demarches",
+  "titre": "Paris : la mairie soutient 43 livreurs sans papiers dans leurs démarches",
+  "chapeau": "La municipalité de Paris a annoncé le parrainage de quarante‑trois coursiers sans papiers afin de les accompagner dans leurs formalités administratives. Ces travailleurs, souvent exposés à des violences, voient ainsi un dispositif officiel se mettre en place pour alléger leurs difficultés quotidiennes.",
+  "corps": "## Un accompagnement officiel pour des travailleurs précaires\nDans le cadre d’une nouvelle initiative, la mairie de Paris a décidé de parrainer 43 livreurs sans papiers. L’objectif affiché est de les soutenir dans leurs démarches administratives, notamment pour l’obtention de titres de séjour ou d’autres documents nécessaires à la régularisation de leur situation. Le dispositif prévoit un suivi personnalisé par des élus locaux, qui assurent un point de contact direct entre les coursiers et les services de l’État.\n\n## Des conditions de travail parfois violentes\nLe contexte qui justifie cette mesure apparaît dans les témoignages de plusieurs livreurs. L’un d’eux a déclaré : « On m’a craché au visage à deux reprises », rappelant la vulnérabilité à laquelle ils sont exposés. Ces propos, relayés dans les médias, soulignent les risques de harcèlement et d’agressions auxquels les coursiers sans papiers sont régulièrement confrontés, notamment dans les rues très fréquentées de la capitale.\n\n## Un dispositif qui s’inscrit dans une politique plus large\nCette action s’inscrit dans la continuité des politiques municipales visant à améliorer les conditions de vie des travailleurs précaires. En offrant un accompagnement administratif, la ville entend faciliter l’accès à la protection sociale et réduire les obstacles à la régularisation. Le parrainage prévoit également des ateliers d’information et un appui juridique, afin que chaque coursier puisse bénéficier d’un accompagnement adapté à sa situation.\n\n## Informations pratiques pour les livreurs concernés\nLes livreurs sans papiers intéressés par le programme peuvent se rapprocher du service « Solidarité et insertion » de la mairie de Paris. Les coordonnées et les modalités d’inscription sont disponibles sur le site officiel de la ville. En cas de besoin urgent, il est recommandé de consulter la plateforme en ligne ou de se rendre dans l’un des points d’accueil dédiés, où des conseillers sont présents pour répondre aux questions administratives.\n\nCette mesure, bien que limitée à un nombre restreint de bénéficiaires, représente une première étape vers une prise en charge plus structurée des coursiers en situation irrégulière, un secteur essentiel à la logistique urbaine mais souvent laissé à l’écart des dispositifs de protection sociale.",
+  "mots_cles": [
+    "livreurs sans papiers",
+    "Paris",
+    "parrainage municipal",
+    "conditions de travail",
+    "aide administrative"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-01T15:24:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hotel_de_ville%2C_Paris%2C_France%2C_ca._1890_and_ca._1900.jpg/1280px-Hotel_de_ville%2C_Paris%2C_France%2C_ca._1890_and_ca._1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_de_ville,_Paris,_France,_ca._1890_and_ca._1900.jpg",
+    "legende": "Hotel de ville, Paris, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hotel de ville, Paris, France, ca. 1890 and ca. 1900.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Parisien",
+      "titre": "« On m’a craché au visage à deux reprises » : le cri du cœur des livreurs sans papiers à Paris",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbFBpTzZUODRaTFQ3UE9VUmJrLWdwanhDMWlsM3VHeThGUHRISmRrNEI1eWVKQThIV0JnZkR2MGpTWE1RU2pnT21tdUdOWnc2bldsbndaLXgzdWZidWhFZEJWSjg0NG11WXNwdGdmZGl3OU9tMjN6RUZkdWF6cFdpREN2bnNaX05ORjJXLUtjWENaa0VVZG0wc0JuY3NpSGlQMnZHSFNJVjU1VUl2WHdYNkFpMkQ2R1RPRGlYNEp4dkU4cGRocHVWZjV6ZElqWVdFTDV2RW5nc0VFaUJqbnVDUnEyTmhoRm0wc2g0TkhkdzZwNG95SUdIeg?oc=5"
+    },
+    {
+      "media": "franceinfo",
+      "titre": "\"Un élu derrière chaque livreur\" : la mairie de Paris parraine 43 livreurs sans papiers pour les soutenir dans leurs démarches administratives",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOU2NOb2diYll5Z2pQeGNRRmMzS1V2VUtPM1NwZjdnaXNJWGk1Sk9wNlYtS3pWb0Z4ZjRHN0FBZktlQUdidHBCQ184QXMybGxWckpKal9fQTlRRmlPemIwVXVWUzM2VkdEcXU5M18yaDRDTG9HZENBXzZPeXcxOWg2bF9XVnk4alN1X2tYbU5DbFVuczk1WXBfOXJDRHVIVTc0NnduRUtZRWFoZXJ5Y1d2RWZTekZhcVh5X3dLSWdwdzRGQUR3NEZiUkxDajdrWWQ2N0V2Y0hnSDdvb1kySXdDRnRQcjZidldPRDI5aWlQNEduZGxXeGF0eE5NZ3NBNXJvMW9RUUJVeUYwb0FkcXc5emZ4Zw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
