@@ -136,5 +136,24 @@
       "Devant le Congrès, Jensen Huang assure ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise",
       "Nvidia : Jensen Huang se défend sur sa liaison avec Alice Huang et sur les ventes de puces"
     ]
+  },
+  {
+    "titre": "Gadi Eisenkot signe un accord de coalition avec Beyachad",
+    "texte": "Le chef du parti Yashar, Gadi Eisenkot, a annoncé un accord de coalition avec le parti Beyachad, dirigé par les anciens Premiers ministres Naftali Bennett et Yaïr Lapid. Les partenaires souhaitent présenter rapidement un gouvernement à la Knesset.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T15:52:22+00:00",
+    "titres_sources": [
+      "En Israël, Gadi Eisenkot conclut un accord de coalition avec un partenaire de son bloc et promet un gouvernement \"rapidement\"",
+      "Israël : Gadi Eisenkot conclut un accord de coalition avec ses partenaires du centre"
+    ]
+  },
+  {
+    "titre": "Numerama propose une sélection de 20 jeux incontournables pour PS5",
+    "texte": "La rédaction a choisi vingt titres jugés essentiels pour la PlayStation 5, allant des aventures solo aux jeux coopératifs. Cette sélection vise à guider les joueurs selon leurs goûts, leur budget et le temps disponible.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-01T15:52:22+00:00",
+    "titres_sources": [
+      "Quels sont les meilleurs jeux PS5 ? Notre sélection de 20 incontournables"
+    ]
   }
 ]
