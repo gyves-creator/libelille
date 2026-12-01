@@ -155,5 +155,24 @@
     "titres_sources": [
       "Quels sont les meilleurs jeux PS5 ? Notre sélection de 20 incontournables"
     ]
+  },
+  {
+    "titre": "Kim Jong-un en visite d'État à Pékin, Xi Jinping promet soutien",
+    "texte": "Kim Jong-un aurait effectué sa première visite d'État à Pékin, où Xi Jinping lui aurait promis un soutien indéfectible et la préservation d'intérêts communs, cherchant croissance et appui stratégique face aux États‑Unis. La rencontre souligne le rapprochement des deux pays.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T18:06:42+00:00",
+    "titres_sources": [
+      "En Chine, Kim Jong-un serre les rangs avec Xi Jinping, narguant Donald Trump",
+      "Kim Jong-un en visite d'État en Chine"
+    ]
+  },
+  {
+    "titre": "Irene Montero annonce son retrait après la débâcle électorale de Podemos",
+    "texte": "Irene Montero, cheffe de Podemos, aurait annoncé son retrait de la vie politique après que son parti n'ait recueilli moins d'un pour cent des suffrages aux dernières élections. Cette défaite marque la quasi disparition du parti sur la scène parlementaire.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T18:06:42+00:00",
+    "titres_sources": [
+      "Irene Montero, la cheffe de Podemos, grande perdante des élections en Espagne"
+    ]
   }
 ]

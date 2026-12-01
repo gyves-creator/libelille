@@ -1,0 +1,38 @@
+{
+  "slug": "jensen-huang-auditionne-par-le-congres-sur-les-accusations-d-espionnage-et-d-adu",
+  "titre": "Jensen Huang auditionné par le Congrès sur les accusations d’espionnage et d’adultère",
+  "chapeau": "Le PDG de Nvidia, Jensen Huang, a comparu à huis clos devant deux commissions de la Chambre des représentants. Il a nié avoir transmis des informations sensibles à une compagne chinoise et a répondu aux questions relatives aux ventes de puces.",
+  "corps": "## Une audition à huis clos\nJensen Huang, directeur général du groupe américain spécialisé dans les processeurs graphiques, a été entendu ce mardi par les responsables de deux commissions de la Chambre des représentants. L’audition, qui s’est déroulée en séance fermée, porte principalement sur le scandale d’adultère, d’espionnage et de contrebande qui a conduit le dirigeant à démissionner temporairement avant d’être rappelé par le conseil d’administration.\n\n## Défense contre les accusations de fuite d’informations\nAu cours de l’interrogatoire, le dirigeant a affirmé ne pas avoir transmis d’informations sensibles à sa compagne, décrite comme une « maîtresse chinoise ». Il a souligné que les accusations d’espionnage n’étaient pas fondées et que les ventes de puces de Nvidia restaient conformes aux réglementations en vigueur. Aucun élément concret n’a été présenté pour étayer les allégations de transmission de données classifiées.\n\n## Contexte économique et commercial\nNvidia, leader mondial dans la conception de processeurs graphiques et de solutions d’intelligence artificielle, réalise une part importante des exportations de puces vers divers marchés, dont la Chine. Le scandale a ravivé les débats sur la sécurité des technologies avancées et sur les contrôles à l’exportation. Les commissions du Congrès cherchent à déterminer si des pratiques illicites ont pu être commises, notamment en matière de contrebande de matériel technologique.\n\n## Réactions du conseil d’administration\nAprès la démission de Huang, le conseil d’administration du groupe a décidé de le rappeler à son poste, estimant que les accusations ne justifiaient pas un retrait définitif. La décision a été prise avant que les investigations parlementaires ne soient achevées, reflétant la confiance du conseil dans la capacité du dirigeant à piloter l’entreprise.\n\nL’audition se poursuit, et les commissions pourraient formuler des recommandations ou des sanctions en fonction des conclusions tirées des témoignages et des preuves recueillies.",
+  "mots_cles": [
+    "Jensen Huang",
+    "Nvidia",
+    "Congrès",
+    "espionnage",
+    "puces"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-01T18:06:19+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anderseidesvik",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "legende": "Jensen Huang, founder and CEO of Nvidia, during a fireside chat in Stanford University's CS 153 course on April 30, 2026.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jensen Huang Stanford 2026-04-30 010 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Devant le Congrès, le patron de Nvidia Jensen Huang assure ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-dit-n-avoir-pas-donne-d-informations-sensibles-sur-nvidia-a-son-amante-soupconnee-d-espionnage-20261201"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Nvidia : Jensen Huang se défend sur sa liaison avec Alice Huang et sur les ventes de puces",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/nvidia-jensen-huang-se-defend-sur-sa-liaison-avec-alice-huang-et-sur-les-ventes-de-puces_6817230_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
