@@ -1,0 +1,43 @@
+{
+  "slug": "macron-demande-a-trump-de-ne-pas-s-ingerer-dans-la-presidentielle-2027",
+  "titre": "Macron demande à Trump de ne pas s'ingérer dans la présidentielle 2027",
+  "chapeau": "Le président français Emmanuel Macron a demandé à Donald Trump de rester à l'écart de la campagne présidentielle de 2027. Cette requête a été formulée lors d'une interview accordée à Politico, où le chef de l'État a rappelé ne jamais s'être mêlé de la politique américaine.",
+  "corps": "## Déclaration du président français\nDans le cadre d'une interview accordée à l'organe de presse américain Politico, le président de la République, Emmanuel Macron, a exprimé son souhait que le président des États‑Unis, Donald Trump, ne s'immisce pas dans le déroulement de l'élection présidentielle française prévue en 2027. Le chef de l'État a indiqué qu'il estimait préférable que le dirigeant américain « reste en dehors de l'élection française », soulignant ainsi le principe de non‑intervention dans les affaires électorales d'un autre pays.\n\n## Rappel d'une position antérieure\nAu cours du même entretien, Emmanuel Macron a rappelé qu'il n'avait « jamais ingéré dans la politique américaine ». Cette précision visait à rappeler que la France, sous sa présidence, ne cherche pas à influencer les processus politiques internes des États‑Unis, tout en invitant le président américain à adopter une attitude similaire vis‑à‑vis de la France.\n\n## Contexte des relations franco‑américaines\nLes deux chefs d'État entretiennent des relations bilatérales qui, depuis plusieurs décennies, oscillent entre coopération économique, sécuritaire et dialogues diplomatiques. Aucun élément des dépêches ne signale une tension particulière entre les deux pays à ce sujet. La demande de Macron s'inscrit donc dans le cadre habituel des déclarations publiques visant à préserver la souveraineté des processus électoraux nationaux.\n\n## Absence de réaction officielle de la part de Trump\nAucun communiqué ou déclaration publique de Donald Trump n'a été communiqué dans les informations disponibles. Par conséquent, il n'est pas possible d'affirmer une réponse ou un rejet de la demande formulée par le président français.\n\nCette intervention de la présidence française souligne simplement le souhait exprimé par Emmanuel Macron que les acteurs étrangers, y compris les dirigeants des États‑Unis, respectent les limites de l'ingérence dans les campagnes électorales nationales. Le sujet reste d'actualité dans le débat public, notamment à l'approche du scrutin prévu en 2027, pour lequel les autorités françaises invitent les électeurs à consulter les modalités de vote et d'inscription sur le site officiel du service public.",
+  "mots_cles": [
+    "Emmanuel Macron",
+    "Donald Trump",
+    "présidentielle 2027",
+    "interférence",
+    "Politico"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-01T06:30:30+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Emmanuel_Macron_June_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official website",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_June_2022_(cropped).jpg",
+    "legende": "Meeting of the President of Ukraine with the Presidents of France and Romania, the Chancellor of Germany and the Prime Minister of Italy",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron June 2022 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans l'élection française",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française",
+      "url": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

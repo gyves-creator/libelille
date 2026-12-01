@@ -1,0 +1,43 @@
+{
+  "slug": "echec-du-diner-de-gerard-larcher-pour-designer-un-candidat-unique-a-l-election-p",
+  "titre": "Échec du dîner de Gérard Larcher pour désigner un candidat unique à l'élection présidentielle 2027",
+  "chapeau": "Le président du Sénat a réuni lundi soir les principaux prétendants de la droite et du centre afin de définir un mode de départage. Aucun accord n’a été trouvé, les divergences subsistent.",
+  "corps": "## Une rencontre au Sénat sans consensus\nLundi soir, Gérard Larcher, président du Sénat, a accueilli au sein de la haute assemblée les quatre figures politiques qui se positionnent comme candidats potentiels de la droite et du centre : Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe. L’objectif affiché était de débattre d’un mécanisme de « départage » permettant de désigner un unique représentant de ces courants à l’élection présidentielle de 2027. Au terme de la soirée, les discussions n’ont abouti à aucune décision commune. Le président du Sénat a ainsi qualifié la réunion d’échec, soulignant que les divergences demeurent entre les participants.\n\n## Perspectives et prochains pas\nFace à l’impasse, Gérard Larcher s’est déclaré disponible pour organiser d’autres rencontres afin de poursuivre le dialogue. Aucun calendrier précis n’a été annoncé pour de nouvelles discussions, et les protagonistes n’ont pas indiqué de stratégie alternative pour parvenir à un accord. La situation laisse la droite et le centre dans une position d’incertitude quant à la désignation d’un candidat unique, ce qui pourrait influencer la dynamique de la campagne présidentielle à l’approche du premier tour.\n\n## Contexte institutionnel\nEn France, la désignation d’un candidat à l’élection présidentielle peut se faire par le biais de primaires internes, de conventions de parti ou d’accords entre différents courants politiques. Le « départage » évoqué lors de la réunion fait référence à une procédure interne destinée à trancher entre plusieurs prétendants afin d’éviter la dispersion des voix lors du scrutin national. Le rôle du président du Sénat, en tant que figure neutre de la classe politique, est souvent sollicité pour faciliter ce type de concertation, même si le succès de ces initiatives dépend largement de la volonté des partis à concéder des positions.\n\nL’absence d’accord à ce stade indique que les négociations restent complexes et que les acteurs devront probablement explorer d’autres formats de dialogue avant la clôture de la campagne présidentielle.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "départage",
+    "Gérard Larcher",
+    "droite",
+    "centre"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-01T06:30:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Portrait_G._Larcher_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Senate",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_G._Larcher_2014_(cropped).jpg",
+    "legende": "Gérard Larcher, Président du Sénat.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Portrait G. Larcher 2014 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "«C’est clairement un échec» : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-clairement-un-echec-apres-le-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher-l-impasse-demeure-20261130"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : les « divergences » demeurent entre Gabriel Attal, Edouard Philippe, Bruno Retailleau et David Lisnard après une réunion au Sénat, constate Gérard Larcher",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-les-divergences-demeurent-entre-les-candidats-du-centre-et-de-la-droite-a-l-issue-d-une-reunion-autour-de-gerard-larcher_6816880_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

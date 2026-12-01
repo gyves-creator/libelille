@@ -1,0 +1,21 @@
+[
+  {
+    "titre": "Cyberattaque IA cible le portail de licences d'armes du Canada",
+    "texte": "Le gouvernement canadien a confirmé avoir subi une cyberattaque assistée par l’intelligence artificielle, qui a exploité une faille sur le site fédéral de gestion des licences d’exportation d’armes. L’incident soulève des inquiétudes sur la protection des systèmes critiques.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-01T06:30:39+00:00",
+    "titres_sources": [
+      "Le gouvernement canadien a été ciblé par une cyberattaque menée avec l'aide de l'intelligence artificielle",
+      "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de l’IA"
+    ]
+  },
+  {
+    "titre": "Jordan Bardella insiste sur le respect du droit après la condamnation de Sarkozy",
+    "texte": "Le président du Rassemblement national, Jordan Bardella, a déclaré que la condamnation de Nicolas Sarkozy pour association de malfaiteurs, bien que lourde, doit être acceptée dans le respect de l’État de droit. Il a rappelé que nul ne se place au‑dessus des lois en politique.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-01T06:30:39+00:00",
+    "titres_sources": [
+      "La condamnation de Nicolas Sarkozy est \"évidemment très lourde, mais il faut respecter l'État de droit\", réagit Jordan Bardella"
+    ]
+  }
+]
