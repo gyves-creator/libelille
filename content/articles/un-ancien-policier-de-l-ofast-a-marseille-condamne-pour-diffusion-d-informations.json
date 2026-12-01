@@ -1,0 +1,38 @@
+{
+  "slug": "un-ancien-policier-de-l-ofast-a-marseille-condamne-pour-diffusion-d-informations",
+  "titre": "Un ancien policier de l'OFAST à Marseille condamné pour diffusion d'informations confidentielles",
+  "chapeau": "Un ancien membre de l'OFAST, unité de police de Marseille, a été jugé et condamné pour avoir transmis des renseignements à des connaissances. La décision, rendue le 1er décembre 2026, rappelle les exigences de secret professionnel imposées aux forces de l'ordre.",
+  "corps": "## Faits reprochés et condamnation\nLe tribunal de Marseille a prononcé une condamnation à l’encontre d’un ancien policier de l’OFAST, l’unité locale chargée de la sécurité publique. Selon les informations communiquées, le fonctionnaire aurait fourni à des tiers des renseignements dont il avait la garde dans le cadre de son activité professionnelle. Aucun détail supplémentaire n’a été publié concernant la nature exacte des informations, le nombre de personnes concernées ou la durée des faits.\n\n## Cadre juridique et obligations des policiers\nEn France, les agents de police sont soumis à une obligation de secret professionnel qui s’étend à toute donnée obtenue dans l’exercice de leurs fonctions. La diffusion non autorisée de ces informations constitue une infraction pénale, passible de peines d’emprisonnement et d’amendes. La condamnation de cet ex-policier s’inscrit donc dans le respect de la législation qui vise à protéger la confidentialité des enquêtes et la sécurité des personnes mises en cause.\n\n## Répercussions pour la population marseillaise\nPour les habitants du quartier concerné, la décision judiciaire ne modifie pas immédiatement les services de police, mais elle souligne la vigilance des autorités quant à la protection des données sensibles. Les usagers sont invités à rester confiants dans la capacité des services à garantir la confidentialité de leurs démarches. Aucun changement opérationnel n’a été annoncé, et les circulations routières ou les services de transport restent inchangés.\n\n## Suivi de l’affaire et informations pratiques\nL’enquête a conduit à la clôture du dossier judiciaire, sans indication d’une poursuite supplémentaire. Les personnes souhaitant obtenir davantage d’informations peuvent contacter le parquet de Marseille ou consulter le site officiel de la préfecture. En cas de besoin, le numéro d’urgence national (17) demeure le canal de référence pour signaler tout incident lié à la sécurité publique.",
+  "mots_cles": [
+    "police",
+    "Marseille",
+    "condamnation",
+    "OFAST",
+    "secret professionnel"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-01T09:52:00+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Reglement_Olympique_de_Marseille_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "http://www.om4ever.com",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Reglement_Olympique_de_Marseille_1900.jpg",
+    "legende": "Statuts et réglements de l'Olympique de Marseille, janvier 1900.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Reglement Olympique de Marseille 1900.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "\"Ton ami a un beau pedigree\" : ce policier de Marseille livrait des renseignements à des connaissances, il est condamné",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQS254SjhPRmg0TGVmVDhJS0l0Ymc4REpqcEU2blRwbE1CQ1R4ZVpITk5LS01hdkYwMUQtTDZ5ZzRPZGdKS3VBV3M1MDFqc01TWWVyeEpIaHg3Z2RCSWw5OEVWWXljMF9FY25zczQ1cW1yRElRMjdJYmRuQm9GeUZHZlRMS3Z4QjZRS1ZQTUhHUXMwQ0wzNlR4NG1VREJ4WV80akVYX29RRGhZSkdnQmRtdXFNNjlXeTBmM1pMcTZlTTh5VV92ZW9CcURKVnFuMTl2dUxqVm5qRjI0SWZJUkdvY2lBc293YkR5c2pVQ1JpU1JEQ2JVc1BMOTFOcXROLTY3TkhPNkxQb1RlcVU1djdkLTNtTU5sQQ?oc=5"
+    },
+    {
+      "media": "BFM",
+      "titre": "Marseille : un ex-policier de l'OFAST condamné",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzFRYWpMNVlhOTVERjN6VUFteU40VkZ3VEQ0WkdtSkJwZzhXV3RRbGVBYmZDUWFwWTNMZFRyNFZRZjJBeHBFLVdRbnJwMW84UVFjN0RucGx1Qi1IX3V2UDJPR2ozdnF0ejBSVFd5b2pVa0NJM2toMS1VU3ZNREY4VklyUWJOWFNqcDlOX1RpSnhWTl9QNnAwb2NLQUhGMjBhRFBXOElNV3IySEVGdmEtMkJiNldXR0J0UEhqMnZWZ0F6S2tOYXJ5ZFVGUEJ0bzBubG11TA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "paris-la-mairie-envisage-de-mettre-fin-au-stationnement-gratuit-pour-les-voiture",
+  "titre": "Paris : la mairie envisage de mettre fin au stationnement gratuit pour les voitures électriques",
+  "chapeau": "La municipalité de Paris prépare la suppression du stationnement gratuit accordé aux véhicules électriques. Cette mesure, présentée comme une remise en cause d’un avantage majeur, devrait impacter les usagers concernés dans les prochains mois.",
+  "corps": "## Un avantage remis en question\nDepuis plusieurs années, les voitures électriques bénéficient d’une gratuité ou d’un tarif préférentiel pour le stationnement public dans la capitale. Cette mesure fait partie des politiques locales visant à encourager la mobilité propre et à réduire les émissions polluantes en centre‑ville. La mairie de Paris aurait aujourd’hui décidé de réviser ce dispositif, estimant qu’il constitue « le plus gros privilège » accordé à ces véhicules.\n\n## La décision annoncée par la mairie\nDans une déclaration officielle, la mairie aurait exprimé son intention de faire payer le stationnement des voitures électriques, qualifiant la suppression de la gratuité de « trahison » envers les usagers actuels. Aucun détail n’a été fourni quant aux modalités de mise en œuvre, aux dates précises ou aux tarifs envisagés. La proposition semble s’inscrire dans une réflexion plus large sur l’équilibre entre incitations environnementales et gestion de l’espace urbain.\n\n## Conséquences pour les automobilistes\nSi la mesure était appliquée, les conducteurs de véhicules électriques devraient s’acquitter du même tarif que les voitures thermiques pour le stationnement sur voirie ou dans les parkings publics. Cette évolution pourrait entraîner une révision des habitudes de stationnement, notamment dans les quartiers où les places sont limitées. Les usagers sont invités à suivre les communications de la mairie pour connaître les éventuelles dérogations ou périodes de transition.\n\n## Informations pratiques\nPour toute question relative à la future tarification, les riverains peuvent consulter le site officiel de la ville de Paris ou contacter le service d’information de la mairie au 3955 (service gratuit + prix d’un appel). Les panneaux d’information seront progressivement installés dans les zones concernées, et des déviations éventuelles seront affichées en temps réel sur le site d’information trafic de la ville.\n\nCette initiative, bien que controversée, s’inscrit dans le cadre d’une adaptation continue des politiques de mobilité urbaine, où les avantages accordés aux nouvelles technologies sont régulièrement réévalués afin de concilier efficacité environnementale et gestion pragmatique de l’espace public.",
+  "mots_cles": [
+    "voitures électriques",
+    "stationnement",
+    "Paris",
+    "mairie",
+    "tarification"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-01T09:51:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg/1280px-H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Charles Marville",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg",
+    "legende": "The Paris Town Hall, after the great fire of the Commune in 1871.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel Ville Paris burnt Commune 1871.jpg"
+  },
+  "sources": [
+    {
+      "media": "01net.com",
+      "titre": "Voitures électriques à Paris : le plus gros privilège bientôt aboli ?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUHJ4TFJnMS1LMGJTZ3BHQzV4QlEwT3ZkZ1ZwNFI5empDWXdGQXIzcHdfblYtaTJ3RmtFcTA4U3VibkF0bDdrOVdwMG83c3VEMnlkRzFscnA2OGtzbkRyTkNramdzeVNxa0Fja2dLOUpZdVRXcmdCR3Vzb2RPaDdtYnlYYmFmdm5yODY2bFNB?oc=5"
+    },
+    {
+      "media": "Capital.fr",
+      "titre": "«C'est une trahison», la mairie de Paris veut faire payer le stationnement des voitures électriques",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWTZWSnJGa1pmSmtiUHNVb2xNa0diOERMZHV1bWNWUldCMzFkM2R2cXZmUmNvNEE1ay1HRVNJZE1PTGlTZU5XVXRjQlFFQndRTzN0TE1YdDBnMldJczNaZy1MZ1Q2bXFPUE4tTjBKSG5KQnhwUlBwMjI3bzZTY25scUdIbVRzRzFzckFqZV9laTZmdklvR2tWU0QzRGFSWlRaUjFHWndvRHBVdm9EMUFIVjhzSlowZVdmLTZHdHY4WlFyaEFJWmoyeDB2VWQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

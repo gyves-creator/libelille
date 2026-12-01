@@ -1,0 +1,38 @@
+{
+  "slug": "estonie-ferme-ses-points-de-passage-frontaliers-avec-la-russie-pour-six-mois",
+  "titre": "Estonie ferme ses points de passage frontaliers avec la Russie pour six mois",
+  "chapeau": "Depuis lundi soir, l’Estonie a suspendu l’usage des quatre postes de contrôle qui relient le pays à la Russie. La décision, annoncée comme une réponse à une tentative d’incendie d’une usine de drones près de Tallinn, sera maintenue pendant six mois.",
+  "corps": "## Fermeture immédiate des postes de passage\nL’État estonien a mis en œuvre, dès le soir du lundi, la fermeture des quatre points de passage frontaliers qui relient l’Estonie à la Russie. Cette mesure, qui s’inscrit dans le cadre d’une suspension de six mois, a été prise par le gouvernement estonien sans délai supplémentaire.\n\n## Contexte sécuritaire et accusations contre Moscou\nLes autorités estoniennes justifient cette action en invoquant une tentative d’incendie d’une usine de drones située à proximité de la capitale, Tallinn, au début du mois de novembre. Elles reprochent à la Russie d’être à l’origine de cet acte, ce qui, selon elles, constitue une menace directe à la sécurité nationale.\n\n## Implications géopolitiques\nMembre de l’Union européenne et de l’OTAN, l’Estonie agit dans un contexte de tension accrue entre les pays baltes et la Fédération de Russie. La fermeture de la frontière, qui touche les flux de personnes et de marchandises, s’inscrit dans une dynamique de renforcement des mesures de défense et de coopération avec les alliés occidentaux. Aucun autre détail sur les modalités de mise en œuvre ou les éventuelles compensations n’a été communiqué.\n\n## Durée et suivi de la mesure\nLa suspension des passages frontaliers est prévue pour une période de six mois, à compter de son entrée en vigueur. Durant ce laps de temps, les autorités estoniennes surveilleront la situation et pourront ajuster la mesure en fonction de l’évolution des faits reprochés à la Russie.",
+  "mots_cles": [
+    "Estonie",
+    "frontière",
+    "Russie",
+    "fermeture",
+    "drone"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-01T09:51:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/M%C3%A4nnikj%C3%A4rve_raba_tornist.jpg/1280px-M%C3%A4nnikj%C3%A4rve_raba_tornist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Abrget47j",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A4nnikj%C3%A4rve_raba_tornist.jpg",
+    "legende": "View from watchtower to Männikjärve Bog, Endla Nature Reserve , Estonia",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Männikjärve raba tornist.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - International : Actualité internationale en direct",
+      "titre": "«Cette décision n’a pas été prise sur un coup de tête» : pourquoi l’Estonie ferme sa frontière avec la Russie",
+      "url": "https://www.lefigaro.fr/international/l-estonie-ferme-sa-frontiere-avec-la-russie-en-reponse-a-une-succession-d-actes-hostiles-20261201"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Pourquoi l'Estonie décide de fermer sa frontière avec la Russie",
+      "url": "https://www.franceinfo.fr/monde/europe/pourquoi-l-estonie-decide-de-fermer-sa-frontiere-avec-la-russie_8308080.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
