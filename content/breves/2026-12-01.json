@@ -56,5 +56,25 @@
     "titres_sources": [
       "Un bug de GTA 6 permet d’être riche rapidement, et il n’a toujours pas été corrigé"
     ]
+  },
+  {
+    "titre": "La Folie Douce à Méribel condamnée à 10 000 € d'amende",
+    "texte": "La Répression des fraudes a infligé une amende de 10 000 € au restaurant d'altitude La Folie Douce, à Méribel, pour ne pas avoir fourni d'eau gratuite aux clients. Les établissements de restauration sont tenus de la mettre à disposition.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-01T11:05:09+00:00",
+    "titres_sources": [
+      "Il refuse de servir de l’eau gratuitement à ses clients : le restaurant d’altitude La Folie Douce sanctionné de 10.000 euros d’amende",
+      "Un restaurant d'altitude en Savoie sanctionné d'une amende de 10 000 euros pour avoir refusé de servir de l'eau gratuite à ses clients"
+    ]
+  },
+  {
+    "titre": "Deux pandas chinois arriveront au zoo de Beauval en janvier 2027",
+    "texte": "Le parc zoologique de Beauval a annoncé l'arrivée d'un couple de pandas, Ziyu et Xingyun, en janvier 2027, qui remplacera les jumelles Yuandudu et Huanlili partant pour la Chine en décembre. Les nouveaux animaux seront exposés aux visiteurs dès février.",
+    "rubrique": "international",
+    "publie_le": "2026-12-01T11:05:09+00:00",
+    "titres_sources": [
+      "Un nouveau couple de pandas chinois arrivera en France en janvier 2027, annonce le zoo de Beauval",
+      "Un nouveau couple de pandas chinois arrivera en janvier 2027 au zoo de Beauval"
+    ]
   }
 ]
