@@ -1,0 +1,33 @@
+{
+  "slug": "laboratoire-de-methamphetamine-decouvert-dans-un-pavillon-de-l-essonne",
+  "titre": "Laboratoire de méthamphétamine découvert dans un pavillon de l’Essonne",
+  "chapeau": "Les forces de l’ordre ont mis au jour plus de trois tonnes de produits chimiques dans le sous‑sol d’un pavillon situé en Essonne, où des installations laissaient penser à un laboratoire clandestin de méthamphétamine. Cinq personnes ont été mises en examen et placées en détention provisoire.",
+  "corps": "## Découverte et mise en cause\nLes gendarmes ont perquisitionné un pavillon de l’Essonne au cours d’une opération dont les détails restent confidentiels. Au sous‑sol du bâtiment, ils ont trouvé plus de trois tonnes de produits chimiques, ainsi que des aménagements techniques compatibles avec la production de méthamphétamine, une drogue de synthèse très prisée sur le marché noir. Les investigations ont conduit à la mise en examen de cinq individus, qui ont été placés en détention provisoire dans l’attente de la suite de la procédure judiciaire.\n\n## Enjeux de la lutte contre les laboratoires illicites\nLes laboratoires clandestins de méthamphétamine représentent un défi majeur pour les autorités, tant sur le plan de la santé publique que de la sécurité. La fabrication de cette substance implique l’usage de produits chimiques très toxiques, dont la manipulation expose les habitants du voisinage à des risques d’incendie, d’explosion ou de contamination de l’air et de l’eau. La découverte de plusieurs tonnes de ces produits souligne l’ampleur potentielle du réseau impliqué.\n\n## Cadre juridique et suites de l’enquête\nEn France, la fabrication, le trafic et la détention de stupéfiants sont réprimés par le Code de la santé publique. La mise en examen des cinq personnes indique que les enquêteurs disposent de suffisamment d’éléments pour les retenir, mais la procédure judiciaire devra encore établir le degré d’implication de chacun dans l’organisation du laboratoire. La détention provisoire, décidée par le juge d’instruction, permet de garantir la présence des suspects pendant les investigations, tout en préservant la sécurité publique.\n\n## Perspectives\nL’affaire met en lumière la vigilance des forces de l’ordre face aux indices matériels qui peuvent révéler des activités illicites de grande envergure. Elle rappelle également l’importance d’une coopération entre les services de police, les autorités sanitaires et les collectivités locales pour détecter et démanteler rapidement les installations clandestines, limitant ainsi les risques pour la population et l’environnement.",
+  "mots_cles": [
+    "laboratoire clandestin",
+    "méthamphétamine",
+    "Essonne",
+    "détention provisoire",
+    "gendarmerie"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-02T19:11:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Essonne-rivi%C3%A8re.jpg/1280px-Essonne-rivi%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rowing",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Essonne-rivi%C3%A8re.jpg",
+    "legende": "Essonne (rivière) sur les berges de Ballancourt-sur-essonne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Essonne-rivière.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Un laboratoire de drogue dans un pavillon",
+      "url": "https://www.franceinfo.fr/societe/drogue/un-laboratoire-de-drogue-dans-un-pavillon_8311221.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

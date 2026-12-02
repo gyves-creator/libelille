@@ -1,0 +1,33 @@
+{
+  "slug": "macron-lance-une-initiative-europeenne-pour-l-ia-industrielle-face-aux-geants-si",
+  "titre": "Macron lance une initiative européenne pour l'IA industrielle face aux géants sino‑américains",
+  "chapeau": "Lors du sommet Tech Creators à Paris, le président a présenté une série d'investissements visant à créer une « équipe d’Europe » dans le domaine de l’intelligence artificielle industrielle. Cette démarche s’inscrit dans la volonté de renforcer la souveraineté technologique du continent face à la concurrence des États-Unis et de la Chine.",
+  "corps": "## Un appel à la coopération européenne\nLe président a profité du rassemblement de dirigeants et d’entreprises européennes pour annoncer le déploiement d’un programme d’investissements dédié à l’intelligence artificielle appliquée aux secteurs industriels. L’objectif affiché est de fédérer les compétences et les ressources du continent afin de constituer une force collective capable de rivaliser avec les avancées technologiques des deux principales puissances mondiales.\n\n## Des engagements financiers sans détail chiffré\nLes annonces portent sur le financement de projets de recherche, le soutien à des start‑ups spécialisées et le développement d’infrastructures de calcul dédiées à l’IA. Aucun montant précis n’a été communiqué, mais les responsables de l’Élysée ont souligné la volonté d’assurer un cadre stable et attractif pour les investisseurs européens.\n\n## Un contexte de concurrence géopolitique\nCette initiative s’inscrit dans un contexte où les États-Unis et la Chine dominent largement les marchés de l’intelligence artificielle, tant en matière de brevets que d’applications industrielles. L’Europe, en quête de souveraineté technologique, mise sur une stratégie collaborative qui mise sur la complémentarité des compétences nationales plutôt que sur une compétition interne.\n\n## Perspectives et prochains jalons\nLe sommet Tech Creators a permis de rassembler les principaux acteurs du secteur, mais la mise en œuvre du programme nécessitera la coordination entre les gouvernements nationaux, les institutions de recherche et le secteur privé. Les prochains mois seront consacrés à la définition de feuilles de route concrètes, à la sélection de projets pilotes et à l’évaluation des premiers résultats, afin de mesurer l’impact réel de cette « équipe d’Europe » d’IA industrielle.",
+  "mots_cles": [
+    "intelligence artificielle",
+    "Europe",
+    "investissements",
+    "souveraineté technologique",
+    "Tech Creators"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-02T19:10:58+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Emmanuel_Macron_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Заеднички изјави за медиуми пред работната вечера во Париз со претседателот на Франција Емануел Макрон",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2021.jpg",
+    "legende": "President of France, Emmanuel Macron, in 2021.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron 2021.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
