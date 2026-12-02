@@ -1,0 +1,33 @@
+{
+  "slug": "victoriano-melero-precise-que-le-nouveau-stade-du-psg-ne-sera-pas-acheve-avant-c",
+  "titre": "Victoriano Melero précise que le nouveau stade du PSG ne sera pas achevé avant cinq ans",
+  "chapeau": "Le directeur général du Paris Saint‑Germain a détaillé les contraintes du projet de stade lors du Paris Economic Forum. Il a indiqué que la construction ne pourra pas être finalisée en moins de cinq ans.",
+  "corps": "## Un projet ambitieux soumis à des délais longs\nLe Paris Saint‑Germain envisage la construction d’un nouveau stade, un chantier qui s’inscrit dans la stratégie de développement du club. Lors du Paris Economic Forum, le directeur général, Victoriano Melero, a rappelé que les travaux ne pourront pas être achevés en moins de cinq ans, soulignant ainsi l’ampleur des travaux et les étapes nécessaires avant la mise en service.\n\n## Les enjeux de l’infrastructure\nOutre la durée des travaux, le responsable du club a évoqué les aspects liés à l’accueil des supporters et aux installations hospitalières prévues dans le futur édifice. Le projet se veut « singulier », c’est‑à‑dire qu’il doit répondre à des exigences spécifiques en matière de confort, de sécurité et de services annexes, afin de renforcer l’attractivité du club tant sur le plan sportif que commercial.\n\n## Contexte du débat\nLe Paris Economic Forum, qui réunit des acteurs économiques et institutionnels, a servi de cadre à ces déclarations. La discussion s’inscrit dans un contexte où plusieurs clubs européens modernisent leurs infrastructures pour augmenter leurs capacités d’accueil et diversifier leurs sources de revenus. Le PSG, déjà installé au Parc des Princes, cherche à disposer d’une enceinte plus adaptée à ses ambitions sportives et à son image de marque.\n\n## Perspectives d’avenir\nSi le calendrier annoncé par Victoriano Melero laisse entrevoir une période de construction d’au moins cinq ans, il n’a pas précisé de date de démarrage exacte ni les étapes clés du projet. Le club devra ainsi concilier les exigences techniques, les autorisations administratives et les contraintes budgétaires avant de lancer les travaux. Les supporters et les partenaires attendent davantage de précisions sur les modalités de financement et les impacts sur la vie du club pendant la phase de construction.",
+  "mots_cles": [
+    "PSG",
+    "stade",
+    "construction",
+    "Victoriano Melero",
+    "Paris Economic Forum"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-02T17:10:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%C3%89glise_Saint-Thomas-d%27Aquin%2C_boulevard_Saint-Germain%2C_Paris_7e.jpg/1280px-%C3%89glise_Saint-Thomas-d%27Aquin%2C_boulevard_Saint-Germain%2C_Paris_7e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Celette",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Thomas-d%27Aquin,_boulevard_Saint-Germain,_Paris_7e.jpg",
+    "legende": "Église Saint-Thomas-d'Aquin vue du boulevard Saint-Germain (Paris, 7e).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Église Saint-Thomas-d'Aquin, boulevard Saint-Germain, Paris 7e.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«Je ne crois malheureusement plus au Père Noël» : selon Victoriano Melero construire un nouveau stade ne se fera pas en moins de cinq ans",
+      "url": "https://video.lefigaro.fr/figaro/sports/victoriano-melero-ne-crois-malheureusement-plus-au-projet-de-nouveau-stade-pour-le-psg-20261202"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

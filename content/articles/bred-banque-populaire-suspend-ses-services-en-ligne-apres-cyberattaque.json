@@ -1,0 +1,43 @@
+{
+  "slug": "bred-banque-populaire-suspend-ses-services-en-ligne-apres-cyberattaque",
+  "titre": "BRED Banque Populaire suspend ses services en ligne après cyberattaque",
+  "chapeau": "La BRED Banque Populaire a confirmé qu’une attaque informatique survenue le 1er décembre a entraîné une fuite de données et a conduit à la suspension de l’accès à son site internet et à son application mobile. La banque assure qu’aucune opération frauduleuse n’a été détectée à ce jour et précise qu’il n’existe aucune comparaison avec la récente cyberattaque ayant visé la banque Arkéa.",
+  "corps": "## Contexte et portée de l’incident\nLa BRED Banque Populaire, acteur majeur du secteur bancaire français, a été la cible d’une intrusion informatique qui s’est déroulée la veille du 2 décembre 2026. Les établissements financiers sont régulièrement exposés à des tentatives de piratage, motivées par le vol de données personnelles ou la perturbation de services. Dans ce cas précis, la banque a rapidement informé ses clients de la situation et a pris des mesures de confinement.\n\n## Suspension des services en ligne\nEn réaction à l’incident, la BRED a décidé de suspendre, par mesure de précaution, l’accès à son portail de banque en ligne ainsi qu’à son application mobile. Cette indisponibilité, constatée dans l’après‑midi du mercredi 2 décembre, concernait l’ensemble des opérations numériques, même si aucune coupure généralisée n’était visible sur les serveurs. La décision visait à empêcher toute exploitation éventuelle des vulnérabilités détectées pendant l’enquête technique.\n\n## Fuite de données et absence de fraude\nL’établissement a reconnu qu’une fuite de données avait eu lieu à la suite de l’attaque. Malgré cette compromission, il a indiqué que « aucune opération frauduleuse n'a été identifiée à ce stade ». Aucun impact financier direct n’a été signalé, et aucune transaction suspecte n’a été remontée par les systèmes de surveillance interne. La banque continue d’analyser les informations potentiellement exposées afin d’évaluer les risques résiduels pour les titulaires de comptes.\n\n## Réactions et perspectives\nLes responsables de la BRED ont souligné qu’il n’existait aucune comparaison à établir avec la cyberattaque qui a récemment touché la banque Arkéa, insistant sur la spécificité de chaque incident. La priorité annoncée reste la restauration sécurisée des services en ligne et la mise en place de mesures renforcées de cybersécurité. Les clients sont invités à rester vigilants et à signaler toute activité inhabituelle sur leurs comptes, même si aucune fraude n’a encore été détectée.",
+  "mots_cles": [
+    "cyberattaque",
+    "fuite de données",
+    "BRED Banque Populaire",
+    "services en ligne",
+    "sécurité bancaire"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-02T17:10:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agence_BRED_de_la_D%C3%A9fense_%2892%29.jpg/1280px-Agence_BRED_de_la_D%C3%A9fense_%2892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jjmanceau",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Agence_BRED_de_la_D%C3%A9fense_(92).jpg",
+    "legende": "Agence BRED de la Défense (92)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Agence BRED de la Défense (92).jpg"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "BRED Banque populaire suspend l’accès à son site Internet et à son appli après une attaque informatique et « une fuite de données »",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/02/la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-apres-avoir-ete-visee-par-une-attaque-informatique_6817572_4408996.html"
+    },
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Une fuite de données détectée à la Bred Banque populaire après une attaque informatique",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-fuite-de-donnees-detectee-a-la-bred-banque-populaire-apres-une-attaque-informatique_8311323.html#xtor=RSS-3-%5Binternet%5D"
+    },
+    {
+      "media": "Numerama",
+      "titre": "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne",
+      "url": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

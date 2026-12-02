@@ -155,5 +155,26 @@
       "Une fuite de données détectée à la Bred Banque populaire après une attaque informatique",
       "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne"
     ]
+  },
+  {
+    "titre": "Attaques russes à Kiev : 8 morts, ambassade d’Allemagne endommagée",
+    "texte": "Des frappes russes ont fait huit victimes dans la capitale ukrainienne et blessé une quarantaine de personnes, tandis que l’ambassade d’Allemagne a vu ses vitres brisées par des débris de drones.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T17:10:57+00:00",
+    "titres_sources": [
+      "Huit morts dans des frappes russes à Kiev et sa région, l'ambassade d'Allemagne endommagée",
+      "EN DIRECT, guerre en Ukraine : l’ambassade d’Allemagne à Kiev endommagée après une attaque de drones russes, au moins huit personnes tuées dans la capitale ukrainienne"
+    ]
+  },
+  {
+    "titre": "Un think‑tank anticipe une baisse de la population américaine en 2026",
+    "texte": "Un centre de réflexion prévient qu’une diminution exceptionnelle de la population des États‑Unis pourrait survenir en 2026, attribuée aux mesures d’immigration adoptées sous l’administration Trump.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T17:10:57+00:00",
+    "titres_sources": [
+      "Pourquoi la population des Etats-Unis risque de baisser de manière exceptionnelle en 2026 ?",
+      "Un Français de 21 ans risque la peine de mort aux États-Unis",
+      "Un Français de 21 ans, accusé d'avoir assassiné son ex-petite amie aux États-Unis, risque la peine de mort"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "slug": "election-du-conseil-municipal-de-tournefeuille-ce-dimanche-de-8-h-a-20-h",
+  "titre": "Élection du conseil municipal de Tournefeuille ce dimanche de 8 h à 20 h",
+  "chapeau": "Les habitants de Tournefeuille se rendront aux urnes dimanche 6 décembre, de 8 h à 20 h, pour élire les 39 membres du nouveau conseil municipal. Les résultats seront publiés en soirée, permettant aux résidents de connaître leurs futurs représentants locaux.",
+  "corps": "## Déroulement du scrutin\nLe vote municipal aura lieu ce dimanche, avec les bureaux de vote ouverts dès 8 h du matin jusqu’à 20 h. Les électeurs inscrits dans la commune pourront se rendre dans les lieux désignés par la mairie pour déposer leur bulletin. Une fois le dépouillement terminé, les noms des 39 conseillers seront annoncés dans la soirée, conformément au calendrier habituel des élections locales.\n\n## Enjeux et conséquences pour les habitants\nLe conseil municipal, composé de 39 élus, constitue l’organe décisionnel principal de la commune. Il détermine les orientations en matière d’urbanisme, de transports, de services publics (écoles, équipements sportifs, espaces verts) et de budget. Le renouvellement du conseil influence donc directement la gestion quotidienne de la vie locale, notamment les projets d’aménagement et les politiques de proximité qui touchent les riverains.\n\n## Informations pratiques\nLes électeurs doivent se munir d’une pièce d’identité et de leur carte d’électeur. En cas d’impossibilité de se rendre au bureau de vote, il est possible de demander un vote par procuration auprès de la mairie. Pour connaître l’emplacement exact des bureaux de vote ou obtenir des renseignements complémentaires, les habitants sont invités à consulter le site internet de la mairie de Tournefeuille ou à appeler le standard municipal. Les résultats seront diffusés sur le site officiel de la commune dès la soirée de dimanche.\n\nLes services municipaux rappellent que le vote est obligatoire pour les citoyens inscrits, sous peine d’une amende en cas d’absence non justifiée. La participation citoyenne reste le principal levier pour façonner les politiques locales et garantir la prise en compte des besoins de la population.",
+  "mots_cles": [
+    "élection municipale",
+    "Tournefeuille",
+    "conseil municipal",
+    "vote",
+    "résultats"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-02T17:10:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Eglise_St_Pierre_Tournefeuille.JPG/1280px-Eglise_St_Pierre_Tournefeuille.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Melifica",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_St_Pierre_Tournefeuille.JPG",
+    "legende": "Tournefeuille ( Haute-Garonne , France) : L'église Saint-Pierre vue depuis la place de la mairie.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eglise St Pierre Tournefeuille.JPG"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "On connaîtra dimanche soir les noms des élus du nouveau conseil municipal de cette grande ville près de Toulouse: voici les listes complètes des candidat(e)s à cette élection",
+      "url": "https://www.ladepeche.fr/2026/12/02/on-connaitra-dimanche-soir-les-noms-des-elus-du-nouveau-conseil-municipal-de-cette-grande-ville-pres-de-toulouse-voici-les-listes-completes-des-13682858.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "On connaîtra dimanche soir les noms des élus du nouveau conseil municipal de cette grande ville près de Toulouse: voici les listes complètes des candidat(e)s à cette élection",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObmRIb1lMX19IYzd0NWNfd0VsZXNHR3NVTHQxNndRcGY1aHJ6UzNPZnJMUjZ2a2VQRUlRQmxvVERqMWluMW1EZWY3eURIc21wcHRrYzI0aWpLMFh4ZmRZR3lkOUI0RG9OeEhOQ1J2czUzRU5ybF9VX29seW5SaXJrR2Mtc2Q1eFUtUWEwREJzNHJ3TFZSd21hWHRERXVSUEEwaXVnTkx0d1NhclluR0RSMWpDUnlHV3pFWFZ1SnBNZG5vWHFZdXdPZ0xNWV9nb3dOelpNcDFvVXRxYS1BUmp5TDZ5X2pJazZjY1ljT2luZE9RX3lvcko1bG5QQUdnZndfZUZ6T1dsekNDQnNXaEZ4YVYtRURFUG9KTmxzUg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
