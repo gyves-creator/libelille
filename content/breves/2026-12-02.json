@@ -95,5 +95,25 @@
     "titres_sources": [
       "Objectif, rattraper la Chine : Amazon lance Ergo, le modèle d’IA américain que « le monde attendait »"
     ]
+  },
+  {
+    "titre": "Paris ouvre une enquête pour faux sur écrits antisémites liés à Jordan Bardella",
+    "texte": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après la plainte du président du RN sur des écrits antisémites attribués à Jordan Bardella. Son avocat envisage de saisir les médias qui ont publié de nouveaux éléments.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-02T13:36:14+00:00",
+    "titres_sources": [
+      "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
+      "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN"
+    ]
+  },
+  {
+    "titre": "Spotify Wrapped 2026 lancé avec cartes à collectionner et fonction Time Machine",
+    "texte": "Spotify a publié le Wrapped 2026 le 2 décembre, introduisant un design en cartes à collectionner et la fonction « Time Machine » qui retrace les écoutes depuis l’inscription. La bande‑originale de GTA 6, signée Justice, n’y figure pas, le classement ayant été clôturé avant la sortie du jeu.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-02T13:36:14+00:00",
+    "titres_sources": [
+      "Le Spotify Wrapped 2026 est disponible avec plusieurs nouveautés qui vont vous plaire",
+      "Justice et GTA 6 sont les grands perdants du Spotify Wrapped 2026"
+    ]
   }
 ]
