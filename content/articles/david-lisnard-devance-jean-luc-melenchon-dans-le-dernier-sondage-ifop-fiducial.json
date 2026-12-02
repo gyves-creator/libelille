@@ -1,0 +1,33 @@
+{
+  "slug": "david-lisnard-devance-jean-luc-melenchon-dans-le-dernier-sondage-ifop-fiducial",
+  "titre": "David Lisnard devance Jean‑Luc Mélenchon dans le dernier sondage Ifop‑Fiducial",
+  "chapeau": "Le baromètre Ifop‑Fiducial place le maire de Cannes en tête des candidats de gauche pour le second tour de la présidentielle 2027. Selon ce même sondage, il se placerait face à Marine Le Pen au second tour, devant Jean‑Luc Mélenchon.",
+  "corps": "## Un nouveau positionnement dans les intentions de vote\nLe dernier baromètre réalisé par l’institut Ifop‑Fiducial indique que David Lisnard, maire de Cannes et candidat unique de la droite et du centre, se situe en deuxième position derrière Marine Le Pen. Il dépasserait ainsi Jean‑Luc Mélenchon, figure de la gauche radicale, dans les intentions de vote pour le second tour de l’élection présidentielle prévue en 2027. Le résultat a été commenté lors de l’émission \"À suivre Loïc de la Mornais\", diffusée en soirée sur la chaîne d’information.\n\n## Le contexte électoral 2027\nLa présidentielle française se déroule selon un système à deux tours : si aucun candidat n’obtient la majorité absolue au premier tour, les deux premiers s’affrontent au second. Les principaux acteurs déjà identifiés comprennent le maire de Cannes, David Lisnard, qui se positionne comme le représentant de la droite et du centre, Marine Le Pen, porteuse du Rassemblement National, et Jean‑Luc Mélenchon, leader de La France Insoumise. Le sondage Ifop‑Fiducial, qui recueille les réponses d’un échantillon représentatif d’électeurs, constitue une photographie de l’opinion à un instant donné, sans prétention de prédiction définitive.\n\n## Réactions et perspectives\nLors de l’émission, les invités ont analysé les implications d’un éventuel second tour opposant David Lisnard à Marine Le Pen. Le scénario présenté suppose que le candidat du centre‑droite pourrait mobiliser une partie de l’électorat traditionnellement partagé entre la droite et le centre, tout en attirant des électeurs modérés. En revanche, la position de Jean‑Luc Mélenchon, reléguée à la troisième place, pourrait conduire ses partisans à reconsidérer leurs options de vote au second tour. Aucun des protagonistes n’a encore publié de réaction officielle à ce résultat, et les prochains mois resteront marqués par l’évolution des campagnes et des intentions de vote.\n\n## La place des sondages dans la campagne\nLes sondages tels que celui d’Ifop‑Fiducial sont régulièrement publiés à l’approche de la présidentielle et influencent le débat public ainsi que les stratégies des campagnes. Ils offrent aux observateurs une indication des tendances, mais leur marge d’erreur et la dynamique changeante du scrutin imposent une lecture prudente. Les électeurs souhaitant s’informer sur les modalités d’inscription sur les listes ou les conditions de vote sont invités à consulter le site officiel service‑public.gouv.fr.",
+  "mots_cles": [
+    "David Lisnard",
+    "sondage",
+    "Ifop‑Fiducial",
+    "présidentielle 2027",
+    "Jean‑Luc Mélenchon"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-02T06:14:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/David_Lisnard_en_2026_%28cropped%29.jpg/1280px-David_Lisnard_en_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Grégor Sauvagère",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026_(cropped).jpg",
+    "legende": "David Lisnard in 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:David Lisnard en 2026 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "À suivre Loïc de la Mornais : David Lisnard devance Jean-Luc Mélenchon dans un sondage de la présidentielle 2027",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/a-suivre-loic-de-la-mornais-david-lisnard-devance-jean-luc-melenchon-dans-un-sondage-de-la-presidentielle-2027_8310570.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "deces-de-warren-buffett-icone-de-la-finance-a-96-ans",
+  "titre": "Décès de Warren Buffett, icône de la finance à 96 ans",
+  "chapeau": "Warren Buffett, l’un des investisseurs les plus influents du monde, est décédé à l’âge de 96 ans. Sa mort suscite de nombreux hommages de dirigeants de la technologie et de la finance, qui soulignent son rôle de mentor et de philanthrope.",
+  "corps": "## Un parcours qui a marqué le capitalisme américain\nWarren Buffett, figure emblématique de l’investissement à long terme, s’est éteint mardi à 96 ans. Son nom était associé à des stratégies d’achat d’actions de valeur et à des lettres annuelles lues par des millions d’épargnants à travers le globe. Au fil des décennies, il a dirigé Berkshire Hathaway, société d’investissement devenue un pilier du marché boursier, et a été classé parmi les sept premières fortunes mondiales par le magazine *Forbes*.\n\n## Un mécène au service de la société\nOutre son influence financière, Buffett était reconnu pour son engagement philanthropique. Il a consacré une partie importante de sa richesse à des œuvres caritatives, suivant le modèle du « donateur extrêmement généreux » qui a inspiré de nombreux pairs. Son approche, consistant à redistribuer les bénéfices de ses succès économiques, a été citée comme un exemple de responsabilité sociale parmi les grands hommes d’affaires.\n\n## Réactions du monde économique\nLes hommages se sont multipliés dès l’annonce du décès. Des dirigeants de géants de la technologie américaine ainsi que des légendes de la finance ont salué la personnalité attachante de Buffett et son sens aigu des affaires. Plusieurs ont évoqué son rôle de « mentor » et l’ont qualifié d’« oracle de la finance », soulignant l’impact durable de ses conseils sur les stratégies d’investissement contemporaines. Ces témoignages reflètent la place particulière occupée par l’investisseur dans le paysage économique mondial.\n\n## Un héritage durable\nLa disparition de Warren Buffett laisse un vide dans le secteur financier, mais son héritage perdure à travers les pratiques d’investissement qu’il a popularisées et les initiatives philanthropiques qu’il a soutenues. Son influence continue de se manifester dans les décisions quotidiennes de nombreux investisseurs, qui restent attentifs à ses enseignements et à la philosophie de création de valeur à long terme qu’il a défendue tout au long de sa carrière.",
+  "mots_cles": [
+    "Warren Buffett",
+    "finance",
+    "philanthropie",
+    "décès",
+    "investisseurs"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-02T06:14:12+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "USA International Trade Administration",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+    "legende": "Warren Buffett at the 2015 SelectUSA Investment Summit",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "L'investisseur américain Warren Buffett, l'un des hommes les plus riches de la planète, est mort à l'âge de 96 ans",
+      "url": "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffett",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
