@@ -1,0 +1,37 @@
+{
+  "slug": "enquete-pour-faux-et-usage-de-faux-apres-accusations-antisemites",
+  "titre": "Enquête pour faux et usage de faux après accusations antisémites",
+  "chapeau": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux à la suite d’une plainte du président du Rassemblement national. Cette procédure intervient après la diffusion d’écrits jugés antisémites et attribués à Jordan Bardella, révélés par une enquête médiatique.",
+  "corps": "## Contexte de l’enquête\nLe parquet de Paris a décidé d’instruire une affaire de faux et usage de faux après que le président du Rassemblement national a déposé une plainte le 10 novembre. La plainte porte sur des écrits antisémites que des médias ont attribués à Jordan Bardella, à la suite d’une investigation publiée à la fin du mois de septembre. Cette investigation, menée par un média d’enquête, a mis en lumière des messages extraits d’une conversation Facebook datant de 2013. Les messages ont été présentés comme des preuves d’attitudes antisémites, plongeant le dirigeant du parti d’extrême droite et son organisation dans une polémique à quelques mois de l’élection présidentielle.\n\n## Réactions et suites envisagées\nL’avocat de Jordan Bardella a indiqué qu’il envisageait de déposer une plainte complémentaire contre les médias qui ont diffusé les éléments incriminés, dont le même média d’enquête et un quotidien national. Cette démarche viserait à contester la diffusion de ce qu’il qualifie de documents falsifiés. Aucun élément supplémentaire n’a été rendu public depuis la première publication, mais le parquet poursuit son enquête pour déterminer l’authenticité des documents et la responsabilité éventuelle des personnes impliquées.\n\n## Implications politiques\nL’ouverture de l’enquête intervient dans un contexte électoral sensible, où les accusations d’antisémitisme peuvent avoir un impact significatif sur la perception du parti et de ses dirigeants. Le Rassemblement national, dirigé par Jordan Bardella, est régulièrement scruté pour ses positions sur les questions d’immigration et d’identité nationale. La procédure judiciaire pourrait ainsi alimenter le débat public autour de la légitimité des accusations et de la manière dont les médias traitent les informations sensibles.\n\n## Situation actuelle\nÀ ce jour, le parquet n’a pas encore communiqué de conclusions intermédiaires, et l’enquête suit son cours. La plainte du président du parti reste la base juridique de l’instruction, tandis que les éventuelles actions en justice contre les médias restent à confirmer. Les observateurs attendent les résultats de l’enquête pour éclaircir la véracité des écrits et les responsabilités éventuelles.",
+  "mots_cles": [
+    "Jordan Bardella",
+    "RN",
+    "antisémitisme",
+    "enquête judiciaire"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-02T14:21:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jordan_Bardella_December_2022.jpg/1280px-Jordan_Bardella_December_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "European Parliament",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jordan_Bardella_December_2022.jpg",
+    "legende": "In a debate with Council and Commission on tomorrow’s EU summit, MEPs demanded lower energy prices and allowing Bulgaria and Romania to join the Schengen area. On behalf of the Czech Presidency of the",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jordan Bardella December 2022.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

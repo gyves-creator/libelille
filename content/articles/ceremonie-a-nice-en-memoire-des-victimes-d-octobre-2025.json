@@ -1,0 +1,32 @@
+{
+  "slug": "ceremonie-a-nice-en-memoire-des-victimes-d-octobre-2025",
+  "titre": "Cérémonie à Nice en mémoire des victimes d’octobre 2025",
+  "chapeau": "Une cérémonie a eu lieu ce mercredi 2 décembre 2026, sur la place des Amaryllis, dans le quartier aux Moulins à Nice, en mémoire des deux victimes d’une fusillade du 3 octobre 2025. Les proches d’Oyskhur Tapashev, 59 ans, et de Rayan, 20 ans, y ont exprimé leur douleur et leur attente de justice.",
+  "corps": "## Commémoration sur la place des Amaryllis\n\nCe mercredi matin, la place des Amaryllis, située dans le quartier aux Moulins à Nice, a été le théâtre d’une cérémonie publique. Des membres de la communauté locale, ainsi que les familles des deux personnes décédées, se sont rassemblés pour rendre hommage. Au cours de la réunion, les proches ont partagé leurs émotions, soulignant le sentiment de perte profonde et l’attente d’une réponse judiciaire adéquate.\n\n## Rappel du contexte de la fusillade du 3 octobre 2025\n\nLe 3 octobre 2025, une fusillade a frappé le quartier aux Moulins, entraînant la mort de deux jeunes hommes : Oyskhur Tapashev, âgé de 59 ans, et Rayan, âgé de 20 ans. L’incident a suscité une vive émotion dans la ville de Nice et a conduit à l’ouverture d’une enquête judiciaire. Aucun détail supplémentaire sur les circonstances de l’événement n’a été fourni dans le cadre de la cérémonie.\n\n## Signification pour les habitants de Nice\n\nPour les riverains du quartier, la cérémonie représente un moment de recueillement collectif et de solidarité. Elle rappelle la nécessité de soutenir les familles touchées par la violence et de rester attentif aux questions de sécurité publique. Bien que la manifestation n’ait entraîné aucune modification annoncée des services municipaux ou des voies de circulation, elle a permis aux habitants de se réunir autour d’un même sentiment de deuil et d’espoir de justice.\n\nLes autorités locales n’ont pas communiqué de mesures spécifiques à la suite de l’événement. Les résidents souhaitant davantage d’informations sont invités à consulter les canaux officiels de la mairie de Nice.",
+  "mots_cles": [
+    "Nice",
+    "fusillade",
+    "commémoration",
+    "victimes"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-02T14:21:19+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Palais_des_Congr%C3%A8s_Acropolis_Nice_2019.jpg/1280px-Palais_des_Congr%C3%A8s_Acropolis_Nice_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Choinowski",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_des_Congr%C3%A8s_Acropolis_Nice_2019.jpg",
+    "legende": "The now demolished Palais des Congrès Acropolis in Nice 2019",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais des Congrès Acropolis Nice 2019.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Nous voulons justice » : aux Moulins à Nice, la douleur et l’attente des proches d’Oyskhur et Rayan, tombés lors de la fusillade du 3 octobre 2025",
+      "url": "https://www.nicematin.com/faits-divers/nous-voulons-justice-aux-moulins-a-nice-la-douleur-et-l-attente-des-proches-d-oyskhur-et-rayan-tombes-lors-de-la-fusillade-du-3-octobre-2025-10771009"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

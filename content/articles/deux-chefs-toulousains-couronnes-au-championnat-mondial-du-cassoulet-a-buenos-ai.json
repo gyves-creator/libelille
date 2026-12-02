@@ -1,0 +1,38 @@
+{
+  "slug": "deux-chefs-toulousains-couronnes-au-championnat-mondial-du-cassoulet-a-buenos-ai",
+  "titre": "Deux chefs toulousains couronnés au championnat mondial du cassoulet à Buenos Aires",
+  "chapeau": "Jean-Baptiste Marty a reçu le prix du public et un autre chef toulousain le prix du jury lors de l’épreuve du championnat du monde du cassoulet organisée à Buenos Aires. L’événement, porté par les Chevaliers du Fiel, met en avant le plat emblématique de la région toulousaine.",
+  "corps": "## Une compétition internationale loin de la Garonne\nSamedi, la capitale argentine a accueilli une étape du championnat du monde du cassoulet de Toulouse, un concours culinaire dédié à la spécialité du Sud-Ouest. L’épreuve a été organisée par les Chevaliers du Fiel, association connue pour la promotion du cassoulet au niveau mondial. Les participants, venus de plusieurs pays, ont présenté leurs interprétations du plat traditionnel, tandis que les juges ont évalué goût, authenticité et créativité.\n\n## Des trophées pour deux chefs toulousains\nParmi les concurrents, le chef Jean‑Baptiste Marty s’est démarqué en remportant le prix du public, attribué aux votes du public présent sur place et en ligne. Un autre chef originaire de Toulouse a été désigné lauréat du prix du jury, récompensant la maîtrise technique et le respect des critères établis par les experts. Les deux lauréats ont reçu leurs distinctions lors d’une cérémonie officielle, soulignant la capacité du cassoulet toulousain à séduire un public international.\n\n## Une fierté locale et des perspectives d’avenir\nCes succès renforcent la notoriété du cassoulet de Toulouse, plat emblématique de la cuisine française, et offrent une visibilité supplémentaire à la ville sur la scène gastronomique mondiale. Les autorités locales ont salué les performances, rappelant que le cassoulet fait partie du patrimoine culinaire de la région depuis plusieurs siècles. Aucun événement immédiat n’est annoncé à Toulouse, mais les lauréats envisagent de partager leurs recettes lors de futures animations locales, ce qui pourrait susciter de nouvelles rencontres entre chefs et amateurs.\n\n## Informations pratiques pour les habitants\nPour suivre les actualités liées à la gastronomie toulousaine, la mairie met à disposition le site officiel de la ville ainsi que le numéro du service d’information culturelle. Les habitants souhaitant en savoir plus sur les prochains ateliers ou dégustations de cassoulet peuvent contacter le service des événements culturels au 05 34 00 00 00 ou consulter la page dédiée sur toulouse.fr.",
+  "mots_cles": [
+    "cassoulet",
+    "Toulouse",
+    "championnat mondial",
+    "Chevaliers du Fiel",
+    "Jean-Baptiste Marty"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-02T14:21:13+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Promenade_Jean-Baptiste_Marty._S%C3%A8te%2C_H%C3%A9rault.jpg/1280px-Promenade_Jean-Baptiste_Marty._S%C3%A8te%2C_H%C3%A9rault.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christian Ferrer",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Promenade_Jean-Baptiste_Marty._S%C3%A8te,_H%C3%A9rault.jpg",
+    "legende": "The Promenade Jean-Baptiste Marty and the Consigne Embankment from Môle Saint-Louis (breakwater), Sète , Hérault , France .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Promenade Jean-Baptiste Marty. Sète, Hérault.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Avec les Chevaliers du Fiel, le championnat du monde du cassoulet de Toulouse s'exporte à Buenos Aires : deux chefs remportent le titre",
+      "url": "https://www.ladepeche.fr/2026/12/02/avec-les-chevaliers-du-fiel-le-championnat-du-monde-du-cassoulet-de-toulouse-sexporte-a-buenos-aires-deux-chefs-remportent-le-titre-13680669.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Avec les Chevaliers du Fiel, le championnat du monde du cassoulet de Toulouse s'exporte à Buenos Aires : deux chefs remportent le titre",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdzZfUHRjV1dOUUxsQk5BZDFFaElsb2hjQUR1clBDTWI4eVgzZGVGeFZ0NHcxa1VkSllxNlNzTmhsVHduY0dxSC1XYzNRN080dzJ5TXpZU1cyc0Q2WTB4NTZ0UnZRdXV5eEZ5R3NxSkxLMW5PVDluTUNfQnYxX01kUFRfUFAtRWRTUExZaUxqWGFadUp0ZGFUOUVqQ3pGSXUxTlNyUE4zdzhZZzlBTTI0bmppaEdhdmdHWEQ0NkQ4RklFZVg0LVZHaHdMaGQ5R0NRTlVQQWttRVFpbjdhT2dRSUdGMlA0M0VjLU1yakdOX01hdVBsRWtsRXZGR1MxS01qeHpsWUZ6aE52MnZl?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

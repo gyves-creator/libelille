@@ -115,5 +115,25 @@
       "Le Spotify Wrapped 2026 est disponible avec plusieurs nouveautés qui vont vous plaire",
       "Justice et GTA 6 sont les grands perdants du Spotify Wrapped 2026"
     ]
+  },
+  {
+    "titre": "Rubio alerte sur risque d'extension du conflit ukrainien",
+    "texte": "Le secrétaire d'État américain Marco Rubio a averti que la guerre en Ukraine pourrait s'étendre, après que le Pentagone ait jugé les frappes ukrainiennes contre la Russie comme une escalade. Les dirigeants de l'OTAN se sont réunis à Bruxelles pour envisager des réponses.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T14:21:27+00:00",
+    "titres_sources": [
+      "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
+      "Face à l'Otan, Rubio alerte contre le risque de propagation du conflit en Ukraine vers d'autres pays"
+    ]
+  },
+  {
+    "titre": "Javier Tebas critique la multiposition de Nasser Al‑Khelaïfi",
+    "texte": "Le président de La Liga, Javier Tebas, a reproché à Nasser Al‑Khelaïfi, patron du PSG, d’occuper trop de fonctions, soulignant son rôle de financeur de l'UEC, organisation rivale de l'EFC. Cette remarque intervient alors que les tensions entre clubs européens s’intensifient.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-02T14:21:27+00:00",
+    "titres_sources": [
+      "PSG : «Il cumule trop de fonctions», la violente charge de Javier Tebas contre Nasser Al-Khelaïfi",
+      "Le président de La Liga s'en prend à Nasser Al-Khelaïfi"
+    ]
   }
 ]
