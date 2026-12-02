@@ -1,0 +1,38 @@
+{
+  "slug": "david-lisnard-en-tete-du-second-tour-horizons-presse-edouard-philippe",
+  "titre": "David Lisnard en tête du second tour, Horizons presse Edouard Philippe",
+  "chapeau": "Un nouveau sondage place le maire de Cannes, David Lisnard, en position de se qualifier pour le second tour de la présidentielle, à condition que les autres candidats de la droite et du centre se retirent. Christelle Morançais, vice‑présidente d’Horizons, réclame à Edouard Philippe de prendre l’initiative et dénonce l’absence de concertation au sein de la famille politique.",
+  "corps": "## Un sondage inédit pour David Lisnard\nLe questionnaire publié la veille indique que David Lisnard, maire de Cannes, apparaît pour la première fois comme candidat susceptible d’atteindre le second tour de l’élection présidentielle, à condition que les figures de droite et du centre qui se maintiennent actuellement se désistent. Le même dispositif montre que, parmi les scénarios envisagés, Lisnard se situe le plus près de la candidate du Rassemblement national, avec 47 % des intentions de vote contre 53 % pour Marine Le Pen, ce qui le placerait en tête dans tous les scénarios étudiés.\n\n## Pression de Horizons sur le chef de parti\nChristelle Morançais, vice‑présidente du parti Horizons, a déclaré que « début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul ». Elle a souligné que la façon dont le candidat unique serait choisi – que ce soit à l’issue d’une primaire ou d’une étude d’opinion – importe peu, et a dénoncé ce qu’elle qualifie de « festival d’égoïsme ». Cette prise de parole intervient alors qu’Edouard Philippe, chef du parti, refuse de se soumettre à une primaire de la droite et du centre, maintenant ainsi son refus de se placer dans un processus de sélection interne.\n\n## Enjeux pour la droite et le centre\nLe sondage suggère que, si les forces de droite et du centre s’unissent derrière un candidat unique, David Lisnard pourrait devenir le représentant de cette coalition au second tour. La position de Lisnard, proche de la candidate du Rassemblement national selon les intentions de vote, indique un scénario où la droite aurait à affronter un second tour potentiellement serré. La réticence d’Edouard Philippe à participer à une primaire laisse la décision de l’unité politique en suspens, tandis que les appels de Christelle Morançais visent à accélérer la désignation d’un candidat capable de concentrer les soutiens.\n\n## Perspectives à court terme\nDans l’attente d’une éventuelle décision de la direction du parti, le débat interne se poursuit autour de la meilleure stratégie pour éviter la dispersion des voix de droite et du centre. Le sondage, qui constitue la première indication d’un possible candidat de Cannes, pourrait influencer les discussions internes et les calculs électoraux à l’approche des premières échéances de la campagne présidentielle.",
+  "mots_cles": [
+    "David Lisnard",
+    "Christelle Morançais",
+    "sondage présidentiel",
+    "Horizons",
+    "Edouard Philippe"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-02T11:22:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/NICE_MATIN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "France Hélices",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NICE_MATIN.jpg",
+    "legende": "David Lisnard en visite dans les locaux de France Hélices en présence de Paul BEZZI (à gauche) et Laeticia BEZZI (PDG)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:NICE MATIN.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

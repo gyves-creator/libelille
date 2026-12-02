@@ -76,5 +76,24 @@
       "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de \"faire sortir\" la France de l'Otan",
       "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance"
     ]
+  },
+  {
+    "titre": "Louis Bielle-Biarrey opéré, absent du Tournoi des Six Nations",
+    "texte": "L'ailier Louis Bielle-Biarrey a été opéré mercredi d'une fracture du péroné et sera absent quatre mois, ce qui le prive du prochain Tournoi des Six Nations. Sa blessure est survenue lors de la finale contre les Springboks.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-02T11:23:11+00:00",
+    "titres_sources": [
+      "XV de France : opéré ce mercredi de sa fracture du péroné, Louis Bielle-Biarrey manquera le prochain Tournoi des six nations",
+      "Louis Bielle-Biarrey opéré ce mercredi, il manquera le Tournoi des 6 nations"
+    ]
+  },
+  {
+    "titre": "Amazon lance Ergo, IA open source pour le code",
+    "texte": "Le 1er décembre, Amazon a présenté Ergo, un modèle d'IA dédié au code dont les poids sont téléchargeables librement. Le géant le qualifie de meilleur modèle ouvert des États‑Unis, en concurrence avec le chinois Kimi K3.1 Pro.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-02T11:23:11+00:00",
+    "titres_sources": [
+      "Objectif, rattraper la Chine : Amazon lance Ergo, le modèle d’IA américain que « le monde attendait »"
+    ]
   }
 ]

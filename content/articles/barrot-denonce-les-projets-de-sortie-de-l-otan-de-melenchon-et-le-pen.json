@@ -1,0 +1,38 @@
+{
+  "slug": "barrot-denonce-les-projets-de-sortie-de-l-otan-de-melenchon-et-le-pen",
+  "titre": "Barrot dénonce les projets de sortie de l'OTAN de Mélenchon et Le Pen",
+  "chapeau": "Le ministre français de la diplomatie, Jean‑Noël Barrot, a critiqué les propositions de Jean‑Luc Mélenchon et de Marine Le Pen visant à faire sortir la France de l’OTAN. Il a qualifié ces mesures d’anachroniques et de trahison.",
+  "corps": "## Des positions divergentes au sein de la droite et de la gauche\nJean‑Luc Mélenchon, porte‑parole de La France insoumise, se montre favorable à une sortie pure et simple de la France de l’Alliance atlantique. De son côté, Marine Le Pen, leader du Rassemblement national, propose de retirer la France du commandement militaire intégré de l’OTAN, sans toutefois appeler à une rupture totale de l’alliance. Ces deux programmes, présentés lors de la campagne électorale, constituent le cœur des critiques formulées par le chef de la diplomatie française.\n\n## La réaction du ministre de la diplomatie\nJean‑Noël Barrot, à la tête du ministère des Affaires étrangères, a dénoncé ces propositions comme « totalement anachroniques ». Il a ajouté que leur mise en œuvre serait perçue comme une « lâche trahison » de la part de la France vis‑à‑vis de ses engagements internationaux. Le ministre a souligné que l’appartenance à l’OTAN repose sur des décennies de coopération militaire et politique, et que toute remise en cause pourrait fragiliser la sécurité collective.\n\n## Contexte institutionnel de l’OTAN\nL’Organisation du traité de l’Atlantique Nord regroupe, depuis sa création en 1949, les pays d’Amérique du Nord et d’Europe qui ont conclu un accord de défense mutuelle. La France, membre fondateur, a déjà connu des moments de tension avec l’alliance, notamment le retrait du commandement intégré en 1966, avant de le réintégrer en 2009. Les propositions actuelles de Mélenchon et de Le Pen s’inscrivent donc dans un débat historique sur la souveraineté nationale et la coopération transatlantique.\n\n## Implications politiques\nLes déclarations de Barrot interviennent à un moment où le débat sur la place de la France dans les structures de défense européennes est particulièrement sensible. Si les deux candidats poursuivent leurs campagnes avec ces positions, le gouvernement devra, selon le ministre, répondre à des attentes de cohérence stratégique tout en préservant les alliances qui, selon lui, garantissent la stabilité du pays.\n\nEn l’absence de nouvelles précisions sur d’éventuelles négociations ou ajustements de politique, la situation reste concentrée sur les prises de parole publiques et les positions affichées par les principaux acteurs politiques.",
+  "mots_cles": [
+    "OTAN",
+    "Barrot",
+    "Mélenchon",
+    "Le Pen",
+    "politique française"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-02T11:22:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jean_Noel_Barrot_AN_16809.JPG/1280px-Jean_Noel_Barrot_AN_16809.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G.Garitan",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Noel_Barrot_AN_16809.JPG",
+    "legende": "Le député dans la salle des quatre colonnes.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jean Noel Barrot AN 16809.JPG"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de \"faire sortir\" la France de l'Otan",
+      "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
