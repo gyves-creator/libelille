@@ -1,0 +1,43 @@
+{
+  "slug": "coupe-de-france-le-riviera-fc-affrontera-monaco-au-stade-charles-ehrmann-le-20-d",
+  "titre": "Coupe de France : le Riviera FC affrontera Monaco au stade Charles‑Ehrmann le 20 décembre",
+  "chapeau": "Le 32e de Coupe de France opposera le Riviera FC à l’AS Monaco dans le stade Charles‑Ehrmann à Nice. Le match est prévu le dimanche 20 décembre à 17 h 30.",
+  "corps": "## Un rendez‑vous footballistique au cœur de Nice\nLe tirage au sort de la Coupe de France a confirmé que le Riviera FC recevra l’AS Monaco en 32e de finale. La rencontre se déroulera au stade Charles‑Ehrmann, situé à Nice, et non pas dans les installations sportives habituellement utilisées par le club, comme l’Allianz Riviera ou le stade de rugby. La date retenue est le dimanche 20 décembre, avec un coup d’envoi prévu à 17 h 30.\n\n## Impacts attendus pour les habitants et usagers\nLe stade Charles‑Ehrmann, situé dans le quartier de la Libération, attire régulièrement de grands publics pour des concerts et des manifestations sportives. La tenue d’un match de Coupe de France devrait entraîner une affluence importante de supporters, tant locaux que visiteurs. Les autorités municipales recommandent aux riverains et aux usagers des transports en commun de prévoir des temps de déplacement supplémentaires et de consulter les informations de la ville concernant d’éventuelles déviations de circulation ou restrictions de stationnement le jour de l’événement.\n\n## Conseils pratiques\nPour éviter les désagréments liés à la forte affluence, il est conseillé de privilégier les transports en commun, notamment les lignes de bus qui desservent le stade. Les sites officiels de la mairie de Nice et du service de transport urbain publient régulièrement les mises à jour relatives aux itinéraires et aux parkings temporaires mis à disposition. En cas de besoin, le numéro du service d’information de la ville reste accessible pour obtenir des précisions sur les mesures de sécurité et les accès.\n\n## Contexte de la compétition\nLa Coupe de France, tournoi à élimination directe ouvert à tous les clubs français, atteint sa 32e phase avec ce duel opposant un club niçois à l’un des géants du football français, l’AS Monaco. Le Riviera FC, évoluant en National 2, voit dans cette rencontre une occasion de se mesurer à une équipe de Ligue 1, tandis que Monaco cherche à poursuivre son parcours vers les phases finales du championnat national.\n\nLes supporters sont invités à se conformer aux consignes de sécurité communiquées par les organisateurs et les forces de l’ordre, afin de garantir le bon déroulement du match et la sécurité de tous les participants.",
+  "mots_cles": [
+    "Coupe de France",
+    "Riviera FC",
+    "AS Monaco",
+    "Stade Charles-Ehrmann",
+    "Nice"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-02T21:14:26+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ehrmann1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "The original uploader was Dalfino at French Wikipedia .",
+    "licence": "CC BY-SA 2.0 fr",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Ehrmann1.jpg",
+    "legende": "The Charles-Ehrmann stadium in Nice, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ehrmann1.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Équipe",
+      "titre": "Le 32e de Coupe de France entre le Riviera FC et Monaco aura bien lieu à Nice, mais pas à l'Allianz Riviera ni au stade de rugby",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZndIZFZ6M1VCbkh3RHRjcEFTV1AzV3Joa1ZoZXBuRW5vbFZUUG9PaVRzZHJuZVQ3Y1dGMm1jcTVnelREWjZzOU53NnhHVGZKM2gxOG9Wb295Z3VCQVkxeEtaSi1wdGI3al9jYm1UWVJMaFoxVmdBM3E2RW1pakJCTjk1bFo0MEt0aERHOGIxamFBODRnOUZFWExEOTh4THRraTg2SmtoMFplcjZlN1Y5ZG16UzR5cWloVktrQUc5c3dPTnl0MDJYckRRN1NZVVBZSmVQOTdlZ2taMGUtV1I4dzA0UTY1dE5yelFDTGVEQkFlb0RudVJWOEZUNldaUl9zY01mM09sZVdyQQ?oc=5"
+    },
+    {
+      "media": "Presse Agence",
+      "titre": "NICE : Coupe de France – Le Riviera FC défiera l’AS Monaco au stade Charles-Ehrmann",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFZBOUZQY2NQT3c5eDg1clZjWV9WeGVpOFZzZi10Q2RlRF9CVmxWRkZCYXFJR2lZelVjdlFRWUZTM0EzaFNUZ0VVSkhZRDhFZkRnU3NyTkZqTy1TU0h6bWV5aUJNcFVhSzAwTDJwZkZLZHUwSE96WHdCbUM3TkdrczE5NzAzVzY0TkptSk9nMFlGWUJ5cEhZY195aVFmQTBYcmF6T2Vn?oc=5"
+    },
+    {
+      "media": "Derniers articles",
+      "titre": "On sait enfin où le Riviera FC recevra l’AS Monaco en 32e de finale de la Coupe de France !",
+      "url": "https://www.nicematin.com/sports/football/on-sait-enfin-ou-le-riviera-fc-recevra-l-as-monaco-en-32e-de-finale-de-la-coupe-de-france-10771055"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

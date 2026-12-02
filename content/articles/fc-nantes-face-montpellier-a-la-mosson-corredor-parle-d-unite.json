@@ -1,0 +1,37 @@
+{
+  "slug": "fc-nantes-face-montpellier-a-la-mosson-corredor-parle-d-unite",
+  "titre": "FC Nantes face Montpellier à la Mosson, Corredor parle d'unité",
+  "chapeau": "FC Nantes se rend à la Mosson pour affronter Montpellier. L'attaquant Killian Corredor a déclaré que l'équipe \"devient un groupe\".",
+  "corps": "## Un match décisif à la Mosson\nLe club nantais se déplace prochainement à Montpellier pour disputer une rencontre de Ligue 1 au stade de la Mosson. Cette confrontation intervient dans le cadre du championnat national, où chaque point compte pour le classement des deux équipes. La ville de Nantes suit de près le déplacement de son équipe, qui implique généralement une affluence de supporters sur les axes routiers et ferroviaires reliant les deux agglomérations.\n\n## Les paroles de Killian Corredor\nJuste avant le déplacement, le jeune attaquant Killian Corredor a exprimé son sentiment d'évolution collective en affirmant que le groupe \"devient un groupe\". Cette remarque met en avant la cohésion recherchée par le staff technique, notamment à l'approche d'un match à l'extérieur où la solidarité peut jouer un rôle déterminant.\n\n## Contexte et enjeux\nFC Nantes, club historique du football français, évolue régulièrement parmi les équipes de première division. Montpellier HSC, hôte du match, évolue également en Ligue 1 et joue ses rencontres au stade de la Mosson, installé dans le quartier de la Mosson depuis le début des années 2000. Les confrontations entre ces deux clubs sont souvent attendues par les supporters des deux camps, tant pour la rivalité sportive que pour les déplacements de supporters qui dynamisent les commerces locaux.\n\n## Informations pratiques pour les supporters\nLes supporters nantais souhaitant assister à la rencontre peuvent consulter le site officiel du club pour les modalités d'achat de billets et les horaires de départ des transports en commun. Les lignes de train TER et les services de covoiturage sont généralement renforcés les jours de match. En cas de besoin, le service d'information de la mairie de Nantes reste joignable pour toute question relative aux déplacements ou aux mesures de sécurité mises en place lors de l'événement.",
+  "mots_cles": [
+    "FC Nantes",
+    "Montpellier",
+    "Stade de la Mosson",
+    "Killian Corredor"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-02T21:14:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Stade_de_la_Mosson_24.jpg/1280px-Stade_de_la_Mosson_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stade_de_la_Mosson_24.jpg",
+    "legende": "Stade de la Mosson",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Stade de la Mosson 24.jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "FC Nantes. « On devient un groupe », estime Killian Corredor avant de défier Montpellier à La Mosson",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdEpicnhqb3lqYlVhZE5XMHhrM1hjOE43T25wa3c1VFB6dS14c1ZvYmR5X0I4bVROVDB0TzRiMTNRdTdielhOdHN1ekxKeHk0TXR2eEc5UE1BNUVNUUZwTTc3MTYtR2hjTkFPQUJfMXNhRmhRZnNzdWJYUXZ2eG81aXJwR1E2N19mRHJka3hjVEp4dG94aGEtN01JUU1ZdXp3ZnhMckFiRXppWFVLZUtfbUlocDY5MUxNSHJnM1JaSmtnVmxGcDk1WGw2TkNzUWhyQTNuSGQyOFA0XzYwMGVyaDVWVzFXc3Jq?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "FC Nantes. « On devient un groupe », estime Killian Corredor avant de défier Montpellier à La Mosson",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUW5STnl5d0pUMjkxSUc3Ym9qQjhqOVM2OWh1bjNtWXZPSndKdWJoS0V4UGh2SUw4TE5DLVV5RjdXY29mdFp4SllOd2lCY0xmYjM1OTRtMXByeHByUWZXbHJ6QkVCTTQyY3BZWklGS2k1UzV6T2RrWTVvdHcxTHBjQlhGMm1DUEo5SkxiZ3NUeE94dzJUNG5xNFN1REtqZXRMdXV2Qi05LUtwSmNTZy1yZ0o1dUdEZEpDbjZSM09OTzV2eTZGRHNra3FQVTN0OGd3djNJdXdHRjJqUWtaX28xT2tUVWRLM2xYNmRhRWhyRG5OUmtFNEZlMWNwbVRaOFBaMjNrckhKMDFwcHZmNjNuRkVB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

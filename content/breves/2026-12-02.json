@@ -214,5 +214,25 @@
       "Que faisait un drone au-dessus des Invalides ? Deux Russes arrêtés et expulsés pour avoir piloté l'engin",
       "Deux Russes expulsés pour un survol de drone aux Invalides"
     ]
+  },
+  {
+    "titre": "Perquisition des bureaux de Sarkozy dans l’enquête Mondial Qatar 2022",
+    "texte": "Les bureaux de l’ancien président Nicolas Sarkozy ont été perquisitionnés à Paris dans le cadre d’une enquête judiciaire ouverte en 2019 sur l’attribution du Mondial 2022 au Qatar. L’opération, confiée aux juges d’instruction du pôle économique et financier, vise à examiner d’éventuelles pratiques de corruption.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-02T21:14:44+00:00",
+    "titres_sources": [
+      "Des bureaux de Nicolas Sarkozy perquisitionnés dans le cadre d'une enquête sur l'attribution du Mondial 2022 au Qatar",
+      "Mondial au Qatar 2022 : des bureaux de Nicolas Sarkozy perquisitionnés en février"
+    ]
+  },
+  {
+    "titre": "Quatorze coureurs français libérés après excuses pour intrusion à Atacama",
+    "texte": "Quatorze coureurs français, arrêtés au Chili pour être entrés sans autorisation sur un site archéologique du désert d’Atacama afin d’y tourner une publicité, ont présenté des excuses. Juge a ordonné leur remise en liberté, suspendu poursuites sous conditions et exigé le versement d’une indemnité.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T21:14:44+00:00",
+    "titres_sources": [
+      "14 Français jugés au Chili pour détérioration d'un site archéologique",
+      "Les 14 Français entrés illégalement sur un site archéologique au Chili renvoyés en France après avoir présenté des excuses publiques"
+    ]
   }
 ]
