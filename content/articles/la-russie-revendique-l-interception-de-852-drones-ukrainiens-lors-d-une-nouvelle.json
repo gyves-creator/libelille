@@ -1,0 +1,38 @@
+{
+  "slug": "la-russie-revendique-l-interception-de-852-drones-ukrainiens-lors-d-une-nouvelle",
+  "titre": "La Russie revendique l'interception de 852 drones ukrainiens lors d'une nouvelle vague d'attaques",
+  "chapeau": "Des frappes nocturnes ont fait plusieurs victimes en Ukraine, tandis que Moscou annonce avoir abattu plus de huit cents drones. L'armée ukrainienne, de son côté, parle d'un nombre bien plus limité d'engins interceptés.",
+  "corps": "## Une nuit d'intensification des hostilités\nDes attaques aériennes ont été menées pendant la nuit, ciblant notamment des centres logistiques et des infrastructures civiles en Ukraine. Les autorités russes ont déclaré avoir neutralisé 852 drones appartenant à l'armée ukrainienne. Elles ont également indiqué avoir touché un navire de transport de fret destiné aux forces ukrainiennes en mer Noire, ainsi qu'un centre de distribution de gaz situé dans l'oblast de Poltava, à proximité de la frontière russe.\n\n## Bilan humain et matériel\nSelon les informations communiquées, au moins trois personnes ont perdu la vie lors de ces opérations, dont six victimes supplémentaires à Kharkiv, où des frappes auraient touché des installations logistiques. Le nombre exact de dommages matériels n'a pas été détaillé, mais les cibles mentionnées comprennent des infrastructures énergétiques et un navire de transport.\n\n## Divergence sur le nombre de drones interceptés\nL'armée ukrainienne a, quant à elle, indiqué avoir intercepté 57 drones au cours de la même période. Cette différence notable avec le chiffre avancé par Moscou souligne les difficultés d'établir des comptes précis dans le contexte du conflit. Aucun des deux camps n'a fourni de données supplémentaires pour corroborer leurs affirmations.\n\n## Contexte du conflit\nDepuis le début de l'invasion en 2022, les deux parties ont régulièrement recours à des frappes aériennes et à l'usage de drones pour atteindre des cibles stratégiques. Les attaques contre des installations logistiques et énergétiques visent à affaiblir la capacité de l'Ukraine à soutenir ses forces armées. La mer Noire demeure également un théâtre d'opérations, où les navires de transport militaire sont régulièrement menacés.\n\nCes nouvelles hostilités s'inscrivent dans la continuité d'une escalade où chaque partie cherche à démontrer sa supériorité technologique et opérationnelle, tout en subissant des pertes humaines et matérielles.",
+  "mots_cles": [
+    "Russie",
+    "Ukraine",
+    "drones",
+    "frappes",
+    "guerre"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-02T08:41:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rally_in_support_of_Ukraine_in_Columbus%2C_Ohio%2C_United_States%2C_26_February_2022_%2851906586684%29_-_edited.jpg/1280px-Rally_in_support_of_Ukraine_in_Columbus%2C_Ohio%2C_United_States%2C_26_February_2022_%2851906586684%29_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Becker1999 from Grove City, OH",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rally_in_support_of_Ukraine_in_Columbus,_Ohio,_United_States,_26_February_2022_(51906586684)_-_edited.jpg",
+    "legende": "Protester carrying a sign with a slogan at rally in support of Ukraine, outside Ohio Statehouse, [1] in Columbus, Ohio, United States, 26 February 2022 - bIMG_0195. The slogan refers to the famous sta",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg"
+  },
+  "sources": [
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "La Russie continue ses frappes et dit avoir abattu 852 drones ukrainiens",
+      "url": "https://www.france24.com/fr/europe/20261202-la-russie-continue-ses-frappes-et-dit-avoir-abattu-852-drones-ukrainiens"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, guerre en Ukraine : la Russie continue de frapper les infrastructures énergétiques et des navires ukrainiens, l’armée ukrainienne dit avoir intercepté 57 drones",
+      "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-emissaire-americain-jared-kushner-evoque-des-avancees-positives-dans-les-echanges-avec-les-europeens-et-les-ukrainiens_6816226_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
