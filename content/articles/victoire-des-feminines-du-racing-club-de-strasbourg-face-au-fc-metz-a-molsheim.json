@@ -1,0 +1,37 @@
+{
+  "slug": "victoire-des-feminines-du-racing-club-de-strasbourg-face-au-fc-metz-a-molsheim",
+  "titre": "Victoire des féminines du Racing Club de Strasbourg face au FC Metz à Molsheim",
+  "chapeau": "Les joueuses du Racing Club de Strasbourg ont remporté leur match amical contre le FC Metz à Molsheim, affichant cinq buts. L'équipe, dépourvue de quatre internationales, a pu compter sur le retour de deux joueuses.",
+  "corps": "## Un succès à Molsheim\nCe mercredi, les féminines du Racing Club de Strasbourg se sont affrontées au FC Metz lors d’un match amical organisé à Molsheim. La rencontre, qui s’est déroulée en fin de journée, a été marquée par la réalisation de cinq buts, confirmant la bonne forme de l’équipe strasbourgeoise.\n\n## Des effectifs partiels mais renforcés\nL’effectif du Racing était privé de quatre internationales, absentes pour des raisons non précisées. En contrepartie, deux joueuses revenaient dans le groupe, apportant un regain d’expérience et de dynamisme. Cette combinaison d’absence et de retours a permis à l’équipe de maintenir un niveau de jeu élevé, comme en témoignent les cinq réalisations offensives.\n\n## Classement et perspectives\nClassées septièmes en Division 1 Féminine, les féminines du Racing poursuivent leur campagne saisonnière avec l’objectif de consolider leur position au milieu du tableau. Le FC Metz, quant à lui, évolue en sixième place en Division 2 Féminine, cherchant à progresser dans son groupe. Ce match amical, bien que n’influençant pas les classements officiels, a offert aux deux formations l’opportunité d’ajuster leurs tactiques avant les prochains engagements de championnat.\n\n## Informations pratiques pour les supporters\nLe stade de Molsheim, accessible en transport en commun via la ligne de bus locale, a accueilli les supporters des deux clubs. Aucun impact notable sur la circulation n’a été signalé. Pour les futures rencontres, les supporters peuvent consulter le site officiel du Racing Club de Strasbourg ou celui du FC Metz afin d’obtenir les horaires, les modalités d’accès et les éventuelles consignes de sécurité.\n\nEn résumé, la rencontre a permis aux féminines du Racing de confirmer leurs capacités offensives malgré l’absence de plusieurs internationales, tout en offrant aux supporters un spectacle riche en actions et en buts.",
+  "mots_cles": [
+    "football féminin",
+    "Racing Club Strasbourg",
+    "match amical",
+    "Molsheim"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-02T22:59:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/RC_Strasbourg%2C_1919.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:RC_Strasbourg,_1919.png",
+    "legende": "RC Strasbourg, 1919 with (from left to right) : Lams, Burkle A., Schuele, Charele, Tiedemann, Meyer P., Pfeffer, Gibat, Meyer L., Spehner, Belling E., Becker L.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:RC Strasbourg, 1919.png"
+  },
+  "sources": [
+    {
+      "media": "dna.fr",
+      "titre": "Football. Cinq buts, du jeu, des retours... Contrat rempli pour les féminines du Racing Club de Strasbourg contre Metz",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdGh4SWlWaWJ6WjJyWktBakYwMEVLOVo4MlRKWk4wQXV5QmtaSV9RMTI2TU9DYnpyV0xMMGtQak16bkpKZTZDTVBiSWdXTWlyU0ZKSlJuQjd6NFNOeTJKU1VLRmQwRklGdDdqcTdjZ0hUVFRKVlhoaEtyVGJ4Nm1OUEViM2tfTXRxRDZ4Y29jOU9xVlhvNXZlXzlMNnU0N3FvbWVQSzFIaUhSVFdoREZEc2xtck9ZRmpoTklCalVzTFNXenlaUDU2a3Jsa2I1UlZTQXkxY0R3?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Football. Cinq buts, du jeu, des retours... Contrat rempli pour les féminines du Racing Club de Strasbourg contre Metz",
+      "url": "https://www.dna.fr/sport/2026/12/02/cinq-buts-du-jeu-des-retours-contrat-rempli-pour-les-feminines-du-racing-club-de-strasbourg-contre-metz"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
