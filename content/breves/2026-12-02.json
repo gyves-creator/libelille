@@ -135,5 +135,25 @@
       "PSG : «Il cumule trop de fonctions», la violente charge de Javier Tebas contre Nasser Al-Khelaïfi",
       "Le président de La Liga s'en prend à Nasser Al-Khelaïfi"
     ]
+  },
+  {
+    "titre": "BRED suspend site et appli après cyberattaque, fuite de données",
+    "texte": "La BRED Banque Populaire a suspendu mercredi l’accès à son site et à son application après une cyberattaque ayant provoqué une fuite de données. La banque indique que moins de 3 % de ses clients sont concernés et qu’aucune fraude ni impact financier n’a été détecté.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-02T15:56:47+00:00",
+    "titres_sources": [
+      "La BRED suspend l’accès à son site Internet et à son appli après avoir été visée par une attaque informatique",
+      "Cyberattaque : touchée par une «fuite de données», la Bred suspend l'accès à son site internet et à son appli"
+    ]
+  },
+  {
+    "titre": "BRED Banque Populaire bloque accès en ligne suite à cyberattaque",
+    "texte": "La BRED Banque Populaire a bloqué mercredi l’accès à son portail en ligne et à son application après avoir détecté une cyberattaque. L’établissement assure qu’aucune opération frauduleuse n’a été identifiée et que le service reste disponible hors ligne.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-02T15:56:47+00:00",
+    "titres_sources": [
+      "Une fuite de données détectée à la Bred Banque populaire après une attaque informatique",
+      "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne"
+    ]
   }
 ]
