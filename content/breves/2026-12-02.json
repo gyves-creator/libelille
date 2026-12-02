@@ -176,5 +176,23 @@
       "Un Français de 21 ans risque la peine de mort aux États-Unis",
       "Un Français de 21 ans, accusé d'avoir assassiné son ex-petite amie aux États-Unis, risque la peine de mort"
     ]
+  },
+  {
+    "titre": "Le Pentagone accuse la Chine d'un test d'arme spatiale",
+    "texte": "Le Pentagone aurait indiqué que la Chine aurait testé une arme dans l’espace, sans préciser sa nature, alors que le Congrès débat d’une hausse du budget de l’US Space Force. Les États‑Unis avaient annoncé, deux mois plus tôt, disposer d’armes de contrôle spatial en orbite.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T18:36:01+00:00",
+    "titres_sources": [
+      "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force"
+    ]
+  },
+  {
+    "titre": "Racisme en hausse après la dissolution de l’Assemblée",
+    "texte": "Des analystes notent qu’après la dissolution de l’Assemblée en juin 2024 et l’éventuelle victoire du RN aux législatives, les propos racistes ont augmenté. Les agressions à caractère racial deviendraient plus violentes, tant dans le débat politique que dans la rue.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-02T18:36:01+00:00",
+    "titres_sources": [
+      "« Quelque chose a basculé » : comment le racisme prolifère en France"
+    ]
   }
 ]
