@@ -194,5 +194,25 @@
     "titres_sources": [
       "« Quelque chose a basculé » : comment le racisme prolifère en France"
     ]
+  },
+  {
+    "titre": "Procès de l’explosion rue de Trévise : la Ville de Paris demande relaxe",
+    "texte": "Les avocats de la Ville de Paris ont souligné des lacunes de l’instruction, soutenant que la collectivité ne pouvait être tenue responsable de l’explosion du 12 janvier 2019. Le verdict serait rendu le 14 juin, parquet aurait demandé 200 000 € contre la municipalité et 75 000 € contre le syndic CIPA.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-02T20:46:30+00:00",
+    "titres_sources": [
+      "Procès de l’explosion de la rue de Trévise : la Ville de Paris demande le bénéfice du doute",
+      "Au dernier jour du procès de l’explosion de la rue de Trévise, les avocats de la Ville de Paris pointent les zones d’ombre de l’instruction"
+    ]
+  },
+  {
+    "titre": "Deux Russes expulsés après le survol d’un drone aux Invalides",
+    "texte": "La police a rapidement détecté un drone survolant les Invalides, site sensible abritant notamment le tombeau de Napoléon. Deux ressortissants russes ont été interpellés puis expulsés pour avoir piloté l’engin au-dessus du monument.",
+    "rubrique": "international",
+    "publie_le": "2026-12-02T20:46:30+00:00",
+    "titres_sources": [
+      "Que faisait un drone au-dessus des Invalides ? Deux Russes arrêtés et expulsés pour avoir piloté l'engin",
+      "Deux Russes expulsés pour un survol de drone aux Invalides"
+    ]
   }
 ]
