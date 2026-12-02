@@ -16,5 +16,24 @@
     "titres_sources": [
       "REPORTAGE. L'autorisation du DPI-A, un examen qui \"favorise le taux de succès\" des PMA, débattue à l'Assemblée"
     ]
+  },
+  {
+    "titre": "Tiger Woods de retour en compétition après plus de deux ans d'absence",
+    "texte": "Après plus de deux ans d'absence pour cause de blessures, le golfeur de 50 ans reviendrait sur les greens ce jeudi. Sa présence marquerait un nouveau pas dans sa tentative de relance de carrière.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-02T07:50:58+00:00",
+    "titres_sources": [
+      "Golf : croyez-vous en l'énième retour de la légende Tiger Woods ?",
+      "«J’ai cru ne jamais revenir» : Tiger Woods, la légende du golf qui n’abdique pas"
+    ]
+  },
+  {
+    "titre": "Marine Tondelier parle d'union après le rapprochement écologistes‑LFI",
+    "texte": "Marine Tondelier aurait déclaré que l'union se construit, après le rapprochement entre les écologistes et La France Insoumise. Le projet d'accord devrait encore être approuvé par les militants écologistes d'ici mi-décembre.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-02T07:50:58+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Écologistes et de LFI"
+    ]
   }
 ]
