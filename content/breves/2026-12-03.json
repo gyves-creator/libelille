@@ -173,5 +173,24 @@
       "Le PSG va déposer plainte contre X après des saluts nazis lors du match contre l'AS Rome",
       "Saluts nazis au Parc des Princes : le PSG va porter plainte contre X"
     ]
+  },
+  {
+    "titre": "Descente de Beaver Creek annulée, retour de Sarrazin repoussé",
+    "texte": "En raison de fortes chutes de neige, la descente de ski alpin prévue à Beaver Creek ce jeudi serait annulée. Le Français Cyprien Sarrazin, absent des compétitions depuis sa chute à Bormio en décembre 2024, verrait son retour reporté à nouveau.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-03T18:38:38+00:00",
+    "titres_sources": [
+      "Ski alpin : la descente de Beaver Creek annulée à cause de la météo, le retour de Cyprien Sarrazin encore repoussé",
+      "Retour encore repoussé pour Cyprien Sarrazin après l'annulation de la descente de Beaver Creek"
+    ]
+  },
+  {
+    "titre": "Marine Le Pen précise sa politique étrangère avant 2027",
+    "texte": "La candidate du Rassemblement national indiquerait qu’en cas de victoire, la France dénoncerait la reconnaissance de la Palestine et suspendrait ses aides à Israël, tout en maintenant un alignement limité avec Moscou. Elle évoquerait également une « minorité de blocage » au sein de l’UE.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-03T18:38:38+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles"
+    ]
   }
 ]
