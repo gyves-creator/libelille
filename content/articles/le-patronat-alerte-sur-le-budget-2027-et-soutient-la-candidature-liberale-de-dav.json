@@ -1,0 +1,38 @@
+{
+  "slug": "le-patronat-alerte-sur-le-budget-2027-et-soutient-la-candidature-liberale-de-dav",
+  "titre": "Le patronat alerte sur le budget 2027 et soutient la candidature libérale de David Lisnard",
+  "chapeau": "Patrick Martin, président du Medef, a averti que le projet de loi de finances 2027 pourrait entraîner des centaines de milliers de suppressions d'emplois. Il a également salué la « philosophie » libérale du candidat David Lisnard, qu’il juge conforme à une perspective de liberté.",
+  "corps": "## Risques pour l’emploi dans le budget 2027\nLe président du Medef a indiqué que le budget 2027, tel qu’il est actuellement présenté, imposerait aux entreprises un effort susceptible de provoquer des suppressions d’emplois à grande échelle. Il a précisé que cet impact pourrait concerner « des centaines de milliers de suppressions d’emplois », sans fournir de chiffre exact. Cette analyse repose sur l’interprétation du dispositif budgétaire comme excessivement contraignant pour le secteur privé, ce qui, selon le syndicat patronal, risquerait de freiner la compétitivité et de réduire les effectifs.\n\n## Un soutien au programme libéral de David Lisnard\nDans le même temps, Patrick Martin a exprimé son soutien à la candidature de David Lisnard, qui progresse dans les sondages. Il a décrit le programme du candidat comme s’inscrivant dans une « perspective de liberté » et a opposé cette vision à ce qu’il qualifie de « programmes très étatistes, de plus en plus étatistes, et d’ailleurs anti-européens ». Le patronat considère ainsi le projet de Lisnard comme plus compatible avec les attentes du monde économique, en mettant l’accent sur la liberté d’action des entreprises.\n\n## Une prise de parole médiatique multiple\nLes propos du président du Medef ont été relayés sur plusieurs ondes publiques, dont RTL et France Inter. Sur RTL, il a souligné la différence entre la philosophie libérale de Lisnard et les orientations qu’il perçoit comme plus interventionnistes. Sur France Inter, il a ajouté que le candidat, en progression dans les sondages, possède le potentiel de séduire le patronat grâce à son approche libérale.\n\n## Contexte du débat économique et politique\nLe Medef, principal syndicat patronal français, joue un rôle influent dans les discussions relatives à la politique économique. Ses alertes sur le budget 2027 s’inscrivent dans un contexte de débats sur la manière de concilier rigueur budgétaire et préservation de l’emploi. Parallèlement, la campagne présidentielle de 2027 voit émerger des candidats aux positions variées, dont David Lisnard, qui se positionne comme libéral et favorable à une moindre intervention de l’État. Le soutien exprimé par le patronat à cette candidature reflète une dynamique où les acteurs économiques cherchent à influencer le programme politique en faveur d’un cadre plus libéral.",
+  "mots_cles": [
+    "Medef",
+    "budget 2027",
+    "David Lisnard",
+    "emploi",
+    "libéralisme"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-03T09:53:15+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Caspk_EVV_001_VIPFranckRiester_r8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Emmanuel Briot",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caspk_EVV_001_VIPFranckRiester_r8.jpg",
+    "legende": "De gauche à droite : Hervé Derrey, PDG Thales Alenia Space ; Franck Riester ; Eric Imbert, Vice-Président de Thales Alenia Space en charge de l’international ; Anne Frackowiak-Jacobs, sous-préfète de ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Caspk EVV 001 VIPFranckRiester r8.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"La dinguerie, c'est ce qu'il va se passer pour la croissance et l'emploi\", selon le président du Medef, Patrick Martin",
+      "url": "https://www.franceinfo.fr/politique/la-dinguerie-c-est-ce-qu-il-va-se-passer-pour-la-croissance-et-l-emploi-selon-le-president-du-medef-patrick-martin_8312403.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : Patrick Martin, président du Medef, salue la « philosophie » libérale de David Lisnard",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

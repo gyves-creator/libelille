@@ -34,5 +34,24 @@
     "titres_sources": [
       "Foot : Boca Juniors remporte la Coupe d'Argentine, son 3e trophée en un mois"
     ]
+  },
+  {
+    "titre": "Débat sur le logement : aucune entente entre députés et sénateurs",
+    "texte": "Les députés et les sénateurs n'ont pas trouvé d'accord sur le projet de loi logement lors de la commission mixte paritaire. Le ministre du Logement, Vincent Jeanbrun, a dénoncé un échec collectif et l'absence de compromis, notamment sur le droit de veto des maires.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-03T09:53:38+00:00",
+    "titres_sources": [
+      "Les députés et les sénateurs échouent à s'accorder sur le projet de loi sur le logement, un revers pour le gouvernement",
+      "Projet de loi sur le logement : les députés et sénateurs échouent à trouver un accord"
+    ]
+  },
+  {
+    "titre": "Flammarion suspend la sortie du prochain roman de Houellebecq",
+    "texte": "Flammarion a annoncé la suspension du prochain livre de Michel Houellebecq après la plainte d'une actrice l'accusant d'agressions sexuelles et de complicité de viol en réunion. L'éditeur a indiqué que la décision serait réexaminée en fonction des suites de l'enquête.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-03T09:53:38+00:00",
+    "titres_sources": [
+      "La sortie du prochain livre de Michel Houellebecq suspendue par Flammarion"
+    ]
   }
 ]
