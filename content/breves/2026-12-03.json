@@ -53,5 +53,25 @@
     "titres_sources": [
       "La sortie du prochain livre de Michel Houellebecq suspendue par Flammarion"
     ]
+  },
+  {
+    "titre": "Le maire de Saint‑Ouen retire sa candidature et soutient Glucksmann",
+    "texte": "Karim Bouamrane, maire socialiste de Saint‑Ouen, a annoncé son retrait de la présidentielle 2027 et son appui à Raphaël Glucksmann. Il participera au meeting du candidat à La Villette, dans le 19e arrondissement de Paris.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-03T11:10:26+00:00",
+    "titres_sources": [
+      "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+      "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
+      "Présidentielle 2027 : Karim Bouamrane, le maire de Saint-Ouen, se retire et annonce son soutien à Raphaël Glucksmann"
+    ]
+  },
+  {
+    "titre": "Bad Bunny numéro 1 du streaming français 2026, Theodora seule femme du top 10",
+    "texte": "Selon le classement Spotify 2026, Bad Bunny arrive en tête du streaming en France, marquant sa sixième victoire consécutive. Theodora est la seule artiste féminine dans le top 10, tandis que Bad Bunny domine également le classement mondial.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-03T11:10:26+00:00",
+    "titres_sources": [
+      "Jul numéro 1 français du streaming, Bad Bunny champion du monde selon le classement 2026 de Spotify"
+    ]
   }
 ]
