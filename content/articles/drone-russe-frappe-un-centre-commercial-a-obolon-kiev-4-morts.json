@@ -1,0 +1,42 @@
+{
+  "slug": "drone-russe-frappe-un-centre-commercial-a-obolon-kiev-4-morts",
+  "titre": "Drone russe frappe un centre commercial à Obolon, Kiev, 4 morts",
+  "chapeau": "Un drone russe a percuté le toit d’un grand centre commercial du quartier d’Obolon, au nord de Kyiv, jeudi 3 décembre, provoquant un incendie, quatre décès et une dizaine de blessés. Le maire de la capitale, Vitali Klitschko, a confirmé les faits via Telegram.",
+  "corps": "## Détails de l’attaque\n\nDans la matinée du jeudi 3 décembre, un drone d’origine russe a touché le toit d’un important centre commercial situé dans le quartier d’Obolon, au nord de la capitale ukrainienne. L’impact a entraîné la destruction partielle du bâtiment et déclenché un feu qui s’est rapidement propagé à l’intérieur. Les autorités locales ont indiqué que quatre personnes ont perdu la vie dans l’explosion, tandis qu’au moins dix autres ont été blessées, certaines gravement. Le maire de Kyiv, Vitali Klitschko, a relayé ces informations sur la plateforme Telegram, précisant que les secours étaient mobilisés pour maîtriser l’incendie et évacuer les victimes.\n\n## Contexte des frappes récentes\n\nCet incident s’inscrit dans la continuité d’une série d’attaques aériennes menées par la Russie sur le territoire ukrainien. Il s’agit du troisième jour consécutif où des cibles civiles majeures sont visées, suivant notamment le bombardement de l’opéra national de Kyiv, qui a eu lieu la veille alors que la troupe était en pleine répétition. Ces frappes démontrent une escalade des hostilités, avec un recours fréquent aux drones armés pour atteindre des zones urbaines densément peuplées. Le ciblage d’un centre commercial, lieu de rassemblement quotidien, souligne la gravité du risque pour les civils dans le cadre du conflit qui perdure depuis 2022.\n\nLes services de secours et les équipes de lutte contre les incendies ont été déployés rapidement pour contenir les flammes et sécuriser les lieux. Les victimes ont été prises en charge dans les hôpitaux de la ville, où les équipes médicales font face à un afflux important de blessés. Les autorités ukrainiennes ont réaffirmé leur détermination à protéger la population civile et à répondre aux attaques, tout en appelant la communauté internationale à condamner ces actes qui constituent, selon elles, des violations du droit international humanitaire.\n\n## Répercussions et réponses\n\nAu niveau politique, le maire de Kyiv a rappelé l’importance de la solidarité nationale et internationale face à ces agressions. Aucun groupe armé ou organisation n’a revendiqué la responsabilité de l’attaque, mais les analyses techniques disponibles indiquent l’usage d’un drone de fabrication russe. Les responsables de la défense ukrainienne n’ont pas encore publié de contre‑offensive spécifique en réponse à cet incident. La communauté internationale suit de près l’évolution de la situation, notamment les organisations de défense des droits humains qui surveillent les impacts sur les civils.\n\nL’incident du 3 décembre ajoute une nouvelle couche de tension à un conflit déjà marqué par des violences récurrentes, rappelant la vulnérabilité des infrastructures civiles et la nécessité d’une protection accrue pour les populations civiles en temps de guerre.",
+  "mots_cles": [
+    "drone",
+    "Kyiv",
+    "centre commercial",
+    "victimes"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-03T15:40:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Euromaidan_2014_in_Kyiv._Guard_of_Maidan.jpg/1280px-Euromaidan_2014_in_Kyiv._Guard_of_Maidan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ввласенко",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euromaidan_2014_in_Kyiv._Guard_of_Maidan.jpg",
+    "legende": "Euromaidan 2013-2014. Guard of Maidan. Kyiv , Ukraine.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euromaidan 2014 in Kyiv. Guard of Maidan.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Les images du centre commercial frappé par un drone russe, dans le nord de Kiev",
+      "url": "https://www.lemonde.fr/international/video/2026/12/03/kiev-ces-images-montrent-le-moment-ou-un-centre-commercial-a-ete-bombarde-par-un-drone-russe_6817890_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Un drone russe frappe un grand centre commercial à Kiev",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-frappe-un-grand-centre-commercial-a-kiev_8312646.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Ukraine : Nouvelles frappes meurtrières à Kiev, un centre commercial touché",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-ukraine-nouvelles-frappes-meurtri%C3%A8res-%C3%A0-kiev-un-centre-commercial-touch%C3%A9"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

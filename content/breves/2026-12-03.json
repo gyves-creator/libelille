@@ -115,5 +115,25 @@
       "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
       "Présidentielle 2027 : Marine Le Pen affirme qu’elle dénoncera la reconnaissance d’un Etat de Palestine si elle est élue"
     ]
+  },
+  {
+    "titre": "Écologistes remportent trois votes à l’Assemblée nationale",
+    "texte": "Les écologistes ont obtenu trois succès à l’Assemblée nationale, sur le cancer du sein, les réparations liées à l’esclavage et l’indemnisation des dégâts de la sécheresse. Le texte de loi sur les réparations de la traite, adopté, doit encore être examiné au Sénat.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-03T15:41:18+00:00",
+    "titres_sources": [
+      "Les écologistes obtiennent trois succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage et l’indemnisation des dégâts de la sécheresse",
+      "Une proposition de loi sur les réparations de la traite et de l'esclavage adoptée à l'Assemblée nationale"
+    ]
+  },
+  {
+    "titre": "Lamine Yamal indisponible jusqu’à la trêve de Noël",
+    "texte": "L’attaquant du FC Barcelone, Lamine Yamal, s’est blessé à la cuisse droite lors du match contre l’Atlético Madrid le 2 décembre. Le club a indiqué qu’il sera absent jusqu’à la trêve de Noël, avant le choc de Ligue des champions contre Manchester City.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-03T15:41:18+00:00",
+    "titres_sources": [
+      "Foot : blessé à la cuisse, Lamine Yamal ne rejouera pas avant 2027 avec le Barça",
+      "Football : touché à la cuisse, Lamine Yamal ne rejouera pas avant 2027 avec le Barça"
+    ]
   }
 ]

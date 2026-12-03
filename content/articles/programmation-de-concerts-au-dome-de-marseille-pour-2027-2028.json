@@ -1,0 +1,38 @@
+{
+  "slug": "programmation-de-concerts-au-dome-de-marseille-pour-2027-2028",
+  "titre": "Programmation de concerts au Dôme de Marseille pour 2027-2028",
+  "chapeau": "Le Dôme de Marseille accueillera plusieurs artistes en 2027 et 2028, dont le duo rap Bigflo & Oli, le comédien Mathieu Madénian et le duo pop Vitaa & Slimane. Les habitants sont invités à anticiper les déplacements et à consulter les informations pratiques avant les soirées.",
+  "corps": "## Des artistes de renom sur la scène du Dôme\nDes concerts sont prévus au Dôme de Marseille au cours des deux prochaines années. Le duo de rappeurs Bigflo & Oli doit se produire dans le cadre de la tournée \"Karma Tour II\" prévue pour 2027. Le même exercice artistique est programmé pour le comédien Mathieu Madénian, dont le spectacle \"À Pleurer de Rire\" est également indiqué pour 2027. En 2028, le duo vocal Vitaa & Slimane devrait monter sur la scène du Dôme avec le spectacle \"Versus II\".\n\n## Une date précise annoncée\nParmi les informations communiquées, un concert est spécifiquement mentionné pour le 23 mai 2027, désigné sous le nom \"Starc Ac Tour 2027\". Cette indication suggère une représentation prévue à cette date au même lieu.\n\n## Conséquences pour les riverains et usagers\nLes grandes manifestations culturelles au Dôme entraînent habituellement une affluence importante de spectateurs, ce qui peut se traduire par une hausse du trafic routier dans les quartiers avoisinants et une demande accrue sur les transports en commun, notamment les lignes de métro et de bus desservant la station \"Dôme\". Les autorités municipales recommandent aux habitants de privilégier les déplacements en transports collectifs, d’utiliser les parkings relais situés en périphérie et de consulter les éventuelles déviations affichées le jour de l’événement.\n\n## Informations pratiques à retenir\nPour connaître les dates définitives, les horaires et les modalités d’accès, il est conseillé de consulter le site officiel du Dôme de Marseille ou de contacter le service billetterie. En cas de besoin, la mairie met à disposition un numéro d’information dédié aux manifestations culturelles, ainsi que des mises à jour en temps réel sur les réseaux de transport urbain. Les riverains peuvent également suivre les alertes de la police municipale concernant la gestion de la circulation pendant les soirées de concert.",
+  "mots_cles": [
+    "concerts",
+    "Dôme de Marseille",
+    "programmation",
+    "transports",
+    "spectateurs"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-03T15:41:09+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Le_D%C3%B4me_%28Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "https://www.flickr.com/photos/kafeole/",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_D%C3%B4me_(Marseille).jpg",
+    "legende": "Le Dôme de Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Le Dôme (Marseille).jpg"
+  },
+  "sources": [
+    {
+      "media": "frequence-sud.fr",
+      "titre": "Bigflo & Oli - KARMA TOUR II au Dôme de Marseille",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlJKRXRJWi0wbkFrc2lOT1dLWXVjOTZRUGZxckFLSVprYnBvNzRIS1FGaXFIaGtmTm10dTBNdzk3dnE5QmlqcWh4cnVQN2Q2WEtvd093c3pia1VOek1VS21jd3IzYlc0NjBvV05iTkRxNFJmNUduMlVCTFhyTFU5RWx3MlM0eUNaWXVGaHE0bDRTa1ZhZUFGOFJBal8zaDRX?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Bigflo et Oli au Dôme de Marseille 2027|Karma II Tour:billetterie",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWk1HdzVjQlVpbzROTm1NMGpENVUteG1NOG9TSmNTeUI5NVg1WjFBdHRMR1VoM2pmMm5ESHROaHI5aXJRQUQ3V0Z4RkhtVTlWNTdRVFVCOVdKZTZtWG1QNW42bVNGUERTZEktbU9NRnRjTlhURTJTQkYwNzdHSDVjalNnSld5Zw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
