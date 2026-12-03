@@ -153,5 +153,25 @@
     "titres_sources": [
       "\"Adopt AI\" : Le sommet de l'IA pour les entreprises s'ouvre à Paris"
     ]
+  },
+  {
+    "titre": "Ex-général syrien Bassam Al-Hassan mis en examen en France",
+    "texte": "Arrêté à Beyrouth le 18 novembre, l’ex-général Bassam Al‑Hassan a été remis aux autorités françaises mercredi et mis en examen pour complicité de crimes contre l’humanité. Il est visé pour les attaques au gaz sarin d’août 2013, qui ont fait 1 400 morts près de Damas.",
+    "rubrique": "international",
+    "publie_le": "2026-12-03T18:08:37+00:00",
+    "titres_sources": [
+      "L’ex-général syrien Bassam Al-Hassan mis en examen en France pour crimes contre l’humanité",
+      "Attaques chimiques en Syrie : l'ex-général Bassam al-Hassan mis en examen en France pour \"complicité de crimes contre l'humanité\""
+    ]
+  },
+  {
+    "titre": "Le PSG va porter plainte pour saluts nazis au Parc des Princes",
+    "texte": "Le club a confirmé la présence de saluts nazis parmi les supporters italiens lors du match contre la Roma, le 25 novembre au Parc des Princes. Il prévoit de déposer une plainte contre l’auteur de ces gestes auprès des autorités compétentes.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-03T18:08:37+00:00",
+    "titres_sources": [
+      "Le PSG va déposer plainte contre X après des saluts nazis lors du match contre l'AS Rome",
+      "Saluts nazis au Parc des Princes : le PSG va porter plainte contre X"
+    ]
   }
 ]

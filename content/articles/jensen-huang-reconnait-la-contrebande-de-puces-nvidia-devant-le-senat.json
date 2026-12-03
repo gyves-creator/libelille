@@ -1,0 +1,38 @@
+{
+  "slug": "jensen-huang-reconnait-la-contrebande-de-puces-nvidia-devant-le-senat",
+  "titre": "Jensen Huang reconnaît la contrebande de puces Nvidia devant le Sénat",
+  "chapeau": "Jensen Huang, PDG de Nvidia, a témoigné devant la commission bancaire du Sénat américain, admettant que des puces de l’entreprise sont détournées illégalement à l’étranger. Il a indiqué que, selon lui, la société Megaspeed, au cœur de l’enquête, n’a pas elle‑même expédié de puces vers la Chine.",
+  "corps": "## Audition du dirigeant de Nvidia\nJensen Huang s’est présenté devant la commission bancaire du Sénat pour répondre aux questions relatives à un scandale qui secoue Nvidia depuis plus d’un mois. Au cours de l’audition, il a reconnu que des puces fabriquées par l’entreprise américaine étaient l’objet d’une contrebande vers des destinations étrangères, sans préciser les pays concernés. Le dirigeant a exprimé son « grand regret » face à ces faits, soulignant la gravité de la situation pour le groupe et pour la sécurité technologique du pays.\n\n## Rôle de Megaspeed dans l’affaire\nL’enquête a mis en avant la société Megaspeed, identifiée comme un acteur central du réseau de contrebande. Jensen Huang a toutefois affirmé que, d’après les informations dont il dispose, Megaspeed n’a pas directement fait passer de puces Nvidia vers la Chine. Cette précision vise à dissocier la responsabilité de la société de la chaîne logistique illicite, même si les autorités continuent d’examiner les liens éventuels entre les deux entités.\n\n## Contexte et enjeux\nNvidia, leader mondial des processeurs graphiques et des puces destinées à l’intelligence artificielle, est régulièrement ciblée par des tentatives d’espionnage industriel et de détournement de technologies sensibles. La commission bancaire du Sénat intervient dans le cadre de ses prérogatives de surveillance des pratiques commerciales et de protection de la propriété intellectuelle. Le scandale, décrit comme mêlant adultère, espionnage et contrebande, reflète les risques croissants auxquels sont exposées les entreprises du secteur des semi-conducteurs.\n\n## Perspectives\nLes autorités américaines n’ont pas encore indiqué les suites juridiques qui pourraient découler de ces révélations. Nvidia a indiqué qu’elle coopère pleinement avec les enquêteurs et qu’elle renforcera ses contrôles internes pour prévenir de nouveaux détournements. La situation reste en évolution, et les prochains rapports du Sénat permettront d’éclaircir les responsabilités exactes et les mesures correctives à envisager.",
+  "mots_cles": [
+    "Nvidia",
+    "Jensen Huang",
+    "contrebande",
+    "puces",
+    "Megaspeed"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-03T18:08:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jensen_huang_stanford_2026-04-30_011.jpg/1280px-Jensen_huang_stanford_2026-04-30_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_011.jpg",
+    "legende": "Jensen Huang, co-founder and CEO of Nvidia, during a fireside chat in Stanford University's CS 153 course on April 30, 2026.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jensen huang stanford 2026-04-30 011.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Affaire Nvidia : Jensen Huang reconnaît à son «grand regret» que des puces font l'objet d'une contrebande vers l'étranger",
+      "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

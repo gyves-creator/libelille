@@ -1,0 +1,38 @@
+{
+  "slug": "hommage-national-aux-victimes-de-trappes-la-participation-du-rn-controversee",
+  "titre": "Hommage national aux victimes de Trappes : la participation du RN controversée",
+  "chapeau": "Le 4 décembre, un hommage national sera organisé aux Invalides pour les victimes de l’attentat raciste de Trappes et de La Verrière, sous la présidence du Premier ministre Sébastien Lecornu. Les familles des victimes ont annoncé leur absence et ont demandé le retrait du Rassemblement National et de la ministre Aurore Bergé, tandis que le parti confirme sa présence malgré les critiques.",
+  "corps": "## Déroulement de la cérémonie\nL’hommage national, prévu dans la cour d’honneur des Invalides à Paris, réunira les autorités de l’État et les représentants officiels. Le Premier ministre Sébastien Lecornu doit présider la séance, qui se tiendra le vendredi 4 décembre. L’événement fait suite à l’attentat raciste survenu le 23 octobre à Trappes et à La Verrière, qui a fait plusieurs blessés.\n\n## Réactions des familles des victimes\nDans un communiqué, les familles des personnes touchées par l’attaque ont indiqué qu’elles ne se rendront pas à la cérémonie. Elles ont également sollicité le retrait de toute représentation du Rassemblement National ainsi que de la ministre Aurore Bergé, qu’elles tiennent pour responsables de la gestion du drame. Cette demande s’inscrit dans un contexte de mécontentement vis‑à‑vis de l’exécutif, jugé par certains comme insuffisamment réactif.\n\n## Position du Rassemblement National\nMalgré les critiques et une plainte déposée contre ses dirigeants, le Rassemblement National a confirmé qu’il sera présent à la cérémonie, répondant à l’invitation du Premier ministre. La participation du parti d’extrême droite à un hommage officiel suscite un débat sur la légitimité de son rôle dans une commémoration nationale, alors même que les proches des victimes réclament son retrait.\n\n## Contexte institutionnel\nLes Invalides, complexe historique abritant notamment le tombeau de Napoléon, sont fréquemment utilisés pour les cérémonies officielles et les hommages nationaux. La tenue d’une telle cérémonie vise à rendre hommage aux victimes et à affirmer la solidarité de la République face aux actes de violence. Toutefois, la présence d’un parti politique controversé dans ce cadre peut être perçue comme un enjeu symbolique, reflétant les tensions actuelles entre les institutions et les mouvements politiques.\n\nCette situation illustre les difficultés rencontrées par les autorités pour concilier la commémoration des victimes avec les exigences de représentation politique, dans un climat où les familles attendent des réponses concrètes et un retrait des acteurs qu’elles jugent responsables.",
+  "mots_cles": [
+    "Attentat Trappes",
+    "hommage national",
+    "Rassemblement National",
+    "Invalides",
+    "familles victimes"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-03T18:08:11+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/H%C3%B4tel_des_Invalides_-_20150801_16h09_%2810630%29.jpg/1280px-H%C3%B4tel_des_Invalides_-_20150801_16h09_%2810630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license state",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_des_Invalides_-_20150801_16h09_(10630).jpg",
+    "legende": "West face of Les Invalides from the Eiffel Tower in Paris , France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel des Invalides - 20150801 16h09 (10630).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - France : Toute l'actualité en France",
+      "titre": "Attentat de Trappes : l’hommage national prévu vendredi aux Invalides divise les familles des victimes",
+      "url": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-l-hommage-national-prevu-vendredi-aux-invalides-divise-les-familles-des-victimes-20261203"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Attentat raciste de Trappes : les familles de victimes appellent au « retrait de toute représentation du RN » lors de l’hommage national",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/03/attentat-raciste-de-trappes-les-familles-de-victimes-appellent-au-retrait-de-toute-representation-du-rn-lors-de-l-hommage-national_6817893_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
