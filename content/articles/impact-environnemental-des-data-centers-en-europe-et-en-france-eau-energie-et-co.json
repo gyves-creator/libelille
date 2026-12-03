@@ -1,0 +1,33 @@
+{
+  "slug": "impact-environnemental-des-data-centers-en-europe-et-en-france-eau-energie-et-co",
+  "titre": "Impact environnemental des data centers en Europe et en France : eau, énergie et CO₂",
+  "chapeau": "Une étude inédite cartographie les 2 900 installations de serveurs existantes ou projetées en Europe et mesure leurs exigences en ressources. En France, les résultats soulèvent des questions sur la capacité du pays à concilier développement de l’intelligence artificielle et préservation des usages traditionnels d’énergie et d’eau.",
+  "corps": "## Une cartographie européenne des centres de données\nUne enquête réalisée par un grand quotidien français, en partenariat avec le consortium Investigate Europe et l’ONG Data for Good, a produit une carte détaillée des data centers actuellement opérationnels ou prévus sur le continent. L’étude recense environ 2 900 sites et estime leurs besoins futurs en eau, en électricité et en émissions de CO₂. Les données présentées montrent que la concentration de ces infrastructures se situe principalement dans les zones à forte densité économique, où l’accès à l’énergie est déjà sollicité.\n\n## Le cas particulier de la France\nL’analyse porte une attention particulière sur le territoire français, où les projets de nouveaux centres de données sont en forte progression, notamment pour soutenir les services d’intelligence artificielle. Les prévisions indiquent que la consommation d’électricité de ces installations pourrait atteindre des niveaux significatifs, mettant à l’épreuve le réseau national. De même, la demande en eau de refroidissement, indispensable au bon fonctionnement des serveurs, risque de rivaliser avec les besoins agricoles et domestiques, surtout dans les régions déjà soumises à des tensions hydriques.\n\n## Enjeux et perspectives\nLes résultats de l’enquête interpellent les décideurs quant à la nécessité d’intégrer les exigences énergétiques et hydriques des data centers dans les politiques publiques. Les scénarios présentés suggèrent que sans mesures d’efficacité énergétique ou recours accru aux sources renouvelables, la croissance du secteur pourrait accentuer les risques de coupures d’électricité (« black‑out ») et augmenter l’empreinte carbone globale. Les acteurs du numérique sont ainsi encouragés à explorer des solutions de refroidissement moins gourmandes en eau et à optimiser la localisation des futurs sites afin de réduire les impacts environnementaux.\n\nCette première cartographie constitue un outil de référence pour les autorités, les opérateurs et les associations environnementales, qui pourront s’appuyer sur ces estimations pour orienter les futures décisions d’implantation et de régulation des data centers en Europe et en France.",
+  "mots_cles": [
+    "data centers",
+    "eau",
+    "électricité",
+    "CO₂",
+    "France"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-03T06:30:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/1280px-CERN_Server_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Florian Hirzinger - www.fh-ap.com",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+    "legende": "Server room in CERN (Switzerland)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CERN Server 03.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Explorez l’impact en eau, électricité et C0₂ des 2 900 data centers actuels ou futurs en Europe",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

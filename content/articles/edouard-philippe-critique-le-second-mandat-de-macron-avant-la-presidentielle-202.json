@@ -1,0 +1,32 @@
+{
+  "slug": "edouard-philippe-critique-le-second-mandat-de-macron-avant-la-presidentielle-202",
+  "titre": "Edouard Philippe critique le second mandat de Macron avant la présidentielle 2027",
+  "chapeau": "Le candidat à l'élection présidentielle 2027, Edouard Philippe, a qualifié le second quinquennat d'Emmanuel Macron de « le plus raté de la Ve République ». Il a rappelé sa propre gestion du déficit public après la crise du Covid‑19.",
+  "corps": "## Un jugement sévère sur le mandat sortant\nEdouard Philippe, ancien Premier ministre et candidat à la présidentielle de 2027, a déclaré que le second mandat d’Emmanuel Macron serait le plus raté de l’histoire de la Ve République. Il a souligné que, selon lui, la gestion de la crise sanitaire avait laissé « les vannes ouvertes », laissant subsister des déséquilibres économiques.\n\n## Une référence au contrôle du déficit\nDans le même propos, Philippe a rappelé son rôle pendant la période post‑Covid, affirmant avoir ramené le déficit public en dessous de 3 %. Cette performance, il l’a présentée comme un contraste avec la situation actuelle, où, selon ses dires, le déficit aurait repris une trajectoire ascendante.\n\n## Contexte électoral\nL’élection présidentielle de 2027 s’inscrit dans le cadre constitutionnel de la Ve République, où le mandat présidentiel dure cinq ans. Les candidats déclarés se préparent à présenter leurs programmes aux électeurs, tandis que les modalités d’inscription et de vote restent détaillées sur le site officiel du service public. Le débat autour de la gestion économique et budgétaire, notamment le respect du seuil de 3 % du déficit fixé par les critères de Maastricht, occupe une place centrale dans les discussions entre les différents prétendants.\n\n## Réactions attendues\nAucun autre candidat n’a encore commenté les propos de Philippe. Les observateurs politiques attendent de voir comment ces critiques seront intégrées dans les campagnes respectives, et quelles seront les réponses officielles du président en exercice ou de son équipe. Les prochains jours seront marqués par la diffusion de programmes détaillés et par des rencontres avec les électeurs, conformément au calendrier électoral officiel.",
+  "mots_cles": [
+    "Présidentielle 2027",
+    "Edouard Philippe",
+    "Emmanuel Macron",
+    "déficit public"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-03T06:30:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%C3%89douard_Philippe.jpg/1280px-%C3%89douard_Philippe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Perguillaume",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe.jpg",
+    "legende": "Edouard Philippe, Premier ministre français, le vendredi 1er septembre 2017, lors de l'inauguration de la foire-exposition de Châlons-en-Champagne.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Édouard Philippe.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
