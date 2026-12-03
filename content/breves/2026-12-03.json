@@ -213,5 +213,23 @@
       "Violences en marge de OM-Levski Sofia : un supporter marseillais mis en examen",
       "OM-Levski Sofia : un supporter marseillais mis en examen après les violences au Vélodrome"
     ]
+  },
+  {
+    "titre": "Volley : le groupe de la France au Mondial 2027 dévoilé",
+    "texte": "L'équipe masculine de volley aurait été tirée au sort jeudi, se retrouvant dans le même groupe que l'Allemagne, la Corée du Sud et l'Égypte pour le Mondial 2027. Ce tirage détermine les adversaires de la phase de poules.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-03T20:46:15+00:00",
+    "titres_sources": [
+      "Volley : les Bleus connaissent leur groupe au Mondial 2027"
+    ]
+  },
+  {
+    "titre": "Projet de loi rend les crimes sexuels sur mineurs imprescriptibles",
+    "texte": "La commission mixte paritaire aurait adopté une version du projet de loi visant à rendre imprescriptibles les crimes sexuels commis contre des mineurs. Le texte élargit également le contrôle d'honorabilité à tous les professionnels en contact avec les enfants.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-03T20:46:15+00:00",
+    "titres_sources": [
+      "Projet de loi de protection des enfants : la commission mixte paritaire entérine une imprescriptibilité des crimes sexuels"
+    ]
   }
 ]
