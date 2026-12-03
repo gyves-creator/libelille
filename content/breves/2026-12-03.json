@@ -94,5 +94,26 @@
       "Béryl Gastaldello et Maxime Grousset échouent de peu pour une médaille sur le 100 m nage libre des Mondiaux en petit bassin",
       "Mondiaux de natation en petit bassin : Maxime Grousset et Béryl Gastaldello échouent dans leur quête de médaille"
     ]
+  },
+  {
+    "titre": "Drone russe tue quatre personnes dans un centre commercial à Kiev",
+    "texte": "Un drone russe a percuté jeudi matin un grand centre commercial au nord de Kiev, faisant quatre morts et au moins dix blessés. La veille, des frappes avaient touché le centre historique de la capitale, dont l'Opéra national et l'ambassade d'Allemagne.",
+    "rubrique": "international",
+    "publie_le": "2026-12-03T13:40:47+00:00",
+    "titres_sources": [
+      "La Russie multiplie les frappes sur Kiev et frappe le centre historique de la capitale",
+      "Un drone russe frappe un grand centre commercial à Kiev",
+      "Ukraine : Nouvelles frappes meurtrières à Kiev, un centre commercial touché"
+    ]
+  },
+  {
+    "titre": "Marine Le Pen promet de revenir sur la reconnaissance de la Palestine",
+    "texte": "La candidate du Rassemblement national a déclaré qu'elle souhaitait revenir sur la reconnaissance de l'État de Palestine si elle était élue présidente en 2027. Cette position s'oppose à l'annonce faite par le président Macron en septembre 2025, qui avait reconnu l'État palestinien à l'ONU.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-03T13:40:47+00:00",
+    "titres_sources": [
+      "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+      "Présidentielle 2027 : Marine Le Pen affirme qu’elle dénoncera la reconnaissance d’un Etat de Palestine si elle est élue"
+    ]
   }
 ]
