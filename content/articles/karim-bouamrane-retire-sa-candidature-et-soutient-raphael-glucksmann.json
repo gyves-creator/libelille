@@ -1,0 +1,43 @@
+{
+  "slug": "karim-bouamrane-retire-sa-candidature-et-soutient-raphael-glucksmann",
+  "titre": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
+  "chapeau": "Le maire socialiste de Saint‑Ouen, Karim Bouamrane, a annoncé son retrait de la course à la présidentielle 2027. Il a déclaré son appui à Raphaël Glucksmann et participera à son meeting à La Villette.",
+  "corps": "## Retrait de la candidature\nLe député municipal de Saint‑Ouen, Karim Bouamrane, avait lancé sa campagne présidentielle en juin. Ce jeudi, il a officiellement mis fin à son parcours, invoquant la nécessité d’unifier la social‑démocratie autour d’un candidat capable de porter ces valeurs. Dans une déclaration publique, il a appelé les figures emblématiques du courant, telles que François Hollande, Bernard Cazeneuve, Christiane Taubira ou Laurent Berger, à se rallier à ce projet commun.\n\n## Un soutien affiché à Raphaël Glucksmann\nAprès son retrait, Bouamrane a clairement indiqué son choix de soutenir Raphaël Glucksmann, candidat issu du même espace idéologique. Il a affirmé que « Force est de constater que le meilleur candidat pour incarner la social‑démocratie, c’est Raphaël Glucksmann ». Cette prise de position vise à concentrer les voix progressistes autour d’une figure jugée capable de challenger les autres formations lors de l’élection prévue pour 2027.\n\n## Réaction de Raphaël Glucksmann et perspective du meeting\nRaphaël Glucksmann a rapidement réagi en remerciant le maire pour son « soutien, son engagement et sa clarté ». Il a souligné l’importance de rassembler les soutiens locaux afin de renforcer la visibilité du programme social‑démocrate. Bouamrane sera présent au meeting organisé par le candidat du Parti socialiste et de Place publique, qui se tiendra dimanche à La Villette, dans le 19ᵉ arrondissement de Paris. Cette présence symbolise l’alliance entre les acteurs locaux et la direction nationale du mouvement.\n\n## Contexte électoral\nL’élection présidentielle de 2027 s’annonce comme un tournant pour les forces de gauche, avec plusieurs candidats cherchant à se positionner sur la question de la social‑démocratie. Le retrait d’un candidat comme Bouamrane, issu d’une commune de la banlieue parisienne, illustre les dynamiques de regroupement qui se dessinent en amont du premier tour. Le soutien à Glucksmann pourrait ainsi influencer les équilibres internes au sein du Parti socialiste et des mouvements alliés, tout en offrant une alternative aux électeurs recherchant une approche progressiste et européenne.",
+  "mots_cles": [
+    "Karim Bouamrane",
+    "Raphaël Glucksmann",
+    "présidentielle 2027",
+    "soutien politique",
+    "Saint-Ouen"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-03T12:30:12+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Oumma",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg",
+    "legende": "Karim Bouamrane en 2026.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Karim Bouamrane en 2026 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+      "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : Karim Bouamrane, le maire de Saint-Ouen, se retire et annonce son soutien à Raphaël Glucksmann",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-karim-bouamrane-le-maire-de-saint-ouen-se-retire-et-annonce-son-soutien-a-raphael-glucksmann_6817842_6205049.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

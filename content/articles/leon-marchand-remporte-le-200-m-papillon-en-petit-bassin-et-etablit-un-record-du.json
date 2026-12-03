@@ -1,0 +1,42 @@
+{
+  "slug": "leon-marchand-remporte-le-200-m-papillon-en-petit-bassin-et-etablit-un-record-du",
+  "titre": "Léon Marchand remporte le 200 m papillon en petit bassin et établit un record du monde",
+  "chapeau": "Le nageur français a décroché son deuxième titre mondial à Pékin, en battant l'Américain Luca Urlando. Sa performance a aussi permis d’écraser le record du monde avec un temps de 1 min 46,30 s.",
+  "corps": "## Une victoire décisive en finale\nLors de la finale du 200 m papillon, Léon Marchand a résisté à la pression de son principal rival, l'Américain Luca Urlando, pour s’imposer à l’arrivée. Le Français a accéléré sur les cinquante derniers mètres, franchissant la ligne d’arrivée avec un chrono de 1 min 46,30 s, nouveau record du monde. Cette performance couronne une journée où il a dominé la concurrence, consolidant ainsi son statut de champion du monde en petit bassin.\n\n## Un record du monde et un record national\nLe temps réalisé par Marchand dépasse le précédent record du monde, établi lors d’une compétition antérieure. En outre, il a déjà brisé le record français du 200 m papillon lors des séries, en battant le repère de 24 ans détenu par Franck Esposito. Cette double réussite, à la fois sur le plan international et national, souligne la progression rapide du nageur dans la discipline du papillon.\n\n## Un deuxième titre mondial en deux jours\nDeux jours auparavant, Marchand avait déjà remporté le titre mondial dans l’épreuve du 200 m quatre nages, également à Pékin. Son nouveau titre au 200 m papillon représente ainsi son deuxième sacre consécutif lors de ces championnats du monde en petit bassin. Cette succession de victoires confirme la forme exceptionnelle du nageur français au cours de la compétition.\n\n## Contexte des championnats de natation en petit bassin\nLes championnats du monde de natation en petit bassin se déroulent dans une piscine de 25 m, format qui exige une plus grande fréquence de virages et une technique de poussée différente de celle du bassin olympique de 50 m. Les performances y sont souvent plus rapides, d’où la fréquence des nouveaux records du monde. Le succès de Léon Marchand s’inscrit dans cette dynamique, où les nageurs les plus polyvalents et techniques tirent parti des spécificités du format court.",
+  "mots_cles": [
+    "natation",
+    "Léon Marchand",
+    "record du monde",
+    "200 m papillon"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-03T12:30:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/L%C3%A9on_Marchand_acclam%C3%A9_par_la_foule_au_Parc_des_Champions_pendant_les_JO_2024.jpg/1280px-L%C3%A9on_Marchand_acclam%C3%A9_par_la_foule_au_Parc_des_Champions_pendant_les_JO_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sebleouf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Marchand_acclam%C3%A9_par_la_foule_au_Parc_des_Champions_pendant_les_JO_2024.jpg",
+    "legende": "Le nageur Léon Marchand, acclamé par la foule, au parc des Champions (Trocadéro) pendant les Jeux olympiques d'été de 2024.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Léon Marchand acclamé par la foule au Parc des Champions pendant les JO 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Mondiaux de natation en petit bassin : prodigieux Léon Marchand, sacré sur 200m papillon avec un record du monde",
+      "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-petit-bassin-prodigieux-marchand-sacre-sur-200-m-papillon-avec-un-nouveau-record-du-monde-20261203"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "L'extraordinaire dernière longueur de Léon Marchand, pour un nouveau record du monde et un nouveau titre",
+      "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/l-extraordinaire-derniere-longueur-de-leon-marchand-pour-un-nouveau-record-du-monde-et-un-nouveau-titre_8312652.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Léon Marchand enchaîne avec un nouveau titre mondial et le record du monde au 200 m papillon en petit bassin",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

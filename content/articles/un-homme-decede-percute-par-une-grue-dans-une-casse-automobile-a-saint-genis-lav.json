@@ -1,0 +1,43 @@
+{
+  "slug": "un-homme-decede-percute-par-une-grue-dans-une-casse-automobile-a-saint-genis-lav",
+  "titre": "Un homme décède percuté par une grue dans une casse automobile à Saint-Genis-Laval",
+  "chapeau": "Un accident mortel s’est produit dans une casse automobile de Saint-Genis-Laval, près de Lyon, le 3 décembre 2026. La victime a été heurtée par le grappin d’une grue et est décédée sur les lieux.",
+  "corps": "## Les faits\nDans la commune de Saint-Genis-Laval, appartenant à la Métropole de Lyon, un homme a perdu la vie après avoir été percuté par le grappin d’une grue opérant dans une casse automobile. L’incident s’est déroulé le 3 décembre 2026, aux alentours de midi, selon les informations communiquées. Aucun autre détail concernant les circonstances exactes n’a été fourni.\n\n## Enquête et suites\nLes autorités locales ont ouvert une enquête afin de déterminer les causes de l’accident et d’évaluer les éventuelles responsabilités. La police judiciaire est intervenue sur les lieux pour procéder aux constatations techniques. Aucun suspect n’a été identifié à ce stade, et la présomption d’innocence est rappelée pour toute personne éventuellement impliquée.\n\n## Contexte et précautions\nLes casses automobiles sont des zones industrielles où les véhicules hors d’usage sont démontés, souvent à l’aide de grues et d’équipements lourds. Les accidents impliquant ces engins, bien que rares, soulignent l’importance du respect des consignes de sécurité et de la formation du personnel. Les usagers de la zone sont invités à rester vigilants et à respecter les panneaux d’avertissement qui peuvent être présents.\n\n## Informations pratiques\nAucun renseignement n’a été communiqué concernant d’éventuelles perturbations de la circulation ou des déviations autour du site. En cas d’urgence ou pour toute information complémentaire, il est recommandé de contacter les services de secours au 112 ou de se référer au site officiel de la mairie de Saint‑Genis‑Laval.",
+  "mots_cles": [
+    "Lyon",
+    "Saint-Genis-Laval",
+    "accident",
+    "grue",
+    "casse automobile"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-03T12:30:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%C3%89glise_St-Genest.jpg/1280px-%C3%89glise_St-Genest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Loulou69230",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_St-Genest.jpg",
+    "legende": "Vue de l'église St-Genest depuis le fort Côte Lorette",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Église St-Genest.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Près de Lyon : un homme décède après avoir été percuté par une grue",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWU5Wi1Fbzl0cU14MGpaQnZIUEZrcWVjd3ZSM0k0NVY4aXBGUm92WnltLXdPc09XdnRvSWs5S3NXZjZ2TnZNLWlSZ3Z6REtGSjhhTkxBYWRIUkJ6ZjJfd0RWeUZKMzhOYjFlLVNJeXI3czdKc3p5eXFtVnZaRnZHOC1XUlZFekktcy01Qk1wM1QzN3hpUF9OLXEtbS11SkRsa3cyN3Rfbw?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Commentez sur l'article \"Actu Lyon - Percuté par une grue, un homme meurt dans une casse automobile près de Lyon\"",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0JXWndhUWRCcFlaaHE0SnN3ZFRMZHF6ZHBXNEdvaU9xanh1WnNzTTlKeGtVYzFtZDQ2cDE1OEpuamtSbDlyYnFQd1djQ2xTMElJZVpjU0xnVjU5Wl9kZHlZZ3phZFJaMlZ5Q1E4V2FvVWxIeDNESHBDVkRXV2FTVUg5RlRQaFp5VG9VeTRrVVY0Y3QyZTViYzI5eUFLR2R0VlpEN3pwaXNVZEY4ZG5TYmVBWjhtNmhMLWw5b2tES1RKQ0hTeVYzVUt3?oc=5"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. Saint-Genis-Laval : un homme meurt percuté par le grappin d’une grue dans une casse automobile",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOERiVVQ1eFFUV09aR0wzOWpzZUloWnpxNHM3UjlEMlVxMlQzNEtyX0R5TTh2YnFGNy11bmxsZWFsLTVtdWVwREdnTzItNHlqckZGRm5QSklpOU55Ri1Pc3V0cWpsRjlRWTF5SkpkNmxmOHQyb0l5ZkZLUElzNzhZZXFuQU40V09YbGw1V2tHVlhVaGYzemVzZEtFenM4NURfQTlOOG0ycFlVU3pmUE5waTJiOEg4cnk5M3dLMloyUk9HbjFSeHlfRE9VR0Z1ZTJLV2NWT0EwZ2dPaGZxZkpMMmtucw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
