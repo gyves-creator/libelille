@@ -1,0 +1,33 @@
+{
+  "slug": "nantes-plusieurs-animations-programmees-dans-les-mediatheques-locales-debut-2027",
+  "titre": "Nantes : plusieurs animations programmées dans les médiathèques locales début 2027",
+  "chapeau": "Une série d’activités culturelles sera proposée dans plusieurs médiathèques de Nantes dès janvier 2027. Les habitants pourront ainsi profiter d’ateliers, de projections et de concerts dans leurs quartiers.",
+  "corps": "## Calendrier des animations\nDes temps forts sont annoncés dans trois établissements de la métropole nantaise. Le 6 janvier, la Médiathèque Jacques Demy accueillera l’événement \"Enfantines\", dédié aux jeunes publics. Le lendemain, le 7 janvier, la Médiathèque Floresca Guépin ouvrira ses portes à l’initiative \"Accès grand écran\" pour des séances de projection. Deux manifestations sont prévues le 3 avril à la même Médiathèque Jacques Demy : \"Chouette !\" et \"Lumière(s)\", dont les thématiques restent à préciser. Le 13 janvier, la Bibliothèque Erdre‑Batignolles proposera le concert \"Fabrik’ à Zic\", tandis que le 14 janvier, le Festival \"Trajectoires 2027\" se tiendra à Nantes et dans les communes de la métropole, rassemblant plusieurs partenaires culturels.\n\n## Informations pratiques\nLes animations se dérouleront dans les locaux habituels des médiathèques, sans indication de modification d’accès ou de perturbation de la circulation. Les horaires d’ouverture restent ceux en vigueur, et aucune inscription préalable n’est mentionnée dans les annonces. Pour connaître les programmes détaillés, les horaires exacts et les éventuelles modalités de participation, les usagers sont invités à consulter le site internet de chaque bibliothèque ou à se rendre directement sur place. Les coordonnées et les fiches d’inscription sont généralement disponibles sur les pages dédiées des établissements.\n\n## Contexte local\nCes initiatives s’inscrivent dans la politique culturelle de la ville, qui vise à rendre les espaces de lecture et de médiation accessibles à tous les habitants, quel que soit leur âge. Les médiathèques de Nantes offrent régulièrement des ateliers ludiques, des projections cinématographiques et des concerts afin de dynamiser la vie de quartier et de favoriser la rencontre autour de la culture. Le Festival \"Trajectoires\" s’ajoute à ce dispositif en proposant un programme élargi à l’ensemble de la métropole, renforçant ainsi le maillage culturel de la région.\n\nLes résidents souhaitant davantage d’informations peuvent se rendre sur le portail municipal dédié aux activités culturelles ou appeler le service d’accueil des bibliothèques, dont les numéros figurent sur les sites officiels.",
+  "mots_cles": [
+    "médiathèque",
+    "animation",
+    "Nantes",
+    "culture",
+    "programme"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-03T22:00:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/M%C3%A9diath%C3%A8que_Jacques-Demy_2.JPG/1280px-M%C3%A9diath%C3%A8que_Jacques-Demy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jibi44",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9diath%C3%A8que_Jacques-Demy_2.JPG",
+    "legende": "Médiathèque Jacques-Demy, Nantes, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Médiathèque Jacques-Demy 2.JPG"
+  },
+  "sources": [
+    {
+      "media": "Unidivers",
+      "titre": "Enfantines Médiathèque Jacques Demy Nantes – 6 janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1FvbGZhNERtUl9rVmg1elF5MjZRbVZMbHhUdHVoMUNLVG5mb19ScEY4bDV4SGhsaE9jdy1vdGF3dnBrUm9KMVNfOFpKQnlEWThfU0hpeTJ0LXZJOTZEOVB1M2E4RWxpQ0JhSGx4TXI0dVJTVV85N0JtQVBjS2pqbnd1TkhZbk1B?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
