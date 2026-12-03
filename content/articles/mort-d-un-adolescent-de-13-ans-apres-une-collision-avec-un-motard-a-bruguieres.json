@@ -1,0 +1,38 @@
+{
+  "slug": "mort-d-un-adolescent-de-13-ans-apres-une-collision-avec-un-motard-a-bruguieres",
+  "titre": "Mort d'un adolescent de 13 ans après une collision avec un motard à Bruguières",
+  "chapeau": "Un garçon de 13 ans a perdu la vie en traversant la chaussée près de son car scolaire, vers 17 h 15, à Bruguières, en périphérie de Toulouse. Les forces de l’ordre ont ouvert une enquête et la circulation pourrait être impactée dans les environs.",
+  "corps": "## Accident mortel sur la voie de Bruguières\nUn adolescent de 13 ans, qui venait de descendre d’un car scolaire, a été percuté par un motard alors qu’il traversait la route. L’incident s’est produit aux alentours de 17 h 15, dans la commune de Bruguières, à quelques kilomètres au sud‑ouest de Toulouse. Le jeune piéton a succombé à ses blessures.\n\n## Enquête et mesures de sécurité\nLa police a immédiatement sécurisé le lieu de l’accident et a ouvert une enquête pour déterminer les circonstances exactes de la collision. Le conducteur du deux‑roues a été interpellé, mais aucune information supplémentaire n’a été communiquée quant à son identité ou à d’éventuelles sanctions. Les autorités rappellent que le respect du code de la route, notamment le franchissement des passages piétons, reste essentiel pour la sécurité de tous les usagers, surtout aux abords des transports scolaires.\n\n## Impact sur la circulation et consignes aux riverains\nÀ la suite de l’accident, les services de la voirie ont pu mettre en place une déviation temporaire ou un ralentissement du trafic dans la zone concernée, afin de faciliter les opérations de secours et l’enquête. Les automobilistes et usagers de deux‑roues sont invités à suivre les panneaux de signalisation et à rester vigilants, surtout aux heures de pointe et aux passages proches des arrêts de car scolaire. En cas de doute, il est recommandé de consulter le site internet de la mairie de Bruguières ou de contacter le service de police local.\n\n## Informations pratiques pour les habitants\nLes habitants de Bruguières et des communes voisines peuvent obtenir des renseignements complémentaires en appelant le poste de police de la ville (numéro 17) ou le service d’urgence national (112). La mairie met à disposition un numéro d’information dédié aux perturbations de la voirie, accessible via son site officiel. Les résidents sont encouragés à signaler tout comportement dangereux sur la route afin de contribuer à la prévention de futurs accidents.\n\nCet événement tragique rappelle l’importance de la vigilance sur les routes, en particulier aux abords des transports scolaires, où la cohabitation entre piétons, automobilistes et motocyclistes doit être strictement encadrée.",
+  "mots_cles": [
+    "accident",
+    "Bruguières",
+    "adolescent",
+    "motard",
+    "circulation"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-03T20:05:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brugui%C3%A8res_Mairie.jpg/1280px-Brugui%C3%A8res_Mairie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brugui%C3%A8res_Mairie.jpg",
+    "legende": "Bruguières (Haute-Garonne) , France.The Town Hall.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bruguières Mairie.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "L'adolescent de 13 ans venait de descendre du car scolaire : en traversant la route, il est mortellement fauché par un motard, près de Toulouse",
+      "url": "https://www.ladepeche.fr/2026/12/03/ladolescent-de-13-ans-venait-de-descendre-du-bus-scolaire-en-traversant-la-route-il-est-mortellement-fauche-par-un-motard-pres-de-toulouse-13685113.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "L'adolescent de 13 ans venait de descendre du car scolaire : en traversant la route, il est mortellement fauché par un motard, près de Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZ0wxYy00ZkNFR1J3VTluTmdudkliYWM0NHdEb0tGRG5QMC0tdkViQllxVF90RkJtVmsyU2tYQW5iZTBuM0NCM0tCcUtOV01kRnlET1VjcjNCR2lkWUMxQVRnOGlLMnd6TXhSR003ajIwZHZuZDlVbmtCcnVDeWcybnBReUdtb25hOTVTZWppanNKcERWTllGamtudkg0c0VIWG5ZRlZUMzY5cG9nUW9jZzNTMExsbDdadFBKbHdvendUZ21aUUw2WG5RdDRIUjRGSFBiMWdhVFUyVTlzOG1sMTljVmpuT0xxeGJhVXVKS20xWWV2bXQxUG9NVmNDNWRNU2ZUaU8xc0VSLUtXcmdhOGdWQzNWZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

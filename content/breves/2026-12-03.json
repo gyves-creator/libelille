@@ -192,5 +192,26 @@
     "titres_sources": [
       "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles"
     ]
+  },
+  {
+    "titre": "Moscou convoque les ambassadeurs français et britannique",
+    "texte": "La Russie a demandé la présence des ambassadeurs de France et du Royaume‑Uni à Moscou après la diffusion d’une transcription jugée falsifiée. Paris et Londres ont dénoncé le document comme propagande, tandis que le Kremlin a évoqué des projets d’annexion de la Kaliningrad.",
+    "rubrique": "international",
+    "publie_le": "2026-12-03T20:05:47+00:00",
+    "titres_sources": [
+      "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
+      "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+      "EN DIRECT, guerre en Ukraine : Paris dénonce un « faux grossier » à l’origine de la convocation par la Russie des ambassadeurs français et britannique"
+    ]
+  },
+  {
+    "titre": "Un supporter marseillais mis en examen après des violences au Vélodrome",
+    "texte": "Des affrontements ont éclaté dans les tribunes du Vélodrome lors du match de Ligue Europa opposant l’OM au Levski Sofia. Un supporter affilié au groupe South Winners a été interpellé et placé sous le coup d’un examen judiciaire.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-03T20:05:47+00:00",
+    "titres_sources": [
+      "Violences en marge de OM-Levski Sofia : un supporter marseillais mis en examen",
+      "OM-Levski Sofia : un supporter marseillais mis en examen après les violences au Vélodrome"
+    ]
   }
 ]

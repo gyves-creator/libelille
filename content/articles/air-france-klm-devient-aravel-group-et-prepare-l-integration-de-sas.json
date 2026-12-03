@@ -1,0 +1,38 @@
+{
+  "slug": "air-france-klm-devient-aravel-group-et-prepare-l-integration-de-sas",
+  "titre": "Air France‑KLM devient Aravel Group et prépare l’intégration de SAS",
+  "chapeau": "Le groupe aérien franco‑néerlandais a annoncé le changement de dénomination de sa holding en Aravel Group. La nouvelle appellation englobe les filiales existantes et la future arrivée de la compagnie SAS.",
+  "corps": "## Un nouveau nom pour la holding\nLe holding qui regroupe les compagnies aériennes Air France, KLM et Transavia adopte le nom d’Aravel Group. Cette désignation s’inspire du célèbre avion Caravelle, symbole historique du transport aérien, et fait référence à l’« art du voyage ». Le changement de nom concerne uniquement la structure de tête du groupe ; les marques commerciales des trois compagnies restent inchangées.\n\n## L’élargissement du groupe avec SAS\nDans le même communiqué, il a été indiqué que la holding s’apprête à intégrer la compagnie scandinave SAS. Cette acquisition élargira le portefeuille du groupe tout en conservant la stratégie de maintien des marques propres à chaque compagnie. Le nouveau nom, Aravel Group, servira donc d’ombrelle à l’ensemble des entités, qu’elles conservent ou non leur identité de marque.\n\n## Contexte et enjeux du repositionnement\nLe groupe Air France‑KLM, acteur majeur du transport aérien européen, a régulièrement ajusté son organisation pour répondre aux évolutions du marché. Le choix d’un nom évoquant le patrimoine aéronautique français et l’idée d’un « art du voyage » vise à renforcer l’image de marque globale tout en soulignant la diversité de ses filiales. L’intégration de SAS s’inscrit dans une logique de consolidation du secteur, où les alliances et les fusions permettent d’optimiser les réseaux, les coûts et la compétitivité face à la concurrence internationale.\n\n## Perspectives pour les voyageurs\nPour les usagers, le changement de nom de la holding ne doit pas entraîner de modification immédiate des services ou des programmes de fidélité. Les compagnies Air France, KLM et Transavia continueront d’opérer sous leurs marques habituelles, de même que SAS après son intégration. Le groupe mise sur cette nouvelle identité pour communiquer une vision unifiée du voyage, tout en conservant la spécificité de chaque marque au sein du portefeuille élargi.",
+  "mots_cles": [
+    "Air France",
+    "Aravel Group",
+    "SAS",
+    "holding",
+    "rebranding"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-03T20:05:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Airbus_A321_-_F-GTAU_from_Air_France_with_Pope_on_board_landing_at_LFBT_airport.jpg/1280px-Airbus_A321_-_F-GTAU_from_Air_France_with_Pope_on_board_landing_at_LFBT_airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hugo LUC",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A321_-_F-GTAU_from_Air_France_with_Pope_on_board_landing_at_LFBT_airport.jpg",
+    "legende": "Airbus A321 - F-GTAU from Air France with Pope on board landing at LFBT airport",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Airbus A321 - F-GTAU from Air France with Pope on board landing at LFBT airport.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Pourquoi Air France-KLM change de nom et devient Aravel Group",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Air France-KLM s’appellera désormais Aravel Group",
+      "url": "https://www.lefigaro.fr/economie/air-france-klm-s-appellera-desormais-aravel-group-20261203"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
