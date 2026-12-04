@@ -381,5 +381,23 @@
     "titres_sources": [
       "EN DIRECT – Toulouse-PSG : impeccable, Paris écœure le TFC au Stadium"
     ]
+  },
+  {
+    "titre": "Montpellier subit une nouvelle défaite, Boyer réalise un triplé",
+    "texte": "Montpellier a de nouveau perdu face aux Canaris, Julien Boyer inscrivant un triplé contre Boulogne-sur-Mer. Le vendredi marque le coup d’envoi de la 14e journée, suivie samedi d’un duel entre Saint‑Étienne (31 points) et Nancy (28 points).",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T21:33:14+00:00",
+    "titres_sources": [
+      "Ligue 2 : Montpellier perd (encore) des plumes face aux Canaris, Julien Boyer voit triple avec Boulogne-sur-Mer"
+    ]
+  },
+  {
+    "titre": "Trusk et son ancien dirigeant relaxés par le tribunal de Bobigny",
+    "texte": "Le tribunal judiciaire de Bobigny a acquitté le commissionnaire de transports Trusk et son ancien dirigeant des accusations de travail dissimulé et de blessures involontaires. Ils étaient poursuivis suite à l’accident d’un salarié d’une entreprise de sous‑traitance survenu lors d’une livraison en 2022.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-04T21:33:14+00:00",
+    "titres_sources": [
+      "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant"
+    ]
   }
 ]
