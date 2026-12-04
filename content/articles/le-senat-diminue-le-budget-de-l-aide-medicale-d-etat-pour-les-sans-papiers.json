@@ -1,0 +1,38 @@
+{
+  "slug": "le-senat-diminue-le-budget-de-l-aide-medicale-d-etat-pour-les-sans-papiers",
+  "titre": "Le Sénat diminue le budget de l'aide médicale d'Etat pour les sans-papiers",
+  "chapeau": "Les sénateurs ont voté une réduction de 400 millions d’euros du financement de l’aide médicale d’Etat, le portant à 800 millions. La mesure, portée par Bruno Retailleau, suscite l’opposition de la gauche et du gouvernement qui redoutent son maintien dans le texte final.",
+  "corps": "## Une baisse budgétaire significative\nLe Sénat a approuvé jeudi une diminution de 400 millions d’euros du budget consacré à l’aide médicale d’Etat (AME), le dispositif qui assure la prise en charge des soins pour les étrangers en situation irrégulière. Le montant alloué se situe désormais à 800 millions d’euros, selon le texte adopté en première lecture.\n\n## Le rôle de Bruno Retailleau et les orientations proposées\nCette réduction s’inscrit dans le cadre d’une initiative portée par Bruno Retailleau, figure du parti Les Républicains et candidat à la prochaine présidentielle. En plus de la contraction financière, les parlementaires ont proposé de durcir les critères d’éligibilité et de réviser le panier de soins couverts par l’AME, afin de restreindre davantage les prestations accordées.\n\n## Réactions des opposants et incertitudes sur le texte final\nLes partis de gauche ainsi que le gouvernement ont exprimé leur désaccord avec ces mesures, les qualifiant de remise en cause du droit à la santé des personnes les plus vulnérables. Les critiques soulignent que la réduction budgétaire et le resserrement des conditions d’accès pourraient entraîner une hausse du nombre de patients non pris en charge. Par ailleurs, il a été indiqué que la décision du Sénat pourrait être révisée lors de l’examen du projet de loi de finances par le gouvernement, ce qui laisse planer une incertitude quant à la concrétisation définitive de la coupe budgétaire.\n\n## Contexte institutionnel de l’AME\nL’aide médicale d’Etat, créée en 2002, représente un dispositif d’urgence destiné aux étrangers dépourvus de couverture sociale. Son financement est partagé entre l’État et les collectivités locales, et il fait régulièrement l’objet de débats parlementaires, notamment en période de contraintes budgétaires. La récente décision du Sénat s’inscrit donc dans une dynamique plus large de réévaluation des dépenses de santé publique, tout en suscitant un débat sur les engagements de la France en matière de protection sanitaire des personnes en situation irrégulière.",
+  "mots_cles": [
+    "aide médicale d'Etat",
+    "budget sénat",
+    "Bruno Retailleau",
+    "sans-papiers",
+    "réforme santé"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-04T07:35:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg/1280px-Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anthonymontardyfr",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
+    "legende": "Bruno Retailleau, Minister of the Interior, on June 5, 2025, in the Pyrénées-Orientales during his speech launching the forest fire prevention campaign.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bruno Retailleau - Ministre de l'Intérieur français (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
+      "url": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le Sénat réduit de 400 millions d’euros l’aide médicale d’Etat pour les sans-papiers",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/le-senat-reduit-de-400-millions-d-euros-l-aide-medicale-d-etat-pour-les-sans-papiers_6818068_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
