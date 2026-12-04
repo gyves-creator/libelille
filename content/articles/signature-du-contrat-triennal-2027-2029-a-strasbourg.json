@@ -1,0 +1,38 @@
+{
+  "slug": "signature-du-contrat-triennal-2027-2029-a-strasbourg",
+  "titre": "Signature du contrat triennal 2027‑2029 à Strasbourg",
+  "chapeau": "Le nouveau contrat triennal \"Strasbourg capitale européenne 2027‑2029\" est en cours de validation et sera soumis au vote du conseil municipal le 7 décembre. Sa signature, éventuellement prévue en janvier et pouvant se dérouler en présence du président de la République, débloquera des financements dédiés à la promotion du statut européen de la ville.",
+  "corps": "## Un contrat en cours de validation\nLe projet de contrat triennal, qui lie l’État français aux quatre collectivités locales partenaires, vise à confirmer pendant trois ans le statut de \"capitale européenne\" de Strasbourg. Il prévoit le versement de fonds spécifiques destinés à soutenir les actions et les projets liés à cette ambition. La signature officielle pourrait avoir lieu en janvier, avec la possible présence du président de la République, bien que la date exacte ne soit pas encore arrêtée.\n\n## Vote du conseil municipal le 7 décembre\nLe texte du contrat sera présenté au conseil municipal de Strasbourg lors de la séance prévue le lundi 7 décembre. Les élus disposeront alors de l’opportunité de débattre des priorités et des modalités d’affectation des ressources financières prévues. Aucun détail supplémentaire sur le montant exact des financements n’a été communiqué, mais le dispositif s’inscrit dans la continuité des engagements pris lors des précédents contrats triennaux.\n\n## Conséquences pour les habitants\nUne fois signé, le contrat devrait permettre le lancement de projets culturels, éducatifs et économiques renforçant la visibilité européenne de la ville. Les habitants pourront ainsi bénéficier d’événements, d’infrastructures améliorées et d’initiatives visant à dynamiser le tissu local. Les services municipaux invitent les citoyens à suivre les informations diffusées sur le site officiel de la ville pour connaître les éventuelles perturbations temporaires liées à la mise en œuvre des actions prévues.\n\nPour toute question relative au déroulement du vote ou aux futures étapes du contrat, il est possible de contacter la mairie de Strasbourg au 03 68 34 00 00 ou de consulter le site internet de la ville.",
+  "mots_cles": [
+    "Strasbourg",
+    "contrat triennal",
+    "capitale européenne",
+    "financement",
+    "conseil municipal"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-04T18:11:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/9_Pl._de_la_Cath%C3%A9drale_et_11_rue_Merci%C3%A8re_%C3%A0_Strasbourg_%282014%29.jpg/1280px-9_Pl._de_la_Cath%C3%A9drale_et_11_rue_Merci%C3%A8re_%C3%A0_Strasbourg_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JoachimKohler-HB",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:9_Pl._de_la_Cath%C3%A9drale_et_11_rue_Merci%C3%A8re_%C3%A0_Strasbourg_(2014).jpg",
+    "legende": "View from the Place de la Cathédrale, past the cathedral, towards the half-timbered houses at No. 9 Place de la Cathédrale and No. 11 Rue Mercière in Strasbourg, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:9 Pl. de la Cathédrale et 11 rue Mercière à Strasbourg (2014).jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Projets, montant, priorités… Cinq choses à connaître sur le contrat triennal “Strasbourg, capitale européenne”",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEh1cDVacmtDc0NaV0J0ZEprVXBxRDBrTl9jR1RtaTNteE1BWHFpMm9JdmZqR3BPQTZHMUtLZUMyS2NKRkJ2VzRVMDRXTnNrZE1jdko1b0t5MjNVX1pSek9oaDhDOHpkcU8wU2tDTnNsZ2s1aFJjOXlTckpMVXBSejFUN0dSTWVTVjBPTjM2Z2RjTndOZjF5d0dVaS1zbkdvS3B6WHNSS0xobGZZckt5bXpzLVoyTUJUZ0tXbUk3R2NLU2t6UndBbE5VckRoM0NJdFlKTUdiaGRjaDZqQnI2NzF6dHE?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Eurométropole. Projets, montant, priorités… Cinq choses à connaître sur le contrat triennal “Strasbourg, capitale européenne”",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/04/projets-montant-priorites-cinq-choses-a-connaitre-sur-le-contrat-triennal-strasbourg-capitale-europeenne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

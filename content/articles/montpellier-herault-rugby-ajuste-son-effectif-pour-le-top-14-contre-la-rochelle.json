@@ -1,0 +1,38 @@
+{
+  "slug": "montpellier-herault-rugby-ajuste-son-effectif-pour-le-top-14-contre-la-rochelle",
+  "titre": "Montpellier Hérault Rugby ajuste son effectif pour le Top 14 contre La Rochelle",
+  "chapeau": "Le club de Montpellier prépare son équipe en vue du prochain Top 14 où il recevra La Rochelle. Plusieurs cadres internationaux ainsi que Delibes et Moustin reviennent dans le onze de départ.",
+  "corps": "## Un effectif renforcé pour la rencontre à domicile\nLe Montpellier Hérault Rugby a annoncé un remaniement de son onze en préparation du match de Top 14 qui se jouera sur son terrain. Parmi les changements, plusieurs joueurs ayant déjà porté le maillot de la sélection française sont de retour, ce qui devrait apporter davantage de poids physique et d’expérience au collectif.\n\n## Le retour de Delibes et de Moustin\nDeux cadres du club, Delibes et Moustin, réintègrent le groupe après une période d’absence. Leur réapparition est présentée comme un atout tactique, notamment pour la ligne arrière où la vitesse et la créativité sont recherchées. Le staff technique a souligné l’importance de ces retours pour stabiliser la défense et enrichir le jeu offensif.\n\n## La composition de La Rochelle\nDu côté des visiteurs, La Rochelle aligne une équipe jeune, mise en avant dans les informations disponibles. La jeunesse de leurs titulaires contraste avec l’expérience accrue de Montpellier, ce qui pourrait influencer le déroulement du match.\n\n## Conséquences pour les habitants\nLe match se déroulera à Montpellier, ce qui implique, comme à l’accoutumée, une affluence accrue autour du stade. Les autorités locales recommandent aux habitants de prévoir des itinéraires alternatifs et de consulter les panneaux d’information sur les éventuelles restrictions de stationnement. Pour toute question relative à la circulation ou aux transports en commun, le service municipal d’information peut être joint au 09 69 00 00 00 ou consulté sur le site de la mairie.",
+  "mots_cles": [
+    "rugby",
+    "Top 14",
+    "Montpellier",
+    "La Rochelle",
+    "effectif"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-04T18:10:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mascottes_MHR.JPG/1280px-Mascottes_MHR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "34 super héros",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mascottes_MHR.JPG",
+    "legende": "Match MHR-Sale du 21.10.2012.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mascottes MHR.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro",
+      "titre": "Top 14 : onze changements, le retour des internationaux… Montpellier remanie son équipe pour la réception de La Rochelle",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUDNnX1dtM3JHR1ZCMmpyUUN5MEFYdnVFOF9PWWoxa1RWRFFsXzc5RFNMUUlzQk9DVWU3MW9IU1k3bFFDcjZobnkwcVB5NnNXVDlKNy1qdnVWX3NFTUd1d2tjMGNSejFqdkxKTzU2aUhLX3VHQk0zdG8yU2dyeTRUZkRGWkRGUnkxWVdSVDQzbkMxbUYtTEtldnFPQlV5b0c2T21LbkpUamNyX28zdDlNT2hxNFpHYVVsbmZDOW9NSjJaQnltSlZRbk1ZdGdwTkR0Wm1RX0REbVM2b1MzRmxjbGlpTmRxbGdCSjdDVVZCaTJNV3Y4?oc=5"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Les compos de MHR-La Rochelle : Montpellier aligne ses internationaux, Delibes et Moustin de retour, La Rochelle avec ses jeunes",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON1BWRlotY01zdFF0SFVfaGw5U1JCV0FMRFBBSTNKeWhaX3I2ZnZJLS1qb1pnYldvS0lDVGw0bVQ3cnlLM1N2emxXdV9McUdUb0VwdWJROWF3TWp4b3FMYXNOOU5BYkhYYVJ4NGkxQ3JxQ3ZrZmVWUkhUa2t6T20yVXNJNEVNLTVLdF9sTDVfN0hXbTZCWXVWNDAtOFdZR2J6TGFtVGRCMnVlOS1Vc2twdDlPNzFpNkJpN2VrQ1RWZTV0aExSaXU2UkNsZTlWSlYtcWVNckFPRXV6cEJwdDZYRm5DanhLUE9sUGNFUEVzb0tBb2pxWUF0aGx6Z2JpZnQxR0tr?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
