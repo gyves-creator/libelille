@@ -1,0 +1,38 @@
+{
+  "slug": "aurelien-paret-peintre-cycliste-francais-diagnostique-d-un-lymphome",
+  "titre": "Aurélien Paret‑Peintre, cycliste français, diagnostiqué d’un lymphome",
+  "chapeau": "Le coureur français Aurélien Paret‑Peintre, 30 ans, a annoncé le 4 décembre 2026 son diagnostic de lymphome, une pathologie maligne des ganglions. Il poursuit actuellement un traitement médical tout en restant au sein de l’équipe Decathlon CMA CGM.",
+  "corps": "## Diagnostic annoncé\nLe coureur professionnel Aurélien Paret‑Peintre, qui évolue dans l’équipe Decathlon CMA CGM, a communiqué le vendredi 4 décembre que des examens médicaux avaient révélé une pathologie maligne des ganglions, désignée sous le terme de lymphome. Cette information a été diffusée par le club via ses réseaux officiels, confirmant ainsi la nature de la maladie sans fournir de précisions supplémentaires sur le stade ou le type histologique.\n\n## Traitement en cours\nSelon les déclarations de l’équipe, le cycliste de 30 ans a immédiatement entamé un protocole de traitement adapté à la maladie détectée. Aucun détail n’a été communiqué concernant les modalités thérapeutiques, les éventuels effets secondaires ou la durée prévue du suivi médical. L’annonce a toutefois été accompagnée d’un message de soutien de la part du staff et des partenaires, soulignant la volonté de l’athlète de poursuivre son combat contre la maladie.\n\n## Contexte médical du lymphome\nLe lymphome appartient à la catégorie des cancers du système lymphatique, qui comprend les ganglions, la rate, le thymus et la moelle osseuse. Il s’agit d’une maladie caractérisée par la prolifération anormale de cellules lymphocytaires. Les traitements usuels incluent la chimiothérapie, la radiothérapie ou, plus récemment, des thérapies ciblées et immunologiques. Le pronostic dépend du type de lymphome, de son stade au moment du diagnostic et de la réponse du patient aux soins.\n\n## Répercussions sportives\nEn l’absence d’informations précises sur la gravité du cas, il n’est pas possible de déterminer l’impact immédiat sur le calendrier de compétition de Paret‑Peintre. Le cyclisme professionnel exige une condition physique optimale, et la prise en charge d’un cancer peut entraîner des périodes d’arrêt ou d’ajustement des entraînements. L’équipe Decathlon CMA CGM a indiqué son soutien total à l’athlète, sans préciser les éventuelles adaptations prévues pour la saison à venir.",
+  "mots_cles": [
+    "Aurélien Paret‑Peintre",
+    "lymphome",
+    "cyclisme",
+    "Decathlon CMA CGM",
+    "cancer lymphatique"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-04T11:09:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aur%C3%A9lien_Paret-Peintre_%C3%A0_l%27issue_de_la_troisi%C3%A8me_%C3%A9tape_du_Tour_de_l%27Ain_2017_%C3%A0_Oyonnax.jpg/1280px-Aur%C3%A9lien_Paret-Peintre_%C3%A0_l%27issue_de_la_troisi%C3%A8me_%C3%A9tape_du_Tour_de_l%27Ain_2017_%C3%A0_Oyonnax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Aur%C3%A9lien_Paret-Peintre_%C3%A0_l%27issue_de_la_troisi%C3%A8me_%C3%A9tape_du_Tour_de_l%27Ain_2017_%C3%A0_Oyonnax.jpg",
+    "legende": "Aurélien Paret-Peintre à l'issue de la troisième étape du Tour de l'Ain 2017 à Oyonnax.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Aurélien Paret-Peintre à l'issue de la troisième étape du Tour de l'Ain 2017 à Oyonnax.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Cyclisme : le coureur français Aurélien Paret-Peintre diagnostiqué d'une pathologie maligne des ganglions",
+      "url": "https://www.lefigaro.fr/sports/cyclisme/cyclisme-le-coureur-francais-aurelien-paret-peintre-diagnostique-d-une-pathologie-maligne-des-ganglions-20261204"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Le coureur français Aurélien Paret-Peintre annonce être atteint d'un cancer du système lymphatique",
+      "url": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-francais-aurelien-paret-peintre-annonce-etre-atteint-d-un-cancer-du-systeme-lympathique_8314104.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
