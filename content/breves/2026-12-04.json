@@ -127,5 +127,24 @@
     "titres_sources": [
       "Ethiopie : des réformes constitutionnelles ouvrent la voie à un élargissement des pouvoirs du premier ministre, Abiy Ahmed"
     ]
+  },
+  {
+    "titre": "Biathlon – Sprint de Hochfilzen : victoire de Lisa Vittozzi",
+    "texte": "Lisa Vittozzi a remporté le sprint de la Coupe du monde de biathlon à Hochfilzen, en Autriche. La Française Océane Michelon s’est classée troisième, derrière la Norvégienne Maren Kirkeeide.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T12:15:32+00:00",
+    "titres_sources": [
+      "Biathlon : Lisa Vittozzi remporte de justesse le sprint à Hochfilzen, Océane Michelon sur le podium",
+      "Océane Michelon termine troisième du sprint d'Hochfilzen sur la deuxième étape de Coupe du monde de biathlon"
+    ]
+  },
+  {
+    "titre": "CHU de Bordeaux : données compromises révisées à près de 4 millions",
+    "texte": "L’expertise en cours sur l’intrusion informatique du CHU de Bordeaux indique que près de quatre millions de personnes sont concernées. L’enquête précise que les premières estimations évoquaient seulement 30 gigaoctets de données.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-04T12:15:32+00:00",
+    "titres_sources": [
+      "Les données de près de quatre millions de personnes concernées par le piratage du CHU de Bordeaux fin novembre"
+    ]
   }
 ]

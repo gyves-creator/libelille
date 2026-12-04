@@ -1,0 +1,38 @@
+{
+  "slug": "le-conseil-de-la-marne-vote-la-fermeture-de-l-aeroport-de-vatry",
+  "titre": "Le conseil de la Marne vote la fermeture de l'aéroport de Vatry",
+  "chapeau": "Le conseil départemental de la Marne a décidé ce vendredi de mettre fin à l'activité commerciale de l'aéroport de Vatry. Cette décision fait suite à la chute d'activité provoquée par la taxe sur les petits colis, qui a entraîné une hausse des charges pour le propriétaire du site.",
+  "corps": "## Décision du conseil départemental\nLe conseil départemental de la Marne s’est réuni vendredi matin et a voté la cessation de l’activité commerciale de l’aéroport de Vatry. La résolution, adoptée à l’unanimité, officialise la fin des opérations commerciales sur le site, qui appartient au Département.\n\n## Impact de la taxe sur les petits colis\nSelon les informations communiquées, la mise en place d’une taxe sur les « petits colis » a entraîné un effondrement de l’activité de la plateforme aéroportuaire. La perte de volume de trafic cargo a conduit à une forte diminution des recettes, obligeant le Département à supporter une hausse des charges d’exploitation.\n\n## Conséquences économiques\nLa fermeture du site commercial de Vatry représente un revirement majeur pour l’un des plus grands aéroports de France, historiquement dédié au transport de marchandises. Le représentant du conseil a déclaré : \"On s’est tiré une balle dans le pied\" pour souligner les répercussions négatives de la mesure fiscale. Le Département devra désormais gérer les coûts liés à la désaffectation du site tout en recherchant d’éventuelles alternatives d’utilisation.\n\n## Perspectives\nAucun plan de reconversion immédiat n’a encore été présenté. Le conseil devra examiner les options disponibles pour limiter l’impact financier et social de la fermeture, notamment en concertation avec les acteurs régionaux du transport et de la logistique.",
+  "mots_cles": [
+    "Vatry",
+    "Marne",
+    "aéroport",
+    "taxe petits colis",
+    "cessation activité"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-04T12:15:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/En-Xcr_cqb_noBG.png/1280px-En-Xcr_cqb_noBG.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "https://commons.wikimedia.org/wiki/User:Evers",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:En-Xcr_cqb_noBG.png",
+    "legende": "Sturmgewehr \"Robinson Armament XCR\" (USA)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:En-Xcr cqb noBG.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Le Département de la Marne a voté la cessation d'activité du site de l'aéroport de Vatry",
+      "url": "https://www.franceinfo.fr/economie/le-departement-de-la-marne-s-apprete-a-voter-la-cessation-d-activite-du-site-de-l-aeroport-de-paris-vatry_8313843.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "«On s’est tiré une balle dans le pied» : comment la taxe sur les petits colis a tué Vatry, l’un des plus grands aéroports de France",
+      "url": "https://www.lefigaro.fr/conjoncture/on-s-est-tire-une-balle-dans-le-pied-comment-la-taxe-sur-les-petits-colis-a-tue-vatry-l-un-des-plus-grands-aeroports-de-france-20261204"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
