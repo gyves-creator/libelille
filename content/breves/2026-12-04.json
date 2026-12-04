@@ -305,5 +305,24 @@
       "Andreas Malm, militant anticapitaliste et propalestinien, expulsé de France vers la Suède",
       "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède"
     ]
+  },
+  {
+    "titre": "Stade Toulousain aligne Ramos, Jelonch et Graou contre le Racing 92",
+    "texte": "Le Stade Toulousain, quadruple champion de France, a laissé la plupart de ses internationaux au repos et aligne Thomas Ramos, Anthony Jelonch et le remplaçant Graou contre le Racing 92. Cette composition témoigne d’une rotation d’effectif avant la réception du club parisien.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T18:39:35+00:00",
+    "titres_sources": [
+      "Top 14 : le Stade Toulousain avec Ramos et Jelonch, Graou remplace Dupont",
+      "Le Stade Toulousain avec Ramos et Jelonch, Graou remplace Dupont"
+    ]
+  },
+  {
+    "titre": "Le bitcoin chute sous les 50 000 $ pour la première fois depuis 2024",
+    "texte": "Aux alentours de 18 h10 GMT, le bitcoin s’échangeait à 49 851 $, soit une baisse de 7,12 % et le plus bas niveau enregistré depuis août 2024. Cette chute marque une nouvelle étape de forte volatilité du marché des cryptomonnaies.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-04T18:39:35+00:00",
+    "titres_sources": [
+      "Cryptomonnaies : en forte baisse, le bitcoin repasse sous les 50.000 dollars pour la première fois depuis 2024"
+    ]
   }
 ]
