@@ -1,0 +1,38 @@
+{
+  "slug": "banquet-du-canon-francais-a-vannes-securite-renforcee",
+  "titre": "Banquet du Canon français à Vannes : sécurité renforcée",
+  "chapeau": "Le banquet du Canon français, qui doit rassembler entre deux et trois mille participants, se tiendra le samedi 5 décembre à Vannes, dans le Morbihan. Les autorités ont prévu un dispositif de sécurité très important et ont limité la manifestation des opposants à un rassemblement statique éloigné du lieu de l’événement.",
+  "corps": "## Organisation du banquet\nLe rassemblement, baptisé \"Banquet du Canon français\", est prévu pour le samedi 5 décembre à Vannes. Les organisateurs anticipent la présence de 2 000 à 3 000 personnes, voire près de trois mille selon les différentes estimations. L’événement, qui se déroule dans la ville du Morbihan, a suscité une forte mobilisation d’opposants, notamment des syndicats et d’autres organisations qui souhaitent manifester contre le banquet.\n\n## Mesures de sécurité renforcées\nFace à la perspective d’une manifestation, le préfet du Morbihan a annoncé la mise en place d’un dispositif de sécurité « extrêmement important ». Cette décision s’inscrit dans la continuité des mesures prises après les débordements observés à Biarritz le 28 novembre, qui ont conduit les autorités à renforcer la surveillance des rassemblements similaires. Le dispositif comprend notamment une présence accrue des forces de l’ordre et des moyens de contrôle du public.\n\n## Encadrement de la manifestation opposée\nLes organisateurs de la manifestation ont vu leur demande de défilé refusée. Les autorités ont autorisé uniquement un rassemblement statique, à une distance suffisante du lieu du banquet, afin d’éviter tout risque de débordement. Cette restriction vise à garantir la sécurité des participants du banquet tout en permettant l’expression du droit de manifester, dans le respect des consignes de maintien de l’ordre.\n\n## Contexte et enjeux\nLe banquet du Canon français s’inscrit dans un contexte où les rassemblements publics sont scrutés de près, notamment après les incidents de Biarritz. Les organisateurs du banquet cherchent à assurer le bon déroulement de l’événement malgré la présence d’opposants, tandis que les syndicats et organisations qui appellent à la manifestation le font en raison de leurs désaccords avec le caractère du rassemblement. La décision de limiter la manifestation à un rassemblement statique reflète la volonté des autorités de concilier liberté d’expression et sécurité publique.",
+  "mots_cles": [
+    "Banquet",
+    "Canon français",
+    "Vannes",
+    "sécurité",
+    "manifestation"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-04T15:19:47+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vannes_montage.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Foxpry",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vannes_montage.png",
+    "legende": "jetée de Conleau à Vannes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vannes montage.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Le banquet du Canon français placé sous haute surveillance à Vannes",
+      "url": "https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-place-sous-haute-surveillance-a-vannes_8314476.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Banquet du Canon français à Vannes : le préfet du Morbihan prévoit un dispositif de sécurité « extrêmement important »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/banquet-du-canon-francais-a-vannes-le-prefet-du-morbihan-prevoit-un-dispositif-de-securite-extremement-important_6818214_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

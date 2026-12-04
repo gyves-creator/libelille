@@ -1,0 +1,38 @@
+{
+  "slug": "pompiers-de-nantes-saint-nazaire-et-chateaubriant-deposent-leurs-casques-en-prot",
+  "titre": "Pompiers de Nantes, Saint‑Nazaire et Châteaubriant déposent leurs casques en protestation",
+  "chapeau": "Dans trois villes de la Loire‑Atlantique, des sapeurs‑pompiers ont laissé leurs casques sur le sol pour attirer l’attention sur le manque de moyens. Le geste, purement symbolique, ne perturbe pas le service d’incendie mais vise à susciter une réponse des autorités.",
+  "corps": "## Un geste symbolique dans plusieurs communes\nDans la matinée du 4 décembre, des dizaines de sapeurs‑pompiers de Nantes, de Saint‑Nazaire et de Châteaubriant ont déposé leurs casques sur le sol, au sein de leurs casernes respectives. Cette mise en scène, réalisée en groupe, constitue une forme de protestation pacifique destinée à signaler le sentiment d’insuffisance des moyens matériels et humains mis à leur disposition. Aucun incident n’a été signalé et les services d’urgence sont restés pleinement opérationnels pendant l’action.\n\n## Les raisons de la mobilisation\nLes pompiers invoquent un « silence de l’État » et une difficulté croissante à assurer leurs missions face à des effectifs jugés insuffisants et à un équipement parfois vieillissant. Le dépôt des casques, objet emblématique de la profession, sert à rendre visible ce malaise auprès du grand public et des décideurs. Aucun porte‑parole officiel n’a encore commenté la démarche, et aucune mesure concrète n’a été annoncée à ce jour.\n\n## Impact pour les habitants\nPour les riverains, l’action ne modifie pas l’accès aux secours : le numéro d’appel d’urgence national (112) reste le même et les interventions continuent comme d’habitude. Les autorités locales invitent les citoyens à rester vigilants et à signaler toute situation d’urgence de façon habituelle.\n\n## Informations pratiques\nEn cas d’incident, les habitants doivent composer le 112, numéro d’urgence gratuit, disponible 24 h/24. Pour suivre l’évolution de la situation ou obtenir des précisions, le site internet du Service départemental d’incendie et de secours de la Loire‑Atlantique propose une rubrique actualités et les coordonnées des services d’incendie de chaque commune.",
+  "mots_cles": [
+    "pompiers",
+    "protestation",
+    "moyens",
+    "Loire-Atlantique",
+    "casques"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-04T15:20:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Logo_transparent_du_Service_D%C3%A9partemental_d%27Incendie_et_de_Secours_de_Loire-Atlantique.png/1280px-Logo_transparent_du_Service_D%C3%A9partemental_d%27Incendie_et_de_Secours_de_Loire-Atlantique.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Service Départemental d'Incendie et de Secours de Loire-Atlantique",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_transparent_du_Service_D%C3%A9partemental_d%27Incendie_et_de_Secours_de_Loire-Atlantique.png",
+    "legende": "Logo transparent du Service Départemental d'Incendie et de Secours de Loire-Atlantique",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Logo transparent du Service Départemental d'Incendie et de Secours de Loire-Atlantique.png"
+  },
+  "sources": [
+    {
+      "media": "infos-media-nantes.fr",
+      "titre": "À Nantes, Saint-Nazaire et Châteaubriant, des casques au sol pour alerter sur les moyens des pompiers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWENIYUpFVTJwVUtZcjgwU3dUZEItZ0RqZkpiZHgwbmFfZEloOWF1WnBBWF9ZZ3BXYkJRRmhub0NQa0NicWpfU1BmZUNBWnRNNVFXQkxhUnQ1XzFydmRSdGVSS1ZkYlhEUllhc3JETnlfQkEyV3ZIV3Q4VmhxTUp4OXN6VERPOFVpN05fb0hNOEZhVFhpa2hoT0FkZ0dOUEJhSmhpR2JYN2NMNWRWd0tTcHRTdmlkUQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Les pompiers déposent leurs casques en signe de protestation et pour demander des moyens, à Nantes, Saint-Nazaire et Châteaubriant",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdGRCcVRaTTN4RnNQWXZoR3FDQjlxV1VSRmgtZlRLQVBqY2o3TE9GaUNqT3lDZjhic0Q4NkVub3ZkamR3Y282ZW1KTWVEWDlLemdHckxBVmVhOHRLMkgyVFdTLTh6X0lYUi1BU2dPR001QlJfOFA4MEFpSXJ5Z3lnS2lRVGNLbERNZjdkMk5GYUVWUzIyLWNzVzdqN2c4M1MxaWU5d01wWUo3V2hpNGZYdTY0bE9ZTllmYjFZN2lBbTZTMGJnZmlISnpMVGRCMzZ2VGN2MWRPX2l5akJPcFBybDdzaDY1ZmRRWTN5T0QzeVlkM2gwUllieEpqWE9vSkF5T2xMOXJJcENmX1N5YnFibTRBcWhSS1NWc2p6NGszZGY5c29GSFVBMTY0LTkxbUhOc1AxTw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

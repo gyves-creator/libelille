@@ -205,5 +205,24 @@
       "🎂 France 24 fête ses 20 ans cette semaine !",
       "🎉 France 24 fête ses 20 ans cette semaine !"
     ]
+  },
+  {
+    "titre": "Roumanie, 20 ans d’UE sous pression russe",
+    "texte": "La Roumanie devrait célébrer son vingtième anniversaire d’adhésion à l’Union européenne, le 1 janvier 2007, soit 37 ans après la chute du régime Ceaușescu. Un reportage se rend sur place pour analyser les enjeux du pays, pilier à l’est de l’UE et confronté à des pressions russes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-04T15:20:19+00:00",
+    "titres_sources": [
+      "La Roumanie célèbre ses vingt ans dans l'UE sous pression russe (partie 1)",
+      "La Roumanie célèbre ses vingt ans dans l'UE sous pression russe (partie 2)"
+    ]
+  },
+  {
+    "titre": "Europe prévoit de durcir les sanctions contre la flotte fantôme russe",
+    "texte": "Les pays européens envisageraient de durcir les sanctions contre la flotte russe dite « fantôme », utilisée pour contourner les embargos sur le pétrole. Cette mesure viserait à freiner le financement du conflit en Ukraine.",
+    "rubrique": "international",
+    "publie_le": "2026-12-04T15:20:19+00:00",
+    "titres_sources": [
+      "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe"
+    ]
   }
 ]
