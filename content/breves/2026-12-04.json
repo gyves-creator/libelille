@@ -146,5 +146,24 @@
     "titres_sources": [
       "Les données de près de quatre millions de personnes concernées par le piratage du CHU de Bordeaux fin novembre"
     ]
+  },
+  {
+    "titre": "Le BHV Marais devrait rouvrir ce samedi",
+    "texte": "Le BHV Marais, fermé depuis le 9 novembre pour des raisons d’assurance et de travaux, devrait rouvrir ce samedi matin, selon un courrier adressé aux salariés. Cette réouverture intervient alors que le magasin est en redressement judiciaire.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-04T12:48:33+00:00",
+    "titres_sources": [
+      "Le BHV Marais, fermé depuis le 9 novembre, rouvrira samedi",
+      "Fermé depuis près d’un mois, le BHV Marais rouvrira ce samedi matin, annonce la direction aux salariés"
+    ]
+  },
+  {
+    "titre": "La France envisagerait de soutenir le FSD de Tesla",
+    "texte": "La France devrait soutenir le déploiement du système de conduite assistée Full Self‑Driving de Tesla lors du vote européen du 15 décembre, a indiqué le ministre des Transports. Cette décision fait suite à des essais sur route menés par les services français.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-04T12:48:33+00:00",
+    "titres_sources": [
+      "Tesla FSD : la France change d’avis et soutiendra son déploiement au vote européen"
+    ]
   }
 ]
