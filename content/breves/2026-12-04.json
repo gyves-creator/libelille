@@ -54,5 +54,23 @@
     "titres_sources": [
       "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi 7 décembre"
     ]
+  },
+  {
+    "titre": "Commission d’enquête sur les violences du 17 octobre fragilisée",
+    "texte": "Selon le suivi parlementaire, la commission serait affaiblie par des tensions politiques, la présence des députés socialistes, écologistes et du bloc central diminuant, tandis que les membres de LFI en feraient un nouveau champ de confrontation. Le rapport devrait être publié avant fin février 2027.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-04T09:22:21+00:00",
+    "titres_sources": [
+      "Violences du 17 octobre : la commission d’enquête parlementaire fragilisée par les tensions politiques"
+    ]
+  },
+  {
+    "titre": "David Amiel défend réforme de l’abattement dans le budget 2027",
+    "texte": "Le ministre David Amiel aurait indiqué que la réforme de l’abattement de 10 % était indispensable à la fiscalité des retraités, lors de l’émission « 7.40 » du 4 décembre. Il aurait évoqué les économies et incidents liés au déplacement de Jordan Bardella en Guadeloupe.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-04T09:22:21+00:00",
+    "titres_sources": [
+      "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités"
+    ]
   }
 ]

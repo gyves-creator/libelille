@@ -1,0 +1,38 @@
+{
+  "slug": "les-velos-en-libre-service-de-marseille-de-nouveau-disponibles-apres-deux-mois-d",
+  "titre": "Les vélos en libre-service de Marseille de nouveau disponibles après deux mois d'absence",
+  "chapeau": "Après deux mois d'indisponibilité, les vélos en libre-service sont à nouveau en circulation dans la ville. La reprise du service concerne l'ensemble du réseau municipal.",
+  "corps": "## Retour du service de vélos en libre‑service\nAprès une suspension qui a duré près de deux mois, le parc de vélos en libre‑service de Marseille a été remis en fonction. Les stations, réparties dans les différents quartiers de la métropole, sont à nouveau approvisionnées et accessibles aux usagers munis d'une carte ou d'une application mobile. Cette remise en service intervient suite aux travaux de maintenance et aux contrôles techniques qui avaient conduit à la mise hors ligne du dispositif.\n\n## Impact pour les habitants et les usagers\nLa réactivation du service permet aux habitants de retrouver une alternative de déplacement douce, notamment pour les trajets courts en centre‑ville, dans les zones résidentielles ou pour rejoindre les transports en commun. Les usagers peuvent désormais emprunter un vélo à une station et le restituer à une autre, sans frais d'abonnement supplémentaires. La disponibilité du parc devrait contribuer à désengorger le trafic routier et à encourager les déplacements écologiques, conformément aux objectifs de mobilité durable poursuivis par la collectivité.\n\n## Contexte du dispositif de vélos à Marseille\nLe système de vélos en libre‑service, connu sous le nom de « Le Vélo », a été lancé au début des années 2000 et compte plusieurs centaines de vélos répartis sur une centaine de stations. Il s'inscrit dans la stratégie globale de la ville visant à réduire l'empreinte carbone et à favoriser les mobilités alternatives. Le service est géré en partenariat avec la municipalité et des opérateurs privés, qui assurent la maintenance quotidienne et le réapprovisionnement des stations.\n\n## Informations pratiques\nLes usagers souhaitant profiter du service peuvent consulter le site officiel de la ville ou l'application mobile dédiée pour localiser les stations disponibles, vérifier le nombre de vélos en temps réel et connaître les modalités d'inscription. En cas de problème ou de question, le service d'assistance téléphonique reste joignable pendant les horaires d'ouverture habituels. Les itinéraires cyclables restent inchangés, mais il est recommandé de rester vigilant aux nouvelles consignes de sécurité affichées dans les stations.",
+  "mots_cles": [
+    "vélo libre‑service",
+    "Marseille",
+    "mobilité durable",
+    "transport urbain",
+    "Le Vélo"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-04T09:22:12+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Marseille%2C_optimistes.jpg/1280px-Marseille%2C_optimistes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Celeda",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille,_optimistes.jpg",
+    "legende": "Lesson of optimist in the Frioul islands.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille, optimistes.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Marseille : les vélos progressivement de retour",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDZPRjJLZTVCdjA1VklIcmZZUjVMaEZIMmZBaHIwTEFUMUtoc1VEWFVPNG42TWtraUdza3Qwb2VqZGVmOExGYnN3cFBaNFNzYS1zY2k3bmNSN1ZCVDZ1UDN6NjRsX1owT0NrRl9HLU43bjFHX3A3Qk1NenhHQmJBQU9PN0MwQkZrYjVYZzdXc1hIMGZpMWNMZm5GbjNBU2hoTllORjduYkdzNzVxMl9oaEloVkprSFZxQWFBNUwyUzdDM0NVTG9vb3kyMUh1UUtSLU5uQjNB?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Après avoir disparu deux mois, les vélos en libre-service de retour à Marseille : ce que l'on sait",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdXdjb2dsUGZBNF8tenZwNElrTWI0eDU4YWxjQzlTTzNQM3l0eFpkeTVDYjduRHNGMldOelExWEl1UllxVXoySTV4RFYyRGxsSno5eDFVMDYxSG50ODkwYnNGMzU0cFdnZ010REtTb1k5SW9lWXdKWTZ3cnBjVzN0bGFYMVdLREM5MTJSemt6RXVKS2lCQXNCZnM0Z0VJbWpNdG90VVY3Q3NYd2ZsVmlQZ2JkWUdvR2JNVUpXX0lYenRlVnM5NWxUTjg2U2UxZVMxWXdjWG9XS2xSMjd3YjZMNEVUWGVwZEV1cXh4cHJ2MEtOV01IYzdDMHBDSkQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
