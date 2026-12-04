@@ -343,5 +343,24 @@
     "titres_sources": [
       "Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne"
     ]
+  },
+  {
+    "titre": "Michel Platini réclame 50 à 55 M€ à la FIFA",
+    "texte": "L’ancien président de l’UEFA aurait demandé à la FIFA entre 50 et 55 millions d’euros, correspondant à des salaires théoriques depuis 2015 et aux frais de justice. Une audience de mise en état est prévue mardi à Marseille.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T19:50:51+00:00",
+    "titres_sources": [
+      "Foot : Michel Platini réclame plus de 50 millions d'euros à la Fifa",
+      "Michel Platini réclame près de 55 millions d’euros à la FIFA de Gianni Infantino"
+    ]
+  },
+  {
+    "titre": "PSG affronte Toulouse, 13e journée de Ligue 1, vendredi 20h45",
+    "texte": "Le Paris Saint-Germain, privé d’options offensives, se rend à Toulouse pour le match de la 13e journée de Ligue 1 vendredi soir. Une défaite pourrait compromettre son avance avant la Ligue des champions.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T19:50:51+00:00",
+    "titres_sources": [
+      "EN DIRECT – Toulouse-PSG : décimés en attaque, les Parisiens ne doivent pas faire d’écart avant la Ligue des champions"
+    ]
   }
 ]
