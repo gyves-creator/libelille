@@ -1,0 +1,33 @@
+{
+  "slug": "debat-energetique-2027-nucleaire-geothermie-et-renouvelables-en-lice",
+  "titre": "Débat énergétique 2027 : nucléaire, géothermie et renouvelables en lice",
+  "chapeau": "Un nouveau dossier propose des repères chiffrés pour alimenter le débat sur le mix énergétique français à l’horizon 2027. Les options étudiées portent sur la relance du nucléaire, le développement de la géothermie et l’expansion des énergies renouvelables.",
+  "corps": "## Un éclairage chiffré pour un débat stratégique\nUn document récemment publié, intitulé « Les idées claires pour 2027 », rassemble les principaux indicateurs nécessaires à la discussion sur les sources d’énergie que la France pourra mobiliser dans les années à venir. Il se veut un outil d’aide à la décision, en présentant les avantages et les contraintes de trois piliers potentiels du futur mix énergétique : le nucléaire, la géothermie et les énergies renouvelables.\n\n## Le nucléaire, un levier historique remis en question\nLe nucléaire constitue aujourd’hui la majeure partie de la production d’électricité française. Le dossier interroge la possibilité de relancer ou d’étendre ce secteur afin de garantir la sécurité d’approvisionnement et la maîtrise des émissions de CO₂. Les données présentées permettent de comparer la capacité installée, les coûts d’investissement et les délais de mise en service avec ceux des alternatives.\n\n## Géothermie et renouvelables : des alternatives en développement\nParallèlement, le texte examine le potentiel de la géothermie, une source encore marginale mais jugée prometteuse pour la production de chaleur et d’électricité bas carbone. Les chiffres fournis détaillent les zones géographiques où le sous‑sol est le plus favorable, ainsi que les investissements nécessaires pour passer d’une phase de démonstration à une exploitation à grande échelle.\n\nLes énergies renouvelables – solaire, éolien, hydraulique – sont également au cœur de l’analyse. Le dossier indique les capacités installées actuelles, les objectifs de croissance et les contraintes liées à l’intermittence et à l’acceptabilité locale. Les comparaisons chiffrées visent à éclairer les choix entre diversification du parc énergétique et renforcement du parc existant.\n\n## Vers une décision éclairée\nEn l’absence de chiffres détaillés dans ce résumé, le document invite les parlementaires, les acteurs du secteur et le grand public à s’appuyer sur les données consolidées pour orienter les politiques publiques. Il souligne que la transition énergétique implique des arbitrages entre sécurité d’approvisionnement, maîtrise des coûts, impact environnemental et acceptabilité sociétale. Le débat, qui s’inscrit dans le cadre de la stratégie énergétique nationale, devra donc s’appuyer sur une analyse rigoureuse des scénarios présentés.\n\nCe recueil de données constitue ainsi une étape importante pour structurer le dialogue autour du futur énergétique de la France, en offrant un socle commun de référence aux différents protagonistes du secteur.",
+  "mots_cles": [
+    "mix énergétique",
+    "nucléaire",
+    "géothermie",
+    "énergies renouvelables",
+    "France"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-04T05:23:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Crew_of_a_Sherman-tank_south_of_Vaucelles.jpg/1280px-Crew_of_a_Sherman-tank_south_of_Vaucelles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Crew_of_a_Sherman-tank_south_of_Vaucelles.jpg",
+    "legende": "Canadian crew of a Sherman-tank, south of Vaucelles near Caen (Calvados, Basse-Normandie, France), during the battle of Normandy in June 1944.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Crew of a Sherman-tank south of Vaucelles.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

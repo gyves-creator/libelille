@@ -1,0 +1,32 @@
+{
+  "slug": "commemoration-de-malraux-et-enjeux-culturels-a-l-approche-de-la-presidentielle-2",
+  "titre": "Commémoration de Malraux et enjeux culturels à l'approche de la présidentielle 2027",
+  "chapeau": "À cinq mois du premier tour de la présidentielle 2027, la commémoration du cinquantième anniversaire de la mort d'André Malraux relance le débat sur la politique culturelle. Le ministre de la Culture de la Vᵉ République, dont les ambitions mêlaient création artistique et préservation du patrimoine, est rappelé comme point de référence.",
+  "corps": "## Une commémoration qui fait écho aux débats actuels\nLe 4 décembre 2026, les médias ont souligné le cinquantième anniversaire du décès d'André Malraux, figure emblématique du ministère de la Culture sous la Vᵉ République. Cette date marque une occasion de revenir sur les grandes lignes de son action, notamment son souhait d’allier soutien à la création et protection du patrimoine.\n\n## Les ambitions de Malraux, entre création et patrimoine\nMalraux, alors ministre, avait exprimé la volonté de favoriser le développement des créateurs tout en plaçant la sauvegarde du patrimoine au cœur de la politique culturelle. Son approche visait à concilier l’innovation artistique avec la conservation des monuments et sites historiques, considérés comme des repères de l’identité nationale.\n\n## Le patrimoine comme priorité politique aujourd’hui\nDans le contexte de la campagne présidentielle, le patrimoine apparaît comme un sujet prioritaire pour le Rassemblement national et une partie de la droite. Selon Michel Guerrin, rédacteur en chef au « Monde », ces formations politiques perçoivent les créateurs comme des adversaires, privilégiant une politique de protection du patrimoine au détriment d’une politique de soutien à la création contemporaine.\n\n## Implications pour le débat électoral\nÀ l’approche du scrutin, la mise en avant du patrimoine par certains candidats pourrait influencer les programmes culturels présentés. La référence à Malraux sert de repère historique pour évaluer les propositions actuelles, en soulignant la tension entre la défense du patrimoine et le soutien aux créateurs. Les électeurs sont ainsi invités à considérer comment ces deux dimensions seront articulées dans les projets des différents partis.",
+  "mots_cles": [
+    "André Malraux",
+    "patrimoine",
+    "création artistique",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-04T05:23:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg/1280px-Andr%C3%A9_Malraux%2C_Pic%2C_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Roger Pic",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Malraux,_Pic,_22.jpg",
+    "legende": "André Malraux en 1974.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:André Malraux, Pic, 22.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
