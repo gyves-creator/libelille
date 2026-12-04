@@ -1,0 +1,32 @@
+{
+  "slug": "debat-ia-du-grand-palais-les-cinq-candidats-a-la-presidentielle-2027-echangent",
+  "titre": "Débat IA du Grand Palais : les cinq candidats à la présidentielle 2027 échangent",
+  "chapeau": "Le 4 décembre 2026, cinq prétendants à la présidentielle de 2027 se sont réunis au Grand Palais pour discuter de l’intelligence artificielle. Tous ont souligné la nécessité d’une IA souveraine, tout en exprimant des nuances quant à son encadrement.",
+  "corps": "## Un rendez‑vous programmé autour de l’intelligence artificielle\nLe Grand Palais, à Paris, a accueilli vendredi 4 décembre un débat télévisé diffusé par BFM‑TV, intitulé « Adopt AI ». L’événement, prévu à 14 h 30, a réuni les cinq principaux candidats à l’élection présidentielle de 2027. Parmi eux, Marine Le Pen (Rassemblement national), Bruno Retailleau (Les Républicains), Gabriel Attal (Renaissance), Édouard Philippe (Horizons) et Raphaël Glucksmann (Place publique).\n\n## Convergence sur la souveraineté numérique\nAu cours des échanges, chaque participant a reconnu l’importance d’une intelligence artificielle maîtrisée par la France, voire l’ensemble de l’Union européenne. Cette notion d’« IA souveraine » renvoie à la volonté de garantir que les technologies critiques restent sous contrôle national, afin d’éviter une dépendance exclusive aux acteurs étrangers. Les candidats ont toutefois fait remonter des divergences quant aux moyens de parvenir à cet objectif, sans que les propos exacts ne soient détaillés dans les dépêches.\n\n## Divergences de points de vue et perspectives politiques\nSi l’accord général sur la souveraineté a été souligné, les positions diffèrent sur les modalités de régulation, d’investissement public et de coopération internationale. Les représentants des différents partis ont ainsi pu exposer leurs priorités respectives, reflétant les orientations idéologiques de leurs formations. Aucun des candidats n’a présenté de proposition chiffrée ou de calendrier précis lors de ce débat, les discussions restant à ce stade descriptives.\n\n## Enjeux pour la campagne présidentielle\nCe débat constitue l’une des premières occasions où les futurs chefs d’État abordent collectivement la question de l’intelligence artificielle, un sujet qui s’inscrit désormais au cœur des programmes électoraux. La présence de toutes les principales formations montre que la question technologique transcende les clivages traditionnels et pourrait influencer les orientations politiques à l’approche du premier tour de l’élection de 2027. Les électeurs sont invités à suivre les prochains entretiens et à consulter les informations officielles pour connaître les modalités de vote et d’inscription, disponibles sur service‑public.gouv.fr.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "intelligence artificielle",
+    "débat politique",
+    "IA souveraine"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-04T19:18:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Le_Grand_Palais_depuis_le_pont_Alexandre_III_%C3%A0_Paris.jpg/1280px-Le_Grand_Palais_depuis_le_pont_Alexandre_III_%C3%A0_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eric Pouhier",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Grand_Palais_depuis_le_pont_Alexandre_III_%C3%A0_Paris.jpg",
+    "legende": "The Grand Palais as seen from the Alexandre III bridge, in Paris , France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Le Grand Palais depuis le pont Alexandre III à Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
