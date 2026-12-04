@@ -362,5 +362,24 @@
     "titres_sources": [
       "EN DIRECT – Toulouse-PSG : décimés en attaque, les Parisiens ne doivent pas faire d’écart avant la Ligue des champions"
     ]
+  },
+  {
+    "titre": "John Bolton condamné à six mois de prison pour rétention de documents",
+    "texte": "L’ancien conseiller de l’ex‑président Donald Trump, John Bolton, a été condamné à six mois de prison pour rétention de documents classés défense nationale. Il avait plaidé coupable en juin dans le cadre d’un accord prévoyant une peine maximale de cinq ans.",
+    "rubrique": "international",
+    "publie_le": "2026-12-04T20:59:07+00:00",
+    "titres_sources": [
+      "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+      "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison"
+    ]
+  },
+  {
+    "titre": "PSG l’emporte largement face à Toulouse au Stadium",
+    "texte": "Le Paris Saint‑Germain a battu Toulouse lors de la 13e journée de Ligue 1, vendredi soir au Stadium. La rencontre s’est soldée par une victoire nette des Parisiens.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-04T20:59:07+00:00",
+    "titres_sources": [
+      "EN DIRECT – Toulouse-PSG : impeccable, Paris écœure le TFC au Stadium"
+    ]
   }
 ]
