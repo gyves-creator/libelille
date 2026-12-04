@@ -109,5 +109,23 @@
     "titres_sources": [
       "Les 5 vélos électriques reconditionnés du jour (un joli Velo de Ville à courroie à 1 899 € au lieu de 5 592 € dans le lot)"
     ]
+  },
+  {
+    "titre": "OCDE relève prévision de croissance mondiale 2026, baisse pour la France",
+    "texte": "L'OCDE indique que la croissance économique mondiale devrait être révisée à la hausse pour 2026. Elle anticipe une décélération de la croissance française, évoquant des finances publiques fragiles, un processus budgétaire difficile et une incertitude électorale comme risques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-04T11:41:22+00:00",
+    "titres_sources": [
+      "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France"
+    ]
+  },
+  {
+    "titre": "Réformes constitutionnelles en Éthiopie renforcent le pouvoir du Premier ministre Abiy Ahmed",
+    "texte": "Des réformes constitutionnelles en Éthiopie ouvrent la voie à un élargissement des prérogatives du Premier ministre Abiy Ahmed. En fonction depuis 2018, il pourrait être élu président par le Parlement, majoritairement contrôlé par son parti, ce qui augmenterait encore son pouvoir.",
+    "rubrique": "international",
+    "publie_le": "2026-12-04T11:41:22+00:00",
+    "titres_sources": [
+      "Ethiopie : des réformes constitutionnelles ouvrent la voie à un élargissement des pouvoirs du premier ministre, Abiy Ahmed"
+    ]
   }
 ]
