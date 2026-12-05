@@ -1,0 +1,43 @@
+{
+  "slug": "lycee-jean-monnet-de-montpellier-passe-en-distanciel-des-le-7-decembre",
+  "titre": "Lycée Jean-Monnet de Montpellier passe en distanciel dès le 7 décembre",
+  "chapeau": "Le lycée Jean-Monnet, dernier établissement du secteur toujours perturbé, ferme ses portes et bascule vers l'enseignement à distance à compter du lundi 7 décembre. Cette décision fait suite à de nouveaux blocages et incidents sur le site.",
+  "corps": "## Retour en distanciel à compter du 7 décembre\nLes autorités éducatives ont annoncé que, dès le lundi 7 décembre, les cours du lycée Jean-Monnet seront dispensés en distanciel. Cette mesure intervient après une série de blocages et d’incidents qui ont conduit à la fermeture de l’établissement, le rendant le dernier du réseau montpelliérain à rester ouvert malgré les perturbations. Les élèves devront ainsi suivre les programmes via les plateformes numériques habituelles, conformément aux consignes émises par l’établissement.\n\n## Impact sur les élèves et les familles\nLa fermeture du lycée implique une réorganisation immédiate des emplois du temps pour les élèves, leurs parents et le personnel enseignant. Les familles sont invitées à consulter les espaces numériques du lycée pour connaître les modalités d’accès aux cours, les horaires de connexion et les éventuelles consignes spécifiques. Aucun détail supplémentaire n’a été fourni concernant les raisons précises des incidents ou les mesures de sécurité envisagées.\n\n## Informations pratiques et suivi\nPour toute question relative à l’organisation du distanciel, les élèves et leurs parents peuvent se référer au site internet du lycée ou contacter le service d’accueil téléphonique de l’établissement. Les autorités locales restent attentives à l’évolution de la situation et pourraient communiquer de nouvelles directives si les conditions le nécessitent. En attendant, les transports scolaires et les services de restauration sur le site restent suspendus jusqu’à nouvel ordre.",
+  "mots_cles": [
+    "Lycée Jean-Monnet",
+    "distanciel",
+    "Montpellier",
+    "blocages",
+    "éducation"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-05T13:14:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Juvignac_FontDespierreSud_06092009.JPG/1280px-Juvignac_FontDespierreSud_06092009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sebjarod",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Juvignac_FontDespierreSud_06092009.JPG",
+    "legende": "In the North of Juvignac , Hérault , France, the Southern side of Font Despierre (2nd ground) viewed from the North of the precedent area on the road, the Heights of Fontcaude. The street in-between p",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Juvignac FontDespierreSud 06092009.JPG"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Lycée Jean-Monnet à Montpellier : retour en distanciel dès le 7 décembre après de nouveaux blocages et incidents",
+      "url": "https://www.midilibre.fr/2026/12/05/lycee-jean-monnet-a-montpellier-retour-en-distanciel-des-le-7-decembre-apres-de-nouveaux-blocages-et-incidents-13686952.php"
+    },
+    {
+      "media": "La Gazette de Montpellier",
+      "titre": "Montpellier : suite aux blocages, le lycée Jean-Monnet de nouveau fermé à partir de lundi",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd0s3RHI1RVplZm9pMGpmaWZ0cUFUcmFVODlicDNMZFNJamdrSVFtcWljc1NVZzV5dWt6Y0VhSWlKTG5uQ3lZbmk3ekZCekdRTjZRdy1HVFNfQkhSZDdLd3oxTkgwQ3dEX3BYUklFUTNMYUpseU5DM1haeExneE13TUEzZldKY0ZxTFRNOWhhS08yTER6MzJmNEZ3UUhwZVN4cEtXOElGQktpQVhBVzF0aFVUbzMtYlh3S29xaGRObzlBZ25CeVJfYW9BcHNiVk5zMzJTSVJ6N0RHeDYz?oc=5"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Lycée Jean-Monnet à Montpellier : retour en distanciel dès le 7 décembre après de nouveaux blocages et incidents",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaEszSEYxN3B4UWxqaDFnQ2RHUHlkUnl3X3VoekVZTGEwWUVyNUVDdGlxQWlrUk5BMDB6MEtmOF9BZ1dGR2ZWWUw4Rm5jOUQtU2ZSWVlZc0lZVWlfMG5RTFpkaFJDbktDR0JJVG5RS3dpeDRIV19adWlOVUlSOWdYNUc2c1FZUEYwajR4bTRhWmR0WllsUkVpeVJlOHl5VWJFNkNKN201VEY2eXNRc25tTGMydDk2MEV4TVNIS1MyUGxUYThKQUtOb0hwcTRZN1UtSEhYNGVMTkQ4RDZzSXdsY2VMWnBScFEtbmpjZ3pRd0o?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
