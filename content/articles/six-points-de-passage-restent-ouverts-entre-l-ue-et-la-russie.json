@@ -1,0 +1,33 @@
+{
+  "slug": "six-points-de-passage-restent-ouverts-entre-l-ue-et-la-russie",
+  "titre": "Six points de passage restent ouverts entre l'UE et la Russie",
+  "chapeau": "L’Estonie a clôturé ses postes‑frontières avec la Russie, réduisant à six le nombre de points de passage terrestres entre l’Union européenne et Moscou. La Lettonie, la Lituanie et la Pologne maintiennent ces traversées, mais imposent des restrictions importantes.",
+  "corps": "## Fermeture des postes estoniens\nLes autorités estoniennes ont décidé de fermer leurs points de contrôle frontaliers avec la Russie, mettant fin aux traversées terrestres depuis le pays balte. Cette mesure intervient dans un contexte de tension accrue, Moscou étant accusé de mener une guerre hybride contre les États membres de l’UE.\n\n## Les trois pays qui conservent des passages\nÀ la suite de cette fermeture, seuls six postes‑frontières demeurent opérationnels entre l’Union européenne et la Russie. Ils sont répartis entre la Lettonie, la Lituanie et la Pologne, qui continuent d’autoriser le trafic transfrontalier. Les autorités de ces trois États ont indiqué que les passages restent ouverts, mais que des restrictions importantes sont appliquées afin de contrôler les flux de personnes et de marchandises.\n\n## Restrictions appliquées\nLes restrictions mentionnées concernent, sans précision détaillée, le renforcement des contrôles douaniers et de sécurité, ainsi que des limitations quant aux types de marchandises autorisées. Les gouvernements concernés n’ont pas publié de liste exhaustive des mesures, laissant entendre que les conditions d’accès sont susceptibles d’évoluer en fonction de l’évolution de la situation sécuritaire.\n\n## Conséquences pour le trafic transfrontalier\nLa réduction du nombre de points de passage affecte les échanges commerciaux et les déplacements de particuliers entre l’Europe et la Russie. Les opérateurs logistiques et les voyageurs doivent désormais se concentrer sur les postes situés en Lettonie, Lituanie et Pologne, ce qui peut entraîner des délais supplémentaires et des coûts accrus. Aucun chiffre officiel n’a été communiqué sur l’impact immédiat de ces restrictions, mais les acteurs concernés s’attendent à une adaptation de leurs circuits habituels.\n\n## Perspective régionale\nCette évolution s’inscrit dans une dynamique plus large de renforcement des frontières extérieures de l’UE face aux menaces perçues. La fermeture estonienne et les restrictions imposées par les pays voisins illustrent la volonté des États membres de sécuriser leurs frontières tout en maintenant un nombre limité de points d’accès pour préserver les flux économiques essentiels.",
+  "mots_cles": [
+    "frontière UE-Russie",
+    "Estonie",
+    "passages terrestres",
+    "restrictions",
+    "sécurité"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-05T06:10:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/European_Union_Georgia_Locator_2013_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Oguzkaan76",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Union_Georgia_Locator_2013_(cropped).png",
+    "legende": "europe",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:European Union Georgia Locator 2013 (cropped).png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
+      "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
