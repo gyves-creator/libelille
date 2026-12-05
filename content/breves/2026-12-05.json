@@ -372,5 +372,23 @@
     "titres_sources": [
       "Bundesliga : porté par un excellent Patrik Schick, Leverkusen renverse Mönchengladbach"
     ]
+  },
+  {
+    "titre": "Aston Villa obtient un nul improbable contre Crystal Palace",
+    "texte": "Après avoir mené 3-0, Crystal Palace a concédé un match nul face à Aston Villa, qui se prépare à affronter le PSG en Premier League. Le résultat inattendu relance les espoirs de l’équipe anglaise.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T17:29:47+00:00",
+    "titres_sources": [
+      "Premier League : futur adversaire du PSG, Aston Villa miraculé contre Crystal Palace"
+    ]
+  },
+  {
+    "titre": "Grève des remorqueurs français reconduite dans les grands ports",
+    "texte": "Les marins remorqueurs ont prolongé leur grève dans les principaux ports français, affectant les activités portuaires. Un délégué de la CGT à Marseille a indiqué que la mobilisation vise à faire entendre leurs revendications malgré son impact négatif.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-05T17:29:47+00:00",
+    "titres_sources": [
+      "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports"
+    ]
   }
 ]
