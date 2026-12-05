@@ -128,5 +128,23 @@
     "titres_sources": [
       "En Gambie, l’ombre de l’ancien dictateur Yahya Jammeh plane sur la présidentielle du 5 décembre"
     ]
+  },
+  {
+    "titre": "Controverse en Finlande : appel à manifester contre les data‑centers",
+    "texte": "Il semblerait que le Premier ministre Alexander Stubb, qui défend l’implantation de data‑centers, suscite des critiques. Des militants d’une ONG environnementale envisagent une manifestation le dimanche 6 décembre devant le palais présidentiel, lieu des festivités de l’indépendance.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-05T10:04:10+00:00",
+    "titres_sources": [
+      "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique"
+    ]
+  },
+  {
+    "titre": "Présidentielle : Mélenchon organise un meeting au Havre le 5 décembre",
+    "texte": "Il semblerait que Jean‑Luc Mélenchon, leader de La France Insoumise, tienne un meeting samedi 5 décembre au Havre. Cette ville, dirigée par le candidat Édouard Philippe, voit ses intentions électorales affaiblies selon les sondages.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-05T10:04:10+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre"
+    ]
   }
 ]

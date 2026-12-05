@@ -1,0 +1,38 @@
+{
+  "slug": "violence-a-domicile-d-un-couple-de-retraites-a-castelnau-d-estretefonds",
+  "titre": "Violence à domicile d'un couple de retraités à Castelnau-d'Estrétefonds",
+  "chapeau": "Un couple de retraités aurait été agressé dans son domicile de Castelnau-d'Estrétefonds, à proximité de Toulouse, au mois de mars 2026. Les faits, rapportés comme une tentative de vol d’or, ont déclenché une enquête de la police locale.",
+  "corps": "## Des faits graves signalés dans la commune\nIl aurait été rapporté qu’en mars 2026, deux personnes âgées, retraitées, ont subi une violente intrusion dans leur résidence située à Castelnau-d'Estrétefonds, commune limitrophe de Toulouse. Des individus non identifiés seraient entrés chez eux, les auraient menottés, frappés, étranglés et menacés afin de les contraindre à remettre de l’or qu’ils possédaient, selon les informations disponibles.\n\n## Enquête et mesures de sécurité\nLes forces de l’ordre ont ouvert une enquête pour identifier les auteurs de ces actes. Aucun suspect n’a été nommé à ce jour et les autorités insistent sur le respect de la présomption d’innocence. La police invite les riverains à rester vigilants, à signaler tout comportement suspect et à sécuriser leurs habitations, notamment en verrouillant les accès et en installant éventuellement des systèmes d’alarme.\n\n## Conséquences pour les habitants\nAucun service public ou transport n’a été directement impacté par cet incident. Cependant, la communauté locale a été alertée de la nécessité d’une vigilance accrue, surtout dans les zones résidentielles isolées. Les habitants sont encouragés à consulter le site internet de la mairie ou à appeler le numéro d’urgence de la police nationale (17) pour toute information complémentaire.\n\n## Informations pratiques\nEn cas d’urgence ou de suspicion d’intrusion, le numéro d’appel gratuit de la police nationale reste le 17. La mairie de Castelnau-d'Estrétefonds met à disposition un point d’information sur son site officiel, où les résidents peuvent suivre l’évolution de l’enquête et obtenir des conseils de prévention.",
+  "mots_cles": [
+    "violence domestique",
+    "Castelnau-d'Estrétefonds",
+    "police",
+    "sécurité",
+    "enquête"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-05T10:04:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Castelnau-d%27Estr%C3%A9tefonds.jpg/1280px-Castelnau-d%27Estr%C3%A9tefonds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castelnau-d%27Estr%C3%A9tefonds.jpg",
+    "legende": "Castelnau-d'Estrétefonds .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Castelnau-d'Estrétefonds.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Le calvaire d'un couple de retraités, torturé par des inconnus : ils ont fait irruption chez eux près de Toulouse pour chercher de l'or",
+      "url": "https://www.ladepeche.fr/2026/12/05/le-calvaire-dun-couple-de-retraites-torture-par-des-inconnus-ils-ont-fait-irruption-chez-eux-pres-de-toulouse-pour-chercher-de-lor-13686030.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Le calvaire d'un couple de retraités, torturé par des inconnus : ils ont fait irruption chez eux près de Toulouse pour chercher de l'or",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVXliWFFZZllxSFk4X2JpWmFqSm1IaENSQ1BQNUtWM2V4NTRLaW9RektoTHZTd1loZzhvbGNvdy0xVlJKNkhkNHBUa0s0RENlLTVuQkxyOTFaRTRqVWJ6RXdxX2c4WnFHLVRGQ0xCbEZyVjhxYjhXaEVaaUN4bmJab0xIN0JlYzNCSTJDZ1FDb3VPUE1SOWxYUG1LRGxSMXhxandyMklSZ01HQjZzOHRJVEVVVXF1OUxTS25rTXAwSUc0ZHhHYTRTQllTdE1ZSWx3WU5kZjQ0RnpOTFdzTDhEVGx2TTBtUE9JelhsVVJibUxGLXh6bEN2cGx6YlJmaHEwbjZ2YWhSazZIY0U?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

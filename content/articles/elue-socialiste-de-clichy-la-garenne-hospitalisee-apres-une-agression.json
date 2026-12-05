@@ -1,0 +1,38 @@
+{
+  "slug": "elue-socialiste-de-clichy-la-garenne-hospitalisee-apres-une-agression",
+  "titre": "Élue socialiste de Clichy-la-Garenne hospitalisée après une agression",
+  "chapeau": "Julie Martinez, candidate socialiste aux municipales 2026, a été transportée à l'hôpital après une agression devant son domicile. L'incident intervient dans le cadre d'un différend avec le maire Rémi Muzeau et d'une enquête judiciaire sur des soupçons de fraude électorale.",
+  "corps": "## Contexte politique local\nClichy-la-Garenne, commune de la petite couronne parisienne, se prépare à l'élection municipale de 2026. Le maire en exercice, Rémi Muzeau, appartient à la droite, tandis que Julie Martinez représente l'opposition socialiste. Les tensions entre les deux camps se sont intensifiées au cours des dernières semaines, notamment en raison d'une procédure judiciaire en cours concernant des accusations de fraude électorale visant un adjoint au maire.\n\n## Détails de l'agression\nL'agression s'est déroulée devant la résidence de Julie Martinez, alors enceinte de six mois. L'agresseur l'aurait menacée de viol avant de la frapper, la contraignant à être hospitalisée. Aucun autre détail sur l'identité de l'agresseur n'a été communiqué. L'événement a été signalé aux autorités locales, qui ont ouvert une enquête.\n\n## Réactions et suites judiciaires\nLes services de police ont confirmé la prise en charge de l'affaire, mais n'ont pas encore publié de conclusions. La procédure judiciaire relative aux soupçons de fraude électorale, déjà en cours, reste distincte de l'agression, bien que les deux affaires se déroulent dans le même contexte politique. Aucun élément ne permet d'établir un lien direct entre les deux investigations.\n\n## Implications pour la campagne municipale\nL'incident survient à un moment critique de la campagne, alors que les candidats intensifient leurs actions de terrain. La situation pourrait influencer le climat électoral dans la commune, mais aucune indication officielle ne prévoit de report ou de modification du calendrier électoral. Les autorités locales appellent au calme et à la conformité avec les procédures légales en cours.",
+  "mots_cles": [
+    "Clichy-la-Garenne",
+    "Julie Martinez",
+    "agression",
+    "municipales 2026",
+    "fraude électorale"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-05T10:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%C3%89gliseclichyjpg.jpg/1280px-%C3%89gliseclichyjpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Parisette",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89gliseclichyjpg.jpg",
+    "legende": "Eglise Saint-Vincent de Paul à Clichy (Hauts-de Seine)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Égliseclichyjpg.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+      "url": "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée à la suite d’une agression devant son domicile",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
