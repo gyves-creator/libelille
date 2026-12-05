@@ -336,5 +336,23 @@
     "titres_sources": [
       "EN DIRECT - Lille-Auxerre : avec Mbappé, les Nordistes veulent revenir sur le podium"
     ]
+  },
+  {
+    "titre": "Attaque russe de grande envergure fait huit morts en Ukraine",
+    "texte": "Des frappes russes ont tué huit personnes à Kiev, Kaniv et Zaporijia, selon le président Volodymyr Zelensky. Les images de ces attaques ont été diffusées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T16:29:31+00:00",
+    "titres_sources": [
+      "Les images des frappes russes qui ont fait au moins huit morts en Ukraine"
+    ]
+  },
+  {
+    "titre": "Victoire de la droite et de l'extrême droite en Espagne, Vox rejoint le gouvernement",
+    "texte": "La droite et l'extrême droite ont gagné les élections en Espagne, ouvrant la porte à l'entrée du parti Vox au gouvernement, cinquante ans après la mort de Franco. Des historiens y voient une menace pour la mémoire du régime franquiste depuis les années 2000.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T16:29:31+00:00",
+    "titres_sources": [
+      "La victoire de la droite et de l'extrême droite en Espagne, signe d'une \"régression mémorielle\" sur la période franquiste"
+    ]
   }
 ]
