@@ -53,5 +53,24 @@
     "titres_sources": [
       "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »"
     ]
+  },
+  {
+    "titre": "Mike Waltz nommé porte-parole de la Maison Blanche",
+    "texte": "Le président Donald Trump a désigné Mike Waltz, ambassadeur des États‑Unis auprès de l’ONU, comme nouveau porte‑parole de la Maison Blanche à compter du 1er janvier. Il avait quitté le poste de conseiller à la sécurité nationale en mai 2025 après une fuite d’informations classifiées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T07:23:55+00:00",
+    "titres_sources": [
+      "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+      "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche"
+    ]
+  },
+  {
+    "titre": "Nvidia signale d’importantes faiblesses de contrôle",
+    "texte": "Le groupe Nvidia a indiqué avoir détecté d’importantes lacunes dans ses procédures de contrôle interne. Selon l’entreprise, le PDG Jensen Huang n’a pas déclaré certaines liaisons et la direction aurait manqué d’établir le ton adéquat.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T07:23:55+00:00",
+    "titres_sources": [
+      "Le géant des puces électroniques Nvidia dit avoir \"identifié des faiblesses importantes\" dans ses procédures de contrôle"
+    ]
   }
 ]

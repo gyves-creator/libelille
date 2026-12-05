@@ -1,0 +1,42 @@
+{
+  "slug": "meteo-du-samedi-5-decembre-2026-a-marseille-previsions-publiees",
+  "titre": "Météo du samedi 5 décembre 2026 à Marseille : prévisions publiées",
+  "chapeau": "Des prévisions météorologiques pour le samedi 5 décembre 2026 ont été diffusées pour Marseille et son agglomération. Les habitants sont invités à consulter les services officiels pour connaître les détails et les éventuelles consignes.",
+  "corps": "## Publication des prévisions\nPlusieurs organismes ont publié, à l'approche du week‑end, leurs prévisions pour le samedi 5 décembre 2026 à Marseille. Les titres des bulletins indiquent clairement qu'ils concernent la ville et les communes environnantes, sans toutefois préciser les paramètres climatiques attendus.\n\n## Absence de détails dans les dépêches\nLes résumés associés aux titres ne comportent aucune information chiffrée (température, précipitations, vent). En conséquence, aucun élément concret ne peut être transmis aux lecteurs au sujet des conditions attendues ce jour‑là. Cette absence de données oblige les habitants à se référer aux sites institutionnels, tels que Météo‑France, pour obtenir les valeurs exactes.\n\n## Conseils pratiques aux Marseillais\nEn attendant la diffusion de données précises, il est recommandé de vérifier régulièrement les bulletins météo en ligne ou via les applications mobiles officielles. En cas d'alerte météo, les autorités locales peuvent publier des consignes spécifiques, notamment concernant la circulation ou les transports en commun. Le numéro d'information météorologique national (09 72 71 71 71) reste disponible pour toute question urgente.\n\n## Contexte saisonnier\nEn décembre, la région méditerranéenne connaît habituellement des températures modérées, avec des épisodes de pluie plus fréquents que pendant l'été. Cette tendance générale, bien connue, rappelle l'importance de se préparer à d'éventuels changements de conditions, même en l'absence de prévisions détaillées pour le jour précis.",
+  "mots_cles": [
+    "météo",
+    "Marseille",
+    "prévisions",
+    "décembre 2026"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-05T07:23:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Marseille_lettrage.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "GladysC",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_lettrage.png",
+    "legende": "Marseille au lever du jour, sur le Vieux Port, avec le lettrage en premier plan et la Bonne Mère en arrière plan.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille lettrage.png"
+  },
+  "sources": [
+    {
+      "media": "Météocity",
+      "titre": "Marseille : prévisions météo du samedi 5 décembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkhRQVdxWnMtRk4tdkljWjVCMlZZUWppd25kS3R1Q2k5STZOMXJVRmxQNE9JMzdTUEt1bjJiV2xYbW1TRVhGZ1EtYlVLM0xXSndOeG1aYi04VXhjZEdTdXRqSVFVOGMxVEpOZERKNDgtMnlRQjlwRE9EYURaNzZIOV94b0tibTFOaVRMZDVrbHhTTi01d25SOVFrdXVVTkpGb1ZkOEZR?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Météo. Les prévisions météorologiques du samedi 5 décembre 2026 à Marseille et ses environs",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUJUN2wwR3VSeURra2ZKbEtMb05VX051V08tOFl3S2xrb2h4Z2R1V2RHUXhjQ3R5X2NmNmNvWFlEa3JYZXkyd013ckVtQXNHSFE2ZVFWV0JYekxxcFZiek9KQVZNbTlRQkY2WmpTd1d3RVhJYm9lTHhOT2M0aFM4MXpRQ1hUSUdkaU1PbGxkT0RUVHpLUmlIdmNGWWRiLURYRmtZbUQ5di0xMnE1cFVKRC1YQzlZTHhwSWdPRkdhODRfeTYzUkVwZ1RIZEl2OUkzWXZOUTdhOGs?oc=5"
+    },
+    {
+      "media": "20 Minutes",
+      "titre": "Prévisions météo du samedi 5 décembre 2026 à Marseille",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcnFZN1VndmR3Wll4dWlWaVFQLW12THVKd2tvaEFyUUltMWFCc3hRc0VMeC1PTF92OVRuNWd1NUtLZGdyR1ZDVGdwdkc0S3gtbU9xb0F4bGtOTzFUa0dpbGFmWndXUVRmU1F4Mkx1WV9aVnlMWWloQlhhWmZiOE9ydDJjWDZyRXBGVi1fSzVqczRsazNZM0dwUV9PSnNlS1dmOFAyc25lTG8zeXpBY3VCWTBNelcxRVE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

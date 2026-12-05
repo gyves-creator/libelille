@@ -1,0 +1,38 @@
+{
+  "slug": "concerts-a-paris-saxophones-a-la-gaite-lyrique-et-megadeth-au-zenith",
+  "titre": "Concerts à Paris : saxophones à la Gaîté Lyrique et Megadeth au Zénith",
+  "chapeau": "Deux grands concerts sont annoncés pour 2026 dans la capitale : un programme de saxophones à la Gaîté Lyrique et un concert du groupe de métal Megadeth au Zénith. Les billets sont déjà en vente et les habitants peuvent se renseigner dès maintenant.",
+  "corps": "## Un programme de saxophones à la Gaîté Lyrique\nLa Gaîté Lyrique, espace dédié aux arts numériques et à la musique contemporaine, prépare un concert d’ensemble de saxophones. L’événement, prévu pour l’année 2026, s’inscrit dans la programmation habituelle du lieu, qui accueille régulièrement des projets musicaux innovants. Les places sont disponibles via la billetterie officielle du théâtre, avec la possibilité de réserver en ligne ou de se rendre aux guichets. Les informations relatives aux dates précises, aux tarifs et aux modalités de réservation sont consultables sur le site de la Gaîté Lyrique.\n\n## Megadeth au Zénith de Paris\nLe Zénith, salle de spectacles d’envergure située dans le 19ᵉ arrondissement, a annoncé la tenue d’un concert du groupe américain Megadeth. Ce groupe, pionnier du thrash metal, attire chaque année un public nombreux. Les billets sont déjà en vente et peuvent être achetés sur les plateformes de billetterie habituelles ou directement auprès du service de billetterie du Zénith. Aucun détail supplémentaire sur le programme ou les horaires n’a été communiqué, les spectateurs sont invités à vérifier les informations actualisées sur le site du Zénith.\n\n## Informations pratiques pour les Parisiens\nLes deux manifestations sont ouvertes au public et nécessitent une réservation préalable, les places étant limitées. Pour la Gaîté Lyrique, le service de billetterie peut être joint par téléphone au numéro indiqué sur le site officiel, tandis que le Zénith propose une ligne d’assistance dédiée aux réservations. Les sites internet respectifs offrent également la possibilité de s’inscrire à des listes d’attente ou de recevoir des alertes en cas de nouvelles dates. Les habitants souhaitant se déplacer en transport en commun peuvent consulter les itinéraires habituels du métro et du bus, aucune modification de service n’ayant été annoncée pour ces événements.\n\nEn résumé, deux concerts majeurs sont programmés à Paris en 2026, l’un dans un lieu culturel dédié à la création contemporaine, l’autre dans une salle de grande capacité. Les résidents sont encouragés à se procurer leurs billets rapidement afin de garantir leur présence.",
+  "mots_cles": [
+    "concerts",
+    "Paris",
+    "billetterie",
+    "musique",
+    "événements"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-05T07:23:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/La_Ga%C3%AEt%C3%A9_Lyrique_en_2021.jpg/1280px-La_Ga%C3%AEt%C3%A9_Lyrique_en_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "La Gaîté Lyrique",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Ga%C3%AEt%C3%A9_Lyrique_en_2021.jpg",
+    "legende": "La Gaîté Lyrique in 2021",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Gaîté Lyrique en 2021.jpg"
+  },
+  "sources": [
+    {
+      "media": "jds.fr",
+      "titre": "Concert Concert d'ensemble de saxophones à la Gaîté Lyrique à Paris 2026 : places, billetterie, dates, réservations...",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlNmLXNWR1ZVV2pHTmJvR0R0TnY5RGExS3kxbFdta2FlTF9ycEFzUlJmTmFHbEc0aXM2UmVTUTdQSGZoQUVaa2xmZ2xNdGl2WTcxMzlRVWV6bkhzUFFXOExxcW5zR3Zleml5VGVzc2RhZzhITHVMdU1mcWZtcmpCc3hEbVhpTmNpMUJuLWgxUEdkeUlkRUZiSERNQQ?oc=5"
+    },
+    {
+      "media": "OUI FM",
+      "titre": "Megadeth : Gagnez vos places pour leur concert au Zénith de Paris !",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjJpUnIzZWRlYzVlS3NGS19ZWTI4OGRxZ0oxdXA5eDJPVDd0aWloa1V4MGswS2NiUC1OVzhNbDNsTEFjWmZaSUQxVy1VZlhhWFlvd2xqRWVxaE1Sa2lRQU9XWFoyY1NvOTd4ajZHQWcwN1dJS2d1ZVBiZy1NUXBSbHJfQ0YwajJ0M0oxaQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
