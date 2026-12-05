@@ -517,5 +517,24 @@
     "titres_sources": [
       "\"Le prix des hôtels peut être multiplié par trois\" : au Japon, les couleurs de l'automne attirent des millions de touristes chaque année"
     ]
+  },
+  {
+    "titre": "Inondations et glissements à São Miguel : 5 blessés, 90 à reloger",
+    "texte": "Des pluies torrentielles ont provoqué des inondations et des glissements de terrain sur l'île de São Miguel, aux Açores, causant plusieurs blessés et des dégâts matériels. Cinq personnes sont blessées, des habitations et véhicules endommagés, et près de 90 résidents devront être relogés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T21:28:45+00:00",
+    "titres_sources": [
+      "Nombreux blessés et voitures emportées au Portugal",
+      "\"Tout a été emporté. C'est une catastrophe\" : plusieurs blessés et des voitures emportées par les eaux au Portugal"
+    ]
+  },
+  {
+    "titre": "Usage de l'IA dans l'immobilier : quelles limites juridiques ?",
+    "texte": "L'intelligence artificielle est de plus en plus employée pour estimer la valeur des biens immobiliers proposés à la vente ou à la location. Cette pratique suscite des interrogations quant aux limites juridiques applicables aux agences immobilières.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-05T21:28:45+00:00",
+    "titres_sources": [
+      "Des appartements trop beaux pour être vrais"
+    ]
   }
 ]
