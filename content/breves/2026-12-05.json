@@ -297,5 +297,26 @@
     "titres_sources": [
       "Marion Maréchal, artisane de la rencontre entre Marine Le Pen et Giorgia Meloni, cherche sa place dans la campagne présidentielle"
     ]
+  },
+  {
+    "titre": "Report du coup d’envoi United-Coventry, bus bloqué par supporters",
+    "texte": "Le coup d’envoi du match United-Coventry a été reporté après que des supporters ont bloqué le car des joueurs. Le club, proche de la zone de relégation, subit la colère des fans mécontents des résultats et de la direction.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T15:26:43+00:00",
+    "titres_sources": [
+      "Premier League : après une manifestation de supporters, le coup d’envoi de Manchester United-Coventry «reporté»",
+      "Le coup d'envoi de Manchester United-Coventry reporté après une manifestation de supporters ayant bloqué la route du bus mancunien",
+      "Premier League : des supporters de Manchester United bloquent le car des joueurs"
+    ]
+  },
+  {
+    "titre": "Isack Hadjar obtient sa première pole position à Abu Dhabi",
+    "texte": "Le pilote français Isack Hadjar a réalisé le meilleur temps lors des qualifications du Grand Prix d’Abu Dhabi, décrochant ainsi sa première pole position en Formule 1. Il devance le nouveau champion du monde Kimi Antonelli, marquant une performance notable pour l’écurie Red Bull.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T15:26:43+00:00",
+    "titres_sources": [
+      "Formule 1 : Isack Hadjar s’offre la première pole position de sa carrière",
+      "Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1"
+    ]
   }
 ]
