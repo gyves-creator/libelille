@@ -1,0 +1,20 @@
+[
+  {
+    "titre": "Le beurre gourmet séduit les touristes en France",
+    "texte": "Il semblerait que les épiceries françaises élargissent leurs rayons pour répondre à une demande croissante de beurre aromatisé, tel que truffé, à l’ail des ours ou au yuzu. Les visiteurs achètent ces produits comme souvenirs gourmands, loin des versions industrielles.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-05T05:14:00+00:00",
+    "titres_sources": [
+      "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent"
+    ]
+  },
+  {
+    "titre": "Villani alerte sur l’impact de l’IA sur les mathématiques",
+    "texte": "Il aurait indiqué que, depuis six mois, l’intelligence artificielle résout de multiples problèmes mathématiques, marquant, selon lui, un changement irréversible de l’ère disciplinaire. Il préconise de retaper le grand édifice mathématique, de la base jusqu’au sommet.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-05T05:14:00+00:00",
+    "titres_sources": [
+      "Cédric Villani, médaille Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »"
+    ]
+  }
+]

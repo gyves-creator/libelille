@@ -1,0 +1,33 @@
+{
+  "slug": "melenchon-glucksmann-et-roussel-s-affrontent-a-distance-entre-le-havre-paris-et",
+  "titre": "Mélenchon, Glucksmann et Roussel s'affrontent à distance entre Le Havre, Paris et Avion",
+  "chapeau": "Le 5 décembre 2026, trois candidats de la droite et de la gauche françaises ont participé à des meetings virtuels simultanés. Jean‑Luc Mélenchon, Raphaël Glucksmann et Fabien Roussel ont présenté leurs programmes depuis Le Havre, Paris et Avion, respectivement.",
+  "corps": "## Des meetings synchronisés à l'ère du numérique\nLe soir du 5 décembre, les plateformes de diffusion en ligne ont accueilli trois réunions publiques distinctes, toutes organisées à distance. Jean‑Luc Mélenchon, porte‑parole de La France insoumise, a animé son meeting depuis Le Havre, tandis que Raphaël Glucksmann, candidat du Parti socialiste et de Place publique, s’est exprimé depuis Paris. Fabien Roussel, représentant du Parti communiste français, a quant à lui pris le micro depuis la petite ville d’Avion. Les trois interventions ont été diffusées en direct, permettant aux électeurs de suivre les discours sans déplacement.\n\n## Une dynamique contrastée entre les candidats\nAu cours de son allocution, Mélenchon a affiché une assurance notable, insistant sur la continuité de son programme et la capacité de La France insoumise à porter un projet de transformation sociale. Son ton, résolument affirmatif, a été souligné comme une volonté de consolider son positionnement au sein de la campagne. De son côté, Glucksmann a cherché à franchir un cap décisif, visant à se placer comme le troisième acteur majeur du scrutin présidentiel. Son discours a mis en avant la nécessité d’élargir la base électorale du Parti socialiste et de Place publique, tout en se démarquant des deux premiers candidats. Roussel, présent depuis Avion, a rappelé les piliers du programme communiste, insistant sur la défense des travailleurs et la relance industrielle, sans toutefois être décrit comme dominant la scène.\n\n## Le contexte de la campagne présidentielle\nCes meetings s’inscrivent dans le cadre de la campagne présidentielle de 2027, où les candidats multiplient les rencontres virtuelles pour toucher un électorat de plus en plus connecté. L’usage de la diffusion à distance permet de réduire les coûts logistiques et de limiter les déplacements, tout en offrant une visibilité nationale. La compétition entre Mélenchon, Glucksmann et Roussel reflète la fragmentation de la gauche française, chaque formation cherchant à se distinguer sur des thématiques communes telles que la justice sociale, la transition écologique et la souveraineté économique.\n\n## Perspectives pour les prochains jours\nLes performances respectives de ces meetings seront évaluées à l’aune des retours d’audience et des réactions sur les réseaux sociaux. Mélenchon semble vouloir capitaliser sur son assurance affichée, tandis que Glucksmann mise sur une progression notable pour s’imposer comme le troisième poids fort de la campagne. Roussel continue de défendre son approche traditionnelle, en attendant de mesurer l’impact de son intervention depuis Avion. Les prochains rendez‑vous électoraux, tant physiques que numériques, détermineront la capacité de chaque candidat à convertir ces dynamiques en soutien concret auprès des électeurs.",
+  "mots_cles": [
+    "Jean‑Luc Mélenchon",
+    "Raphaël Glucksmann",
+    "Fabien Roussel",
+    "meeting à distance",
+    "campagne présidentielle 2027"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-05T05:13:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jean-Luc_M%C3%A9lenchon_pixel_art_portrait.png/1280px-Jean-Luc_M%C3%A9lenchon_pixel_art_portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Original: Unknown author Unknown author ; New version: OmegaFallon",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Luc_M%C3%A9lenchon_pixel_art_portrait.png",
+    "legende": "Illustration of Jean-Luc Mélenchon in pixel art, 5 colors, warez, EGA, lofi, portrait, bust, 8 bit",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jean-Luc Mélenchon pixel art portrait.png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
