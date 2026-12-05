@@ -445,5 +445,23 @@
     "titres_sources": [
       "Premier League : après trois mois sans victoire, les Red Devils retrouvent le sourire face à Coventry"
     ]
+  },
+  {
+    "titre": "Multiplex Ligue 1 : 13e journée, Paris FC, Lens, Monaco au programme",
+    "texte": "Quatre rencontres de la 13e journée de Ligue 1 seront diffusées en multiplex ce samedi, dont Paris FC, Lens et Monaco, qui doivent se relancer ou confirmer leurs performances.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T19:40:10+00:00",
+    "titres_sources": [
+      "EN DIRECT - Multiplex Ligue 1 : le Paris FC doit se relancer, Monaco et Lens pour confirmer"
+    ]
+  },
+  {
+    "titre": "Exécution de Nidal Hasan par peloton au Texas, première depuis 1945",
+    "texte": "Le soldat Nidal Hasan a été exécuté par peloton d’exécution au Texas, marquant la première utilisation de cette méthode par l’armée américaine depuis 1945. L’affaire rappelle la dernière exécution militaire, celle d’un déserteur français à la fin de la Seconde Guerre mondiale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T19:40:10+00:00",
+    "titres_sources": [
+      "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945"
+    ]
   }
 ]
