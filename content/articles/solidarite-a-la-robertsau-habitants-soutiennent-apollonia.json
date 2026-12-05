@@ -1,0 +1,38 @@
+{
+  "slug": "solidarite-a-la-robertsau-habitants-soutiennent-apollonia",
+  "titre": "Solidarité à la Robertsau : habitants soutiennent Apollonia",
+  "chapeau": "Le samedi 5 décembre, des dizaines d’habitants du quartier nord de Strasbourg se sont réunis dans le froid pour soutenir l’espace culturel Apollonia, menacé de liquidation judiciaire. Cette mobilisation reflète l’attachement du quartier à ce lieu dédié aux activités artistiques et communautaires.",
+  "corps": "## Une réunion citoyenne face à la menace de liquidation\n\nDans le quartier de la Robertsau, au nord de Strasbourg, plusieurs dizaines de résidents ont convergé vers le bâtiment d’Apollonia en plein hiver. Malgré les températures basses, ils ont formé un rassemblement spontané afin d’exprimer leur soutien à ce lieu culturel, dont l’avenir est incertain en raison d’une possible procédure de liquidation judiciaire. Aucun détail supplémentaire n’a été fourni sur les raisons précises de cette menace financière.\n\n## Apollonia, un acteur culturel du quartier\n\nApollonia est connu pour accueillir des concerts, des ateliers, des expositions et d’autres manifestations destinées à la population locale. Son rôle dans la vie associative du quartier en fait un repère important pour les habitants, qui y trouvent un espace d’expression artistique et de rencontre. La perspective d’une fermeture suscite donc une inquiétude légitime parmi les riverains, d’où la décision de se rassembler pour manifester leur désir de voir le lieu perdurer.\n\n## Réactions et suites possibles\n\nLes participants à ce rassemblement n’ont pas indiqué de mesures concrètes prises à ce jour pour empêcher la liquidation. Aucun représentant officiel n’a été cité dans les informations disponibles, et aucune annonce d’intervention publique n’a été mentionnée. La situation demeure donc ouverte, avec une communauté locale qui suit l’évolution du dossier et qui pourrait, le cas échéant, mobiliser d’autres actions de soutien.\n\n## Informations pratiques pour les habitants\n\nLes résidents intéressés par le sort d’Apollonia sont invités à se tenir informés via les canaux de communication habituels de la ville, tels que le site internet de la mairie ou les bulletins d’information locale. Aucun numéro d’urgence ou dispositif de déviation n’a été communiqué dans le cadre de cet événement.",
+  "mots_cles": [
+    "Robertsau",
+    "Apollonia",
+    "Strasbourg",
+    "culture",
+    "liquidation"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-05T16:58:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Lost_-_Apollonia%2C_Strasbourg_Kamila_B._Richter_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Michael Bielicky",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lost_-_Apollonia,_Strasbourg_Kamila_B._Richter_2016.jpg",
+    "legende": "In-installation view of Kamila B. Richter at the Lost exhibition at Apollonia Échanges Artistiques Européens, Strasbourg, France, 2016",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lost - Apollonia, Strasbourg Kamila B. Richter 2016.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. À la Robertsau, de nombreux habitants viennent à la rescousse d’Apollonia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGl2XzBlSFZ5QTdrLWhYWHZqZVYzOVhZVm9KNWU1X0NDeFpyLU1JS3lEMm4yM2Y5Uk54OXpMSEtNRFlDTUhXTjI1MnVEWjhNMVRTblU3ZEEtNGVCb0JCWkxxOFpPTWhDSDlVM1BwcmxBY3dSVXdJNHlXVXBEWDVUdzhOZHVMbXhwSmtGY19PRE9FM016a1phZ2J1eFlPdlBOQlVEUGV3R0xoT1lQWExhRkFOb1lqTlZUTHc?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. À la Robertsau, de nombreux habitants viennent à la rescousse d’Apollonia",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/05/a-la-robertsau-de-nombreux-habitants-viennent-a-la-rescousse-d-apollonia"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
