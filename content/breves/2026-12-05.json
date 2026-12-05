@@ -220,5 +220,26 @@
     "titres_sources": [
       "«Nous reprendrons dès que possible, notre musique est notre arme» : après une frappe russe meurtrière, l’Opéra national d’Ukraine ferme ses portes"
     ]
+  },
+  {
+    "titre": "Marchand et Grousset brillent aux Mondiaux de natation à Pékin",
+    "texte": "Léon Marchand a remporté son troisième titre mondial en petit bassin en s’imposant sur 400 m quatre nages à Pékin, établissant un nouveau record du monde. Le même jour, Maxime Grousset a décroché le titre mondial du 100 m papillon, frôlant le record du monde.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T12:38:41+00:00",
+    "titres_sources": [
+      "EN DIRECT : Mondiaux de natation en petit bassin : la passe de trois pour Léon Marchand, qui pulvérise un autre record du monde",
+      "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+      "Mondiaux de natation en petit bassin : la fabuleuse passe de trois de Léon Marchand",
+      "Le nageur français Maxime Grousset décroche le titre de champion du monde de 100m papillon"
+    ]
+  },
+  {
+    "titre": "Report du sommet Turquie‑Afrique à Tripoli expose les limites d’influence d’Ankara",
+    "texte": "Le sommet Turquie‑Afrique prévu les 8 et 9 décembre à Tripoli a été reporté, les querelles internes entre factions libyennes rendant impossible la tenue du rendez‑vous. Cette annulation souligne les limites de l’influence diplomatique d’Ankara en Libye, malgré son rôle croissant à l’ouest et à l’est.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T12:38:41+00:00",
+    "titres_sources": [
+      "Le report du sommet Turquie-Afrique prévu à Tripoli révèle les limites de la diplomatie d’influence d’Ankara"
+    ]
   }
 ]
