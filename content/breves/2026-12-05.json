@@ -481,5 +481,23 @@
     "titres_sources": [
       "Ligue 1 : Le LOSC a manqué de «détermination» face à Auxerre, regrette Davide Ancelotti"
     ]
+  },
+  {
+    "titre": "Laveries de Lille suspectées de blanchir argent du trafic de cocaïne",
+    "texte": "Selon les autorités, des laveries situées dans la métropole lilloise seraient utilisées pour blanchir les bénéfices d’un trafic de cocaïne dont la saisie aurait eu lieu dans un conteneur au port de Dunkerque. Plusieurs dockers soupçonnés de complicité auraient été interpellés.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-05T20:29:43+00:00",
+    "titres_sources": [
+      "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers"
+    ]
+  },
+  {
+    "titre": "Supporters de l'OM lancent appel à un rassemblement anti‑racisme",
+    "texte": "Les groupes de supporters marseillais déclareraient vouloir organiser un rassemblement contre le racisme avant le match de Ligue 1 opposant l’OM à Nice dimanche. Cette initiative viserait à sensibiliser les supporters et à prévenir tout incident lié à la discrimination.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T20:29:43+00:00",
+    "titres_sources": [
+      "Ligue 1 : les supporters de l'OM appellent à «se rassembler» contre le racisme"
+    ]
   }
 ]
