@@ -408,5 +408,24 @@
     "titres_sources": [
       "Qualifications pour l'Euro 2028 : pourquoi les Bleus de Zidane ne connaîtront pas encore leurs adversaires à l’issue du tirage au sort ?"
     ]
+  },
+  {
+    "titre": "Top 14 : Vannes bat Bayonne, Montpellier et Clermont gagnent",
+    "texte": "Le RC Vannes a remporté la victoire contre Bayonne lors de la 11e journée du Top 14, disputée samedi 5 décembre. Montpellier a battu La Rochelle, Clermont a dominé Perpignan, et Castres s’est relégué en dernière place.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T18:28:15+00:00",
+    "titres_sources": [
+      "Top 14 : Vannes n’est plus lanterne rouge, Montpellier se rassure, le joli coup de Clermont",
+      "Vannes renverse Bayonne, Castres nouvelle lanterne rouge : les premiers résultats de la 11e journée du Top 14"
+    ]
+  },
+  {
+    "titre": "Eric Zemmour interrompu à Amiens, trois interpellations",
+    "texte": "Lors d’une visite à Amiens, le candidat a été confronté à des slogans hostiles et à des jets d’œufs, ce qui l’a obligé à écourter son déplacement. Trois personnes ont été interpellées tandis que Zemmour s’est réfugié dans la cathédrale Notre‑Dame d’Amiens.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-05T18:28:15+00:00",
+    "titres_sources": [
+      "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens"
+    ]
   }
 ]
