@@ -1,0 +1,37 @@
+{
+  "slug": "jean-jacques-goldman-offre-son-grammy-a-la-tombola-du-telethon-2026",
+  "titre": "Jean-Jacques Goldman offre son Grammy à la tombola du Téléthon 2026",
+  "chapeau": "Jean-Jacques Goldman a fait une apparition inattendue en visioconférence lors du Téléthon 2026. Il a remis son Grammy Award de 1997 à la tombola, au profit de l’événement caritatif.",
+  "corps": "## Une surprise sur le plateau du Téléthon\nVendredi soir, le plateau du Téléthon 2026 a été le théâtre d’une apparition inédite. Le chanteur, habituellement discret dans les médias, a accepté l’invitation de Patrick Fiori, parrain de la quarantième édition, et s’est connecté en visioconférence sur France 3. Cette intervention a été annoncée comme une surprise pour le public et les participants.\n\n## Un cadeau exceptionnel pour la tombola\nAu cours de son intervention, Jean-Jacques Goldman a présenté à la tombola le Grammy Award qu’il a reçu en 1997 pour un album interprété par Céline Dion. Le trophée, symbolisant une reconnaissance internationale, a ainsi été mis aux enchères au profit de la collecte de fonds du Téléthon. Les organisateurs ont indiqué qu’un seul numéro de téléphone, le 3637, était dédié aux dons liés à cette opération.\n\n## Le Téléthon, 40e édition\nLe Téléthon, événement annuel de solidarité diffusé sur les chaînes de télévision publiques, mobilise chaque année des millions de Français pour soutenir la recherche médicale et les projets d’aide aux personnes en situation de handicap. La 40ᵉ édition, marquée par la présence de personnalités du monde artistique, poursuit cet objectif en multipliant les appels aux dons et en proposant des animations spéciales, dont la remise d’objets de valeur aux enchères.\n\n## Réactions et perspectives\nL’apparition de Goldman a été saluée comme un moment fort de la soirée, renforçant l’engagement du public. Le fait de mettre en jeu un Grammy, prix rare dans le cadre d’une collecte caritative, a suscité un intérêt notable pour la tombola. Les organisateurs espèrent que cette initiative contribuera à augmenter le nombre de contributions reçues via le numéro dédié, tout en soulignant l’importance du soutien continu à la recherche médicale.",
+  "mots_cles": [
+    "Jean-Jacques Goldman",
+    "Téléthon",
+    "Grammy Award",
+    "Patrick Fiori"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-05T15:56:02+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jean-Jacques_Goldman_-_may_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Sandrine Joly",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Goldman_-_may_2002.jpg",
+    "legende": "Jean-Jacques Goldman , during a concert in 2002 (seemingly on the 4th of may 2002, at the Zénith de Paris ).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jean-Jacques Goldman - may 2002.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "Jean-Jacques Goldman fait une apparition surprise au Téléthon 2026",
+      "url": "https://www.franceinfo.fr/societe/telethon/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-2026_8315979.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

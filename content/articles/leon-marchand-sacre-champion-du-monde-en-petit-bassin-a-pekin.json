@@ -1,0 +1,42 @@
+{
+  "slug": "leon-marchand-sacre-champion-du-monde-en-petit-bassin-a-pekin",
+  "titre": "Léon Marchand sacré champion du monde en petit bassin à Pékin",
+  "chapeau": "Léon Marchand a remporté sa troisième médaille d’or aux championnats du monde de natation en petit bassin à Pékin, établissant un quatrième record du monde. Le nageur toulousain de 24 ans a dominé la finale du 400 m quatre nages, s’ajoutant à ses titres précédents sur 200 m quatre nages et 200 m papillon.",
+  "corps": "## Une performance record dans le 400 m quatre nages\nLe samedi 5 décembre, le Français a décroché la médaille d’or du 400 m quatre nages en petit bassin, en inscrivant un nouveau record du monde. Cette performance constitue son quatrième record mondial depuis le début du championnat, qui se déroule à Pékin. Le temps réalisé n’a pas été communiqué, mais il s’inscrit dans la continuité d’une série de performances exceptionnelles observées au cours de la compétition.\n\n## Un palmarès déjà riche en titres et records\nAvant cette victoire, Léon Marchand avait déjà remporté deux titres mondiaux en petit bassin, à savoir le 200 m quatre nages et le 200 m papillon. Chacune de ces courses avait également été couronnée par un record du monde, portant ainsi son total à quatre records mondiaux à la clôture du programme individuel. En relais, le nageur a contribué à un record du monde du 200 m nage libre, même si l’équipe de France s’est finalement classée deuxième dans la finale.\n\n## Le contexte du championnat de Pékin\nLes championnats du monde de natation en petit bassin se déroulent dans une piscine de 25 m, format qui favorise les virages et les départs. Cette édition, organisée à Pékin, réunit les meilleurs nageurs du monde sur des distances courtes, où chaque fraction de seconde compte. Le succès de Marchand s’inscrit dans une dynamique française forte en natation, le pays affichant plusieurs podiums dans les épreuves individuelles et de relais.\n\n## Perspectives pour le futur\nÀ 24 ans, le nageur toulousain possède déjà un palmarès qui le place parmi les athlètes français les plus décorés de l’histoire de la natation. Son quatrième record du monde, ajouté à ceux déjà établis, renforce sa candidature éventuelle au titre de sportif français de l’année, bien que la décision finale dépende de la comparaison avec les performances d’autres disciplines.\n\nCes résultats confirment la capacité de Léon Marchand à exceller dans plusieurs styles et distances, consolidant ainsi sa place au sommet du natation mondial en petit bassin.",
+  "mots_cles": [
+    "Léon Marchand",
+    "natation",
+    "petit bassin",
+    "record du monde"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-05T15:55:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/L%C3%A9on_Marchand_%28FRA%29_2023.jpg/1280px-L%C3%A9on_Marchand_%28FRA%29_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tanis Coralee Leonhardi",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Marchand_(FRA)_2023.jpg",
+    "legende": "Léon Marchand in the preliminaries of the 400 yard individual medley (preliminary heat 4 of 4, lane 4) at the 2023 Pac-12 Men's Swimming Championships on Friday 3 March 2023 (Day 3) in the competition",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Léon Marchand (FRA) 2023.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Mondiaux de natation en petit bassin : «Cet homme est fou !», Léon Marchand encore stratosphérique",
+      "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-cet-homme-est-fou-leon-marchand-encore-stratospherique-20261205"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+      "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
