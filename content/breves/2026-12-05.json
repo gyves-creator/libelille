@@ -146,5 +146,23 @@
     "titres_sources": [
       "DIRECT. Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre"
     ]
+  },
+  {
+    "titre": "Tours privés de 21 jours entre l’île de Pâques et Angkor",
+    "texte": "Des compagnies proposeraient des circuits en avion privé de vingt‑et‑un jours entre l’île de Pâques et les temples d’Angkor. Ces séjours, réservés à une clientèle très aisée, susciteraient des critiques pour leur importante empreinte carbone.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-05T10:38:14+00:00",
+    "titres_sources": [
+      "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches"
+    ]
+  },
+  {
+    "titre": "Attaque en Ukraine fait quatre morts à Kiev et Kaniv",
+    "texte": "Le président Volodymyr Zelensky aurait indiqué qu’une attaque de grande envergure aurait fait quatre morts à Kiev et à Kaniv. Il aurait sollicité les alliés occidentaux pour obtenir davantage de moyens, notamment des intercepteurs Patriot capables de contrer les armes russes les plus sophistiquées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T10:38:14+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : une « attaque de grande envergure » fait quatre morts à Kiev et à Kaniv, selon Volodymyr Zelensky"
+    ]
   }
 ]
