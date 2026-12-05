@@ -1,0 +1,38 @@
+{
+  "slug": "le-pont-d-un-disciple-d-eiffel-preserve-et-restaure-en-haute-garonne",
+  "titre": "Le pont d’un disciple d’Eiffel préservé et restauré en Haute‑Garonne",
+  "chapeau": "Un pont historique reliant deux communes de la Haute‑Garonne a échappé à la démolition et fait l’objet d’une restauration collective. Un photographe a pénétré son architecture intérieure, donnant naissance à une série d’images artistiques.",
+  "corps": "## Un ouvrage du patrimoine sauvé\nConstruit par un élève d’Eiffel, cet édifice en fer relie deux communes situées à proximité de Toulouse. Malgré des projets de suppression, le pont a été préservé grâce à l’intervention d’acteurs locaux qui ont décidé de lancer une opération de restauration collective. Cette démarche vise à conserver le caractère technique et esthétique de la construction, typique du génie du XIXᵉ siècle.\n\n## Une exploration artistique\nUn photographe spécialisé dans les structures industrielles a récemment pénétré les entrailles du pont, capturant des perspectives inédites. Les clichés, décrits comme de véritables tableaux, mettent en lumière la complexité des assemblages métalliques et la lumière qui filtre à travers les arches. Cette initiative a suscité l’intérêt du public et des passionnés d’histoire industrielle, renforçant la visibilité du pont comme témoin du patrimoine régional.\n\n## Implications pour les habitants\nLa restauration collective implique des travaux qui pourront entraîner des restrictions temporaires d’accès ou des détours, bien que les détails précis ne soient pas encore communiqués. Les autorités locales invitent les riverains à suivre les informations diffusées par la mairie ou le service d’aménagement du territoire pour connaître les éventuelles perturbations et les mesures de sécurité mises en place.\n\n## Un symbole de la continuité historique\nLe pont, fruit d’une époque où les ingénieurs d’Eiffel formaient une école de conception, représente aujourd’hui un lien entre le passé industriel et les projets de valorisation du patrimoine. Sa sauvegarde illustre la volonté des collectivités de la région de protéger les monuments techniques, tout en les adaptant aux exigences contemporaines. Les travaux de restauration, associés à la mise en valeur artistique, offrent aux habitants une nouvelle occasion de découvrir et d’apprécier ce patrimoine méconnu.",
+  "mots_cles": [
+    "pont",
+    "Haute‑Garonne",
+    "restauration",
+    "photographie",
+    "patrimoine"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-05T11:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg/1280px-Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitole_de_Toulouse_-_Cour_Henri_IV_-_Henri_IV_par_Thomas_Hurtamat_1607.jpg",
+    "legende": "Capitole de Toulouse the court Henri IV - Status in polychrome marbles of Henry IV by Thomas Hurtamat in 1607. Under the statue, one can read an inscription dating from the Revolution: \"Alive, the who",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Capitole de Toulouse - Cour Henri IV - Henri IV par Thomas Hurtamat 1607.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Ce pont majestueux, construit par un disciple d’Eiffel près de Toulouse, échappe à la destruction : un photographe plonge dans ses entrailles et fait naître de vrais tableaux",
+      "url": "https://www.ladepeche.fr/2026/12/05/ce-pont-majestueux-construit-par-un-disciple-deiffel-pres-de-toulouse-echappe-a-la-destruction-un-photographe-plonge-dans-ses-entrailles-et-fait-13686559.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Ce pont majestueux, construit par un disciple d’Eiffel près de Toulouse, échappe à la destruction : un photographe plonge dans ses entrailles et fait naître de vrais tableaux",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUmhyS1NqM1pOOU51VmhlQ2ZuREoteElvNnNISGhpZ1lmbk1uUXVDXzN3LXppZHpEUHZSR0xfUlNwX2ZleXluS2JWdWk0LWUzeDlWUUJpZ3BadGlSSGR4SDk2SGpsbUY5eDZRRFV5endWcW1taDhUNnJGLTFUcFpWakMzMEVTZG1fMU1yWHdmNnNfQlEyN0t6SC0ydkVXaEp6UHpDcVYtNkpaS3c4cXBWb2FSSnRsMURLd1BxRmZzYTkycEdMSi1Pa2NZTUduNnhhUXVWQmt6cUY0QXUyRjRqUFlfMTVpN1FjelRfeXlxdFB0dFFBcEJRclNZd042ODBVblR5TUE2NTk0V0xETDR3VVFKXzcwMTJjRjZuOTVR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

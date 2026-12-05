@@ -164,5 +164,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : une « attaque de grande envergure » fait quatre morts à Kiev et à Kaniv, selon Volodymyr Zelensky"
     ]
+  },
+  {
+    "titre": "Coast attracts senior owners, younger workers pushed inland",
+    "texte": "Dans les zones côtières, plus d’un propriétaire sur deux a 65 ans ou plus. Le littoral séduit surtout les jeunes retraités diplômés, majoritairement franciliens, tandis que les jeunes actifs, confrontés aux prix, s’installent davantage à l’intérieur des terres.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-05T11:04:05+00:00",
+    "titres_sources": [
+      "En bord de mer, plus d’un propriétaire sur deux a 65 ans ou plus"
+    ]
+  },
+  {
+    "titre": "Imane Khelif se prépare pour ses débuts pros le 15 déc",
+    "texte": "Imane Khelif, championne olympique à Paris en 2024, s’apprête à faire ses débuts professionnels avec un combat prévu le 15 décembre. Un reportage a suivi l’une de ses séances d’entraînement dans un club du XVIIIe arrondissement.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-05T11:04:05+00:00",
+    "titres_sources": [
+      "«Amuse-toi, esquive et danse !» : Le Figaro a suivi un entraînement d’Imane Khelif, la boxeuse controversée des JO 2024, avant ses débuts professionnels"
+    ]
   }
 ]

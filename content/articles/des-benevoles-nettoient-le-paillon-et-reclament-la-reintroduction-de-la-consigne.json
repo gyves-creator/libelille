@@ -1,0 +1,38 @@
+{
+  "slug": "des-benevoles-nettoient-le-paillon-et-reclament-la-reintroduction-de-la-consigne",
+  "titre": "Des bénévoles nettoient le Paillon et réclament la réintroduction de la consigne du verre à Nice",
+  "chapeau": "Le samedi 28 novembre 2026, des membres du collectif Nice Plogging et des étudiants en kinésithérapie ont ramassé les déchets le long du fleuve Paillon. Ils ont profité de l'action pour demander le rétablissement de la consigne du verre, jugée plus efficace que le recyclage actuel.",
+  "corps": "## Nettoyage des berges du Paillon\nLe collectif Nice Plogging, associé à des étudiants en kinésithérapie, a organisé une opération de ramassage des déchets le long du cours d’eau du Paillon, qui traverse le centre de Nice. L’action s’est déroulée le samedi 28 novembre 2026 et a mobilisé plusieurs dizaines de participants. Les bénévoles ont parcouru les rives et les abords immédiats du fleuve, retirant les détritus visibles et les dépôts illégaux qui s’étaient accumulés au fil des mois.\n\n## Revendiquer la consigne du verre\nÀ l’issue du nettoyage, les participants ont formulé une demande officielle visant à rétablir la consigne du verre dans la métropole niçoise. Selon eux, le système de consigne, qui oblige le consommateur à payer un petit dépôt remboursable lors de l’achat de bouteilles en verre, incite davantage au retour des contenants et limite la quantité de verre destiné au recyclage classique. Ils estiment que la consigne serait plus bénéfique pour l’environnement que le seul recyclage, en réduisant les pertes de verre et en limitant la production de déchets résiduels.\n\n## Contexte de la consigne du verre en France\nLa consigne du verre a été mise en place dans plusieurs pays européens et, jusqu’à récemment, dans certaines régions françaises. Son retrait a été justifié par des considérations économiques, mais les défenseurs de l’environnement soulignent que le taux de récupération du verre reste inférieur à celui d’autres matériaux recyclables. Dans le cas de Nice, la réintroduction de la consigne pourrait s’inscrire dans une stratégie plus large de réduction des déchets et de préservation des espaces naturels, notamment les berges du Paillon, qui constituent un axe écologique important pour la ville.\n\n## Implications pour les habitants\nPour les Niçois, la proposition de rétablir la consigne du verre implique une modification des habitudes de consommation et de tri sélectif. Si la mesure était adoptée, les points de collecte de bouteilles consignées seraient installés dans les commerces et les déchèteries, facilitant le retour des contenants. En attendant une décision officielle, les associations locales encouragent les habitants à poursuivre les gestes de nettoyage volontaire et à privilégier les contenants réutilisables.\n\nEn cas de besoin d’informations complémentaires sur les initiatives de nettoyage ou les démarches liées à la consigne du verre, les citoyens peuvent se rapprocher du service de la propreté urbaine de la mairie de Nice.",
+  "mots_cles": [
+    "Nice",
+    "Paillon",
+    "consigne du verre",
+    "nettoyage",
+    "environnement"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-05T11:03:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Paillon_contes.jpg/1280px-Paillon_contes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Michel Roland-Guill from Contes, France",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paillon_contes.jpg",
+    "legende": "View of river \"Paillon de Contes\" upstream from Contes, Alpes-Maritimes, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paillon contes.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Le recyclage n’est pas la solution idéale » : cette association niçoise récure les berges du Paillon et demande le retour de la consigne du verre",
+      "url": "https://www.nicematin.com/environnement/le-recyclage-n-est-pas-la-solution-ideale-cette-association-nicoise-recure-les-berges-du-paillon-et-demande-le-retour-de-la-consigne-du-verre-10769672"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Le recyclage n’est pas la solution idéale » : cette association niçoise récure les berges du Paillon et demande le retour de la consigne du verre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbEJrbVZzd3paRjFfZjdKZFE2aXo0TEIzeFFVbEIwY19KMXdTSEc4b29XMDZCNXotZFNTXy1ndXdxY2ZRTU5kY2E1THRpTm5DSUZxN2wyTTVRSkh6dXI0NEdxdm01T2pIWW9pM2pYUDJ0Y0hUOExqb2ljQThUbEE5VUhOd3JNNXdkRzNBWHJGaVBkMjZKblJ5RE0yc2EtcmJPVTFaWXlQRGtzQ0dHZlJiUkNmRHhhdUhCSmFnMTltX3dFeThWcWlhczFjRkFBZEpQX3FMNGJydGVvekI0SnBGRGpGaFpRbXliMi1mdUFaZ1JWMVBTRHoybFViQ3hPYTdTc1VZcFpmeld6eFphQ1FqXzI4a0c4MXhlV2c?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
