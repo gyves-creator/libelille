@@ -1,0 +1,37 @@
+{
+  "slug": "greve-des-remorqueurs-reconduite-navires-bloques-les-ports-francais",
+  "titre": "Grève des remorqueurs reconduite, navires bloqués les ports français",
+  "chapeau": "La grève des marins remorqueurs a été reconduite dans les principaux ports français, maintenant les navires commerciaux à quai. Le mouvement proteste la procédure d’infraction lancée par la Commission européenne, qui contraint la France, l’Italie et l’Espagne à abandonner l’obligation de hisser le pavillon national pour les remorqueurs.",
+  "corps": "La mobilisation des marins chargés du remorquage a été prolongée dans les grands ports de la métropole, entraînant la paralysie des opérations de chargement et de déchargement. Les navires de commerce restent à l’ancre, ce qui perturbe les chaînes d’approvisionnement et augmente les délais de livraison pour de nombreuses entreprises.\n\n## Motifs de la contestation\n\nLe différend trouve son origine dans une procédure d’infraction initiée par la Commission européenne. Celle‑ci exige que la France, l’Italie et l’Espagne se conforment à la législation communautaire visant à supprimer l’obligation de battre le pavillon national pour les bateaux de remorquage. Selon les autorités européennes, cette mesure favoriserait la libre concurrence et l’harmonisation des règles de navigation au sein du marché unique. Les syndicats de marins estiment, en revanche, que la suppression du pavillon national affaiblirait la visibilité et la protection juridique des équipages français, tout en ouvrant la porte à une concurrence déloyale.\n\n## Réactions du syndicat\n\nUn délégué de la CGT, présent chez le prestataire Boluda à Marseille, a indiqué que la grève, bien que regrettable, constitue le seul levier dont disposent les marins pour faire entendre leurs revendications. Il a rappelé que l’arrêt des activités de remorquage a des répercussions négatives sur de nombreuses entreprises, mais que la suspension du travail reste la forme de protestation retenue face à la pression perçue de la Commission.\n\nCette situation s’inscrit dans un contexte plus large de tensions entre les acteurs du secteur maritime et les institutions européennes. La question du pavillon national touche à la fois la souveraineté maritime et les exigences de compétitivité au sein de l’Union. Jusqu’à présent, aucune solution négociée n’a été annoncée, et la grève pourrait se prolonger si les parties ne parviennent pas à un accord.\n\nLes autorités portuaires ont signalé des retards importants dans le traitement des marchandises, mais n’ont pas indiqué de mesures d’urgence pour débloquer la situation. Le suivi de l’évolution du conflit reste essentiel pour les acteurs économiques dépendant du trafic maritime français.",
+  "mots_cles": [
+    "grève remorqueurs",
+    "ports français",
+    "Commission européenne",
+    "syndicat CGT"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-05T19:02:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vieux_port_de_Marseille_en_Hiver.jpg/1280px-Vieux_port_de_Marseille_en_Hiver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Inkey",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_port_de_Marseille_en_Hiver.jpg",
+    "legende": "Vieux port, Marseille, Fin 2015. Grande Roue",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux port de Marseille en Hiver.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+      "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+      "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
