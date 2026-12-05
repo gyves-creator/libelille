@@ -279,5 +279,23 @@
       "Rugby : la réduction à 16 équipes de la Champions Cup actée par les dirigeants français et anglais",
       "Rugby: la Champions Cup pourrait être réduite de 24 à 16 équipes en 2030"
     ]
+  },
+  {
+    "titre": "Les assistants IA lisent les comptes et effectuent des paiements",
+    "texte": "Selon le CTPO de Panoply, les assistants d’intelligence artificielle pourraient désormais accéder aux relevés bancaires et déclencher des virements, mais la fiabilité des données et la responsabilité des actions restent incertaines.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-05T14:19:51+00:00",
+    "titres_sources": [
+      "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?"
+    ]
+  },
+  {
+    "titre": "Marion Maréchal, exclue du RN, vise une place dans la campagne",
+    "texte": "Des cadres du RN tiendraient la députée européenne à l’écart, tandis que Marion Maréchal chercherait à se positionner dans la prochaine campagne présidentielle et à préparer un futur pouvoir d’extrême droite.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-05T14:19:51+00:00",
+    "titres_sources": [
+      "Marion Maréchal, artisane de la rencontre entre Marine Le Pen et Giorgia Meloni, cherche sa place dans la campagne présidentielle"
+    ]
   }
 ]

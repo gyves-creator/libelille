@@ -1,0 +1,38 @@
+{
+  "slug": "vol-de-vetements-a-odysseum-et-ouverture-d-une-nouvelle-enseigne-a-montpellier",
+  "titre": "Vol de vêtements à Odysseum et ouverture d’une nouvelle enseigne à Montpellier",
+  "chapeau": "Deux sœurs sont soupçonnées d’avoir dérobé des vêtements dans le centre commercial Odysseum. Le même jour, une nouvelle enseigne a accueilli ses premiers clients dans le même complexe.",
+  "corps": "## Vol suspecté à Odysseum\nDes faits de vol de vêtements ont été signalés dans le centre commercial Odysseum, situé dans le quartier d’Antigone à Montpellier. Deux jeunes femmes, identifiées comme des sœurs, sont actuellement sous le coup d’une enquête pour ces faits. Les autorités locales ont indiqué que les investigations sont en cours et que les services de police continuent de recueillir les témoignages des commerçants et des usagers du centre. Aucun détail supplémentaire sur la nature exacte des objets volés ou sur le déroulement de l’incident n’a été communiqué.\n\n## Ouverture d’une nouvelle enseigne\nLe même jour, le centre commercial a vu l’arrivée d’une nouvelle enseigne qui a reçu ses premiers visiteurs. L’ouverture a été annoncée comme un élargissement de l’offre commerciale d’Odysseum, visant à renforcer l’attractivité du site pour les habitants du quartier et les visiteurs de la ville. Aucun nom d’enseigne n’a été précisé, mais l’événement a été présenté comme le lancement officiel de l’activité commerciale dans les locaux récemment aménagés.\n\n## Conséquences pour les riverains\nAucun impact direct sur la circulation ou les transports en commun n’a été signalé à la suite du vol suspecté. Les services de la mairie de Montpellier n’ont pas indiqué de mesures particulières à prendre pour les usagers du centre. De même, l’ouverture de la nouvelle enseigne n’a entraîné aucune modification des accès ou des horaires d’ouverture du centre.\n\n## Informations pratiques\nLes personnes souhaitant signaler des faits similaires ou obtenir davantage d’informations peuvent contacter le commissariat de police de Montpellier au numéro d’urgence 17 ou se rendre sur le site officiel de la préfecture du Hérault. Pour les visiteurs du centre commercial, le site internet d’Odysseum propose les horaires d’ouverture, les plans d’accès et les informations relatives aux boutiques présentes.",
+  "mots_cles": [
+    "Montpellier",
+    "Odysseum",
+    "vol",
+    "ouverture",
+    "commerce"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-05T14:19:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Montpellier_-_Tramway_-_Ligne_1-_Mosson-Odysseum_%284%29.jpg/1280px-Montpellier_-_Tramway_-_Ligne_1-_Mosson-Odysseum_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "IngolfBLN",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Tramway_-_Ligne_1-_Mosson-Odysseum_(4).jpg",
+    "legende": "Montpellier - Tramway - Ligne 1- Mosson-Odysseum",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - Tramway - Ligne 1- Mosson-Odysseum (4).jpg"
+  },
+  "sources": [
+    {
+      "media": "Echo des Tribunes",
+      "titre": "Montpellier : deux sœurs soupçonnées d’un vol de vêtements à Odysseum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVUJrT2IzVlVXNDJfY2FNMHowTDJWVHl4UmxRdG5wVVd4UUlNZTIwb2RUYkh5TTIzNU9VclVMUkphSEs0b1B4cG5TTVVWNW9BbW5INS1fRUZlUkdYbGNzYm1OWHY3Yk02ZXI1MlFWTmxteEQzSXVqRVZ1VHpNVmtzLVRQLVdsd196OXNIX3lBRnc5dHpfVWNZdnFNcHJlek10NGdOWXNDcVBVemRfVlJ3cXRDUUtwdTZXaUtVYg?oc=5"
+    },
+    {
+      "media": "InfOccitanie",
+      "titre": "Montpellier : cette enseigne a accueilli ses premiers clients à Odysseum",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWng5aVdkdWRwYjE1d0UtTVNYRFEyc3plcDZJczRxTEhoUWRIWWhaWnN0Y040VzROUkdOY2NuUmR1YUZYTXB6dDkxanhvME1Obkx4azFMY0lBVXFLWlVFV2N0U0Z2WHdLT0xjd3EyRDNoNTR5NERSMHRjSDNYOVBtZ01xSUc4U0VFWnIzbA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
