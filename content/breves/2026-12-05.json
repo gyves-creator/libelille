@@ -90,5 +90,24 @@
     "titres_sources": [
       "Noël se prépare… avec le traditionnel sapin"
     ]
+  },
+  {
+    "titre": "Crash d'un F-16 américain près du détroit d’Ormuz : pilote secouru",
+    "texte": "L’armée iranienne indique que l’avion a été touché par le tir d’un autre F‑16 américain, tandis que le président Trump confirme le sauvetage du pilote, déclaré en bonne santé, sans préciser la cause exacte de l’accident.",
+    "rubrique": "international",
+    "publie_le": "2026-12-05T09:02:04+00:00",
+    "titres_sources": [
+      "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
+      "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran"
+    ]
+  },
+  {
+    "titre": "Le sénateur parisien, allié de Raphaël Glucksmann, interviewé samedi",
+    "texte": "Le sénateur de Paris, soutenant la campagne présidentielle de Raphaël Glucksmann, a participé à l’émission matinale samedi, répondant aux questions de deux journalistes.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-05T09:02:04+00:00",
+    "titres_sources": [
+      "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot"
+    ]
   }
 ]

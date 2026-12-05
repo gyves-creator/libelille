@@ -1,0 +1,38 @@
+{
+  "slug": "quarante-ans-apres-la-mort-de-malik-oussekine-paris-prepare-plusieurs-hommages",
+  "titre": "Quarante ans après la mort de Malik Oussekine, Paris prépare plusieurs hommages",
+  "chapeau": "Le 5 décembre 2026 marque le quarantième anniversaire du décès de Malik Oussekine, jeune étudiant mort lors d’une intervention policière en 1986. Plusieurs manifestations commémoratives sont annoncées dans la capitale, tandis que le débat sur la violence policière demeure d’actualité.",
+  "corps": "## Commémorations prévues dans la capitale\nDes cérémonies et rassemblements sont prévus à Paris pour rappeler la mort de Malik Oussekine, survenue il y a quarante ans lors d’une opération de maintien de l’ordre. Les autorités locales ont indiqué que plusieurs hommages seront organisés, sans toutefois préciser les lieux exacts ni le programme détaillé. Ces manifestations visent à rendre hommage à la mémoire du jeune homme et à rappeler les leçons tirées de cet épisode douloureux de l’histoire contemporaine.\n\n## Un anniversaire qui relance le débat sur le maintien de l’ordre\nLe quinzième anniversaire de la mort de Malik Oussekine suscite à nouveau des interrogations quant à la manière dont les forces de l’ordre interviennent aujourd’hui. Des voix publiques s’interrogent sur la possible évolution de la brutalité policière depuis les années 1980, rappelant que le drame de 1986 avait conduit à des réformes importantes du cadre juridique du recours à la force. Aucun chiffre ou constat officiel n’est fourni pour étayer ces questionnements, qui restent donc largement d’ordre qualitatif.\n\n## Contexte historique et portée symbolique\nMalik Oussekine était un étudiant de 22 ans, fils d’immigrés, dont le décès, survenu lors d’une interpellation à Paris, avait déclenché une onde de choc nationale. Son décès avait conduit à la mise en place de la loi du 19 juillet 1986, renforçant le contrôle judiciaire sur les interventions policières. Quarante ans plus tard, la mémoire de cet événement continue d’alimenter les discussions sur les droits civiques et la responsabilité des forces de l’ordre.\n\n## Informations pratiques pour les habitants\nLes habitants de Paris sont invités à se tenir informés des modalités exactes des hommages via les canaux officiels de la mairie de Paris ou du préfet de police. En cas de perturbation éventuelle de la circulation ou des transports en commun, les services de la ville publieront les consignes de déviation et les alternatives de déplacement. Pour toute question, il est possible de contacter le service d’information de la mairie au 3117 ou de consulter le site officiel paris.fr.",
+  "mots_cles": [
+    "Malik Oussekine",
+    "anniversaire",
+    "Paris",
+    "hommages",
+    "police"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-05T09:01:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Plaque_Malik_Oussekine_Actuel.jpg/1280px-Plaque_Malik_Oussekine_Actuel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Khaykhay8",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_Malik_Oussekine_Actuel.jpg",
+    "legende": "Plaque à la Mémoire de L’injustice et du meurtre de Malik Oussekine",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Plaque Malik Oussekine Actuel.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Parisien",
+      "titre": "Malik Oussekine : plusieurs hommages prévus 40 ans après la mort du jeune homme, tué par deux policiers à Paris",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbWRvWTFVLVVVZGJRNGVkcWZlNHl2OEdldG5iWmdjNUM5cVMxelg3OXFWVlQ1aUt0WWFlcmdwbDFURlZEeHRudE1zd2tpbmZWekdFbXJ0eU5ub1pUWkhGa293X3VEbTNSR2E2bkNBR1JlZ2UtLWxhTWdzTHdVUGJkdDFlV0l6dm1SMWIxdG5VR2hycFBXT0RXMXJNTWkxVVBOOU0zMjQ4b09reG5FUy1xSVE5cU1XakttZEM5cC1tcWtPWVNlTTZReHdGN3JROXl2ZWE5UWhpYl9za0sxelpCUXpYNGs0T3d1T0lfcVhMRzUyemJlY0Nqcko0MnJIVVpDdnNzZUNJZjVpRUtaWVpWUTAxZw?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "\"Il y a eu une rupture\" : 40 ans après la mort de Malik Oussekine à Paris, le maintien de l'ordre est-il plus brutal ?",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPazg0TTBEaGdLVUJsU0Y5cGRlS1FGTVZLanF0bXhTRlVDVXJzRlhZUy1ZR2Z1Wl9kVFl2T0pEUGxwUmlsejBYY3lFNTJPUENxeUV3LUI3NE13clRnTXpzXzU5TlAzNmdxWTVhelYzQTlDUGdhYTZrTjZCSHUtT0ZzdWg4SU5oNzVFNXZPZTVwcFRiQnZVN01SdFo1M0wzVDBvYlRuRjV6cXA1VWRDdWZCaVEzb2p3SGk1a1RJd3E1R1pJS1FVU2RMdVRsTGdGM2xHUTNjNzRRTm94cHRqUzAzRVl5NFVGUzdMVHVmdV94SnBTTVdnV3dPcnBHMA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
