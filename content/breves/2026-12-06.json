@@ -531,5 +531,23 @@
     "titres_sources": [
       "Fraude à l'assurance : 7 suspects interpellés après une escroquerie à 6 millions d'euros"
     ]
+  },
+  {
+    "titre": "Gadi Eisenkot annonce la formation d'un gouvernement israélien",
+    "texte": "L'ancien chef d’état-major des forces armées a déclaré dimanche avoir trouvé un accord pour former un gouvernement, le positionnant comme futur Premier ministre. En quinze mois, il a supplanté les principaux opposants et évincé Benjamin Netanyahu.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T21:30:12+00:00",
+    "titres_sources": [
+      "Gadi Eisenkot, le général sous-estimé bientôt premier ministre d’Israël"
+    ]
+  },
+  {
+    "titre": "Réforme de la Lok Sabha : 850 élus et un tiers réservé aux femmes",
+    "texte": "Une réforme électorale en Inde porte le nombre d'élus de la Lok Sabha à 850 et réserve un tiers des sièges aux femmes, faisant de la chambre basse la plus grande du monde. Des analystes craignent que cette refonte n'affaiblisse le système parlementaire.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T21:30:12+00:00",
+    "titres_sources": [
+      "En Inde, la Lok Sabha sera la plus grande assemblée du monde mais la refonte de la carte électorale inquiète"
+    ]
   }
 ]
