@@ -147,5 +147,23 @@
     "titres_sources": [
       "Les concept stores canins, une reconversion de niche pour des cadres lassés de leurs « bullshit jobs »"
     ]
+  },
+  {
+    "titre": "La popularité du fléchettes explose en France",
+    "texte": "Il semblerait que la discipline, longtemps perçue comme un sport de bistrot, gagne en notoriété en France. Les grandes compétitions internationales attireraient un public de plus en plus large.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T10:37:01+00:00",
+    "titres_sources": [
+      "\"Je n'ai jamais vécu ça avant\" : la fièvre des fléchettes gagne la France"
+    ]
+  },
+  {
+    "titre": "Deriba et Ngetich triomphent au marathon de Valence",
+    "texte": "Selon les résultats, l'Éthiopien Deriba aurait remporté le marathon de Valence, suivi de la Kényane Ngetich. Leur victoire placerait les deux athlètes en tête du podium.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T10:37:01+00:00",
+    "titres_sources": [
+      "Athlétisme : l'Ethiopien Deriba et la Kényane Ngetich remportent le marathon de Valence"
+    ]
   }
 ]
