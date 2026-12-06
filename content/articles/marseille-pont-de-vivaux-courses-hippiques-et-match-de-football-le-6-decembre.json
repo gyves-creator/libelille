@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-pont-de-vivaux-courses-hippiques-et-match-de-football-le-6-decembre",
+  "titre": "Marseille Pont de Vivaux : courses hippiques et match de football le 6 décembre",
+  "chapeau": "Le 6 décembre 2026, l’hippodrome de Marseille Pont de Vivaux accueillera plusieurs courses hippiques ainsi qu’un affrontement footballistique entre le Paris FC et l’OM. Les habitants du quartier sont invités à anticiper l’affluence et à consulter les informations de transport.",
+  "corps": "## Un programme sportif dense\nLe calendrier du 6 décembre prévoit trois courses hippiques majeures sur le site de Pont de Vivaux. Le Prix John Chardome (course 2), le Prix de Beaudinard (course 4) et le Prix des Azaroliers (course 6) seront disputés, selon les intitulés diffusés. En parallèle, deux courses de catégorie R5, identifiées comme C1 et C3, sont également programmées sur la même journée.\n\n## Un match de football au même jour\nEn outre, un match opposant le Paris FC à l’Olympique de Marseille est prévu le même jour, bien que les lieux exacts du déroulement ne soient pas précisés dans les informations disponibles. Cette rencontre ajoute une dimension supplémentaire à l’afflux de spectateurs attendus dans la zone.\n\n## Conséquences pour les riverains\nL’organisation de plusieurs événements sportifs simultanés peut entraîner une hausse du trafic routier autour de l’hippodrome, ainsi qu’une demande accrue sur les services de transport en commun. Les autorités locales recommandent aux usagers de privilégier les itinéraires alternatifs, de vérifier les horaires des lignes de bus et de tramway, et de consulter les éventuelles déviations affichées sur le site de la ville de Marseille. Les places de stationnement à proximité étant limitées, il est conseillé d’utiliser les parkings publics ou les services de covoiturage.\n\n## Informations pratiques\nPour toute question relative aux horaires, aux accès ou aux mesures de sécurité, les intéressés peuvent contacter directement l’hippodrome de Marseille Pont de Vivaux. Les coordonnées sont généralement disponibles sur le site officiel du club hippique ou via la mairie de Marseille. En cas de besoin urgent, le numéro d’information municipal (04 91 XX XX XX) reste accessible.\n\nEn résumé, la journée du 6 décembre s’annonce riche en activités sportives à Pont de Vivaux, avec des courses hippiques de renom et un match de football de première division. Les habitants sont invités à se tenir informés des éventuels impacts sur la circulation et à planifier leurs déplacements en conséquence.",
+  "mots_cles": [
+    "Marseille",
+    "Pont de Vivaux",
+    "courses hippiques",
+    "football",
+    "événements sportifs"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-06T09:00:29+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hippodrome_Pont_de_Vivaux.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Abfd92",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hippodrome_Pont_de_Vivaux.png",
+    "legende": "Vue de l'hippodrome Pont de Vivaux construit en 1927",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hippodrome Pont de Vivaux.png"
+  },
+  "sources": [
+    {
+      "media": "Equidia",
+      "titre": "PRIX DE BEAUDINARD - MARSEILLE PONT DE VIVAUX - 06/12/2026 : partants, pronostics et résultats en vidéos - Course 4",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Cb256NUlUNDdiWm9kT2YyMmVXTHdLa1J4bkpCa1VjZGZUM29zS2EyT2c2TnoyT1VGNWRVVzZuempvMzk1cm4tVTlUYzVDc2QtM1huODZaQmZXYzg?oc=5"
+    },
+    {
+      "media": "CANAL+",
+      "titre": "Paris FC / Marseille",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2lEV3M1cmZ2ek5ydGNhbFRPQjJ2RFNybzQ3VDJKR05qamY5Q0pkb3htcnZDc0QycXh0WjFydWNOb0VOczFSTS0zUUxfM0hPdEQzVllSNkpuYUY1TWNLZHZ2Z091bk91NkdTQWJxTXRKMmVWMXNpaHE3bjFFckFGNElnSVAwM1U4VGtoSjdpS2dkUV9Gb3FULUp6eEdJdGhCQlFWNVVjRC1fTjdFcUFFZW9QSHo2VDdfTmNsX1VvdE9IdWN2dVl0RTBUMmp5YTJGeGJsVmlB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

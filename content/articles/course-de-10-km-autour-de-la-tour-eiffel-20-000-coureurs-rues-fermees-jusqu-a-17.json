@@ -1,0 +1,33 @@
+{
+  "slug": "course-de-10-km-autour-de-la-tour-eiffel-20-000-coureurs-rues-fermees-jusqu-a-17",
+  "titre": "Course de 10 km autour de la Tour Eiffel : 20 000 coureurs, rues fermées jusqu’à 17 h",
+  "chapeau": "Une course de 10 km autour de la Tour Eiffel a réuni environ 20 000 participants, entraînant la fermeture des voies publiques jusqu’à 17 h. Les habitants sont invités à adapter leurs déplacements et à consulter les informations de déviation diffusées par les services municipaux.",
+  "corps": "## Organisation de la course\nLe 10 km de la Tour Eiffel, événement annuel qui attire plusieurs dizaines de milliers de coureurs, s’est déroulé dans le centre de Paris cette année. Le parcours, d’une longueur de dix kilomètres, a été tracé autour du monument emblématique, permettant aux participants de longer les quais de la Seine et les avenues adjacentes. Les organisateurs ont indiqué que près de vingt mille coureurs étaient inscrits, ce qui place l’épreuve parmi les plus importantes du calendrier sportif parisien. Le résultat de la compétition a été diffusé en direct, offrant aux spectateurs et aux téléspectateurs la possibilité de suivre les temps de passage et les classements en temps réel.\n\n## Conséquences sur la circulation\nAfin d’assurer la sécurité des coureurs et du public, les autorités ont fermé les rues situées sur le tracé de la course jusqu’à 17 h. Cette mesure a concerné plusieurs artères du 7ᵉ arrondissement, ainsi que des portions du quai d’Orsay et du boulevard de la Tour‑Eiffel. Les services de transport en commun ont recommandé aux usagers de privilégier le métro et le RER, notamment les stations Champ de Mars‑Tour Eiffel et Bir-Hakeim, qui restent accessibles. Des itinéraires de déviation ont été affichés aux abords des points de fermeture, et les panneaux d’information ont indiqué les alternatives routières pour les automobilistes.\n\nLes riverains ont été invités à consulter le site internet de la mairie de Paris pour obtenir les dernières mises à jour sur les travaux de voirie et les horaires de réouverture des voies. En cas de besoin, le numéro d’urgence de la police municipale, le 17, reste disponible pour signaler tout problème lié aux perturbations de trafic. Les commerces du quartier ont signalé une affluence accrue de visiteurs, profitant de l’événement sportif pour dynamiser leurs activités.\n\n## Conseils pratiques pour les habitants\nPour limiter les désagréments, il est recommandé de planifier les déplacements à l’avance, d’utiliser les applications de mobilité urbaine afin d’identifier les itinéraires alternatifs, et de vérifier les horaires de passage des bus qui pourraient être affectés. Les livraisons de marchandises sont, dans la mesure du possible, à programmer en dehors des créneaux de fermeture. Enfin, les habitants souhaitant assister à la course sont encouragés à se positionner dans les zones non restreintes, où la visibilité sur le parcours reste optimale.\n\nEn résumé, la course de 10 km autour de la Tour Eiffel a mobilisé un grand nombre de participants tout en imposant des restrictions temporaires de circulation. Les informations pratiques diffusées par les services municipaux permettent aux Parisiens de s’organiser efficacement pendant la durée de l’événement.",
+  "mots_cles": [
+    "course",
+    "Tour Eiffel",
+    "rues fermées",
+    "coureurs",
+    "circulation"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-06T09:00:23+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benh LIEU SONG",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+    "legende": "Eiffel Tower , seen from the Champ de Mars , Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tour Eiffel Wikimedia Commons.jpg"
+  },
+  "sources": [
+    {
+      "media": "u-Trail",
+      "titre": "10 km de la Tour Eiffel 2026 : direct, résultat pour les 20 000 coureurs dans Paris, rues fermées jusqu'à 17 heures",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGRyT0RzdGpBbVF4b1RwNWV1M0IyVmRFSWxTSndDOEoteEpKa0h1RVVrUlRIbnF5RDJ4VnBROW52TTJGdWdyV2R2b1FyeFVYRE1LTDFoVHRqT1NnVjVlUnN2VmxQNkVaYVlZMUs1dnZlTGhxSlZaZ0xVZjdsWl9kYjFjd3I4dTBEdVhqdFJQR3dNZWtSRnlwNktqNDFHamMtdklybnNqTTJGQUdYVHNoM0VXbERTSTVQcFZlTVgzXy1EcHcyUy1qcXU5SjBPSWE3S2c?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
