@@ -401,5 +401,23 @@
     "titres_sources": [
       "Frania Eisenbach Haverland, l’une des dernières rescapées de la Shoah, est morte à l’âge de 100 ans"
     ]
+  },
+  {
+    "titre": "Le Monde publie les résultats de l’enquête présidentielle 2027",
+    "texte": "Le Monde a diffusé les résultats d’une enquête électorale menée pour la présidentielle 2027 par Ipsos BVA en partenariat avec le Cevipof, la Fondation Jean Jaurès et l’Institut Montaigne. Adélaïde Zulfikarpasic, directrice du pôle société d’Ipsos BVA, répond aux questions en direct.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T17:54:36+00:00",
+    "titres_sources": [
+      "EN DIRECT, présidentielle 2027 | Posez vos questions sur notre enquête électorale à Adélaïde Zulfikarpasic, directrice générale du pôle société d’Ipsos BVA"
+    ]
+  },
+  {
+    "titre": "Des inondations à São Miguel entraînent évacuations et blessés",
+    "texte": "Des pluies torrentielles ont provoqué des inondations et des glissements de terrain sur l’île de São Miguel, aux Açores, emportant plusieurs voitures. Près de 90 personnes doivent être relogées et cinq ont été blessées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T17:54:36+00:00",
+    "titres_sources": [
+      "Des torrents de boue emportent des voitures aux Açores"
+    ]
   }
 ]
