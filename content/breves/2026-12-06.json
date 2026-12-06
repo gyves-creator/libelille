@@ -111,5 +111,23 @@
       "Ligue 1 : «Aujourd'hui, on a vu une équipe», salue Valérien Ismaël, l’entraîneur havrais après le premier succès des siens",
       "Ligue 1 : «Le plus important, c'est la victoire», affirme Filipe Luis, entraîneur satisfait de Monaco"
     ]
+  },
+  {
+    "titre": "Le préfet de Lyon saisirait la justice pour une banderole Némésis",
+    "texte": "Le préfet aurait engagé une procédure judiciaire après qu’une grande bannière violette, qualifiée de xénophobe, a été brièvement affichée sur la façade d’un immeuble du centre, face à la mairie, par le collectif d’extrême droite Némésis. Cette action vise à sanctionner l’incitation à la haine.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-06T09:34:48+00:00",
+    "titres_sources": [
+      "A Lyon, le préfet saisit la justice pour une banderole \"xénophobe\" déployée par le collectif d'extrême droite Némésis"
+    ]
+  },
+  {
+    "titre": "Bilan scientifique : nouveau lanceur européen, désorbitage Starlink, bug BepiColombo",
+    "texte": "Isar Aerospace aurait présenté le lanceur Spectrum Super Heavy, deux fois plus puissant qu’Ariane 6, et SpaceX aurait désorbité près de 1 000 satellites Starlink, soit plus de 9 % de sa flotte. Un problème technique aurait interrompu les moteurs de la sonde BepiColombo lors du freinage.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-06T09:34:48+00:00",
+    "titres_sources": [
+      "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine"
+    ]
   }
 ]
