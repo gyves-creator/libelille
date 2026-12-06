@@ -328,5 +328,23 @@
     "titres_sources": [
       "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne"
     ]
+  },
+  {
+    "titre": "Verstappen gagne à Yas Marina, McLaren garde point, Hadjar perd pole",
+    "texte": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi à Yas Marina. McLaren a conservé un point au classement des constructeurs tandis que la pole d'Isack Hadjar a disparu dès le premier virage.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T15:56:29+00:00",
+    "titres_sources": [
+      "Formule 1 : Verstappen roi de Yas Marina, McLaren s’accroche au podium des constructeurs, le retour sur terre d’Hadjar… Les Tops/Flops du GP d’Abu Dhabi"
+    ]
+  },
+  {
+    "titre": "Zelensky en visite au Royaume-Uni pour renforcer la coopération",
+    "texte": "Le président ukrainien Volodymyr Zelensky a indiqué qu'il se rendait au Royaume-Uni pour renforcer la coopération avec Londres. Cette visite intervient alors que l'Ukraine signale une pénurie criante de systèmes de défense antiaérienne face aux frappes russes quotidiennes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T15:56:29+00:00",
+    "titres_sources": [
+      "Volodymyr Zelensky annonce être au Royaume-Uni pour \"renforcer la coopération\" avec Londres"
+    ]
   }
 ]

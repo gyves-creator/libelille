@@ -1,0 +1,33 @@
+{
+  "slug": "fabien-roussel-lance-sa-campagne-a-avion-en-appelant-a-une-gauche-rassembleuse",
+  "titre": "Fabien Roussel lance sa campagne à Avion en appelant à une gauche rassembleuse",
+  "chapeau": "Le candidat du Parti communiste français a tenu son premier grand meeting de campagne dimanche à Avion, dans le Pas‑de‑Calais. Il y a plaidé pour une gauche capable de rassembler les électeurs.",
+  "corps": "## Un premier meeting à Avion\nLe dimanche, le représentant du Parti communiste français (PCF) a animé une réunion publique à Avion, petite ville du Pas‑de‑Calais. L’événement, présenté comme le premier grand meeting de sa campagne présidentielle, a réuni des militants locaux, des sympathisants et des journalistes. Aucun chiffre officiel n’a été communiqué sur l’affluence, mais la tenue d’un tel rassemblement marque le démarrage officiel de la campagne du candidat du PCF.\n\n## Un appel au rassemblement de la gauche\nAu cours de son discours, le candidat a déclaré : \"Il nous faut une gauche qui sache rassembler\". Cette phrase résume la ligne directrice qu’il souhaite donner à son programme : unir les différentes tendances de la gauche française autour d’un projet commun. Le PCF, parti historique du mouvement ouvrier, se positionne depuis plusieurs décennies comme une force de la gauche radicale, tout en cherchant à élargir son électorat.\n\n## Le contexte de la campagne présidentielle 2027\nLe meeting d’Avion intervient dans le cadre du lancement de la campagne présidentielle qui se déroulera en 2027. Plusieurs candidats, issus de divers partis, ont déjà commencé à parcourir le territoire national pour présenter leurs programmes. La période de campagne officielle débute généralement plusieurs mois avant le premier tour, avec des réunions publiques, des débats télévisés et des interventions médiatiques. Les modalités d’inscription sur les listes électorales ainsi que les conditions de vote sont détaillées sur le site service‑public.gouv.fr.\n\n## Signification du Pas‑de‑Calais dans la stratégie du PCF\nLe Pas‑de‑Calais, région historiquement favorable aux mouvements ouvriers et à la gauche, constitue un terrain symbolique pour le PCF. Organiser son premier grand meeting dans cette zone peut être interprété comme une volonté de renouer avec les bases traditionnelles du parti tout en tentant d’attirer de nouveaux électeurs. Le choix d’Avion, ville industrielle, renforce le lien entre le discours du candidat et les enjeux socio‑économiques qui préoccupent les habitants de la région.\n\nLe programme complet du candidat, ainsi que les propositions détaillées, seront présentés lors des prochains meetings et diffusés dans les médias nationaux. Les observateurs politiques suivront l’évolution de la campagne pour mesurer l’impact de cet appel au rassemblement sur la dynamique électorale de la gauche française.",
+  "mots_cles": [
+    "Fabien Roussel",
+    "PCF",
+    "présidentielle 2027",
+    "gauche",
+    "rassemblement"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-06T15:56:20+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roussel_Fabien_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Zouhair NAKARA",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+    "legende": "Fabien Roussel, Congrès PCF, Ivry (94), 25/11/2018",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Roussel Fabien 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

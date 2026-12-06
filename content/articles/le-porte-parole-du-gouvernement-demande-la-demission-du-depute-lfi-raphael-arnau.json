@@ -1,0 +1,38 @@
+{
+  "slug": "le-porte-parole-du-gouvernement-demande-la-demission-du-depute-lfi-raphael-arnau",
+  "titre": "Le porte-parole du gouvernement demande la démission du député LFI Raphaël Arnault",
+  "chapeau": "Le gouvernement a réitéré son exigence de démission du député La France Insoumise Raphaël Arnault, suite à des révélations sur la mort du militant d'extrême droite Quentin Deranque. L'avocate du parlementaire conteste toute implication de ce dernier dans les faits et dans la procédure pénale.",
+  "corps": "## Un appel à la démission\nLe porte-parole du gouvernement, Mathieu Lefèvre, a de nouveau demandé à Raphaël Arnault, député du parti La France Insoumise (LFI), de quitter son mandat. Cette requête s'inscrit dans le cadre d'une polémique déclenchée par un article du quotidien Le Figaro, qui a mis en lumière des échanges de messages entre le parlementaire et des militants antifascistes évoqués dans l'enquête sur le décès de Quentin Deranque.\n\n## Le contexte de l'affaire Deranque\nQuentin Deranque, militant d'extrême droite, a été victime d'un lynchage à Lyon en février. L'enquête a révélé que le député Arnault aurait été informé rapidement de l'incident, contrairement à ce qu'il avait déclaré publiquement. Sur cette base, le gouvernement estime que le député devrait être « désavoué » et même « exclu » du parti, selon les propos tenus par le porte-parole.\n\n## Défense du député et absence de mise en cause juridique\nL'avocate du député a rappelé que Raphaël Arnault n'est ni mis en cause dans les faits ni partie à la procédure pénale en cours. Elle a souligné l'absence de toute accusation formelle à son encontre, malgré les pressions politiques. Aucun élément de preuve n'a été présenté pour établir une participation directe du parlementaire aux échanges incriminés ou à l'organisation du lynchage.\n\n## Répercussions politiques\nL'appel à la démission intervient alors que le parti LFI fait face à des tensions internes, avec des voix appelant à une sanction disciplinaire du député. La situation illustre la difficulté pour les partis de gérer les réactions publiques à des affaires judiciaires sensibles, tout en respectant le principe de présomption d'innocence. La décision finale quant à la démission du député reste à la discrétion du parlementaire et de son groupe, dans le respect des procédures internes du parti et du cadre législatif.",
+  "mots_cles": [
+    "Quentin Deranque",
+    "Raphaël Arnault",
+    "député LFI",
+    "département",
+    "démission"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-06T15:56:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Manifestation_du_22_novembre_2025_%C3%A0_Paris_contre_les_violences_sexistes%2C_sexuelles_et_de_genre_%E2%80%94_090.jpg/1280px-Manifestation_du_22_novembre_2025_%C3%A0_Paris_contre_les_violences_sexistes%2C_sexuelles_et_de_genre_%E2%80%94_090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wyslijp16",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Manifestation_du_22_novembre_2025_%C3%A0_Paris_contre_les_violences_sexistes,_sexuelles_et_de_genre_%E2%80%94_090.jpg",
+    "legende": "Manifestation du 22 novembre 2025 à Paris contre les violences sexistes, sexuelles et de genre.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Manifestation du 22 novembre 2025 à Paris contre les violences sexistes, sexuelles et de genre — 090.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
