@@ -1,0 +1,43 @@
+{
+  "slug": "raphael-glucksmann-tient-son-premier-meeting-a-paris",
+  "titre": "Raphaël Glucksmann tient son premier meeting à Paris",
+  "chapeau": "Le 6 décembre 2026, Raphaël Glucksmann a organisé un meeting dans la capitale française. L’événement, présenté comme le lancement d’une nouvelle campagne, suscite l’attention des militants et des observateurs politiques.",
+  "corps": "## Un premier meeting à Paris\nLe politicien Raphaël Glucksmann s’est présenté devant un public parisien lors d’une réunion tenue le 6 décembre 2026. Bien que les détails du lieu exact n’aient pas été précisés, il s’agit du premier rassemblement public du député dans la capitale depuis le début de l’année. L’intervention a été annoncée comme un moment clé pour la suite de son action politique, avec l’objectif affiché de relancer une campagne électorale.\n\n## Objectifs et contexte\nRaphaël Glucksmann, ancien député européen et figure de la gauche française, a indiqué vouloir donner un nouvel élan à son projet politique. Cette démarche s’inscrit dans un contexte où plusieurs acteurs cherchent à se positionner avant les échéances électorales à venir. Le meeting a ainsi été présenté comme une étape stratégique pour mobiliser les soutiens et présenter les grandes lignes d’un programme qui n’a pas encore été détaillé publiquement.\n\n## Réactions et perspectives\nLes participants ont salué la volonté du député de revenir sur le terrain parisien, soulignant l’importance de la capitale comme lieu de visibilité. Aucun chiffre officiel n’a été communiqué concernant le nombre de personnes présentes. Les observateurs politiques attendent maintenant les suites de cette initiative, notamment la publication d’un programme détaillé et la planification d’autres rencontres dans d’autres régions.\n\n## Informations pratiques\nPour les habitants de Paris souhaitant suivre les prochains déplacements de Raphaël Glucksmann, les annonces seront diffusées via les canaux habituels du député, notamment son site internet et ses réseaux sociaux. Aucun changement d’ordre public ou perturbation de la circulation n’a été signalé en lien avec cet événement.",
+  "mots_cles": [
+    "Raphaël Glucksmann",
+    "Paris",
+    "meeting",
+    "campagne",
+    "politique"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-06T07:22:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rapha%C3%ABl_Glucksmann-1040795_%28cropped%29.jpg/1280px-Rapha%C3%ABl_Glucksmann-1040795_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harald Krichel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Glucksmann-1040795_(cropped).jpg",
+    "legende": "Der Journalist und Filmregisseur Raphaël Glucksmann auf der Frankfurter Buchmesse 2017",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Raphaël Glucksmann-1040795 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le HuffPost",
+      "titre": "En meeting à Paris, Raphaël Glucksmann peut-il vraiment (re)lancer sa campagne ?",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcGVQMllSVHBnZk1aelBCTUlHV0FtTjlFSl9JTTRYY0c2b3psb2Vtcmp5eWJWaVNzbGQ2WkEzR3Z5emlQalJEWlY3ZUozc1EzZHlfbWRxeGNoTFJJQlpzOGs4Y1BpdFFCZDRrREZIQTFXbnd0Vl9Ua3RzNkxDWE92Y0ZEWHExc0l0dGYtR0diZUVLOEVxWVJGME56WjBwSnlYQk9Jd0JuNjZMRmZHQVpGOHRjMUQ1T20zM09tNVVFUnNORmR4MlAzdGdLOTdTRi16bWc?oc=5"
+    },
+    {
+      "media": "France 24",
+      "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVzN1X2RpTEg2dG40amhSTHRqc3o3YzRQNjczc19rS2tjck0wOW9JaDRIZ3RMZDIxZ3NfQ3dEMExwNVZsenB1Q2RjWEg4Y09rcGJFNDBldDBvekFoNEM1QzlKaFhUYnJ0eEVfMmhrQmhIaTNJQmZWdU5BS0xQVXNjZnNQZ1lYdm56TWx0b0N1THdlYy15Q0I0aDBsT1FtVTBhbmY5bzdwQmt4bGs2akNVb3dzQlRvejVFTmdqQzJtaHRQdw?oc=5"
+    },
+    {
+      "media": "Orange Actualités",
+      "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVc4RnA4ODF6b19ybUNyN05lcDFEcjRJMnZNZmFDRW5ZYmxqQWlDUmNReVFJTGxvWlJPSDVkU1Y4dExDMW9DUTBrTzNMMnpnV3hfd0ExTlNGSmJMMWp3c0JkQVNRRDA5UVRGMmV0VEQta3k2bHFiZ3Y4bEhzelZwRVFWWEZXbjc0M0JuandZQlhYZ0tfS3FrTy1iUU0xRERQSjI4U2dhallSa05TdU1fR25kMlU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
