@@ -165,5 +165,23 @@
     "titres_sources": [
       "Athlétisme : l'Ethiopien Deriba et la Kényane Ngetich remportent le marathon de Valence"
     ]
+  },
+  {
+    "titre": "Ana-Maria Faucon, 80 ans, bat le record du semi-marathon",
+    "texte": "Ana-Maria Faucon, retraitée de Marseille, a établi ce mois‑ci le record du monde du semi‑marathon chez les plus de 80 ans en 2 h 03 min 52 s. Après 50 ans de course sans blessure, elle expose les principes qui lui permettent de rester en forme et compétitive.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T11:00:05+00:00",
+    "titres_sources": [
+      "Pas une blessure en un demi-siècle de course à pied et un record du monde à 80 ans : les clés de la forme exceptionnelle d’Ana-Maria Faucon"
+    ]
+  },
+  {
+    "titre": "Violence en RDC complique la lutte contre Ebola, selon l'OMS",
+    "texte": "L’escalade de la violence en République démocratique du Congo rend la lutte contre le virus Ebola Bundibugyo presque impossible, indique le directeur de l’OMS. Il a averti que si les affrontements ne cessent pas immédiatement, contenir l’épidémie deviendra quasi irréalisable.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T11:00:05+00:00",
+    "titres_sources": [
+      "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS"
+    ]
   }
 ]

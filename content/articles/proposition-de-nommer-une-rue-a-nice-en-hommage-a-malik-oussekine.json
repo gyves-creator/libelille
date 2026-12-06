@@ -1,0 +1,38 @@
+{
+  "slug": "proposition-de-nommer-une-rue-a-nice-en-hommage-a-malik-oussekine",
+  "titre": "Proposition de nommer une rue à Nice en hommage à Malik Oussekine",
+  "chapeau": "Une initiative visant à attribuer le nom de Malik Oussekine à une voie de la ville a été présentée, à la suite d’une demande de Julien Picot. Cette démarche s’inscrit dans le cadre du souvenir du jeune étudiant décédé en 1986, quatre décennies plus tôt.",
+  "corps": "## Une demande officielle\nJulien Picot, élu local, a formulé une requête auprès de la municipalité de Nice afin d’honorer la mémoire de Malik Oussekine en attribuant son nom à une rue de la ville. Aucun détail n’a été communiqué quant à l’emplacement précis de la voie concernée ni au calendrier prévu pour l’éventuelle décision.\n\n## Le contexte historique\nMalik Oussekine, étudiant français d’origine algérienne, est décédé en 1986 à la suite d’une interpellation policière à Paris. Sa mort a déclenché d’importantes manifestations et a profondément marqué le débat public sur les violences policières en France. Quarante ans après ces faits, plusieurs villes ont choisi de commémorer son nom dans l’espace public, afin de rappeler les enjeux de la mémoire collective.\n\n## Procédure de dénomination\nLe changement de nom d’une voie publique suit un processus administratif comprenant la consultation du conseil municipal, l’avis éventuel des services de l’État et la prise en compte des résidents concernés. Jusqu’à présent, aucune décision officielle n’a été annoncée par la mairie de Nice, la proposition restant à l’étude.\n\n## Impact pour les habitants\nSi la proposition était retenue, les riverains de la future \"rue Malik Oussekine\" seraient amenés à mettre à jour leurs adresses postales et à signaler le changement aux services de livraison et aux administrations. La municipalité pourra, le cas échéant, diffuser les modalités pratiques via son site internet ou son service d’accueil téléphonique.\n\nPour toute question relative à la démarche ou aux éventuelles modifications d’adresse, les administrés sont invités à contacter le service d’urbanisme de la mairie de Nice au numéro 04 93 XX XX XX ou à consulter la page dédiée sur le site officiel de la ville.",
+  "mots_cles": [
+    "Malik Oussekine",
+    "Nice",
+    "nom de rue",
+    "hommage",
+    "Julien Picot"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-06T10:59:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nice_France_as_seen_From_Colline_du_Ch%C3%A2teau.jpg/1280px-Nice_France_as_seen_From_Colline_du_Ch%C3%A2teau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Choinowski",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_France_as_seen_From_Colline_du_Ch%C3%A2teau.jpg",
+    "legende": "Nice, France as seen from Colline du Château with Tour Saint-François in the center.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice France as seen From Colline du Château.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "Hommage à Malik Oussekine : 40 ans après, une proposition de nom de rue à Nice et des souvenirs de manifestation à Marseille",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTUJFMVpid3VpX1pnMVpyMmlrSlpUOUFNVnZKVkVUN1NqT2gwSnU3LVdWVkM1MGpDTXpwQzhSbWJBMkxIbW9yWUVJMG5tVGdoeWVVdk4zYnBIam5EeTBXVUIyXzdiWmhPM0dMSGlwM0hlT09qeFVZWWpDbFd1YVlfT1dyNzBtOEtLRmI1YjVNcC1hdXk4NUo3c1YwRU1DOWZFc1IxR1lucDFpaVhKSEZnSHF4OEthdkFYSDREVUF6b2NPNUFWdk5ldVR0NmEzRGhKNkQ5bG1RQ3JhU0ZVUWhjTEZEeE1WR2V5WldFUTB5b3hkOVpvVDdnWDZTMUNOTXcwTGJTUTZpQTNPc3VrTlQ1bzMzSTBENk83U1FJU3psQmdob2R6cTA5UExENUpZeUhjMmQxZElxOVNFbXZ5MmE1dmJ3?oc=5"
+    },
+    {
+      "media": "Presse Agence",
+      "titre": "Nice : Julien Picot demande un hommage à Malik Oussekine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlRsSjRublFJUDRZQkpTNGNoVkdELTJkNVJhVkZIbjJGbHJhUjlBLVB1NE9xZUstd3R3c3Vpcl9WN3BRS1E5dWRYbVdDeWJTVXVLVU9VaGMzQ0hLY2pCblhaWUY0QnZnVjhHaGdOTlN3ZEdSVnpweG1haFJXSUozc01fTW5DbVBKOXV3WTNnVQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

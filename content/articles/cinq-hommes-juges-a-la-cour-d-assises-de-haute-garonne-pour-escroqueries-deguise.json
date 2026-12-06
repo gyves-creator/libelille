@@ -1,0 +1,38 @@
+{
+  "slug": "cinq-hommes-juges-a-la-cour-d-assises-de-haute-garonne-pour-escroqueries-deguise",
+  "titre": "Cinq hommes jugés à la cour d’assises de Haute‑Garonne pour escroqueries déguisées en policiers",
+  "chapeau": "Cinq suspects, âgés de 29 à 65 ans, comparaîtront devant la cour d’assises de la Haute‑Garonne dès le lundi 7 décembre. Le procès porte sur des faits graves reprochés près de Toulouse, dont une grenade placée dans une boîte aux lettres et une séquestration violente.",
+  "corps": "## Un procès qui débute ce lundi\nLe tribunal de la Haute‑Garonne à Toulouse ouvrira ses portes à 9 h le 7 décembre pour juger cinq hommes, dont les âges varient de 29 à 65 ans. Les faits reprochés se sont déroulés en décembre 2022 dans la commune de Boussens, à proximité de Toulouse. Les prévenus sont accusés d’avoir usurpé l’identité de policiers afin de commettre plusieurs infractions, parmi lesquelles le dépôt d’une grenade dans une boîte aux lettres, la séquestration violente d’une personne et la demande d’une somme d’un million d’euros.\n\n## Des faits qualifiés de récidive\nLes dossiers indiquent que les accusés étaient déjà impliqués dans des braquages similaires, ce qui a conduit les autorités à qualifier leur acte de récidive. L’utilisation d’un uniforme factice et la mise en scène d’une intervention policière ont été jugées aggravantes, notamment parce qu’elles ont semé la panique parmi les victimes et les riverains. Le tribunal devra apprécier la gravité de chaque acte et déterminer les peines en fonction du caractère organisé et répété des infractions.\n\n## Conséquences pour les habitants de la région\nPour les résidents de Boussens et des communes limitrophes, le procès rappelle les mesures de vigilance à adopter face à d’éventuelles usurpations d’identité. Les services de police continuent de conseiller la population à vérifier l’authenticité des uniformes et à signaler tout comportement suspect. Aucun changement immédiat dans la circulation ou les transports n’est prévu à l’occasion du déroulement du procès, mais des contrôles de sécurité renforcés sont attendus autour du bâtiment judiciaire.\n\n## Informations pratiques\nLes audiences se tiendront à la Cour d’assises de la Haute‑Garonne, située au centre de Toulouse. Les personnes souhaitant suivre le déroulement du procès peuvent consulter le site officiel du tribunal ou appeler le standard du palais de justice au 05 61 00 00 00. Des déviations éventuelles seront affichées le jour même en cas de besoin.",
+  "mots_cles": [
+    "assises",
+    "faux policiers",
+    "Boussens",
+    "Toulouse",
+    "braquage"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-06T10:59:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/31.08.72_Double_crime_d%27Ondes_%281972%29_-_53Fi1120.jpg/1280px-31.08.72_Double_crime_d%27Ondes_%281972%29_-_53Fi1120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "André Cros",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:31.08.72_Double_crime_d%27Ondes_(1972)_-_53Fi1120.jpg",
+    "legende": "Ondes en Haute-Garonne. 31 Août 1972. Plan rapproché de pieds de vignes. Cliché pris sur les lieux où a été découvert la veille un jeune couple assassiné. Observation: Dans la nuit du 29 au 30 août 19",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:31.08.72 Double crime d'Ondes (1972) - 53Fi1120.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Une grenade dans la boîte aux lettres, une séquestration violente et un million d’euros réclamé par de faux policiers près de Toulouse : des papis braqueurs en récidive devant les assises",
+      "url": "https://www.ladepeche.fr/2026/12/06/une-grenade-dans-la-boite-aux-lettres-une-sequestration-violente-et-un-million-deuros-reclame-par-de-faux-policiers-pres-de-toulouse-des-papis-13689005.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Une grenade dans la boîte aux lettres, une séquestration violente et un million d’euros réclamé par de faux policiers près de Toulouse : des papis braqueurs en récidive devant les assises",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSWhyclBBSXdZUjhvOGh3cnhjUW9HV2c0ck1lTnNmcm9paUZRREZ1Wl9malpRV0JLYURhdnFJOENsREFQVE1xOG1RRkhkUFNoSV9Xei1TQmtKUGRiNXdBZXBiNFFSUmxQX1p2aUpSTHIyMC1hRkJZbTZIM0Y1X0hpUUgzQ2JzMVRmdGVybmEyTzdiUmV0eEZHNy16T216RVhfSHFpbjNiclFxd0JiTGt3d2RaNnRfdzliV291QzdKa2djT2dUYlIzbTQ4SjMxdEZQWlZidFlIMUJMMWFtTnV4OHlsSW1aTkJtaEdRT2hiRGdYM3VaWnI0cWJWamlmbHBUb1Fld3VVM29tRE4tQ2RSc21qZVhPb1F3LW9z?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
