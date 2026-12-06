@@ -1,0 +1,33 @@
+{
+  "slug": "violences-sexuelles-dans-le-periscolaire-les-familles-en-attente-d-une-reforme",
+  "titre": "Violences sexuelles dans le périscolaire : les familles en attente d'une réforme",
+  "chapeau": "Un an après le déclenchement du scandale du périscolaire, les faits de violences sexuelles se sont révélés dans la majorité des départements français. Les parents réclament l'adoption d'une loi intégrale actuellement examinée au Sénat.",
+  "corps": "## Un phénomène national largement répandu\nLes enquêtes menées au cours des derniers mois ont mis en lumière des faits de violences sexuelles perpétrées par des animateurs du secteur périscolaire. Ces actes ont été recensés dans les trois quarts des départements français, montrant l'ampleur d'un problème qui touche l'ensemble du territoire. Les victimes, principalement des enfants inscrits dans des activités d'accueil et d'animation en dehors du temps scolaire, ont été identifiées grâce à des témoignages et à des signalements auprès des autorités compétentes.\n\n## Des réponses judiciaires et législatives en cours\nSuite à la découverte de ces faits, des enquêtes ont été ouvertes, aboutissant à des procédures judiciaires contre plusieurs animateurs. Les procès qui ont suivi ont permis de rendre publiques les pratiques abusives et d'engager des mesures de protection pour les mineurs concernés. Parallèlement, le Parlement a lancé des travaux visant à renforcer le cadre juridique du périscolaire. Un texte de loi intégrale, destiné à réformer les règles de contrôle, de formation et de responsabilité des structures d'accueil, est actuellement examiné au Sénat.\n\n## Le combat des familles face au déni et au tabou\nLes parents d'enfants victimes, ainsi que les associations de défense des droits de l'enfant, dénoncent un climat de déni et de silence qui persiste autour du sujet. Malgré les avancées judiciaires, ils estiment que la législation actuelle reste insuffisante pour prévenir de nouveaux abus et garantir une prise en charge efficace des victimes. Leurs revendications se concentrent sur l'instauration de dispositifs de prévention, de signalement plus accessibles et d'une meilleure formation des animateurs.\n\n## Perspectives d'évolution\nL'examen du texte de loi au Sénat constitue le principal levier d'action attendu par les familles. Si le projet législatif est adopté, il devrait introduire des exigences plus strictes en matière de sélection du personnel, de suivi des activités et de sanctions en cas de manquement. En attendant, les associations continuent d'appeler à la vigilance et à la transparence, afin de rompre le tabou qui entoure les violences sexuelles dans le périscolaire.\n\nLe débat public reste ouvert, et la mise en œuvre de réformes concrètes dépendra de la capacité des institutions à répondre aux exigences exprimées par les victimes et leurs proches.",
+  "mots_cles": [
+    "violences sexuelles",
+    "périscolaire",
+    "loi intégrale",
+    "Sénat",
+    "families"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-06T19:01:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/S%C3%A9nat%2C_h%C3%A9micycle.jpg/1280px-S%C3%A9nat%2C_h%C3%A9micycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Soleil1409",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9nat,_h%C3%A9micycle.jpg",
+    "legende": "Sénat, le plateau et l’hémicycle",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sénat, hémicycle.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - France : Toute l'actualité en France",
+      "titre": "« Le déni et le tabou restent très puissants » : un an après le début du scandale du périscolaire, le combat des familles continue",
+      "url": "https://www.lefigaro.fr/actualite-france/le-deni-et-le-tabou-restent-tres-puissants-un-an-apres-le-debut-du-scandale-du-periscolaire-le-combat-des-familles-continue-20261206"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

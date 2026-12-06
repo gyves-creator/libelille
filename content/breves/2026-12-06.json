@@ -439,5 +439,23 @@
       "Ligue 1 : Rennes et Lepaul remportent un derby complètement fou face à Brest",
       "Ligue 1 : en vidéo, la sublime volée d’Esteban Lepaul face à Brest dans le derby breton"
     ]
+  },
+  {
+    "titre": "Polony estime proche de 300 parrainages pour candidature présidentielle",
+    "texte": "La journaliste Natacha Polony aurait indiqué qu'elle approchait les 300 parrainages pour une candidature annoncée le 14 octobre, estimant ce nombre élevé. Elle attribuerait ce soutien à un vide de l'offre politique.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T19:02:03+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony"
+    ]
+  },
+  {
+    "titre": "Chef de l'armée ukrainienne signale front stabilisé, offensive russe ralentie",
+    "texte": "Le chef de l'armée ukrainienne aurait déclaré que le front était stabilisé et qu'aucune concession à la Russie n'était justifiée. Il soulignerait un net ralentissement de l'offensive russe et des gains de terrain de Kiev dans plusieurs secteurs.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T19:02:03+00:00",
+    "titres_sources": [
+      "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée"
+    ]
   }
 ]
