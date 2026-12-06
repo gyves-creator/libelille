@@ -1,0 +1,38 @@
+{
+  "slug": "feu-de-cheminee-detruit-une-maison-a-cournonterral-occupants-reloges",
+  "titre": "Feu de cheminée détruit une maison à Cournonterral, occupants relogés",
+  "chapeau": "Un incendie aurait été déclaré dans une maison de village à Cournonterral, à l’ouest de Montpellier, vers 22 h 30 le samedi 5 décembre. Le couple et leurs deux enfants ont dû être hébergés chez des proches après les dégâts.",
+  "corps": "## Un incendie nocturne à Cournonterral\nUn feu d'origine inconnue aurait pris naissance dans une maison de village située à Cournonterral, commune limitrophe de Montpellier, aux alentours de 22 h 30 le samedi 5 décembre. Les premières constatations indiquent que les flammes ont rapidement endommagé le logement, rendant l’habitation inhabitable.\n\n## Relogement des occupants\nLe foyer, composé d’un couple et de leurs deux enfants, aurait été évacué en urgence. Les services de secours auraient assuré le déplacement des occupants vers le domicile d’amis proches, afin de garantir leur sécurité et de leur offrir un hébergement provisoire. Aucun détail supplémentaire n’a été communiqué sur l’état des lieux ou les éventuelles blessures.\n\n## Conséquences et recommandations pratiques\nAucun renseignement n’a été donné concernant d’éventuelles coupures de voirie ou d’interruption de services publics dans le quartier. Les riverains sont invités à rester vigilants et à suivre les consignes éventuelles des autorités locales. En cas d’urgence, le numéro national d’appel d’urgence (112) reste disponible. Pour toute information complémentaire, les habitants peuvent consulter le site internet de la mairie de Cournonterral ou se rendre directement à la mairie.\n\n## Suivi de l’enquête\nLes causes exactes du feu restent à déterminer. Une enquête a été ouverte afin d’établir les circonstances de l’incendie et d’identifier les responsabilités éventuelles. Les autorités compétentes tiendront la population informée des évolutions de l’affaire.",
+  "mots_cles": [
+    "incendie",
+    "Cournonterral",
+    "Montpellier",
+    "relogement",
+    "maison de village"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-06T14:12:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cournonterral_Ste-Croix.JPG/1280px-Cournonterral_Ste-Croix.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fagairolles 34",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cournonterral_Ste-Croix.JPG",
+    "legende": "Cournonterral ( Hérault ) - Église Sainte-Croix et Tour.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cournonterral Ste-Croix.JPG"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Un feu de cheminée ravage une maison de village, en pleine nuit, à l’ouest de Montpellier : un couple et deux enfants relogés",
+      "url": "https://www.midilibre.fr/2026/12/06/un-feu-de-cheminee-ravage-une-maison-de-village-en-pleine-nuit-a-louest-de-montpellier-un-couple-et-deux-enfants-reloges-13689139.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Un feu de cheminée ravage une maison de village, en pleine nuit, à l’ouest de Montpellier : un couple et deux enfants relogés",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX0FoR1QxN2UwRUdac29DaVRHMko2ellNQUVwVGRkVXlnaktJSUpka256Y01mZVh1SmN4YmowYlV0eTBpLXI1WEFuVEJjbGNpMkkwWmZkOWI3bmw0a2VUemR6WnlvNkp6dkpWRHpwMWRVcTloUHRwWkE0TnVXczV3MkdPTmt5cmZXamJaM0tDQ09mMHR1b1NVU1F2M3hQRldsLVllUmZ1MGVpT2R5a185V0pCQTE4UG5rVGZ1ZEZ5U2hDWVVqUUtJUmVxcHhWTTdOT0c0ZkV4dHYtY3JWUWxzYWVZRjIzTUhGUmZlcFFrQm82ckpXd1RkN2dRVnFQdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

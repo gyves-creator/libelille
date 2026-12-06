@@ -273,5 +273,23 @@
     "titres_sources": [
       "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre"
     ]
+  },
+  {
+    "titre": "Barrot niegue projet de blocus européen de Kaliningrad",
+    "texte": "Le ministre français des Affaires étrangères, Jean‑Noël Barrot, a déclaré en Lituanie que l’Europe n’envisage pas de bloquer Kaliningrad, réfutant des rumeurs diffusées dans la presse russe. Il a souligné que les tensions persistent autour du territoire annexé en 1945.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T14:12:19+00:00",
+    "titres_sources": [
+      "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie"
+    ]
+  },
+  {
+    "titre": "L'IA pourrait compromettre la cryptographie des échanges en ligne",
+    "texte": "Des experts s’interrogent sur le risque que l’intelligence artificielle neutralise les verrous protégeant les communications internet. Le débat sera présenté lors d’une rencontre organisée avec le magazine Sciences et Avenir.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-06T14:12:19+00:00",
+    "titres_sources": [
+      "La cryptographie sur un fil : est-elle menacée par l'IA ?"
+    ]
   }
 ]
