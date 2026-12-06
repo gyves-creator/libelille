@@ -71,5 +71,24 @@
     "titres_sources": [
       "Mort de Quentin Deranque : Bruno Retailleau et David Lisnard réclament la démission du député LFI Raphaël Arnault"
     ]
+  },
+  {
+    "titre": "Israël affirme la mort du chef militaire du Hamas à Gaza",
+    "texte": "Le gouvernement israélien indique que Nafaz Sabih, considéré comme le cinquième dirigeant militaire du Hamas éliminé depuis l’attaque du 7 octobre, aurait été tué à Gaza. Cette opération s’inscrit dans la campagne militaire en cours.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T07:56:45+00:00",
+    "titres_sources": [
+      "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+      "Israël annonce avoir tué le chef militaire du Hamas à Gaza"
+    ]
+  },
+  {
+    "titre": "Un homme grièvement blessé par un agent de l’ICE à San Antonio",
+    "texte": "Un agent de l’ICE a tiré sur un homme, le blessant gravement, lors d’une intervention au Texas. La maire de San Antonio a dénoncé ces méthodes, estimant que le pays mérite mieux.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T07:56:45+00:00",
+    "titres_sources": [
+      "\"Notre pays mérite mieux que ça\" : un homme grièvement blessé par un agent de l'ICE aux États-Unis"
+    ]
   }
 ]
