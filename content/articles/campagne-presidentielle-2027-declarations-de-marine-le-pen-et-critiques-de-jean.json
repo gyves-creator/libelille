@@ -1,0 +1,37 @@
+{
+  "slug": "campagne-presidentielle-2027-declarations-de-marine-le-pen-et-critiques-de-jean",
+  "titre": "Campagne présidentielle 2027 : déclarations de Marine Le Pen et critiques de Jean-Luc Mélenchon",
+  "chapeau": "Marine Le Pen a affirmé que sa campagne 2027 serait sa dernière et a exclu toute crainte face à David Lisnard. De son côté, Jean‑Luc Mélenchon a attaqué le duo Lisnard‑Le Pen en le qualifiant d’ultralibéral.",
+  "corps": "## Positions de Marine Le Pen\nMarine Le Pen, candidate du Rassemblement national, a indiqué qu’elle ne se représenterait plus si elle était battue au second tour, précisant qu’il s’agissait de sa quatrième et ultime campagne présidentielle. Elle a exprimé cette intention lors d’une interview diffusée sur LCI le samedi soir. Dans le même temps, la dirigeante a déclaré ne pas ressentir de peur particulière à l’égard de David Lisnard, maire de Cannes, tout en s’interrogeant sur le fait que ce dernier ne serait pas plus redoutable que Jean‑Luc Mélenchon. Elle a également annoncé qu’elle prononcerait un discours à Rome le dimanche suivant, où elle devait rencontrer la présidente du conseil italien, Giorgia Meloni, après plusieurs années de distance.\n\n## Attaques de Jean‑Luc Mélenchon\nDans le cadre d’une réunion à Le Havre, le leader du mouvement La France insoumise, Jean‑Luc Mélenchon, a ciblé le duo formé par David Lisnard et Marine Le Pen, le qualifiant d’ultralibéralisme. Il a présenté son programme comme une défense des acquis sociaux et a dénoncé ce qu’il a appelé la « droite Milei », faisant référence à une orientation politique qu’il juge contraire aux intérêts sociaux. Mélenchon a également indiqué, pour la première fois, son intention d’élargir sa base électorale afin de toucher un public plus large.\n\n## Contexte électoral\nMarine Le Pen apparaît en tête des sondages pour le premier tour de la présidentielle de 2027, tandis que Jean‑Luc Mélenchon se positionne comme le principal opposant de la droite. David Lisnard, maire de Cannes, est mentionné comme un potentiel candidat ou allié de la droite, bien que sa présence dans la campagne reste à préciser. Les déclarations de Le Pen et les critiques de Mélenchon s’inscrivent dans une dynamique où les principaux acteurs cherchent à définir leurs positions respectives avant le premier tour.\n\n## Perspectives\nLes propos de Marine Le Pen indiquent une volonté de clore son engagement présidentiel, tout en maintenant une posture de confiance vis‑à‑vis de ses adversaires. Les attaques de Jean‑Luc Mélenchon soulignent une stratégie de différenciation sur les questions économiques et sociales, visant à mobiliser les électeurs sensibles aux enjeux de justice sociale. Le déroulement de la campagne, notamment les rencontres internationales et les discours à venir, pourra influencer les dynamiques électorales à l’approche du premier tour.",
+  "mots_cles": [
+    "Marine Le Pen",
+    "Jean-Luc Mélenchon",
+    "David Lisnard",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-06T05:13:57+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Marine_Le_Pen_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "VOX España",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2022_(cropped).jpg",
+    "legende": "Santiago Abascal y Marine Le Pen en la «Cumbre de Madrid» organizada por VOX",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marine Le Pen 2022 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

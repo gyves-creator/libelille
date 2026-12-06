@@ -1,0 +1,33 @@
+{
+  "slug": "gestion-deleguee-en-assurance-vie-etat-des-lieux-et-points-de-vigilance",
+  "titre": "Gestion déléguée en assurance-vie : état des lieux et points de vigilance",
+  "chapeau": "Les offres de gestion déléguée gagnent en popularité auprès des épargnants. Leur diversité soulève toutefois des questions quant à leur pertinence réelle.",
+  "corps": "## Une offre en expansion\nL’assurance-vie, produit d’épargne à long terme très répandu en France, voit se développer une gamme d’options de gestion déléguée. Ces solutions permettent aux souscripteurs de confier la gestion de leur capital à des professionnels, souvent des sociétés de gestion ou des banques, qui prennent les décisions d’allocation d’actifs selon des stratégies prédéfinies.\n\n## Multiples formes, même principe\nLes offres de gestion déléguée se déclinent sous plusieurs formats : fonds euros gérés activement, unités de compte pilotées par des experts, ou encore solutions mixtes combinant les deux. Chaque formule propose un niveau d’intervention différent, allant d’une simple orientation stratégique à une prise de décision quotidienne sur les marchés. Cette variété répond à des profils d’investisseurs variés, du plus prudent au plus dynamique.\n\n## Questions de pertinence et de transparence\nSi l’intérêt pour ces services augmente, la pertinence de leurs performances reste souvent à démontrer. Les épargnants doivent notamment vérifier les frais appliqués, la qualité des stratégies proposées et la capacité du gestionnaire à atteindre les objectifs annoncés. L’absence de garanties de rendement et la complexité des mécanismes de rémunération peuvent rendre l’évaluation difficile, d’où l’importance d’une analyse approfondie avant de confier son contrat.\n\n## Enjeux pour les épargnants\nAvant de souscrire à une gestion déléguée, il est recommandé de clarifier plusieurs points : le niveau de risque accepté, la durée d’engagement souhaitée, la transparence des frais et la réputation du gestionnaire. Une comparaison des offres disponibles, ainsi qu’une lecture attentive des conditions contractuelles, permettent de s’assurer que la solution choisie correspond réellement aux objectifs d’épargne et de protection du souscripteur.\n\nEn définitive, la gestion déléguée représente une option attractive pour ceux qui souhaitent déléguer la partie technique de l’investissement. Toutefois, la diversité des formules et le manque de preuves tangibles quant à leur efficacité imposent une vigilance accrue de la part des épargnants.",
+  "mots_cles": [
+    "assurance-vie",
+    "gestion déléguée",
+    "épargne",
+    "investissement",
+    "fonds"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-06T05:14:01+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Assurance-vie_-_France_Patrimonial.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "France Patrimonial",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assurance-vie_-_France_Patrimonial.png",
+    "legende": "Logo d'un bonhomme qui souscrit un contrat d'assurance-vie",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assurance-vie - France Patrimonial.png"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
