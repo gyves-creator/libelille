@@ -16,5 +16,23 @@
     "titres_sources": [
       "Premier livre imprimé de l’histoire, le Sûtra du diamant invite à faire « l’expérience du “c’est ainsi” » pour vivre sereinement"
     ]
+  },
+  {
+    "titre": "Le Pen et Meloni se rencontrent à Rome pour un rapprochement stratégique",
+    "texte": "They met Sunday in Rome at an event organized by Meloni's party, signalling a strategic rapprochement despite past distance and policy differences. They intend to highlight shared positions on Europe and immigration ahead of upcoming elections.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-06T06:08:23+00:00",
+    "titres_sources": [
+      "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques"
+    ]
+  },
+  {
+    "titre": "Glucksmann, soutenu par le PS, fait face à un retard de campagne",
+    "texte": "Glucksmann, eurodéputé et vainqueur de la primaire d'octobre, a reçu le soutien du Parti socialiste pour sa candidature présidentielle lors d'un meeting à Paris dimanche. Un retard dans le lancement de la campagne a perturbé cet alignement, tandis que François Hollande reste en retrait.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T06:08:23+00:00",
+    "titres_sources": [
+      "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?"
+    ]
   }
 ]

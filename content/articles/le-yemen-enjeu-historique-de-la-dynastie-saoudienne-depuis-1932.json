@@ -1,0 +1,33 @@
+{
+  "slug": "le-yemen-enjeu-historique-de-la-dynastie-saoudienne-depuis-1932",
+  "titre": "Le Yémen, enjeu historique de la dynastie saoudienne depuis 1932",
+  "chapeau": "Depuis la création de l’Arabie saoudite en 1932, les souverains du royaume ont souvent cherché à asseoir leur autorité en relevant le défi posé par le Yémen. Cette analyse provient de l’historien Jean‑Pierre Filiu, qui l’a exposée dans une chronique récente.",
+  "corps": "## Un défi récurrent depuis la naissance de l’État saoudien\nL’historien Jean‑Pierre Filiu rappelle que, dès la fondation de l’Arabie saoudite, les dirigeants ont eu recours à la question yéménite pour consolider leur légitimité. Selon lui, les conflits et les interventions au Yémen ont servi de cadre à la démonstration du pouvoir royal, permettant ainsi de renforcer l’unité interne et l’influence régionale.\n\n## Le rôle du Yémen dans la politique saoudienne\nLe lien entre les deux pays s’est traduit par une série d’interventions militaires et diplomatiques, chaque fois présentées comme indispensables à la sécurité du royaume. Cette dynamique, décrite comme « une affaire de famille », suggère que la gestion du Yémen fait partie intégrante de la stratégie de la dynastie pour maintenir son autorité sur le territoire saoudien.\n\n## Contexte géopolitique plus large\nLe Yémen, situé à la frontière sud de l’Arabie saoudite, a longtemps été perçu comme un point de friction, tant sur le plan sécuritaire que sur celui des équilibres régionaux. Les enjeux liés à la stabilité du Yémen influencent directement les considérations de sécurité nationale saoudiennes, justifiant ainsi l’implication continue du royaume dans les affaires yéménites.\n\n## Perspectives historiques\nEn soulignant la continuité de cette politique depuis 1932, Filiu indique que le recours au Yémen comme levier de pouvoir n’est pas un phénomène ponctuel, mais bien une composante récurrente de la gouvernance saoudienne. Cette observation ouvre la voie à une réflexion sur la manière dont les conflits frontaliers peuvent façonner la trajectoire d’un État depuis sa création.",
+  "mots_cles": [
+    "Arabie Saoudite",
+    "Yémen",
+    "Jean‑Pierre Filiu",
+    "dynastie saoudienne",
+    "conflit"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-06T06:08:15+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Saudi_Hawks92.jpg/1280px-Saudi_Hawks92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Meshari Alawfi",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saudi_Hawks92.jpg",
+    "legende": "Saudi Falcons participated in many events and competitions, whether in official celebrations or tourist festivals inside and outside Saudi Arabia.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Saudi Hawks92.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« Le Yémen est une affaire de famille pour la dynastie saoudienne »",
+      "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/06/le-yemen-est-une-affaire-de-famille-pour-la-dynastie-saoudienne_6818783_6116995.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
