@@ -549,5 +549,24 @@
     "titres_sources": [
       "En Inde, la Lok Sabha sera la plus grande assemblée du monde mais la refonte de la carte électorale inquiète"
     ]
+  },
+  {
+    "titre": "Marco Odermatt remporte le géant à Beaver Creek",
+    "texte": "Le Suisse Marco Odermatt a remporté la première manche du slalom géant à Beaver Creek, après avoir déjà gagné la descente deux jours plus tôt. Le Français Thibaut Favrot s’est placé deuxième.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T21:57:26+00:00",
+    "titres_sources": [
+      "Ski : impérial en géant, Marco Odermatt fait coup double à Beaver Creek",
+      "Ski : Marco Odermatt domine la première manche du géant de Beaver Creek, Thibaut Favrot épatant dauphin"
+    ]
+  },
+  {
+    "titre": "Le soutien français à l'Ukraine divise à Gallargues-le-Montueux",
+    "texte": "À Gallargues-le-Montueux, les habitants débattent du soutien de la France à l'Ukraine à l'approche de la présidentielle, entre solidarité, inquiétudes sur le pouvoir d'achat et crainte d'une escalade militaire. Les milliards d'euros engagés suscitent des avis divergents.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T21:57:26+00:00",
+    "titres_sources": [
+      "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle"
+    ]
   }
 ]
