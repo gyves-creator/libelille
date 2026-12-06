@@ -237,5 +237,23 @@
     "titres_sources": [
       "“Le bracelet électronique sera le symbole d’une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen” selon Andréa Kotarac, porte-parole du Rassemblement National"
     ]
+  },
+  {
+    "titre": "Edouard Philippe admet un creux de popularité à cinq mois du vote",
+    "texte": "Le candidat Horizons, Edouard Philippe, a reconnu que sa campagne rencontrait des difficultés et que les sondages étaient défavorables. Il a toutefois minimisé l’impact des intentions de vote à cinq mois de l’élection et affirmé poursuivre sa campagne.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T13:09:35+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe"
+    ]
+  },
+  {
+    "titre": "Mixture of experts : IA plus grosses, coût maîtrisé",
+    "texte": "L’architecture dite mixture of experts permet d’agrandir les modèles d’IA sans que le coût de calcul n’augmente proportionnellement. Elle équipe aujourd’hui la plupart des grands modèles à poids ouverts, de Mistral à DeepSeek en passant par OpenAI.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-06T13:09:35+00:00",
+    "titres_sources": [
+      "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?"
+    ]
   }
 ]

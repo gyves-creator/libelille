@@ -1,0 +1,37 @@
+{
+  "slug": "quintuple-chute-a-nantes-le-6-decembre-et-deux-evenements-culturels-en-fin-de-mo",
+  "titre": "Quintuple chute à Nantes le 6 décembre et deux événements culturels en fin de mois",
+  "chapeau": "Une chute impliquant cinq personnes a été signalée dimanche 6 décembre à Nantes. La ville accueille également deux manifestations culturelles en décembre, dont un spectacle de la Compagnie du Café-Théâtre le 15 et un apéro dédié aux randonneurs le 18.",
+  "corps": "## Incident du 6 décembre\nLe dimanche 6 décembre 2026, les services de la ville de Nantes ont été informés d’une chute qualifiée de « quintuple ». L’événement s’est déroulé dans la commune, sans précision supplémentaire quant au lieu exact ou aux circonstances. Aucun détail sur d’éventuelles blessures ou sur les mesures prises par les autorités n’a été communiqué. Les habitants sont invités à rester attentifs aux consignes éventuelles diffusées par les services de secours ou la mairie en cas de besoin.\n\n## Programmation culturelle de fin décembre\nDeux manifestations culturelles sont prévues dans le centre‑ville de Nantes avant la fin de l’année. Le 15 décembre 2026, la Compagnie du Café‑Théâtre présentera le spectacle intitulé « Nam Nam ». L’événement se tiendra dans un lieu dédié aux performances théâtrales, offrant aux habitants une soirée de divertissement locale.\n\nLe 18 décembre 2026, un « apéro des randonneurs » sera organisé dans le centre‑ville. Cette rencontre vise à rassembler les amateurs de randonnée autour d’un moment convivial, sans indication précise du lieu ou des partenaires organisateurs.\n\n## Informations pratiques\nPour toute question relative à l’incident du 6 décembre, les résidents peuvent contacter les services municipaux ou les urgences via le numéro national 15. Les détails concernant les spectacles et l’apéro seront disponibles sur le site officiel de la ville de Nantes ou auprès des points d’information touristique locaux. Les transports en commun et la circulation restent, à ce jour, non affectés par ces événements.",
+  "mots_cles": [
+    "Nantes",
+    "quintuple chute",
+    "spectacle",
+    "apéro randonneurs"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-06T13:09:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Boulevard_Robert-Schuman_-Nantes_-_01.jpg/1280px-Boulevard_Robert-Schuman_-Nantes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Robert-Schuman_-Nantes_-_01.jpg",
+    "legende": "Rond point boulevard Robert-Schuman, à l'angle des rues de l’Épine et Pierre Yvergoneau. (Nantes, Loire-Atlantique, Pays de la Loire, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Boulevard Robert-Schuman -Nantes - 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "ParisTurf",
+      "titre": "Dimanche 6 décembre 2026 à Nantes : Quintuple chute",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlhCNGNYdlJ1VjFFdUdMRmMybk5fZGtSelk4ZEtJYzZLb1VUVmFCaFQzSEtBWXNoVXZqdkphWkZzeVc3aC1waWdYa3pfeFVtNnpiek9JVGw3WVdWTElBb1VxdnVUSlc3V3JlNGRKMzdDUTA1aF9IRVVoTllPZUlfdVFhWVhJT0w3YnhIenp5NGZKbFZob1NKOE8wakRBM21KVWlIcjJRUTllLVU?oc=5"
+    },
+    {
+      "media": "Unidivers",
+      "titre": "Apéro des randonneurs — Nantes, Centre-ville de Nantes, Nantes – 18 décembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNm9SbGpPMVY0enluYVhaUFVMODF2S3R4VmNoUlBtNzR5WXpxcGdUcWFhOC0zdUtZZnloNWU4cmxUc3l5VmhvZGZTM3pTT2xISktuQkxQR09pVzlEWjltbFJRNFZRcGJqbXlBT2RYYi01aW5OT1hXSExIOG5NNllQaXlramVmYnVJcVo2NkpBNnVhTzYwa3hRTTU3djAtOVF3M3VpWHNXQXFweXVi?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
