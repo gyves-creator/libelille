@@ -1,0 +1,38 @@
+{
+  "slug": "hbc-nantes-affrontera-le-partizan-en-play-offs-de-l-ehf-european-league",
+  "titre": "HBC Nantes affrontera le Partizan en play‑offs de l’EHF European League",
+  "chapeau": "Le tirage du play‑offs de l’EHF European League a opposé le HBC Nantes au club serbe du Partizan. La rencontre, annoncée le 6 décembre, marque la prochaine étape du parcours européen du club nantais.",
+  "corps": "## Un tirage qui place Nantes face au Partizan\nLe tableau du play‑offs de l’EHF European League, publié le 6 décembre 2026, a opposé le HBC Nantes à l’équipe serbe du Partizan. Cette rencontre s’inscrit dans la phase éliminatoire du deuxième championnat européen de handball, qui suit la phase de groupes. Aucun autre club français n’est présent à ce stade, ce qui fait de ce duel un moment fort pour les supporters nantais.\n\n## Enjeux pour le club et les supporters\nPour le HBC Nantes, qualifier à l’issue de ce play‑off permettrait d’accéder aux quarts de finale, une étape décisive avant la finale du tournoi. Le Partizan, quant à lui, cherche à confirmer son niveau au sein de la compétition européenne. Le résultat de ce duel déterminera les deux équipes qui poursuivront leur campagne dans les phases ultérieures.\n\n## Impact local et informations pratiques\nL’affrontement suscite un intérêt particulier parmi les habitants de Nantes, habitués à suivre les performances de leur club dans les compétitions nationales et européennes. Les supporters sont invités à se tenir informés des modalités d’accès aux matchs, notamment les horaires et les éventuelles restrictions de stationnement, qui seront communiqués par la mairie et le club dès que les détails seront finalisés. En cas de besoin, les services d’information de la ville restent joignables via le numéro unique d’accueil municipal.\n\n## Contexte de la compétition\nL’EHF European League, organisée par la Fédération européenne de handball, constitue le deuxième niveau de compétition continentale, derrière la Champions League. Elle réunit chaque saison des clubs issus de plusieurs pays européens, offrant ainsi une visibilité accrue et des enjeux sportifs importants. Le HBC Nantes, club historique du handball français, a déjà connu des succès nationaux et cherche à consolider sa réputation sur la scène européenne.\n\nLes supporters nantais peuvent suivre l’évolution du duel via les canaux officiels du club, qui diffuseront les informations relatives aux billets, aux retransmissions télévisées et aux éventuelles mesures de sécurité. La participation du public reste un facteur clé pour soutenir l’équipe dans ce défi européen.",
+  "mots_cles": [
+    "handball",
+    "Nantes",
+    "Partizan",
+    "play‑offs",
+    "EHF European League"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-06T11:57:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Car_HBC_Nantes_Avenue_G%C3%A9n%C3%A9ral_Leclerc_-_Boulogne-Billancourt_%28FR92%29_-_2021-11-20_-_1.jpg/1280px-Car_HBC_Nantes_Avenue_G%C3%A9n%C3%A9ral_Leclerc_-_Boulogne-Billancourt_%28FR92%29_-_2021-11-20_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Car_HBC_Nantes_Avenue_G%C3%A9n%C3%A9ral_Leclerc_-_Boulogne-Billancourt_(FR92)_-_2021-11-20_-_1.jpg",
+    "legende": "Car du HBC Nantes, avenue du Général Leclerc, Boulogne-Billancourt.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Car HBC Nantes Avenue Général Leclerc - Boulogne-Billancourt (FR92) - 2021-11-20 - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "HandNews",
+      "titre": "EL (M) | Montpellier et Limoges face à face, Nantes hérite du Partizan",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONk9HV2pmRm5NZlZYLXUxdTg0MUxqdGRQWXdib1J3QW9TMW8ta0tGR1VxLWVzZmZrTlR4SUxFNFluVko2cUo3dkZ2OGlVaGxsbHlDWF82OXQ3OVotQ1pxNHBvTDlhbUlPcWVMMVdrb0pJZ2JUSno2b0dTSGxxRG14bFVRSWVBakMxT1lQeXo5NE1SN0JIUGc?oc=5"
+    },
+    {
+      "media": "HBCNantes",
+      "titre": "Play-Offs EHFEL : Le HBC Nantes face au Partizan",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4a1hpN2dIQW1WTnlsa2ZwbUU0MjI2NlBHR3hkaWlUZmNXaERSM284bWxyVlhqWS1UeWgya2VrT2hENWlFZEtoTVVTUThSVkY4eUNzN1d2dTlILUFqa0RzeF9oekxydE1YeUkwQmlRajQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

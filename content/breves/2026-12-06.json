@@ -201,5 +201,23 @@
     "titres_sources": [
       "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société"
     ]
+  },
+  {
+    "titre": "OMS alerte sur l’impossibilité de contenir Ebola en RDC",
+    "texte": "L’OMS aurait indiqué que la recrudescence des affrontements dans l’est du pays perturbe fortement la riposte contre Ebola. Cette situation toucherait les provinces d’Ituri, du Haut‑Uele et du Nord‑Kivu, où plus de 95 % des nouveaux cas sont recensés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-06T11:57:11+00:00",
+    "titres_sources": [
+      "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées"
+    ]
+  },
+  {
+    "titre": "Les Françaises gagnent le premier relais de Coupe du monde à Hochfilzen",
+    "texte": "L’équipe française aurait remporté le premier relais de la saison de Coupe du monde à Hochfilzen, en Autriche. Le quatuor était formé de Camille Bened, Océane Michelon, Justine Braisaz‑Bouchet et Julia Simon.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T11:57:11+00:00",
+    "titres_sources": [
+      "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde"
+    ]
   }
 ]

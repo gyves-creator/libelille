@@ -1,0 +1,38 @@
+{
+  "slug": "moscovici-soutient-raphael-glucksmann-et-s-interroge-sur-la-candidature-eventuel",
+  "titre": "Moscovici soutient Raphaël Glucksmann et s’interroge sur la candidature éventuelle de Hollande",
+  "chapeau": "L’ancien ministre Pierre Moscovici a appelé à donner une chance à Raphaël Glucksmann dans le cadre de la présidentielle 2027. Il a également évoqué le flou autour d’une possible candidature de François Hollande, qui, selon lui, pourrait pénaliser le parti socialiste.",
+  "corps": "## Un appel de Moscovici en faveur de Glucksmann\nPierre Moscovici, ancien ministre socialiste, a publiquement demandé aux électeurs de laisser la place à Raphaël Glucksmann dans la course à la présidentielle de 2027. Cette prise de parole intervient alors que le paysage politique s’organise autour de plusieurs figures majeures, dont le président sortant, les représentants du Rassemblement National et les leaders de la gauche.\n\n## Incertitude autour de la candidature de François Hollande\nDans le même temps, Moscovici a souligné le manque de clarté de François Hollande quant à son éventuelle candidature. Il a indiqué que ce doute pouvait désavantager le parti socialiste, en laissant le champ ouvert à d’autres prétendants sans qu’une orientation claire ne soit affichée. Aucun détail supplémentaire n’a été fourni sur les intentions de Hollande.\n\n## Le déroulement de la campagne à ce jour\nLes meetings de la journée ont vu Raphaël Glucksmann prendre la parole à Paris, où il a présenté son programme et répondu aux questions des militants. Dans le Pas‑de‑Calais, Fabien Roussel a animé un rassemblement, soulignant les enjeux économiques et sociaux pour la région. De leur côté, Marine Le Pen était attendue en Italie, aux côtés de la première ministre italienne Giorgia Meloni, pour renforcer les liens entre leurs partis respectifs.\n\n## Perspectives pour la présidentielle 2027\nLe soutien de Moscovici à Glucksmann s’inscrit dans une dynamique où les partis cherchent à clarifier leurs positions avant le premier tour de la présidentielle. Le flou autour de la candidature de Hollande pourrait entraîner des réajustements stratégiques au sein du parti socialiste, tandis que les alliances à l’international, comme celle entre Le Pen et Meloni, montrent l’importance des relations transnationales dans le contexte électoral français. Les prochains jours seront déterminants pour observer comment ces différents acteurs mobilisent leurs bases et ajustent leurs discours en vue du scrutin de 2027.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "Pierre Moscovici",
+    "Raphaël Glucksmann",
+    "François Hollande",
+    "Marine Le Pen"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-06T11:56:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rapha%C3%ABl_Glucksmann-1040808_%28cropped%29.jpg/1280px-Rapha%C3%ABl_Glucksmann-1040808_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harald Krichel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Glucksmann-1040808_(cropped).jpg",
+    "legende": "Der Journalist und Filmregisseur Raphaël Glucksmann auf der Frankfurter Buchmesse 2017",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Raphaël Glucksmann-1040808 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
