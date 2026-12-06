@@ -513,5 +513,23 @@
     "titres_sources": [
       "EN DIRECT - Toulon-Bordeaux Bègles : démarrage canon du RCT, Penaud absent de dernière minute"
     ]
+  },
+  {
+    "titre": "ASVEL et Paris Basketball remportent leurs matchs extérieurs",
+    "texte": "Selon les comptes rendus, l'ASVEL de Tony Parker aurait gagné à l’extérieur lors de la 10e journée de l’Elite, malgré des blessures. Le Paris Basketball aurait également remporté son déplacement le même dimanche.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T20:58:06+00:00",
+    "titres_sources": [
+      "Basket : dans la douleur, l'ASVEL de Tony Parker et Paris s’imposent à l’extérieur"
+    ]
+  },
+  {
+    "titre": "Sept personnes mises en examen pour fraude à l’assurance à Avignon",
+    "texte": "Les forces de gendarmerie de la région d’Avignon auraient démantelé un réseau d’escroquerie à l’assurance d’un montant estimé à six millions d’euros. Sept suspects, âgés de 22 à 35 ans, auraient été mis en examen après avoir recruté des particuliers via Snapchat.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-06T20:58:06+00:00",
+    "titres_sources": [
+      "Fraude à l'assurance : 7 suspects interpellés après une escroquerie à 6 millions d'euros"
+    ]
   }
 ]
