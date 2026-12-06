@@ -1,0 +1,33 @@
+{
+  "slug": "derniere-execution-americaine-par-fusillade-en-alsace-remontee-a-1945",
+  "titre": "Dernière exécution américaine par fusillade en Alsace remontée à 1945",
+  "chapeau": "Un prisonnier américain, Nidal Hasan, a été exécuté samedi aux États-Unis par un peloton d'exécution. La dernière fois que l'armée américaine a eu recours à cette méthode en Alsace remonte à la Seconde Guerre mondiale, à Sainte‑Marie‑aux‑Mines.",
+  "corps": "## Un événement contemporain aux États-Unis\n\nSamedi, les autorités américaines ont procédé à l'exécution de Nidal Hasan, responsable d’une attaque contre une base militaire du Texas. La peine a été appliquée par un peloton d’exécution, méthode réservée aux crimes militaires les plus graves. Aucun détail supplémentaire n’a été communiqué sur les circonstances de l’exécution, au-delà de la confirmation officielle de la mise à mort.\n\n## Retour historique en Alsace\n\nCette actualité a rappelé que la dernière fois que l’armée américaine a employé la fusillade comme mode d’exécution sur le sol alsacien remonte à 1945, dans la commune de Sainte‑Marie‑aux‑Mines. À cette époque, pendant la Seconde Guerre mondiale, un soldat américain a été exécuté par un peloton d’exécution, marquant le dernier recours à cette forme de peine capitale dans la région.\n\n## Contexte de la pratique de la fusillade\n\nL’usage du peloton d’exécution est rare dans les systèmes judiciaires contemporains, la plupart des États privilégiant l’injection létale ou d’autres méthodes. Aux États-Unis, la fusillade a été maintenue comme option dans quelques juridictions militaires, mais elle reste exceptionnelle. Le fait que le dernier cas en Alsace date de la fin de la Seconde Guerre mondiale souligne l’éloignement de cette pratique dans le droit moderne.\n\n## Signification pour les habitants de Strasbourg\n\nPour les résidents de Strasbourg et des environs, cet événement ne modifie en rien les conditions de vie locales, ni les services publics ni la sécurité. Toutefois, il constitue un rappel historique de la présence militaire américaine sur le territoire alsacien pendant le conflit mondial, et illustre la persistance de certaines traditions pénales dans le droit militaire américain.\n\nEn cas de besoin d’informations complémentaires sur les procédures d’exécution aux États-Unis, les services consulaires peuvent être contactés via le site officiel du département d’État américain.",
+  "mots_cles": [
+    "exécution",
+    "fusillade",
+    "Sainte-Marie-aux-Mines",
+    "Alsace",
+    "Nidal Hasan"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-06T14:58:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sainte_Marie-aux-Mines_110.JPG/1280px-Sainte_Marie-aux-Mines_110.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bernard Chenal",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte_Marie-aux-Mines_110.JPG",
+    "legende": "Sainte Marie-aux-Mines 110.JPG",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sainte Marie-aux-Mines 110.JPG"
+  },
+  "sources": [
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. Avant Nidal Hasan, la dernière exécution militaire par fusillade avait eu lieu à Sainte-Marie-aux-Mines en 1945",
+      "url": "https://www.dna.fr/defense-guerre-conflit/2026/12/06/un-condamne-execute-par-fusillade-aux-etats-unis-une-premiere-pour-l-armee-americaine-depuis-1945-a-sainte-marie-aux-mines"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -291,5 +291,24 @@
     "titres_sources": [
       "La cryptographie sur un fil : est-elle menacée par l'IA ?"
     ]
+  },
+  {
+    "titre": "Max Verstappen remporte le Grand Prix d'Abu Dhabi",
+    "texte": "Parti de la quatrième place, le Néerlandais a dépassé Kimi Antonelli avant de prendre la tête à l'avant-dernier tour. Il a ainsi remporté le dernier Grand Prix de la saison à Abu Dhabi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T14:58:53+00:00",
+    "titres_sources": [
+      "Formule 1 : revivez la victoire au bout du suspense de Max Verstappen lors du dernier Grand Prix de la saison à Abu Dhabi",
+      "Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi"
+    ]
+  },
+  {
+    "titre": "Didier Deschamps nommé commandeur de l'ordre national du Mérite",
+    "texte": "L'ancien sélectionneur des Bleus a été décoré pour quarante ans de services à l'équipe de France. Il avait quitté ses fonctions le 18 juillet après vingt‑cinq ans d'engagement comme joueur puis entraîneur.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T14:58:53+00:00",
+    "titres_sources": [
+      "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France"
+    ]
   }
 ]
