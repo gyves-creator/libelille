@@ -1,0 +1,38 @@
+{
+  "slug": "israel-confirme-la-mort-de-nafaz-sabih-chef-militaire-du-hamas-a-gaza",
+  "titre": "Israël confirme la mort de Nafaz Sabih, chef militaire du Hamas à Gaza",
+  "chapeau": "Le cabinet du Premier ministre sortant, Benjamin Netanyahu, a annoncé la mort de Nafaz Sabih, qualifié de cinquième dirigeant de la branche militaire du Hamas éliminé depuis l'attaque du 7 octobre 2023. Cette information provient d'un communiqué officiel diffusé par les autorités israéliennes.",
+  "corps": "Le gouvernement israélien a communiqué que les forces armées ont neutralisé Nafaz Sabih, considéré comme le chef militaire du Hamas dans la bande de Gaza. Selon le communiqué du cabinet, Sabih serait le cinquième responsable de la direction militaire du mouvement palestinien à être tué depuis les hostilités déclenchées le 7 octobre 2023.\n\n## Contexte du conflit\nLe Hamas, organisation islamiste palestinienne, contrôle la bande de Gaza depuis 2007 et possède une aile militaire responsable de la planification et de l'exécution d'attaques contre Israël. L'attaque du 7 octobre 2023 a marqué une escalade majeure, avec des tirs de roquettes et des incursions qui ont provoqué une réponse militaire intensive de la part d'Israël. Depuis cet événement, les forces de défense israéliennes ont mené plusieurs opérations ciblant les hauts responsables du Hamas afin de diminuer sa capacité de commandement.\n\n## Implications de la cible\nLa désignation de Nafaz Sabih comme « cinquième » dirigeant militaire éliminé indique une série continue d'actions ciblées contre la hiérarchie du Hamas. Chaque élimination de ce type vise à affaiblir la structure de commandement du groupe et à réduire sa capacité à organiser des opérations contre le territoire israélien. Le communiqué ne précise pas les circonstances exactes de l'opération, ni le lieu précis de l'action, mais souligne le caractère récurrent de ces frappes depuis l'incident d'octobre 2023.\n\n## Réaction et suite attendue\nAucun commentaire officiel n'a été fourni par le Hamas à ce jour, et aucune déclaration supplémentaire n'a été émise par les autorités palestiniennes. Le gouvernement israélien, par le biais du cabinet du Premier ministre, a simplement réaffirmé que l'action faisait partie de sa stratégie de sécurité visant à neutraliser les menaces perçues. La communauté internationale suit de près l'évolution de la situation, bien que les informations disponibles se limitent à la confirmation officielle de la mort de Nafaz Sabih.",
+  "mots_cles": [
+    "Israël",
+    "Hamas",
+    "Gaza",
+    "Nafaz Sabih",
+    "conflit israélo-palestinien"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-06T10:00:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6060.jpg/1280px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jaber Jehad Badwan",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6060.jpg",
+    "legende": "Destruction caused by Israeli bombing on a street in central Gaza City, February 23, 2025.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Images of war 23-25 from Gaza, by Jaber Badwen, IMG 6060.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

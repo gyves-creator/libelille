@@ -1,0 +1,38 @@
+{
+  "slug": "cyprien-sarrazin-revient-en-force-avec-une-8e-place-en-super-g-a-beaver-creek",
+  "titre": "Cyprien Sarrazin revient en force avec une 8e place en Super‑G à Beaver Creek",
+  "chapeau": "Le skieur français Cyprien Sarrazin a terminé huitième du Super‑G à Beaver Creek, marquant son retour en Coupe du monde après deux ans d'absence. Cette performance suit une grave blessure cérébrale survenue en 2024.",
+  "corps": "## Un retour attendu après une grave blessure\nAprès une interruption de deux ans consécutifs à la suite d’une « gravissime blessure au cerveau », Cyprien Sarrazin a repris les pistes de compétition en Coupe du monde. Son dernier résultat, un huitième rang au Super‑G de Beaver Creek, est présenté comme le signe d’un véritable retour au plus haut niveau. Le skieur a exprimé son soulagement en déclarant « J'ai un poids qui s'enlève », soulignant l’allègement psychologique ressenti après cette performance.\n\n## Une performance parmi les meilleures du circuit américain\nLe Super‑G, discipline combinant vitesse et technique, se déroule chaque année sur le domaine de Beaver Creek, aux États-Unis. Samedi, Sarrazin a complété le parcours en se classant parmi les dix premiers, un résultat qui le place parmi les skieurs les plus performants de la journée. Cette place, obtenue dès son premier retour après une longue absence, confirme la compétitivité du Français sur le circuit international.\n\n## Perspectives pour la suite de la saison\nCe huitième rang intervient alors que la saison de Coupe du monde poursuit son calendrier, offrant à Sarrazin l’opportunité de consolider son niveau et de viser des places encore plus élevées. Les prochains événements permettront d’évaluer la constance de son retour et son potentiel de podium. Les observateurs du ski alpin suivront de près ses performances, notamment dans les disciplines où il a déjà brillé avant son accident.\n\n## Le contexte du sport français en ski alpin\nLe ski alpin français compte plusieurs athlètes de haut niveau, et le retour d’un skieur comme Sarrazin renforce la profondeur de l’équipe nationale. Son résultat à Beaver Creek ajoute une note positive à la dynamique du groupe, qui cherche à maintenir sa présence sur le podium mondial. Le parcours de Sarrazin illustre également la capacité des athlètes à rebondir après des blessures graves, grâce à la rééducation médicale et au soutien des structures sportives françaises.",
+  "mots_cles": [
+    "Cyprien Sarrazin",
+    "Super‑G",
+    "Beaver Creek",
+    "Coupe du monde",
+    "ski alpin"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-06T10:00:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Cyprien_Sarrazin_en_mars_2019_au_Super_Slalom_de_La_Plagne.jpg/1280px-Cyprien_Sarrazin_en_mars_2019_au_Super_Slalom_de_La_Plagne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Patrbe",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cyprien_Sarrazin_en_mars_2019_au_Super_Slalom_de_La_Plagne.jpg",
+    "legende": "Cyprien Sarrazin en mars 2019 au Super Slalom de La Plagne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cyprien Sarrazin en mars 2019 au Super Slalom de La Plagne.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Ski alpin : «J'ai un poids qui s'enlève», apprécie Cyprien Sarrazin après son Top 10 à Beaver Creek",
+      "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-j-ai-un-poids-qui-s-enleve-apprecie-cyprien-sarrazin-apres-son-top-10-a-beaver-creek-20261206"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "\"Là, c'est un vrai come-back\" : Cyprien Sarrazin se rassure en bouclant le super-G de Beaver Creek à la 8e place",
+      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-c-est-un-vrai-come-back-cyprien-sarrazin-boucle-sa-premiere-manche-de-coupe-du-monde-avec-une-8e-place-tres-rassurante-sur-le-super-g-de-beaver-creek_8316891.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

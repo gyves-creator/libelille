@@ -1,0 +1,37 @@
+{
+  "slug": "quatre-mis-en-examen-pour-un-projet-d-extorsion-crypto-pres-de-lyon",
+  "titre": "Quatre mis en examen pour un projet d'extorsion crypto près de Lyon",
+  "chapeau": "Quatre personnes ont été mises en examen après qu’un accident de la route, qualifié de banal, a fait échouer un projet d’extorsion lié aux cryptomonnaies dans le Rhône, près de Lyon. L’affaire, portée devant la justice, montre l’impact inattendu d’un simple accrochage sur une opération criminelle en cours.",
+  "corps": "## Un accident qui a mis fin à un projet criminel\nUn léger accrochage survenu dans la périphérie de la métropole lyonnaise a eu des conséquences bien au‑delà du simple dommage matériel. Selon les autorités judiciaires, cet incident a permis de mettre en lumière un dispositif d’extorsion visant des utilisateurs de cryptomonnaies. L’enquête a conduit à la mise en examen de quatre individus impliqués dans le schéma.\n\n## Mise en examen de quatre personnes\nLe statut de « mis en examen » signifie que les personnes concernées sont officiellement placées sous le coup d’une enquête pénale, sans que cela n’équivaille à une condamnation. Cette étape ouvre la voie à des auditions, à la collecte de preuves supplémentaires et, le cas échéant, à une mise en accusation. Les quatre personnes concernées n’ont pas été identifiées publiquement, conformément aux règles de protection de la présomption d’innocence.\n\n## Contexte des crimes liés aux cryptomonnaies\nLes opérations d’extorsion dans le domaine des cryptomonnaies reposent souvent sur des menaces de divulgation d’informations sensibles ou sur la prise de contrôle de portefeuilles numériques. Les autorités françaises intensifient leurs contrôles face à la montée de ces pratiques, qui exploitent l’anonymat offert par les technologies blockchain. Cet incident illustre comment une enquête ordinaire peut déboucher sur la découverte d’activités illicites complexes.\n\n## Implications pour les habitants du Rhône\nPour les riverains du secteur concerné, l’accident n’a entraîné aucune perturbation majeure du trafic, mais il a déclenché une opération judiciaire d’envergure. Les services de police et de gendarmerie continuent de surveiller la zone afin de garantir la sécurité publique. Aucun autre incident de ce type n’a été signalé depuis, et les autorités rappellent que toute information utile peut être communiquée aux forces de l’ordre.\n\nEn l’absence de nouvelles précisions sur le déroulement de la procédure, les investigations se poursuivent. Les personnes mises en examen devront répondre devant la justice, tandis que les victimes potentielles d’une extorsion crypto restent à identifier.",
+  "mots_cles": [
+    "extorsion crypto",
+    "Lyon",
+    "Rhône",
+    "mise en examen"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-06T10:00:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Vue_a%C3%A9rienne_de_Lyon_3.jpg/1280px-Vue_a%C3%A9rienne_de_Lyon_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_de_Lyon_3.jpg",
+    "legende": "Photographie aérienne orientée au nord, à l'aplomb de la Presqu'île entre les Cordeliers et le bas des pentes de la Croix-Rousse. De part et d'autre de la photographie, la Saône et le Rhône avec des b",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue aérienne de Lyon 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon : 4 mis en examen pour un projet d'extorsion crypto",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFpJUmhzVnRSVHMtRUpoUE51S25ZcWJidmw3M2lUUHphUEZtdFJ6NEpScVJ1bGhyLVJkcGMybXc5cVhXN3gyWVdqdTk5LTFNYUFRdnZxQ3ZsUFNBVmZ1V2ZQNEc4dzltYUZfQWo2cHd4UEtfeUIzOGdxSk11dFk1Ql82YWMwdUJwdmU1REhqakNhYjdmbTZ1YVh1QXRFeHNOOU8zX1NxVzFmZG5ZdlRjQXNnNE5STmtSc2Zfb0dJTHVMaWk3Q2pR?oc=5"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Rhône. Un banal accrochage près de Lyon fait capoter un projet d’extorsion lié aux cryptos",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNblVnQ0hmM0pHVkM5cThHa29UTWFpSXF4SFBFTEk1UDNOMDg5cXU4eDFEWnFsNExLcjd2TzJiU0pZWkFBNjE0dl8zWmxERUMySTJ1MW5YS1B3dWRnbU1vd0UyRVJha3BxU05nV0xYaUcxYnQwbW9UNkZKR3k1c0FwdkFMLWwwc0VwUTVmUWRUemZqUU9oVmwyc05tMUtiMmZncUVWZWk2MHpHYW54N0ViR3N6X3JvOTlUeENHNS1RMTFOc3N6M3AzdmtTREZia1RqWWxLc2ZMTQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
