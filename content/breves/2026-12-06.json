@@ -255,5 +255,23 @@
     "titres_sources": [
       "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?"
     ]
+  },
+  {
+    "titre": "Russell en tête à Abu Dhabi, Hadjar septième, espoir de victoire",
+    "texte": "Russell a pris la tête du Grand Prix d'Abou Dhabi, tandis que Hadjar occupe la septième place après ses arrêts aux stands. Le pilote français, placé devant les Mercedes de Kimi Antonelli et George Russell, vise sa première victoire pour clôturer la saison.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-06T13:47:19+00:00",
+    "titres_sources": [
+      "EN DIRECT - Formule 1 : Russell prend les commandes à Abou Dhabi, Hadjar septième après les arrêts"
+    ]
+  },
+  {
+    "titre": "Edouard Philippe invite au débat, 187 parlementaires le demandent",
+    "texte": "Edouard Philippe a répondu « Débattons, on a du commun » à la proposition d’organiser un débat entre les candidats de la droite et du centre. 187 parlementaires ont demandé qu’un débat réunissant les quatre candidats soit tenu d’ici la mi‑janvier.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-06T13:47:19+00:00",
+    "titres_sources": [
+      "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre"
+    ]
   }
 ]
