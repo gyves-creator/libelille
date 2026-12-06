@@ -346,5 +346,23 @@
     "titres_sources": [
       "Volodymyr Zelensky annonce être au Royaume-Uni pour \"renforcer la coopération\" avec Londres"
     ]
+  },
+  {
+    "titre": "Budget 2024 : mesures envisagées via le 49.3",
+    "texte": "Le gouvernement a indiqué que le projet de loi de finances pourrait, par le recours à l'article 49.3, intégrer des mesures pour les retraités, les entreprises, les familles, ainsi que des aides aux agriculteurs et des réponses aux mouvements lycéens. Ces dispositions restent à valider.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-06T16:28:50+00:00",
+    "titres_sources": [
+      "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3"
+    ]
+  },
+  {
+    "titre": "Rapatriement de restes amérindiens en Guyane",
+    "texte": "Huit restes d'Amérindiens, déclassés du Musée de l'Homme, ont été rapatriés en Guyane pour être inhumés selon les rites traditionnels. Les dirigeants autochtones y voient le lancement d'une lutte pour la reconnaissance politique de leurs droits.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-06T16:28:50+00:00",
+    "titres_sources": [
+      "Guyane : la restitution des ancêtres kali’nas et arawaks « n’est pas la fin d’un long processus », mais le début d’un combat pour la reconnaissance des peuples autochtones"
+    ]
   }
 ]
