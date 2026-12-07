@@ -1,0 +1,38 @@
+{
+  "slug": "un-cafe-s-installe-de-facon-permanente-dans-l-eglise-saint-paul-a-strasbourg",
+  "titre": "Un café s'installe de façon permanente dans l'église Saint‑Paul à Strasbourg",
+  "chapeau": "L'église Saint‑Paul, édifice religieux de près de 130 ans, accueille désormais un café permanent, première initiative de ce type en France. Les habitants du quartier pourront y consommer boissons et pâtisseries dans un cadre patrimonial.",
+  "corps": "## Une première nationale dans un édifice historique\nL'église Saint‑Paul, située dans le centre de Strasbourg, a vu son espace sacré transformé en lieu de restauration légère. Le café, installé de façon permanente, constitue la première réalisation de ce type dans une église française. Cette initiative, annoncée par les responsables de l'édifice, vise à offrir un nouveau service aux habitants tout en maintenant la vocation culturelle du bâtiment.\n\n## Fonctionnement et accès pour les riverains\nLe café est ouvert au public selon les horaires définis par la direction de l’église. Aucun changement de circulation ou de transport n’est signalé dans les environs. Les usagers peuvent ainsi profiter d’un espace convivial sans perturber les activités liturgiques habituelles, qui se poursuivent conformément au calendrier habituel de la paroisse.\n\n## Contexte de réaffectation des édifices religieux\nCette démarche s’inscrit dans une tendance plus large de réutilisation partielle d’édifices religieux, qui cherchent à diversifier leurs fonctions afin de répondre aux besoins des collectivités locales. En ouvrant son café de façon permanente, l’église Saint‑Paul rejoint d’autres sites français où des activités culturelles ou commerciales sont accueillies, tout en conservant leur identité patrimoniale.\n\n## Informations pratiques\nPour connaître les horaires d’ouverture du café ou les éventuelles conditions d’accès, les habitants sont invités à consulter le site internet de la mairie de Strasbourg ou à appeler le standard de la paroisse. Aucun dispositif de déviation ou de restriction de circulation n’a été mis en place à la suite de l’ouverture du café.",
+  "mots_cles": [
+    "Strasbourg",
+    "église Saint‑Paul",
+    "café permanent",
+    "réaffectation",
+    "patrimoine"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-07T21:07:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Strasbourg_Eglise_St_Paul_lateral_view.JPG/1280px-Strasbourg_Eglise_St_Paul_lateral_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wladyslaw",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Eglise_St_Paul_lateral_view.JPG",
+    "legende": "Paulskirche in Straßburg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg Eglise St Paul lateral view.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Bonbon",
+      "titre": "Un café permanent ouvre dans une église vieille de près de 130ans à Strasbourg, une première en France",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEpURDl4WHBvUFhKRjJMRzBXUEZvdzBIbGk4SHZiUlh3M1VoanJlUGZmSjBaUV9MLXBsZGMwX0VpcTFOSERaaFlOWXN4LUM1dnlBV28zX0tQRnZyNThLZUl6ZHFNdlE5R1V6bGJod29SbngzdVBjMGZzZXpoMmVfdlBNR2NqZzc4Q1lzQXd1ZjgzalNyVERXRURKNEhRRTZpVW5vYQ?oc=5"
+    },
+    {
+      "media": "Les Echos",
+      "titre": "A Strasbourg, l'église Saint-Paul pérennise son café",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGJDVzA5ZFU5cTVDbGRIcHhXV2VpUkM1VXNPOUZ0MVo5dlVXUHQybGxRWk1EWmkxNGhIOUdsWWtyYW02UkhrY0ZPWFhSTWF2VFRnbHhDWGJhN3pFcUZObEhBckJCb1FRd290VVZSRktobnhlTl9hUDR0ZG96YkNhamJBVTdSUm9GbEp5TFF5dHVvMnJodFVhVkp1aGdJOE9Yb19NdUR2TQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
