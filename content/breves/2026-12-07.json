@@ -375,5 +375,24 @@
     "titres_sources": [
       "L'université de Lille en grave déficit budgétaire, les syndicats appellent à la grève jeudi"
     ]
+  },
+  {
+    "titre": "Évasion d'une psychiatre condamnée à 30 ans à Haren",
+    "texte": "Une psychiatre condamnée à trente ans d’emprisonnement aurait profité d’une visite de sa fille de quinze ans pour s’évader de la prison de Haren, près de Bruxelles. Elle était recherchée pour le meurtre de son ex‑mari.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T21:39:37+00:00",
+    "titres_sources": [
+      "En Belgique, une psychiatre s’évade de prison en se faisant passer pour sa propre fille.",
+      "Une mère s'évade de prison en se faisant passer pour sa fille"
+    ]
+  },
+  {
+    "titre": "Top 10 des jeux vidéo marquants de 2026",
+    "texte": "Un quotidien aurait publié une sélection de dix jeux vidéo considérés comme les plus marquants ou décevants de l’année 2026. Cette présentation intervient à l’approche des Game Awards et de la période des fêtes.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-07T21:39:37+00:00",
+    "titres_sources": [
+      "Entre chefs-d’œuvre et grandes déceptions, ces 10 jeux vidéo qui ont marqué l’année 2026"
+    ]
   }
 ]
