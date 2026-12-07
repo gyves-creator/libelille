@@ -282,5 +282,24 @@
     "titres_sources": [
       "PSG : «Une défaite n’est jamais acceptable», Nuno Mendes ambitieux avant d’affronter Aston Villa"
     ]
+  },
+  {
+    "titre": "Rossel devient propriétaire unique de 20 Minutes",
+    "texte": "Le groupe belge Rossel détient désormais la totalité du quotidien 20 Minutes après avoir racheté les parts de SIPA Ouest‑France. Cette acquisition finalise la recapitalisation annoncée en décembre 2025.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-07T18:12:20+00:00",
+    "titres_sources": [
+      "Le groupe belge Rossel devient l’unique propriétaire de « 20 Minutes » après le rachat des parts de SIPA Ouest-France",
+      "Le média 20 Minutes désormais entièrement détenu par le groupe belge Rossel"
+    ]
+  },
+  {
+    "titre": "Redistribution évite la pauvreté à 4,1 M en France en 2024",
+    "texte": "Selon la Drees, les mécanismes de redistribution ont protégé 4,1 million de personnes en 2024. Sans ces aides, environ 13,9 million seraient sous le seuil de pauvreté, contre 9,8 million d’après l’Insee.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-07T18:12:20+00:00",
+    "titres_sources": [
+      "Pauvreté en France : la redistribution a permis de protéger 4,1 millions de personnes en 2024, selon la Drees"
+    ]
   }
 ]
