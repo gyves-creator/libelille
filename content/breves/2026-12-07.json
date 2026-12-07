@@ -34,5 +34,24 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : au Royaume-Uni, la mise en garde de Volodymyr Zelensky contre la menace russe"
     ]
+  },
+  {
+    "titre": "Tiger Woods termine dernier du Hero World Challenge aux Bahamas",
+    "texte": "Le 6 décembre, Tiger Woods a repris la compétition au Hero World Challenge aux Bahamas, terminant à la dernière place après une absence depuis juillet 2024. Malgré ce résultat, il se montre confiant quant à la suite de son retour.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-07T07:46:43+00:00",
+    "titres_sources": [
+      "«On ne fait pas son retour comme ça» : dernier aux Bahamas, Tiger Woods reste confiant",
+      "Golf : pour son retour, Tiger Woods termine dernier"
+    ]
+  },
+  {
+    "titre": "Le Service des forêts rend publics des dossiers sur Bigfoot",
+    "texte": "Cet automne, le Service des forêts américain a publié des archives gouvernementales concernant la créature mythique Bigfoot. Bien qu'aucune preuve scientifique ne confirme son existence, plus d'un quart des Américains estime qu'il est réel.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T07:46:43+00:00",
+    "titres_sources": [
+      "Aux États-Unis, la publication d'archives gouvernementales ravive la fascination pour le légendaire Bigfoot"
+    ]
   }
 ]

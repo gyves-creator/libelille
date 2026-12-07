@@ -1,0 +1,38 @@
+{
+  "slug": "l-om-et-l-ogc-nice-repriment-des-propos-racistes-avant-le-choc-de-ligue-1",
+  "titre": "L'OM et l'OGC Nice répriment des propos racistes avant le choc de Ligue 1",
+  "chapeau": "Des remarques jugées racistes, prononcées par un référent supporters de l'OGC Nice, ont été condamnées par les deux clubs avant le match du dimanche. La vidéo diffusée sur les réseaux a déclenché une réaction officielle des dirigeants.",
+  "corps": "## Des propos jugés inacceptables avant le match\nUne vidéo diffusée sur les réseaux sociaux montre deux hommes, dont Frédéric Braquet, référent des supporters de l'OGC Nice, proférer des remarques telles que \"ça pue\" et \"ça sent le sarrasin\" à l'approche du duel de Ligue 1 entre l'Olympique de Marseille et l'OGC Nice. Le contenu a rapidement été relayé en ligne, suscitant l'indignation parmi les supporters et les instances du football français.\n\n## Condamnations officielles des clubs\nL'Olympique de Marseille et l'OGC Nice ont tous deux publié des communiqués dénonçant ces propos, les qualifiant de racistes et incompatibles avec les valeurs du sport. Les deux clubs ont rappelé leur engagement à lutter contre toute forme de discrimination et ont indiqué que des mesures appropriées seraient prises à l'encontre des personnes impliquées.\n\n## Contexte du match et réactions du public\nLe match s'est déroulé au stade Vélodrome de Marseille, lieu emblématique du football français, où les deux équipes se sont affrontées dans le cadre de la 13ᵉ journée de Ligue 1. Au-delà de la confrontation sportive, l'incident a relancé le débat sur le racisme dans les tribunes et la responsabilité des clubs à encadrer leurs supporters. Les autorités du football, bien que non mentionnées dans les dépêches, sont généralement sollicitées pour enquêter sur ce type d'incident.\n\n## Perspectives et suites possibles\nLes clubs n'ont pas détaillé les sanctions envisagées, mais la condamnation publique indique une volonté de sanctionner les comportements discriminatoires. Le suivi de l'affaire dépendra des investigations internes et des éventuelles décisions des instances disciplinaires du football français. En attendant, les supporters sont appelés à respecter les principes de fair‑play et de respect mutuel lors des rencontres sportives.",
+  "mots_cles": [
+    "racisme",
+    "football",
+    "Ligue 1",
+    "OGC Nice",
+    "Olympique de Marseille"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-07T07:46:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Stadion_Marseille_Stade_V%C3%A9lodrome_%28204787669%29.jpeg/1280px-Stadion_Marseille_Stade_V%C3%A9lodrome_%28204787669%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dronepicr",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadion_Marseille_Stade_V%C3%A9lodrome_(204787669).jpeg",
+    "legende": "500px provided description: Stadion Marseille Stade Vélodrome [#travel ,#orange ,#nikon ,#france ,#sight ,#panorama ,#pano ,#trip ,#holiday ,#iphone ,#foto ,#marseille ,#stadium ,#stadion ,#euro ,#url",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Stadion Marseille Stade Vélodrome (204787669).jpeg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«Ça pue, ça sent le sarrasin» : un membre du club niçois tient des propos racistes avant OM-OGC Nice",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-1/ca-pue-ca-sent-le-sarrasin-un-membre-du-club-nicois-tient-des-propos-racistes-avant-om-ogc-nice-20261207"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois",
+      "url": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

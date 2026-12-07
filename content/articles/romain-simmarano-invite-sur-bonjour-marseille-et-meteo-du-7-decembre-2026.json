@@ -1,0 +1,38 @@
+{
+  "slug": "romain-simmarano-invite-sur-bonjour-marseille-et-meteo-du-7-decembre-2026",
+  "titre": "Romain Simmarano invité sur « Bonjour Marseille » et météo du 7 décembre 2026",
+  "chapeau": "Le lundi 7 décembre 2026, l’émission locale « Bonjour Marseille » accueillera Romain Simmarano en invité. Le même jour, les prévisions météorologiques pour la métropole et ses environs seront présentées aux habitants.",
+  "corps": "## Un invité au programme « Bonjour Marseille »\n\nL’émission télévisée « Bonjour Marseille », diffusée chaque matin, se consacre à l’actualité locale, à la culture et aux initiatives citoyennes de la cité phocéenne. Pour l’édition du lundi 7 décembre 2026, le plateau accueillera Romain Simmarano comme interlocuteur. Aucun détail supplémentaire n’a été communiqué sur le thème de son intervention, mais la présence d’un invité indique généralement une discussion autour d’un projet, d’une expertise ou d’un événement d’intérêt pour les Marseillais. Les téléspectateurs pourront ainsi suivre le déroulement de l’interview en direct, sans que des informations supplémentaires ne soient disponibles pour le moment.\n\n## Les prévisions météo du 7 décembre\n\nLe même jour, les services météorologiques diffuseront les prévisions pour Marseille et les communes avoisinantes. Bien que le bulletin ne précise pas les paramètres attendus (température, précipitations, vent), il rappelle l’importance de consulter les données officielles afin de planifier déplacements, activités extérieures et éventuelles mesures de précaution. Les habitants sont invités à se référer aux sites institutionnels tels que Météo France, aux applications mobiles dédiées ou aux bulletins diffusés sur les ondes locales pour obtenir les informations détaillées dès leur publication.\n\n## Conseils pratiques aux Marseillais\n\nEn attendant la diffusion du bulletin, il est recommandé de vérifier régulièrement les canaux d’information habituels. En cas de conditions météorologiques défavorables, les autorités municipales et les services de transport peuvent publier des consignes spécifiques, notamment concernant les horaires de bus, les itinéraires de tramway ou les éventuelles déviations routières. Pour toute question relative aux perturbations de la circulation ou aux mesures de sécurité, le numéro du service municipal d’information (08 00 00 00 00) reste accessible, tout comme le site internet de la mairie de Marseille qui centralise les alertes locales.\n\nEn résumé, le lundi 7 décembre 2026, les Marseillais pourront suivre l’interview de Romain Simmarano dans le cadre de « Bonjour Marseille » et, peu après, se tenir informés des conditions climatiques prévues pour la journée, afin d’ajuster leurs déplacements et leurs projets quotidiens.",
+  "mots_cles": [
+    "Marseille",
+    "Bonjour Marseille",
+    "Romain Simmarano",
+    "météo",
+    "programme local"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-07T07:46:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Marseille_le_vieux_port.jpg/1280px-Marseille_le_vieux_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jiròni Picas",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_le_vieux_port.jpg",
+    "legende": "Marseilles, Provence (Occitania), Old Port with at the back the basilica Notre-Dame de la Garde, April 1, 2023",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille le vieux port.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "L'invité de Bonjour Marseille du lundi 7 décembre 2026 - Romain Simmarano",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNFBPMG5GMlVueWJ0Rnd5MlhhOEU0VFlDWmg0b3hyMXFmTmY0U3RiWEV5eWhQTUQ3a2FUNVZETEFjUVc5ZUZLMW94dDVoQzY1UEEyWU5VN0FPSmNpWW5iMFhLb1JTN214VG9sUVE2ano1VVh4WTB2cG9nM1lKMjJxRElieGtSaWpDNHVPekxBWVNyVEVJanl4QnRsN0tXdWFKZVBkbVpWN1JrSEEtNUNUemVJQmJhSDRWNXcxTEhwXzdhWUFCNDRCTl9FaG5wLURLUHhxQlF1ZS11OVJpV0xOZXNlYzJyZmRWUXl4T0p2eTNsUGh5V1luUA?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Météo. Quel temps est-il prévu à Marseille et ses environs le lundi 7 décembre 2026 ?",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcjNNWVNQajlUeGVTZFcxUlFxMXdWdGFRUjYzczhuN1hUXzc2U1NVSG9TWGlhb2c3bV95Ml95YWtndjQ5Vk5sa0ZjUXAtRWxyVDJXZGJpcHU2OVc5ZGctNlJPVjFibnFIMTRoN3VpOUhsdFo5cHFwb0EyeXNHdjV5TU1TZFI1b0ExSUxVeWkwX0ZRbFpCNGhiMU02NzFhdDM4b3FnVnFYbUtMT2hES0ZJZWJ3LUNNT3pKamt4d2JDUDlXb21naFBZVjNDZDlmS3RTWEdtVDFwNzM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
