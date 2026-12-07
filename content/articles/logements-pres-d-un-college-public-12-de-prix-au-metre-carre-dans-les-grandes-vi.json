@@ -1,0 +1,32 @@
+{
+  "slug": "logements-pres-d-un-college-public-12-de-prix-au-metre-carre-dans-les-grandes-vi",
+  "titre": "Logements près d’un collège public : +12 % de prix au mètre carré dans les grandes villes",
+  "chapeau": "Une étude commandée par le site immobilier SeLoger révèle que le prix moyen au mètre carré augmente de 12 % lorsqu’un logement se situe à proximité d’un collège public réputé. Le constat porte sur les onze plus grandes agglomérations françaises et se base sur des données collectées en décembre.",
+  "corps": "## Méthodologie de l’étude\nL’enquête, réalisée en décembre, a examiné les prix de l’immobilier résidentiel dans les onze plus grandes villes de France. Les analystes ont comparé les biens situés à proximité immédiate d’un collège public considéré comme « réputé » avec ceux se trouvant plus loin de tout établissement scolaire secondaire. Le critère de réputation repose sur les classements officiels publiés chaque année par le ministère de l’Éducation nationale, bien que le détail de ces classements ne soit pas précisé dans le communiqué. Les variations de prix ont été exprimées en pourcentage moyen d’écart au mètre carré.\n\n## Impact sur le marché immobilier\nLes résultats indiquent une majoration de 12 % du prix au mètre carré pour les logements jouissant d’un accès direct à un collège public de bonne réputation. Cette hausse s’inscrit dans la logique habituelle du marché, où la proximité d’infrastructures éducatives de qualité est perçue comme un facteur d’attractivité pour les familles. Dans les zones urbaines denses, où la demande de logements est forte, cet effet peut se traduire par une pression supplémentaire sur les budgets des acquéreurs et des locataires. Les promoteurs et agents immobiliers, informés de ces tendances, ajustent souvent leurs stratégies de commercialisation en mettant en avant la proximité scolaire comme argument de vente.\n\n## Enjeux pour les ménages et les collectivités\nPour les ménages, la différence de coût implique une réflexion supplémentaire lors du choix du lieu de résidence, notamment pour les foyers avec enfants scolarisés. Du côté des collectivités locales, la valorisation immobilière autour des établissements scolaires peut contribuer à financer des projets d’aménagement, mais elle soulève également la question de la mixité sociale, car les prix plus élevés peuvent limiter l’accès à ces quartiers pour des ménages à revenus modestes. Aucun chiffre n’a été fourni quant à l’évolution de la demande locative ou à la répartition géographique précise de l’effet observé.\n\nEn résumé, l’étude SeLoger montre que, dans les principales métropoles françaises, la proximité d’un collège public réputé se traduit par une majoration de 12 % du prix au mètre carré. Cette donnée s’ajoute aux nombreux critères qui influencent la dynamique du marché immobilier, rappelant l’importance des services publics dans la formation des prix résidentiels.",
+  "mots_cles": [
+    "immobilier",
+    "collège public",
+    "prix au mètre carré",
+    "étude SeLoger"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-07T05:26:18+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Binn_idir_an_da_Log_SE_Top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Britishfinance",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Binn_idir_an_da_Log_SE_Top.jpg",
+    "legende": "Binn idir an da Log SE Top, Maumturks, Ireland",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Binn idir an da Log SE Top.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "INFO FRANCEINFO. Habiter près d'un collège public réputé coûte en moyenne 12% plus cher au m2",
+      "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

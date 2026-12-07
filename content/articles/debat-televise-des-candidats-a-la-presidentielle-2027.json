@@ -1,0 +1,32 @@
+{
+  "slug": "debat-televise-des-candidats-a-la-presidentielle-2027",
+  "titre": "Débat télévisé des candidats à la présidentielle 2027",
+  "chapeau": "Lundi matin, les huit principaux candidats à l’élection présidentielle de 2027 s’exprimeront successivement devant la presse. L’émission sera diffusée sur LCP‑Assemblée nationale et Public Sénat.",
+  "corps": "## Un temps d’échange dédié à la liberté d’informer\nLe programme, baptisé « Grand Oral », prévoit que chaque prétendant à la présidence réponde aux questions des journalistes pendant une séance télévisée. Le format, déjà utilisé lors des précédentes campagnes, vise à offrir aux électeurs une visibilité directe sur les positions des candidats concernant la liberté d’information et d’autres grands enjeux de la vie publique.\n\n## Les candidats présents\nParmi les intervenants figurent Edouard Philippe, ancien Premier ministre, Dominique de Villepin, également ancien Premier ministre, Gabriel Attal, ministre en fonction, Raphaël Glucksmann, figure de la gauche progressiste, Eric Zemmour, porte‑parole du parti d’extrême droite, Bruno Retailleau, représentant du conservatisme, Marine Le Pen, leader du Rassemblement National, et Jean‑Luc Mélenchon, porte‑drapeau de la France Insoumise. Chacun disposera d’un temps limité pour exposer son point de vue avant de répondre aux questions des journalistes.\n\n## Objectifs et suite de la campagne\nCette étape s’inscrit dans le calendrier officiel de la campagne présidentielle, qui débute plusieurs mois avant le premier tour prévu en 2027. Le « Grand Oral » permet aux électeurs de comparer les programmes et les réponses des candidats sur un même sujet, contribuant ainsi à la formation de l’opinion publique. Les débats seront suivis d’une analyse médiatique et d’éventuels sondages, qui resteront des instantanés de l’opinion à un moment donné, sans constituer de pronostic définitif. Les électeurs sont invités à consulter le site service‑public.gouv.fr pour les modalités d’inscription sur les listes et les modalités de vote.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "candidats",
+    "Grand Oral",
+    "débat télévisé"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-07T05:26:13+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027.png/1280px-Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ilies b72",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027.png",
+    "legende": "sondage",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Liste de sondages sur l'élection présidentielle française de 2027.png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

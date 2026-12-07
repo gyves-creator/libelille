@@ -1,0 +1,20 @@
+[
+  {
+    "titre": "L'IA prend le contrôle des cyberattaques en 2026",
+    "texte": "Selon une enquête, l'intelligence artificielle gèrerait presque entièrement les cyberattaques, le pirate ne faisant qu'observer. Les experts estiment que 2026 pourrait enregistrer un nombre record d'incidents, l'IA étant utilisée à chaque phase d'une attaque.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-07T05:26:24+00:00",
+    "titres_sources": [
+      "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\""
+    ]
+  },
+  {
+    "titre": "L'OM et l'OGC Nice répriment des propos racistes avant le match",
+    "texte": "L'OM et l'OGC Nice ont dénoncé des propos racistes tenus par Frédéric Braquet, référent supporters niçois, diffusés sur les réseaux avant la rencontre de dimanche au stade Vélodrome. Les termes, tels que ça pue ou ça sent le sarrasin, ont été jugés inacceptables.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-07T05:26:24+00:00",
+    "titres_sources": [
+      "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois"
+    ]
+  }
+]
