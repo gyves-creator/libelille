@@ -208,5 +208,24 @@
       "«Le match du siècle» : 11 buts, 3 remontadas … La presse espagnole en extase après le duel renversant Atlético-Betis Séville",
       "Football: le récit du match historique gagné par le Betis Séville contre l'Atlético en Liga"
     ]
+  },
+  {
+    "titre": "Six suspects arrêtés pour un projet d’enlèvement visant Mbappé",
+    "texte": "Les services de police ont déjoué un projet d’enlèvement visant l’attaquant des Bleus, Kylian Mbappé, ainsi que d’autres personnalités fortunées. Six personnes ont été interpellées le lundi 7 décembre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-07T15:46:52+00:00",
+    "titres_sources": [
+      "Kylian Mbappé visé par un projet d’enlèvement, six suspects interpellés",
+      "Six suspects interpellés pour un projet d'enlèvement visant Kylian Mbappé"
+    ]
+  },
+  {
+    "titre": "Inquiétude record avant Noël : 77 % des Français ne font plus confiance au gouvernement",
+    "texte": "Une enquête signale une hausse des cambriolages, vols de colis et agressions à l’approche des fêtes de fin d’année. 77 % des Français déclarent ne plus faire confiance au gouvernement pour assurer leur sécurité, un niveau inédit depuis cinq ans.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-07T15:46:52+00:00",
+    "titres_sources": [
+      "Cambriolages, vols de colis, agressions dans la rue : à l’approche des fêtes de Noël, les Français n’ont jamais été aussi inquiets"
+    ]
   }
 ]
