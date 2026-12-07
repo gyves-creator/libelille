@@ -1,0 +1,38 @@
+{
+  "slug": "quatre-associations-environnementales-contestent-la-carte-des-sites-des-jo-d-hiv",
+  "titre": "Quatre associations environnementales contestent la carte des sites des JO d’hiver 2030",
+  "chapeau": "Quatre organisations écologistes ont saisi la cour administrative d’appel de Marseille afin d’annuler la carte des sites prévue pour les Jeux olympiques d’hiver 2030. Cette carte a été élaborée après le retrait de la ville de Nice comme ville hôte.",
+  "corps": "## Un recours porté par des associations environnementales\nLe mardi 7 décembre, quatre associations spécialisées dans la protection de l’environnement ont déposé un recours devant la cour administrative d’appel de Marseille. Elles demandent l’annulation de la carte des sites retenue pour l’organisation des Jeux olympiques d’hiver 2030, une carte qui a été adoptée après que la commune de Nice a renoncé à accueillir l’événement. Le texte du recours indique que les associations estiment que le tracé des sites ne respecte pas les exigences de préservation des milieux naturels et de réduction de l’empreinte écologique.\n\n## Conséquences attendues pour le territoire\nL’enjeu du recours porte sur la localisation des infrastructures sportives, des hébergements et des voies d’accès prévues dans les Alpes. Si la cour venait à suspendre la carte, les autorités organisatrices devraient repenser la répartition des sites, ce qui pourrait entraîner des retards dans les travaux d’aménagement et modifier les prévisions d’impact sur les communes concernées. Pour les habitants des zones concernées, cela signifie une possible révision des projets d’urbanisme, des perturbations de la circulation et des ajustements dans les procédures d’autorisation de construction.\n\n## Contexte du retrait de Nice et du projet olympique\nLa candidature de Nice avait été retirée plus tôt dans l’année, ce qui a conduit les organisateurs à redéfinir le périmètre des sites afin de garantir la viabilité du projet. Le retrait a été motivé par des difficultés financières et des oppositions locales, mais la nouvelle carte a suscité des critiques similaires de la part d’acteurs environnementaux. Les Jeux d’hiver 2030 sont prévus dans plusieurs départements alpins, avec l’objectif de dynamiser le tourisme et l’économie régionale, tout en devant concilier ces ambitions avec les exigences de protection de l’environnement.\n\n## Informations pratiques\nPour suivre l’évolution de la procédure, les intéressés peuvent consulter le site du tribunal administratif de Marseille ou se rendre sur la plateforme officielle du ministère chargé des sports. En cas de questions relatives aux impacts locaux, les services d’urbanisme des communes concernées restent le point de contact privilégié.",
+  "mots_cles": [
+    "Jeux olympiques",
+    "associations environnementales",
+    "Nice",
+    "Alpes 2030",
+    "recours judiciaire"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-07T15:18:06+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Carte_des_sites_retenus_pour_les_Jeux_olympiques_d%27hiver_de_2030_dans_les_Alpes_fran%C3%A7aises.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Carte_des_sites_retenus_pour_les_Jeux_olympiques_d%27hiver_de_2030_dans_les_Alpes_fran%C3%A7aises.webp",
+    "legende": "Carte des lieux où se tiendront les épreuves des Jeux olympiques 2030.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Carte des sites retenus pour les Jeux olympiques d'hiver de 2030 dans les Alpes françaises.webp"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "JO d’hiver Alpes 2030 : des associations attaquent en justice la carte des sites, redessinée après le retrait de Nice",
+      "url": "https://www.nicematin.com/sports/jo-d-hiver-alpes-2030-des-associations-attaquent-en-justice-la-carte-des-sites-redessinee-apres-le-retrait-de-nice-10772875"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "JO d’hiver Alpes 2030 : des associations attaquent en justice la carte des sites, redessinée après le retrait de Nice",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHJnNnpHZWlTR0tPc1VBT0ZTVThhWE9pQmdoTDdENFZfcC15YWpWZ3l1NGJNZW9UQXRxUjc5ckE2YmlwS21VejJ2YmhXa2o4WTZmelFLU2h3dERxeXA3TjFMNTRZODNhcmhfOVBHRGp1eTJJblVOVTItT0dZWWh1aTZ5N0l2NWVQdmdXYnYyYlNpSjhPQUF5MVdxMkduTTgxX0JhVzdFWmxEVFFxb3BmZjFMR3NsTFlieG85UHRTTk1uZlFyV2h3UGU0SDRERU4xRFdOaU1LMFl2XzVpajB6LW9YQWNlR19pa01tSA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

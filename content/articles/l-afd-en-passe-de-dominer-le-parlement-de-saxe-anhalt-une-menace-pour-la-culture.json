@@ -1,0 +1,38 @@
+{
+  "slug": "l-afd-en-passe-de-dominer-le-parlement-de-saxe-anhalt-une-menace-pour-la-culture",
+  "titre": "L'AfD en passe de dominer le parlement de Saxe-Anhalt, une menace pour la culture et l'asile religieux",
+  "chapeau": "Le parti d'extrême droite AfD s'approche d'une majorité au parlement régional de Saxe-Anhalt, ce qui inquiète les milieux culturels et les structures d'asile religieuses. Les acteurs concernés redoutent d'importantes coupes budgétaires et la fin d'un dispositif d'accueil informel pour les demandeurs d'asile.",
+  "corps": "## Une perspective de majorité parlementaire\nLe parti d'extrême droite AfD, qui a fortement progressé aux dernières élections régionales, se trouve en position de pouvoir dans le Land de Saxe-Anhalt. Les déclarations récentes de ses membres laissent entendre qu'une éventuelle majorité pourrait se traduire par des réductions budgétaires substantielles dans le secteur culturel. Les professionnels du spectacle, des musées et des institutions artistiques ont exprimé leurs craintes quant à l'impact d'une telle orientation politique sur leurs financements.\n\n## Risque pour l'asile religieux\nDepuis les années 1980, des paroisses de l'Allemagne accueillent des demandeurs d'asile sous la forme d'« asiles d'église », un dispositif qui repose sur un accord tacite entre l'État et les institutions religieuses, sans base légale formelle. En Saxe-Anhalt, l'AfD, grande gagnante des scrutins régionaux, a indiqué son intention de mettre fin à ce dispositif. Les responsables ecclésiastiques soulignent que la suppression de ces lieux d'accueil laisserait de nombreux réfugiés sans protection immédiate, aggravant ainsi la précarité des personnes déjà vulnérables.\n\n## Réactions des milieux concernés\nLe secteur culturel, habitué à dépendre de subventions publiques, a réagi en se mobilisant pour alerter sur les conséquences d'une politique de réduction des dépenses. De son côté, le réseau des paroisses concernées rappelle que l'asile religieux, bien que non inscrit dans la législation, constitue depuis plusieurs décennies une réponse humanitaire essentielle. Aucun chiffre officiel n'a été fourni quant à l'ampleur des coupes budgétaires envisagées ou du nombre de personnes hébergées par les églises.\n\n## Contexte politique et social\nL'AfD, parti classé à l'extrême droite du spectre politique allemand, a régulièrement exprimé des positions critiques à l'égard de l'immigration et de la diversité culturelle. Son ascension dans certains Länder, dont la Saxe-Anhalt, reflète des dynamiques électorales locales où les questions d'identité et de souveraineté régionale jouent un rôle prépondérant. La situation actuelle soulève ainsi un débat plus large sur l'avenir des politiques publiques en matière de culture et d'asile au sein des fédérations allemandes.",
+  "mots_cles": [
+    "AfD",
+    "Saxe-Anhalt",
+    "culture",
+    "asile religieux",
+    "politique régionale"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-07T15:17:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2013-07_Alternative_f%C3%BCr_Deutschland_Bocholt.JPG/1280px-2013-07_Alternative_f%C3%BCr_Deutschland_Bocholt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ziko #noAfD van Dijk",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2013-07_Alternative_f%C3%BCr_Deutschland_Bocholt.JPG",
+    "legende": "Alternative für Deutschland, Infostand in der Innenstadt von Bocholt.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2013-07 Alternative für Deutschland Bocholt.JPG"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "En Saxe-Anhalt, l'asile religieux menacé par l'extrême droite allemande",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261207-en-saxe-anhalt-l-asile-religieux-menac%C3%A9-par-l-extr%C3%AAme-droite-allemande"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

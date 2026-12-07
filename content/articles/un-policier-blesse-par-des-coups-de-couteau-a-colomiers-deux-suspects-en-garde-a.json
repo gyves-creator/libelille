@@ -1,0 +1,43 @@
+{
+  "slug": "un-policier-blesse-par-des-coups-de-couteau-a-colomiers-deux-suspects-en-garde-a",
+  "titre": "Un policier blessé par des coups de couteau à Colomiers, deux suspects en garde à vue",
+  "chapeau": "Un policier a été blessé au bras et au thorax lors d’une intervention sur un cambriolage à Colomiers, près de Toulouse, samedi soir. Deux personnes ont été arrêtées et le parquet a ouvert une instruction pour tentative de meurtre.",
+  "corps": "## Déroulement des faits\nDans la soirée du samedi 7 décembre, un agent de la police nationale est intervenu à Colomiers, commune limitrophe de Toulouse, suite à un cambriolage signalé dans le secteur. Au cours de l’intervention, l’agent a reçu trois coups de couteau, dont deux ont atteint le bras et le thorax. L’état de santé du policier a été jugé stable après prise en charge médicale sur place.\n\n## Arrestations et suite judiciaire\nDeux individus ont été appréhendés peu après les faits et placés en garde à vue. Le parquet de Toulouse a immédiatement ouvert une instruction pour tentative de meurtre, conformément aux éléments recueillis sur les blessures infligées à l’agent. Les autorités n’ont pas communiqué d’informations supplémentaires sur l’identité ou le motif des suspects.\n\n## Conséquences pour les habitants\nAucun impact direct sur la circulation ou les transports publics n’a été signalé dans le quartier concerné. Les services de police restent mobilisés dans la zone, mais aucune consigne particulière n’a été diffusée aux riverains. Les habitants sont invités à rester vigilants et à signaler tout comportement suspect aux forces de l’ordre.\n\n## Informations pratiques\nEn cas d’urgence, le numéro national d’appel d’urgence 112 demeure le contact à privilégier. Pour toute information relative à la procédure judiciaire ou à la garde à vue, le site du parquet de Toulouse propose des renseignements détaillés. Les services de police locaux restent disponibles pour répondre aux questions des habitants via leurs permanences habituelles.",
+  "mots_cles": [
+    "policier",
+    "couteau",
+    "Colomiers",
+    "tentative de meurtre",
+    "arrestation"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-07T15:18:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%C3%89charpe_tricolore_de_commissaire_de_police%2C_symbole_de_la_Nation_%28ancien_mod%C3%A8le%29.jpg/1280px-%C3%89charpe_tricolore_de_commissaire_de_police%2C_symbole_de_la_Nation_%28ancien_mod%C3%A8le%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jebulon",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89charpe_tricolore_de_commissaire_de_police,_symbole_de_la_Nation_(ancien_mod%C3%A8le).jpg",
+    "legende": "tricolor sash of a french police officer (superintendent)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Écharpe tricolore de commissaire de police, symbole de la Nation (ancien modèle).jpg"
+  },
+  "sources": [
+    {
+      "media": "InfOccitanie",
+      "titre": "Près de Toulouse : un policier blessé au couteau, instruction pour tentative de meurtre",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWY3Um1LaTcxUlc3cndzR3RzX0ktaTY4anFfVTAtOXhWM29RMHIxRnltOTlLMzJpOWcxSExOczlUb1Jjakpud0hfODZLbUZRb1VFZnpLcWl2V0JvaXJLaDgxZEJreUVUeTlSaXBGbVptNTNQR1QzSE80UGNySVhocmhrd0RSR0g2SDFCTzVHQm1xWHRfT2VZYm85T05xb0FYbDJ2R0JIV2E?oc=5"
+    },
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Un policier blessé par trois coups de couteau, le parquet de Toulouse ouvre une instruction pour tentative de meurtre",
+      "url": "https://www.ladepeche.fr/2026/12/07/un-policier-blesse-par-trois-coups-de-couteau-le-parquet-de-toulouse-ouvre-une-instruction-pour-tentative-de-meurtre-13690452.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Un policier blessé par trois coups de couteau, le parquet de Toulouse ouvre une instruction pour tentative de meurtre",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOU5BYlVNOW8yOUdsUm94Q0FZQmY3SzlualF6S2NOUHBlVlJXN3BmMFFCQkdUTkpMTnNVRDFiWUZNZDBESldrU092Mm1tZXp0eWZqTTBLS2QwNTRNYjZvNTBBNmxjQjlXdDliSHpyRmVnbXRBWC1TaHNxYnZ5SzJ4MFhybXZVWU5FOVhJbnJaSnVyT0k0aHBwMDdTcjhUdmFTQTh3Ukc4ZHlrTlR2RnA5Wm84OEt5YVI3RlYxY1Y2ZXcyWUhIRXZ0V25wSkVRVjlkdzBtY216ak0tS3M3TzBncm1pc09DZy1TYUdieDNzbzFOWU4zMWhBVw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

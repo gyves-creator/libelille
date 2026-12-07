@@ -1,0 +1,33 @@
+{
+  "slug": "vincent-bollore-gifle-a-l-entree-du-tribunal-de-paris-lors-de-l-ouverture-de-son",
+  "titre": "Vincent Bolloré giflé à l'entrée du tribunal de Paris lors de l'ouverture de son procès pour corruption",
+  "chapeau": "Le milliardaire a été frappé à son arrivée au tribunal le 7 décembre 2026, l'agresseur étant rapidement interpellé. Il est jugé pour corruption d'agents publics étrangers liée à des ports africains et encourt une peine maximale de dix ans d'emprisonnement.",
+  "corps": "## Un geste de violence à l'ouverture du procès\nVincent Bolloré, homme d'affaires de 74 ans, a été victime d'une gifle dès son entrée dans le tribunal de Paris, ce lundi 7 décembre 2026. L'agresseur, un individu présent dans la foule, aurait crié « Vous êtes un voleur, vous avez volé Michel Rocard », avant de frapper le milliardaire. Deux policiers sont intervenus immédiatement et ont placé l'auteur en garde à vue. Le geste a été formellement condamné par le garde des Sceaux, responsable du ministère de la Justice.\n\n## Accusations de corruption au cœur du dossier\nLe procès auquel Bolloré est présenté porte sur des faits de corruption d'agents publics étrangers, dans le cadre de ce que les autorités qualifient d'affaire des « ports africains ». Les faits reprochés concernent notamment des versements de fonds à des dirigeants africains en échange d’avantages dans la gestion de terminaux portuaires. Le tribunal a rappelé que, si les faits étaient retenus, le prévenu encourt une peine pouvant aller jusqu'à dix ans de prison.\n\n## Des chefs d'État africains visés dans les accusations\nLes accusations précisent que des représentants du groupe Bolloré auraient offert des conseils en communication à des chefs d'État, à savoir Faure Gnassingbé du Togo et Alpha Condé de Guinée. En contrepartie, des entreprises liées au groupe auraient bénéficié d’un traitement de faveur dans la gestion des ports de Lomé et de Conakry, respectivement situés au Togo et en Guinée. Les enquêteurs cherchent à établir le lien direct entre les versements effectués et les avantages accordés dans le cadre de ces concessions portuaires.\n\n## Contexte du secteur portuaire africain\nLes ports de Lomé et de Conakry sont des points stratégiques pour le commerce maritime en Afrique de l’Ouest, servant de portes d’entrée pour les importations et les exportations de la région. Leur gestion implique souvent des partenariats public‑privé, ce qui peut créer des opportunités de pratiques corruptives si les procédures de passation de marchés ne sont pas rigoureusement contrôlées. Le procès de Bolloré s’inscrit ainsi dans un contexte plus large de lutte contre la corruption dans les infrastructures portuaires africaines, un secteur régulièrement ciblé par les autorités françaises et internationales.",
+  "mots_cles": [
+    "Vincent Bolloré",
+    "corruption",
+    "ports africains",
+    "procès",
+    "Togo"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-07T15:17:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Festival_automobile_international_2014_-_Photocall_-_103.jpg/1280px-Festival_automobile_international_2014_-_Photocall_-_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thesupermat",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Photocall_-_103.jpg",
+    "legende": "Photocall du festival automobile international 2014.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Festival automobile international 2014 - Photocall - 103.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Vincent Bolloré giflé au tribunal de Paris à l'ouverture de son procès pour corruption au Togo",
+      "url": "https://www.franceinfo.fr/economie/vincent-bollore/vincent-bollore-gifle-au-tribunal-de-paris-a-l-ouverture-de-son-proces-pour-corruption-au-togo_8318481.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
