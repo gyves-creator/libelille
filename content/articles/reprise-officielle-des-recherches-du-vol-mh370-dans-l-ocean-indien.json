@@ -1,0 +1,38 @@
+{
+  "slug": "reprise-officielle-des-recherches-du-vol-mh370-dans-l-ocean-indien",
+  "titre": "Reprise officielle des recherches du vol MH370 dans l'océan Indien",
+  "chapeau": "Après plus de douze ans d’incertitude, les autorités malaisiennes ont annoncé la reprise des investigations pour localiser le Boeing 777 disparu en 2014. La nouvelle phase d’exploration sera menée de façon intermittente sur une durée totale de soixante jours.",
+  "corps": "## Un rappel du drame de 2014\nLe 8 mars 2014, le vol MH370 de Malaysia Airlines, un Boeing 777 assurant la liaison Kuala Lumpur‑Pékin, a disparu des écrans radars. À bord se trouvaient 239 personnes, dont quatre ressortissants français. Aucun débris n’a été identifié de façon concluante à l’époque, et les circonstances de la perte restent inexpliquées.\n\n## Le déclenchement d’une nouvelle campagne de recherche\nLe lundi 7 décembre 2026, le ministère des transports de la Malaisie a officiellement déclaré la relance des opérations de recherche dans l’océan Indien. Cette décision intervient après de longues années d’attente et de multiples analyses infructueuses. Les autorités précisent que les investigations seront menées « de manière intermittente sur une période cumulée de soixante jours », ce qui indique une approche progressive, alternant phases d’examen et pauses logistiques.\n\n## Objectifs et modalités de la nouvelle phase\nL’objectif principal est de localiser les débris ou tout autre indice permettant de reconstituer le trajet final de l’appareil. La zone ciblée correspond aux secteurs où les analyses précédentes ont suggéré une possible dérive du corps de l’avion. Les moyens mobilisés comprennent des navires de recherche équipés de sonar, des aéronefs de surveillance et, le cas échéant, des drones sous-marins. La nature intermittente de la campagne laisse entendre que les équipes alterneront entre périodes d’exploration active et phases de traitement des données recueillies.\n\n## Le contexte international et les attentes\nLa disparition du vol MH370 a suscité une attention mondiale, tant pour le nombre de victimes que pour le mystère qui entoure l’incident. Les familles des passagers, les gouvernements et les organisations aéronautiques ont suivi de près chaque évolution. La reprise des recherches, bien que limitée dans le temps, est perçue comme une lueur d’espoir pour obtenir enfin des réponses. Aucun résultat n’est garanti, mais la démarche témoigne d’un engagement renouvelé des autorités malaisiennes à résoudre l’un des plus grands mystères de l’aviation civile.",
+  "mots_cles": [
+    "MH370",
+    "recherche",
+    "océan Indien",
+    "Malaysia Airlines",
+    "avion disparu"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-07T11:19:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MH370_Malaysia_Airlines_Flight_370_map_GEOMAR_calculation_01_EN.png/1280px-MH370_Malaysia_Airlines_Flight_370_map_GEOMAR_calculation_01_EN.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MrAurum based on File:Reunion_debris_compared_to_MH370_flight_path_and_underwater_search_area.svg by User:AHeneen",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MH370_Malaysia_Airlines_Flight_370_map_GEOMAR_calculation_01_EN.png",
+    "legende": "map of MH370 with GEOMAR calculation of wing flaperon origin based on File:Reunion_debris_compared_to_MH370_flight_path_and_underwater_search_area.svg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MH370 Malaysia Airlines Flight 370 map GEOMAR calculation 01 EN.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Disparition du vol MH370 : les recherches pour retrouver l'avion ont repris dans l'océan Indien",
+      "url": "https://www.franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Vol MH370 : la Malaisie relance les recherches plus de douze ans après la disparition du Boeing 777",
+      "url": "https://www.lemonde.fr/international/article/2026/12/07/vol-mh370-la-malaisie-relance-les-recherches-plus-de-douze-ans-apres-la-disparition-du-boeing-777_6819080_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
