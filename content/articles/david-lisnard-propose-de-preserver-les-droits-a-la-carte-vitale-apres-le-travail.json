@@ -1,0 +1,32 @@
+{
+  "slug": "david-lisnard-propose-de-preserver-les-droits-a-la-carte-vitale-apres-le-travail",
+  "titre": "David Lisnard propose de préserver les droits à la Carte Vitale après le travail",
+  "chapeau": "Le candidat de Nouvelle Énergie, David Lisnard, a présenté une mesure visant à garantir le maintien des droits à l'Assurance‑maladie après la fin d'un contrat ou un départ à l'étranger. Le montant des économies attendues reste non quantifié.",
+  "corps": "## Une mesure centrée sur la continuité des droits\nLe programme de la campagne de David Lisnard, porté par l’équipe du candidat, prévoit que les assurés conservent leurs droits à la Carte Vitale lorsqu’ils quittent leur emploi ou s’expatrient. L’objectif affiché est d’assurer que chaque Français puisse bénéficier de la prise en charge médicale sans interruption, même en dehors du cadre professionnel habituel.\n\n## Des économies évoquées mais non chiffrées\nDans le cadre de cette proposition, le camp de Lisnard évoque la possibilité de réaliser des économies substantielles pour le système de santé. Toutefois, les informations communiquées précisent que le montant exact de ces économies n’a jamais été déterminé de façon précise. Aucun chiffre officiel n’a été présenté, et il n’est pas possible d’affirmer à quel point la mesure pourrait réduire les dépenses publiques.\n\n## Contexte électoral et enjeux de santé\nL’élection présidentielle de 2027 mobilise plusieurs candidats autour de réformes du système de protection sociale. La question de la continuité des droits à l’Assurance‑maladie est récurrente, notamment pour les salariés en fin de contrat ou les expatriés, qui peuvent se retrouver sans couverture en cas de rupture de leur affiliation. La proposition de Lisnard s’inscrit donc dans un débat plus large sur la sécurisation des parcours de soins et la maîtrise des dépenses de santé.\n\n## Réactions et perspectives\nAucun retour officiel n’a été communiqué par les instances de l’Assurance‑maladie ou le ministère de la Santé concernant la faisabilité technique ou financière de la mesure. Le programme de Nouvelle Énergie continue de mettre en avant la garantie des droits comme un pilier de son offre, tout en reconnaissant que les économies potentielles restent à préciser. Les électeurs seront ainsi invités à juger de la pertinence de cette promesse lors du scrutin présidentiel.\n\nLa proposition de David Lisnard illustre la manière dont les candidats cherchent à conjuguer protection sociale et maîtrise budgétaire, deux thèmes majeurs de la campagne présidentielle de 2027.",
+  "mots_cles": [
+    "David Lisnard",
+    "Carte Vitale",
+    "Assurance-maladie",
+    "élection présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-07T17:12:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Monsieur_le_Maire_d%C3%A9voile_la_plaque_comm%C3%A9morative.jpg/1280px-Monsieur_le_Maire_d%C3%A9voile_la_plaque_comm%C3%A9morative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "PierreDat",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monsieur_le_Maire_d%C3%A9voile_la_plaque_comm%C3%A9morative.jpg",
+    "legende": "Monsieur le Député Maire de Cannes, Monsieur Bernard BROCHAND, dévoile la plaque commémorative, lors de l'inauguration de l'école Ange-Marie MINICONI, sise 24, rue de Metz à Cannes. 17 octobre 2011.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Monsieur le Maire dévoile la plaque commémorative.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
