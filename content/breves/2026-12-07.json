@@ -73,5 +73,25 @@
       "HEC, ESSEC ou ESCP ? Notre palmarès 2027 des meilleures écoles de commerce post-prépa",
       "Iéseg, PSB ou ISG ? Notre palmarès 2027 des meilleures écoles de commerce post-bac"
     ]
+  },
+  {
+    "titre": "Reprise officielle des recherches du vol MH370",
+    "texte": "Le ministère des transports malaisien a annoncé la reprise des recherches, qui seront menées de façon intermittente pendant soixante jours. Elles interviennent plus de douze ans après la disparition du Boeing 777, qui transportait 239 personnes, dont quatre Français.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T09:39:06+00:00",
+    "titres_sources": [
+      "Disparition du vol MH370 : les recherches reprennent",
+      "Vol MH370 : la Malaisie relance les recherches plus de douze ans après la disparition du Boeing 777"
+    ]
+  },
+  {
+    "titre": "Elon Musk qualifie Lewis Hamilton d'hypocrite",
+    "texte": "Le 5 décembre, Elon Musk a réagi sur X aux propos de Lewis Hamilton sur les inégalités de richesse, le qualifiant d'hypocrite. Hamilton dénonçait la concentration extrême de richesses face à la pauvreté infantile.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-07T09:39:06+00:00",
+    "titres_sources": [
+      "«Hamilton, l’hypocrite» : Elon Musk tacle le pilote de Formule 1 après ses propos sur les inégalités de richesses",
+      "Elon Musk répond à Lewis Hamilton, après ses propos sur les inégalités des richesses"
+    ]
   }
 ]

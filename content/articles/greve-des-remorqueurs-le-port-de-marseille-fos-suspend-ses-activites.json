@@ -1,0 +1,33 @@
+{
+  "slug": "greve-des-remorqueurs-le-port-de-marseille-fos-suspend-ses-activites",
+  "titre": "Grève des remorqueurs : le port de Marseille-Fos suspend ses activités",
+  "chapeau": "Une grève des opérateurs de remorqueurs a paralysé le port de Marseille-Fos depuis le 7 décembre 2026. Les mouvements de marchandises sont interrompus, entraînant des perturbations pour les usagers et les acteurs logistiques.",
+  "corps": "## Le port à l’arrêt\nLe port de Marseille-Fos, principal hub maritime du sud‑est de la France, a annoncé la suspension de toutes les opérations de chargement et de déchargement à la suite d’une grève des équipes de remorqueurs. Cette cessation d’activité, déclarée le 7 décembre 2026, bloque les navires en attente d’assistance pour manœuvrer dans les quais.\n\n## Impacts sur les flux et les usagers\nL’interruption des services de remorquage affecte directement les transporteurs, les importateurs et les exportateurs qui dépendent du port pour leurs approvisionnements. Les délais de livraison sont susceptibles d’augmenter, et les entreprises locales qui s’appuient sur les importations de matières premières peuvent connaître des ralentissements. Les usagers des transports publics et routiers qui circulent autour du site sont également avertis de possibles congestions.\n\n## Mesures et recommandations pratiques\nLes autorités portuaires incitent les acteurs concernés à consulter régulièrement le site officiel du port pour obtenir les dernières informations sur la reprise éventuelle des activités. Il est recommandé aux transporteurs de réévaluer leurs itinéraires et, le cas échéant, de prévoir des alternatives logistiques. Les riverains et les usagers du réseau routier sont invités à suivre les indications de la police municipale concernant les éventuelles déviations ou restrictions de circulation autour du bassin.\n\n## Contexte du secteur maritime\nLe port de Marseille-Fos représente l’un des plus grands volumes de trafic de conteneurs en Méditerranée. Les remorqueurs jouent un rôle essentiel pour assurer la sécurité des manœuvres en zone portuaire. Une suspension de leur service entraîne naturellement l’arrêt complet des opérations, conformément aux procédures de sécurité en vigueur. Les négociations entre les organisations syndicales et la direction du port sont en cours, mais aucune date de reprise n’a été communiquée à ce jour.",
+  "mots_cles": [
+    "grève",
+    "remorqueurs",
+    "port de Marseille-Fos",
+    "logistique",
+    "perturbations"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-07T09:38:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/The_Sydney_Express_in_the_French_port_of_Fos-sur-Mer_-_1976.png/1280px-The_Sydney_Express_in_the_French_port_of_Fos-sur-Mer_-_1976.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Buonasera",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sydney_Express_in_the_French_port_of_Fos-sur-Mer_-_1976.png",
+    "legende": "The Hapag-Lloyd Container Ship Sydney Express in the French port of Fos-sur-Mer - 1976",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The Sydney Express in the French port of Fos-sur-Mer - 1976.png"
+  },
+  "sources": [
+    {
+      "media": "Le Méridional",
+      "titre": "Grève des remorqueurs : le port de Marseille-Fos à l’arrêt",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1F4R3E2U2VSbU9WemtHcERfS1ZRSXAxQThUNWdyQ0Z3OWo5RDlWV1NDR3p6Wi0xRTBDTERkTkxKd3VpVVVmS0h4R3pXLWhSWW5BcHZzeHpPc25vSmdNdUNiVmxjd3dma2hLQjVhWTJkVHJJVkU2SjMwRUZPMFZzcVUzYlYzdFlqQmpxclRndksxVHN6ZVlFYmI1N2FSOE9BRERacmJ5dmxmU2NES0JucDB6c3JFclU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
