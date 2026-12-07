@@ -1,0 +1,43 @@
+{
+  "slug": "rc-strasbourg-perd-0-2-face-a-lorient-et-lance-un-tirage-pour-le-match-contre-an",
+  "titre": "RC Strasbourg perd 0-2 face à Lorient et lance un tirage pour le match contre Angers",
+  "chapeau": "Le club strasbourgeois a été battu 0-2 lors de son dernier affrontement à domicile contre le FC Lorient. Un jeu-concours permet aux supporters d'obtenir des places pour la prochaine rencontre contre Angers SCO.",
+  "corps": "## Défaite à domicile contre Lorient\nLe RC Strasbourg a concédé deux buts sans répondre lors de son dernier match à domicile contre le FC Lorient, le score final étant de 0‑2. La rencontre s’est déroulée au stade de la Meinau, enceinte habituelle du club. Aucun détail supplémentaire n’a été communiqué sur le déroulement du match, les buteurs ou le nombre de spectateurs présents. Cette défaite s’ajoute aux résultats récents de l’équipe dans le cadre du championnat de Ligue 1, dont les répercussions sur le classement restent à préciser.\n\n## Prochaine rencontre et jeu-concours\nLe calendrier à venir prévoit un nouveau défi pour les Tricolores : un affrontement à domicile contre l’Angers SCO. Afin d’encourager la participation des supporters, le club a lancé un jeu-concours permettant de gagner des places pour ce match. Les modalités de participation n’ont pas été détaillées dans les informations disponibles, mais il est indiqué que les billets seront attribués aux gagnants du tirage.\n\n## Contexte du club et enjeux sportifs\nLe RC Strasbourg évolue en Ligue 1, le plus haut niveau du football français, et dispute ses matchs au stade de la Meinau, situé dans le quartier de la Meinau à Strasbourg. Les performances de l’équipe influencent non seulement le moral des supporters locaux, mais également la visibilité de la ville lors des retransmissions télévisées nationales. Une défaite comme celle subie contre Lorient peut avoir des implications sur la dynamique de l’équipe, notamment en termes de confiance et de stratégie pour les prochains rendez‑vous.\n\n## Informations pratiques pour les habitants\nLes habitants souhaitant tenter leur chance pour obtenir des places pour le match contre Angers sont invités à consulter le site officiel du RC Strasbourg, où le jeu‑concours devrait être présenté en détail. En cas de besoin d’informations complémentaires, il est possible de contacter le service clientèle du club via le numéro indiqué sur la page de contact du site. Aucun changement de circulation ou de transport n’a été signalé en lien avec ces événements.",
+  "mots_cles": [
+    "RC Strasbourg",
+    "Lorient",
+    "Angers",
+    "football",
+    "jeu concours"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-07T19:34:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/RC_Strasbourg_-_Red_Star%2C_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "http://www.om4ever.com/CoupeFrance/1930/Coupe1936-1937.html",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:RC_Strasbourg_-_Red_Star,_1937.jpg",
+    "legende": "fr:Coupe de France de football 1936-1937 : 1/4 de finale entre fr:Red Star et fr:RC Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:RC Strasbourg - Red Star, 1937.jpg"
+  },
+  "sources": [
+    {
+      "media": "Alsa'Sports",
+      "titre": "Le Club 1906 en direct : Strasbourg-Lorient (0-2) et cap sur Angers",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3pzd1RYY1ZMTFAtVjdaSEgzNFQzNlB0cm5KbEtydnN0SFFZSElvam5CbXlwT3lPMkdHMGxjb0cxbFlRcFVGNXdGdHpRc1ZSaTNHYzRweWtCX1hKTzMwSkQ1dXQ4MzRZemFoaHgwc2NQN25FXzQwZTc1cVV1NEZMbmlMa2U3Y0FJSlFWektodmNwUHl1VlpDalB6aWJ3R3FWXzRCclVSdw?oc=5"
+    },
+    {
+      "media": "FC Lorient",
+      "titre": "RC Strasbourg – FC Lorient (0-2) : Le résumé du match",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcGxOX0hKcE5kTmRqN1BOVzkzSzRnSGItREw5WnBrNFpTelZiNUkyQTZhNkRWMENwZV9nUWdZNEFYbFZlZmZDbGxOaVFSakNXRHRiUFhJczhmUnMtV1VBdmdnUlVGOVVpdEROektDZkVzMl80d1Iya1gwSndxV1E?oc=5"
+    },
+    {
+      "media": "Alouette",
+      "titre": "Gagnez vos places pour le match entre Angers SCO et le RC Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdjNfTjZub0NwWjRQOTlGeGY0ZGE5YWhfSmhGbXdBcUFZa0RlZ20xVnBmbloxQVhONWJTb3I3SHVtZFEwYjlWX19OcnRMbDFFbGFMa0pUUDFBdzFWQlVZVFlRT21YdkZQd3RCUVVrWXB6ZUZ1NTNMSjln?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
