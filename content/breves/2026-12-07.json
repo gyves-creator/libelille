@@ -131,5 +131,24 @@
     "titres_sources": [
       "Alpes 2030 : la carte des sites annulée ? Un recours a été déposé par des associations"
     ]
+  },
+  {
+    "titre": "Vincent Bolloré interpellé à son procès pour corruption à Paris",
+    "texte": "Il serait jugé dès le lundi 7 décembre pour corruption, accusé d’avoir versé des pots‑de‑vin aux présidents du Togo et de la Guinée, son groupe bénéficiant d’avantages portuaires. À son arrivée, il aurait été frappé et immédiatement placé en garde à vue par deux policiers.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-07T12:39:41+00:00",
+    "titres_sources": [
+      "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo",
+      "Vincent Bolloré au tribunal pour corruption"
+    ]
+  },
+  {
+    "titre": "Physiciens publient sans valider la preuve Yang‑Mills d’OpenAI",
+    "texte": "Un comité de cinq physiciens aurait publié en ligne tous les documents fournis par OpenAI sans les valider. Il précise que le premier théorème d’OpenAI était initialement trop faible pour établir la preuve de la théorie de Yang‑Mills.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-07T12:39:41+00:00",
+    "titres_sources": [
+      "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué"
+    ]
   }
 ]
