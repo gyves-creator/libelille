@@ -53,5 +53,25 @@
     "titres_sources": [
       "Aux États-Unis, la publication d'archives gouvernementales ravive la fascination pour le légendaire Bigfoot"
     ]
+  },
+  {
+    "titre": "Décès en détention du tueur en série Francis Heaulme, 67 ans",
+    "texte": "Francis Heaulme, condamné à la réclusion criminelle à perpétuité pour onze meurtres commis entre 1984 et 1992, est décédé en prison à l’âge de 67 ans. Son surnom était le « routard du crime ».",
+    "rubrique": "societe",
+    "publie_le": "2026-12-07T09:11:53+00:00",
+    "titres_sources": [
+      "Francis Heaulme, tueur en série condamné pour onze homicides, est mort en détention, à l’âge de 67 ans",
+      "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort à l'âge de 67 ans"
+    ]
+  },
+  {
+    "titre": "Le Figaro Étudiant publie les classements 2027 des écoles de commerce",
+    "texte": "Le Figaro Étudiant a publié les classements 2027 des écoles de commerce accessibles après deux ans de classes préparatoires et sur Parcoursup, en s’appuyant sur une vingtaine d’indicateurs. Les classements évaluent performance académique, ouverture internationale et employabilité.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-07T09:11:53+00:00",
+    "titres_sources": [
+      "HEC, ESSEC ou ESCP ? Notre palmarès 2027 des meilleures écoles de commerce post-prépa",
+      "Iéseg, PSB ou ISG ? Notre palmarès 2027 des meilleures écoles de commerce post-bac"
+    ]
   }
 ]
