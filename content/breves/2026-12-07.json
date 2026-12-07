@@ -16,5 +16,23 @@
     "titres_sources": [
       "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois"
     ]
+  },
+  {
+    "titre": "Premier ministre : plan pour désamorcer la crise lycéenne présenté lundi",
+    "texte": "Le Premier ministre devrait présenter lundi un plan visant à augmenter les places et à réorganiser les emplois du temps afin de désamorcer la crise lycéenne, selon un document de travail consulté.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-07T06:57:23+00:00",
+    "titres_sources": [
+      "Places supplémentaires, emplois du temps... Ce que pourrait annoncer Sébastien Lecornu pour sortir de la crise lycéenne"
+    ]
+  },
+  {
+    "titre": "Zelensky prévient la Russie d’attaques hybrides contre le Royaume-Uni",
+    "texte": "Le président ukrainien a averti que la Russie le méprise ainsi que le Royaume-Uni et prépare des attaques hybrides contre ce pays, lors d’un entretien publié dimanche soir.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T06:57:23+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : au Royaume-Uni, la mise en garde de Volodymyr Zelensky contre la menace russe"
+    ]
   }
 ]
