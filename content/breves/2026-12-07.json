@@ -150,5 +150,23 @@
     "titres_sources": [
       "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué"
     ]
+  },
+  {
+    "titre": "Un magistrat juge la condamnation de Sarkozy historique",
+    "texte": "Le magistrat honoraire Jean‑Paul Jean estime que la condamnation en appel de l’ex‑président Nicolas Sarkozy à cinq ans de prison est un fait inédit dans l’histoire récente de la France. Il déplore la faiblesse des moyens de la police et de la justice.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-07T13:33:05+00:00",
+    "titres_sources": [
+      "Jean-Paul Jean, magistrat honoraire : « La condamnation en appel de Nicolas Sarkozy fera date dans l’histoire »"
+    ]
+  },
+  {
+    "titre": "IG Metall accepte 2,5 h de travail supplémentaire chez Mercedes",
+    "texte": "Le syndicat IG Metall a accepté, chez Mercedes‑Benz, d’allonger le temps de travail de 2,5 heure par semaine sans augmentation salariale pour garantir le maintien des usines jusqu’en 2032. Le constructeur s’est engagé à ne fermer aucun site avant 2032, sous la pression chinoise.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T13:33:05+00:00",
+    "titres_sources": [
+      "Chez Mercedes-Benz, le syndicat IG Metall accepte un allongement du temps de travail pour garantir le maintien des usines"
+    ]
   }
 ]
