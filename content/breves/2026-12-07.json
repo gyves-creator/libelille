@@ -168,5 +168,25 @@
     "titres_sources": [
       "Chez Mercedes-Benz, le syndicat IG Metall accepte un allongement du temps de travail pour garantir le maintien des usines"
     ]
+  },
+  {
+    "titre": "Lecornu présentera lundi les mesures face aux mobilisations lycéennes",
+    "texte": "Le ministre Sébastien Lecornu doit annoncer, ce lundi 7 décembre à 15 h 30, les réponses du gouvernement aux revendications des lycéens après plusieurs semaines de blocages et de manifestations. Ces mesures visent à désamorcer la crise qui secoue les lycées.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-07T14:03:49+00:00",
+    "titres_sources": [
+      "Annonces de Sébastien Lecornu : vers la fin du mouvement lycéen ?",
+      "EN DIRECT, discours de Sébastien Lecornu : suivez les annonces du premier ministre sur la jeunesse"
+    ]
+  },
+  {
+    "titre": "L'AfD menace les financements culturels et l'asile religieux en Saxe-Anhalt",
+    "texte": "Le parti d’extrême droite AfD, en passe de devenir majoritaire au parlement de Saxe-Anhalt, suscite l’inquiétude du secteur culturel qui redoute d’importantes coupes budgétaires. Par ailleurs, l’asile religieux offert aux demandeurs d’asile depuis les années 1980, basé sur un accord État‑églises, serait remis en cause.",
+    "rubrique": "international",
+    "publie_le": "2026-12-07T14:03:49+00:00",
+    "titres_sources": [
+      "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+      "En Saxe-Anhalt, l'asile religieux menacé par l'extrême droite allemande"
+    ]
   }
 ]
