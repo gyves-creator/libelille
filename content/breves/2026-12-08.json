@@ -53,5 +53,25 @@
     "titres_sources": [
       "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique jupitérienne d’Emmanuel Macron"
     ]
+  },
+  {
+    "titre": "Retraites indexées à l'inflation à 100 % si le 49.3 est utilisé",
+    "texte": "Le ministre du Travail a annoncé que, si le gouvernement active l’article 49.3, les pensions seront indexées à 100 % sur l’inflation et l’abattement fiscal limité à 1 000 euros. Le Premier ministre a déclaré être prêt à prendre ses responsabilités en cas de blocage parlementaire.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-08T08:07:42+00:00",
+    "titres_sources": [
+      "DIRECT. Budget de la Sécurité sociale : \"Toutes les retraites seront indexées à 100%\" sur l'inflation en cas de 49.3 mais l'abattement de 10% sera plafonné à 1 000 euros, annonce le ministre du Travail",
+      "Budget 2027 : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation «à 100%», confirme le ministre du Travail"
+    ]
+  },
+  {
+    "titre": "La Fondation pour l’enfance alerte sur l’essor des contenus pédocriminels générés par IA",
+    "texte": "La Fondation pour l’enfance a publié un rapport signalant une forte hausse des contenus pédocriminels créés par l’IA, qualifiant ce passage d’une production artisanale à industrielle. Elle appelle les concepteurs d’outils IA à intégrer dès la conception des mesures de protection des mineurs.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-08T08:07:42+00:00",
+    "titres_sources": [
+      "VIDEO. IA et pédocriminalité : \"Les concepteurs, dès la création de leurs outils, doivent se poser la question de la protection des mineurs\", appelle la Fondation pour l'Enfance",
+      "INFO FRANCEINFO. La Fondation pour l'enfance alerte sur l'explosion des contenus pédocriminels générés par IA"
+    ]
   }
 ]
