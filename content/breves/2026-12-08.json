@@ -447,5 +447,23 @@
     "titres_sources": [
       "Le directeur de la communication de Donald Trump quitte la Maison Blanche"
     ]
+  },
+  {
+    "titre": "Euro de handball : Les Bleues connaissent leurs prochains adversaires",
+    "texte": "L'équipe féminine de handball a reçu le tirage de ses prochains matchs au championnat d'Europe. Elle affrontera les équipes désignées lors de la phase de groupes.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-08T21:34:20+00:00",
+    "titres_sources": [
+      "Euro de handball : les Bleues fixées sur leurs prochaines adversaires"
+    ]
+  },
+  {
+    "titre": "Grève à L'Indépendant : 19 postes menacés, syndicats contestent",
+    "texte": "Les salariés du quotidien de Perpignan annonceraient une grève mercredi suite à la suppression prévue de 19 postes. Les syndicats contesteraient le plan de sauvegarde présenté en octobre, affirmant que la situation financière du journal resterait saine.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-08T21:34:20+00:00",
+    "titres_sources": [
+      "Les salariés du journal \"L'Indépendant\" se mettent en grève mercredi après l'annonce de la suppression de 19 postes"
+    ]
   }
 ]
