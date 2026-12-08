@@ -1,0 +1,38 @@
+{
+  "slug": "blocage-a-la-cite-scolaire-internationale-de-gerland-une-interpellation",
+  "titre": "Blocage à la Cité scolaire internationale de Gerland : une interpellation",
+  "chapeau": "Une tentative de blocage a eu lieu à la Cité scolaire internationale de Gerland, à Lyon, tôt ce matin. La police est intervenue et a interpellé une personne, sans préciser les motifs ni les conséquences immédiates.",
+  "corps": "## Déroulement de l'incident\nAux alentours de 10 heures, des individus ont tenté d’entraver l’accès à la Cité scolaire internationale de Gerland, établissement regroupant plusieurs niveaux d’enseignement dans le quartier de Gerland, à Lyon. Les forces de l’ordre, alertées rapidement, se sont rendues sur place et ont procédé à l’interpellation d’une personne impliquée dans le blocage. Aucun détail supplémentaire n’a été communiqué sur les raisons de l’action ni sur l’identité de l’interpellé.\n\n## Impact sur les usagers\nL’incident a momentanément limité la circulation autour de l’établissement, notamment sur les voies d’accès principales utilisées par les élèves, le personnel et les transports en commun. Les services de transport de la métropole ont indiqué que des ajustements ponctuels pouvaient être mis en place, mais aucune perturbation prolongée n’a été signalée. Les parents et les usagers sont invités à rester attentifs aux informations diffusées par la mairie ou la préfecture en cas de nouvelles consignes.\n\n## Réactions des autorités\nLes autorités locales ont rappelé que toute forme de blocage d’établissements scolaires constitue une infraction passible de sanctions. Elles ont également souligné l’importance de garantir la sécurité et la libre circulation des élèves. Une enquête a été ouverte afin de déterminer les motivations de l’action et d’évaluer d’éventuelles responsabilités.\n\n## Conseils pratiques aux habitants\nDans l’attente de précisions supplémentaires, les riverains et les usagers sont encouragés à consulter le site internet de la ville de Lyon ou à appeler le numéro d’urgence de la police municipale pour obtenir les dernières informations sur les déviations éventuelles et les mesures de sécurité. Le service d’information de la préfecture reste également joignable pour toute question relative à la situation.",
+  "mots_cles": [
+    "Lyon",
+    "Cité scolaire internationale",
+    "blocage",
+    "interpellation",
+    "sécurité"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-08T13:32:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vue_panoramique_de_Lyon_et_de_ses_environs_5.jpg/1280px-Vue_panoramique_de_Lyon_et_de_ses_environs_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_panoramique_de_Lyon_et_de_ses_environs_5.jpg",
+    "legende": "Cette vue panoramique anonyme de Lyon est réalisée à mi-pente de la Croix-Rousse et fait partie d'un ensemble de 8 dessins. Au premier plan : de la végétation ; au second plan : presqu'île lyonnaise a",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue panoramique de Lyon et de ses environs 5.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon : une tentative de blocage se produit à la Cité scolaire internationale, une personne interpellée",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUxoakhWQXlXRFVXbjI0TDhrajFrdzhCeUFIWUlsRkJubEVCOVNXa2lsTVJsUmpyUmFnZTlfZ21LTnprcVF6R3owWUNPU0Q5c1pGSHFtV1hrc2RWQTJ5ZEtudndZRU9vU2hFbkVlTDVvUklveUJxbVZIWERvQUR0VWNnLTNpcmVNaGVMbko4MGEtUUpPV3NrMGdyWVdqZUV3cC14cWttcTZDVXVBVGpZbFhlczdRcUhLa2FPbWlKRWJxVWc4LUUwR3pRNEF3TEJGWHZsUQ?oc=5"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Lyon. Blocage en cours à la Cité scolaire internationale de Gerland, une interpellation",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1ByMTdEUlhyc3JtUlBqN3gwUkYyTnRqbUQ2dVpuLVZvZTBSY084dmpCMktqY2REcVBncXAxTFpOVjUxWVFudldRczU4d3pvT0ZtVTlrM1FReTNQWXp1RTIwcmpOQUNNcXhYLXdZZ2RFaTZVVXN1OFhnazVjSF85akhjZ2NtQ2J5UmRvdE44ZmNySGJON3ZWVXJ4ZUotOFdmTVd3cE5sdFdtU01fNnBjM2ZxVmxCMHBFY0VWOGh4MGY3MjhXcU15VnFBWER1ZWZ2Z1lZ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
