@@ -1,0 +1,38 @@
+{
+  "slug": "week-end-gastronomie-au-musee-des-beaux-arts-de-lyon",
+  "titre": "Week-end gastronomie au Musée des Beaux-Arts de Lyon",
+  "chapeau": "Le Musée des Beaux-Arts de Lyon accueille un week‑end dédié à la gastronomie, mêlant chocolat, cinéma et opéra en cuisine. L’événement, annoncé comme une immersion culturelle autour du goût, se déroule dans les espaces du musée.",
+  "corps": "## Un programme mêlant arts et saveurs\nLe Musée des Beaux-Arts de Lyon propose un week‑end thématique centré sur la gastronomie. Selon les informations communiquées, les visiteurs pourront découvrir des ateliers et des animations où le chocolat, le cinéma et l’opéra sont associés à la cuisine. Cette déclinaison artistique vise à créer des ponts entre les disciplines visuelles, sonores et culinaires, offrant ainsi une expérience sensorielle élargie.\n\n## Un cadre muséal pour un événement culinaire\nHabituellement dédié à la peinture, à la sculpture et aux arts graphiques, le musée ouvre ses salles à une programmation spéciale autour du goût. Cette initiative s’inscrit dans la volonté de l’institution d’élargir son offre culturelle et d’attirer un public diversifié, notamment les amateurs de gastronomie. Le cadre historique du bâtiment, avec ses hauts plafonds et ses espaces d’exposition, constitue un décor atypique pour des activités culinaires.\n\n## Informations pratiques pour les habitants\nLes habitants de Lyon et les visiteurs sont invités à se rendre au Musée des Beaux-Arts, situé dans le 1ᵉʳ arrondissement, pour profiter du programme. Aucun détail supplémentaire n’a été communiqué concernant les horaires exacts, le tarif d’entrée ou la nécessité de réservation. Pour connaître les modalités d’accès, le site officiel du musée ou son service d’information reste la source la plus fiable. En cas de questions, il est recommandé de consulter la page dédiée à l’événement ou de contacter le standard du musée.\n\n## Contexte culturel de l’initiative\nLes musées français organisent régulièrement des manifestations temporaires qui associent art et cuisine, afin de renouveler l’intérêt du public pour leurs collections. Cette démarche participe à une tendance nationale où la gastronomie est mise en avant comme vecteur de lien social et culturel. Le week‑end du Musée des Beaux‑Arts de Lyon s’inscrit donc dans une dynamique plus large visant à célébrer le patrimoine culinaire aux côtés du patrimoine artistique.",
+  "mots_cles": [
+    "Lyon",
+    "Musée des Beaux-Arts",
+    "gastronomie",
+    "culture",
+    "événement"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-08T12:14:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/MBA_Lyon_facade_jour.jpg/1280px-MBA_Lyon_facade_jour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Musée des Beaux-Arts de Lyon - Photo Corentin Mossière",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MBA_Lyon_facade_jour.jpg",
+    "legende": "Picture in the end of the day of the front of the museum taken from the place des Terreaux",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MBA Lyon facade jour.jpg"
+  },
+  "sources": [
+    {
+      "media": "Radio Espace",
+      "titre": "Chocolat, cinéma et opéra en cuisine au musée des Beaux-Arts de Lyon",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZDlIUm5OcXNQb19pNVMxYTlQWlh0cUw0WHFLZjFiN3NBb3EzWVEzQU5sc2xsdWUtd1N4MmZQbkswUUxkWjU5b2tDWEMwbGJJTEhSQzV2dnd5bFI1ZUZIMWVpQ3lDR0Zsb2p2YUFOOHhmd01VcVJxa0ZhSnhid281SkRiaHR3cFVNSk5DVzc2U21pWDhCZFZ4QnVuUG9EdVBiZHVmWk1uSGppT2VzTklUajFxd1MxUQ?oc=5"
+    },
+    {
+      "media": "Tribune de Lyon",
+      "titre": "Un week-end autour de la gastronomie au musée des Beaux-Arts de Lyon",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGRZb3pPUG9SdjVwOGRJNUJvbUJJLUZZTjJqRW43WGMtUE1ZVVdJU1h6RnQyRWhNXzBCcUc4djlxaFZadmdDU19feVZDWHp5enhGcDhVaTJMdXhPdjRIMy1hcUtlRTNOQ3UzUU1SYnNkNHUwZWNLaFBGNXRvZWttV21qMEtqdmczcHczcndlX3liNkZRY2Vn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

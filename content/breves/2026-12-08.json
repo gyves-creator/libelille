@@ -151,5 +151,24 @@
     "titres_sources": [
       "« La xénotransplantation pour pallier la pénurie de greffons est un enjeu de santé publique et de souveraineté scientifique »"
     ]
+  },
+  {
+    "titre": "Macron annonce huit réacteurs EPR2 et désigne quatre sites",
+    "texte": "Le président a déclaré que huit nouveaux réacteurs EPR2 seront construits à Chinon, Nogent‑sur‑Seine, Le Blayais et Creys‑Mépieu, et a demandé à EDF d’envisager d’ici 2030 des réacteurs supplémentaires sur trois sites.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-08T12:14:38+00:00",
+    "titres_sources": [
+      "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus",
+      "Chinon, Nogent-sur-Seine... Emmanuel Macron dévoile les sites retenus pour accueillir huit nouveaux réacteurs nucléaires"
+    ]
+  },
+  {
+    "titre": "Mélenchon et Le Pen visent à nouveau les médias",
+    "texte": "Selon un éditorial, les deux principaux candidats de la présidentielle auraient de nouveau critiqué les médias lundi, s’inscrivant dans une série d’attaques depuis le début de la campagne.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-08T12:14:38+00:00",
+    "titres_sources": [
+      "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?"
+    ]
   }
 ]

@@ -1,0 +1,37 @@
+{
+  "slug": "la-fondation-pour-l-enfance-signale-une-explosion-des-contenus-pedocriminels-gen",
+  "titre": "La Fondation pour l'enfance signale une explosion des contenus pédocriminels générés par IA",
+  "chapeau": "Un rapport publié le 8 décembre met en garde contre la multiplication rapide de contenus pédocriminels produits par l'intelligence artificielle. L'organisme propose des mesures destinées à renforcer la protection des mineurs dès la conception des outils numériques.",
+  "corps": "## Une hausse inquiétante\nLe rapport présenté le mardi 8 décembre par la Fondation pour l'enfance décrit une progression rapide du nombre de contenus à caractère pédocriminel issus de systèmes d'intelligence artificielle. Selon l'étude, le phénomène serait passé d'une production « artisanale » à un mode de fonctionnement « industriel », ce qui accentue la diffusion et la disponibilité de ces matériaux illicites. Aucun chiffre précis n’est fourni, mais le document souligne que la capacité de génération automatisée rend la surveillance et la suppression de ces contenus particulièrement complexes.\n\n## Recommandations et appel aux concepteurs\nFace à cette évolution, la Fondation formule une série de recommandations. Elle insiste notamment sur la nécessité pour les concepteurs d'outils d'IA d'intégrer, dès la phase de création, des mécanismes de protection destinés à prévenir l'usage abusif à l'encontre des mineurs. L'organisme encourage également le renforcement des contrôles techniques et juridiques, ainsi que la coopération entre les acteurs du secteur technologique, les autorités publiques et les associations de défense de l'enfance.\n\n## Contexte et enjeux\nLe recours croissant à l'intelligence artificielle dans la production de contenus numériques a suscité de nombreux débats sur les risques sociétaux. Les algorithmes capables de créer images, vidéos ou textes à partir de simples requêtes peuvent être détournés pour générer du matériel illicite, y compris à caractère pédocriminel. La difficulté réside dans la rapidité de diffusion sur les plateformes en ligne et la capacité des systèmes à contourner les filtres classiques. La Fondation pour l'enfance, reconnue pour son action en faveur de la protection des enfants en France, rappelle que la lutte contre ces dérives nécessite une approche globale mêlant technologie, législation et sensibilisation.\n\n## Perspectives\nLe rapport ne précise pas de calendrier pour la mise en œuvre des mesures préconisées, mais il indique que l'engagement des développeurs et des fournisseurs de services numériques est essentiel pour freiner l'escalade du phénomène. La Fondation prévoit de poursuivre le suivi de l'évolution du paysage numérique et d'actualiser ses recommandations en fonction des nouvelles capacités des IA. Elle invite également les pouvoirs publics à envisager des cadres réglementaires plus stricts afin de garantir une protection efficace des mineurs face aux nouvelles formes de criminalité en ligne.",
+  "mots_cles": [
+    "intelligence artificielle",
+    "pédocriminalité",
+    "protection des mineurs",
+    "Fondation pour l'enfance"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-08T12:14:19+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Campagne_Fondation_pour_l%27Enfance_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "FondationPourlEnfance",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campagne_Fondation_pour_l%27Enfance_1989.jpg",
+    "legende": "Campagne de sensibilisation sur la maltraitance de la Fondation pour l'Enfance en 1989",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Campagne Fondation pour l'Enfance 1989.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le nombre de contenus pédocriminels générés par IA explose, estime la Fondation pour l’enfance",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/le-nombre-de-contenus-pedocriminels-generes-par-ia-explose-estime-la-fondation-pour-l-enfance_6819451_4408996.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "VIDEO. IA et pédocriminalité : \"Les concepteurs, dès la création de leurs outils, doivent se poser la question de la protection des mineurs\", appelle la Fondation pour l'Enfance",
+      "url": "https://www.franceinfo.fr/societe/pedocriminalite/video-ia-et-pedocriminalite-les-concepteurs-des-la-creation-de-leurs-outils-doivent-se-poser-la-question-de-la-protection-des-mineurs-appelle-la-fondation-pour-l-enfance_8319582.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
