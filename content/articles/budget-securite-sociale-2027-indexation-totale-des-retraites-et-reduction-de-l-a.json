@@ -1,0 +1,38 @@
+{
+  "slug": "budget-securite-sociale-2027-indexation-totale-des-retraites-et-reduction-de-l-a",
+  "titre": "Budget Sécurité sociale 2027 : indexation totale des retraites et réduction de l'abattement fiscal",
+  "chapeau": "Le gouvernement prévoit d’indexer à 100 % les pensions de retraite sur l’inflation si le budget est adopté via l’article 49.3. Il envisage également de réduire le plafond de l’abattement fiscal des retraités à 1 000 euros, contre 4 439 euros aujourd’hui.",
+  "corps": "## Indexation à 100 % des pensions\nLe ministre du Travail a indiqué que, dans le cadre du budget de la Sécurité sociale pour 2027, toutes les pensions de retraite seraient revalorisées en fonction de l’inflation à hauteur de 100 %. Cette mesure ne s’appliquera que si le texte budgétaire est adopté par le Parlement grâce à l’article 49.3, procédure qui permet au gouvernement d’imposer la loi sans vote formel. L’objectif affiché est de garantir le pouvoir d’achat des retraités face à la hausse des prix.\n\n## Réduction du plafond de l’abattement fiscal\nParallèlement, le même ministre a confirmé la volonté du gouvernement de limiter l’abattement fiscal dont bénéficient les retraités. Le plafond actuel, fixé à 4 439 euros, serait ramené à 1 000 euros. Cette modification vise à réduire le coût budgétaire de la mesure d’allègement fiscal tout en maintenant une certaine prise en charge des revenus de retraite.\n\n## Contexte législatif et échéance\nLe texte budgétaire doit être présenté au Parlement dans les prochains jours. Le ministre du Travail, Sébastien Lecornu, prévoit de déclencher l’article 49.3 ce mardi afin de faire adopter le budget de la Sécurité sociale. L’usage de cet article, prévu par la Constitution, est souvent mobilisé pour faire passer des réformes jugées prioritaires par le gouvernement, mais il suscite régulièrement des débats au sein de l’Assemblée nationale.\n\n## Implications pour les retraités\nSi les deux mesures sont mises en œuvre, les retraités verront leurs pensions suivre intégralement l’évolution de l’inflation, ce qui devrait protéger leur niveau de vie. En revanche, la réduction du plafond de l’abattement fiscal entraînera une diminution du avantage fiscal dont ils bénéficient aujourd’hui, ce qui pourrait compenser partiellement la hausse des pensions. Le gouvernement n’a pas encore précisé les modalités d’application ni les éventuelles mesures d’accompagnement pour les ménages les plus modestes.",
+  "mots_cles": [
+    "pensions",
+    "indexation",
+    "abattement fiscal",
+    "budget 2027",
+    "Sécurité sociale"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-08T10:19:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/UK_Secretary_of_State_for_Defence_Ben_Wallace%2C_French_Minister_of_the_Armed_Forces_S%C3%A9bastien_Lecornu_and_U.S._Secretary_of_Defense_Lloyd_Austin_at_the_Bayeux_War_Cemetery%2C_France_on_June_6%2C_2023_-_230606-D-TT977-0143.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Secretary of Defense",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:UK_Secretary_of_State_for_Defence_Ben_Wallace,_French_Minister_of_the_Armed_Forces_S%C3%A9bastien_Lecornu_and_U.S._Secretary_of_Defense_Lloyd_Austin_at_the_Bayeux_War_Cemetery,_France_on_June_6,_2023_-_230606-D-TT977-0143.jpg",
+    "legende": "UK Secretary of State for Defence Ben Wallace, French Minister of the Armed Forces Sébastien Lecornu and Secretary of Defense Lloyd J. Austin III lay wreaths at the Bayeux War Cemetery, Bayeux France ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:UK Secretary of State for Defence Ben Wallace, French Minister of the Armed Forces Sébastien Lecornu and U.S. Secretary of Defense Lloyd Austin at the Bayeux War Cemetery, France on June 6, 2023 - 230606-D-TT977-0143.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Budget de la Sécurité sociale : \"Toutes les retraites seront indexées à 100%\" sur l'inflation en cas de 49.3 mais l'abattement sera plafonné à 1 000 euros, annonce le ministre du Travail",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-toutes-les-retraites-seront-indexees-a-100-sur-l-inflation-en-cas-de-49-3-mais-l-abattement-sera-plafonne-a-1-000-euros-annonce-le-ministre-du-travail_8319531.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Budget 2027 : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation «à 100%», confirme le ministre du Travail",
+      "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

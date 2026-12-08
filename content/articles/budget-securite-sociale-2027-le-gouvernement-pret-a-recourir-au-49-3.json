@@ -1,0 +1,38 @@
+{
+  "slug": "budget-securite-sociale-2027-le-gouvernement-pret-a-recourir-au-49-3",
+  "titre": "Budget Sécurité sociale 2027 : le gouvernement prêt à recourir au 49.3",
+  "chapeau": "Le Premier ministre a indiqué être prêt à utiliser l'article 49.3 pour faire adopter le projet de loi de financement de la Sécurité sociale 2027. Le Rassemblement national n’a pas encore précisé s’il censurerait le gouvernement en cas de recours à cet article, alors que les négociations avec le Parti socialiste restent bloquées.",
+  "corps": "## Utilisation envisagée du 49.3\nDans un contexte de tensions à moins de cinq mois de l’élection présidentielle, le Premier ministre a déclaré son intention d’employer l’article 49.3 afin de faire passer le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Cette procédure permettrait d’adopter le texte sans vote en séance, contournant ainsi les éventuels blocages parlementaires. Le projet, déjà rejeté en première lecture, est de nouveau examiné à l’Assemblée nationale le mardi 8 décembre, avec des mesures ciblant les dépenses de santé et les pensions des retraités.\n\n## Position du Rassemblement national et points de blocage\nLe parti Rassemblement national n’a pas encore arrêté sa position quant à une éventuelle censure du gouvernement si le 49.3 était utilisé. Sébastien Chenu, président du groupe RN à l’Assemblée, a rappelé que « Il reste encore des points de blocage importants, notamment celui sur l’abattement fiscal ». Ces désaccords portent en particulier sur les mesures fiscales affectant les retraités, qui sont perçues comme un enjeu majeur dans les négociations entre le gouvernement et le Parti socialiste.\n\n## Impasse entre le gouvernement et le Parti socialiste\nLes pourparlers entre le gouvernement et le Parti socialiste demeurent dans l’impasse, sans avancées concrètes sur les principales revendications du PS. Les discussions portent notamment sur la réduction de l’abattement fiscal pour les retraités, un sujet qui alimente les tensions au sein de la commission des finances. L’absence de consensus renforce la probabilité d’un recours au 49.3, bien que le gouvernement n’ait pas encore officialisé cette décision.\n\n## Perspectives pour le budget 2027\nLe budget de la Sécurité sociale 2027 prévoit des efforts significatifs sur les dépenses de santé, ainsi que des ajustements pour les pensions. Si le texte était adopté via le 49.3, il entrerait en vigueur sans vote formel, mais resterait susceptible d’être contesté par une motion de censure éventuelle. Le positionnement du RN et la capacité du PS à mobiliser une opposition parlementaire seront déterminants pour l’issue finale du processus législatif.",
+  "mots_cles": [
+    "budget sécurité sociale",
+    "49.3",
+    "Rassemblement national",
+    "retraités",
+    "Santé"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-08T10:19:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sculpture_La_halte_dans_la_for%C3%AAt%2C_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec%2C_Quebec_ville.jpg/1280px-Sculpture_La_halte_dans_la_for%C3%AAt%2C_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec%2C_Quebec_ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez ( Wilfredor )",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_La_halte_dans_la_for%C3%AAt,_Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_Quebec_ville.jpg",
+    "legende": "Front view of La Halte dans la forêt , a bronze group by Louis-Philippe Hébert, in front of the main entrance of the Parliament Building (Hôtel du Parlement), seat of the National Assembly of Quebec, ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sculpture La halte dans la forêt, Assemblée nationale du Québec, Quebec ville.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, budget de la Sécurité sociale 2027 : les discussions entre le PS et le gouvernement sur le budget 2027 restent dans l’impasse",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-le-rn-n-a-pas-arrete-sa-position-quant-a-une-eventuelle-censure-du-gouvernement-en-cas-de-recours-au-49-3_6819389_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

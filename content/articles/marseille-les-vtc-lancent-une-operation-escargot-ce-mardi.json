@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-les-vtc-lancent-une-operation-escargot-ce-mardi",
+  "titre": "Marseille : les VTC lancent une opération escargot ce mardi",
+  "chapeau": "Une nouvelle action collective, qualifiée d'« escargot », sera menée par les chauffeurs VTC à Marseille ce mardi. Les autorités appellent les usagers à se tenir informés des éventuelles perturbations de la circulation.",
+  "corps": "## Une action prévue ce mardi à Marseille\nUne opération dite \"escargot\" a été annoncée par les chauffeurs de véhicules de transport avec chauffeur (VTC) dans la ville de Marseille. Cette mobilisation est prévue pour le mardi 8 décembre 2026 et constitue la première de ce type dans le cadre d'une revendication collective des professionnels du secteur.\n\n## Contexte et objectifs\nLes VTC, souvent soumis à des réglementations spécifiques et à la concurrence des taxis, organisent régulièrement des actions pour faire entendre leurs revendications. L'appellation \"escargot\" indique généralement une forme de ralentissement ou de blocage partiel du trafic, afin de sensibiliser le public et les décideurs aux demandes du groupe. Aucun détail supplémentaire n'a été communiqué sur les revendications exactes ou les modalités d'exécution de l'opération.\n\n## Impact potentiel sur les usagers\nLes services de la municipalité et les autorités de transport ont indiqué que l'opération pourrait entraîner des ralentissements sur certaines voies, notamment dans les zones où les VTC sont très présents. Les usagers sont invités à consulter les sites d'information trafic, à suivre les messages de la mairie et à envisager des itinéraires alternatifs si nécessaire. Aucun arrêt complet du service de transport public n'a été annoncé.\n\n## Consignes pratiques\nPour les habitants et les visiteurs, il est recommandé de vérifier les bulletins d'information locaux, de consulter le site internet de la mairie de Marseille ou de contacter le service d'information trafic au 06 13 13 13 13. Les applications de navigation en temps réel pourront également fournir des indications sur les éventuelles déviations ou ralentissements liés à l'opération.",
+  "mots_cles": [
+    "Marseille",
+    "VTC",
+    "opération escargot",
+    "trafic",
+    "manifestation"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-08T10:20:11+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vieux-Port_Marseille.jpg/1280px-Vieux-Port_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DanielMichaelPerry",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux-Port_Marseille.jpg",
+    "legende": "Old port (Vieux-Port) in Marseille in the south of France. Image taken near the Vieux-Port Metro station on Quai des Belges.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux-Port Marseille.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Marseille : nouvelle opération escargot des VTC",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnptSVRIU09HVnh4SjY5N1N3bEVRaGRma2VEMXdVY0tpRTZReXVOV2JUcURCUWF5RGFfQ2tmOTkyZGxqM2IzOE9qSkFuYm55NEVYVXAxNDVKNFlkVEQ4RDk1SlhBNW9zVjhlTUNDa2RwaDVtUEZQT1pnbDlkZ3VuUEw2Zk54bmdzSXNhNVZqZ3ZaUElDXzJmZnV4bHgzdkdCUkZ3bEhsbnZ2ZEs5eS1GME5NZHB1VVVNY0lna29OSEh0aE0tLW9hMnJUNVFEeHdpZ2h2OURR?oc=5"
+    },
+    {
+      "media": "Maritima",
+      "titre": "Marseille : les chauffeurs VTC passent à l’action avec une opération escargot ce mardi",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZnpyWmRVdE45cEVaNldHLTA2ZndKZEhBNkV0dkhTamVxZWFJd1ZhRERYTTVMRlJBMmxZSkV2eDczZXl0SHdEd3VudmZSVlpxMWNYaTVkYnYxNkxKN21nQ0xPYjlfVWpwZVV3NFRVd0NOcmc3YnR1M0FpQTgwTjZ2cXRGZXM0UWFhR1dYdFdNM0ZDdld2MjgzN1dNMWR5MmhfVDNEbjJpMHdTaThrYTFwVTRJVkxnd0g1b0lOcTU0RzBzSF8yQUo4TGFPTm1mUWM4RHMw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

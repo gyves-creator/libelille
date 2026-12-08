@@ -113,5 +113,25 @@
       "Le Conseil d'État annule l'élection municipale de Vars dans les Hautes-Alpes, à cause d’un deepfake",
       "VRAI OU FAUX. À quelques mois de la présidentielle, une élection municipale annulée à cause d'un deepfake"
     ]
+  },
+  {
+    "titre": "Messi confirme son maintien à l'Inter Miami pour 2027",
+    "texte": "Lionel Messi a indiqué qu'il continuera à jouer pour l'Inter Miami lors de la saison 2027, écartant les rumeurs de retour en Argentine. Le joueur de 39 ans reste engagé en Major League Soccer.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-08T10:20:18+00:00",
+    "titres_sources": [
+      "Fin de carrière, Inter Miami, mort de son père: Lionel Messi sort du silence … et n’en a pas terminé avec le football",
+      "Lionel Messi confirme qu'il restera à l'Inter Miami la saison prochaine"
+    ]
+  },
+  {
+    "titre": "BeIN Sports propose 300 M€ pour les droits TV Ligue 1 2027-2032",
+    "texte": "Le conseil d'administration de la Ligue 1 se réunit mardi à 16h30 pour statuer sur les droits télévisés. BeIN Sports aurait présenté une offre de 300 millions d'euros par saison pour diffuser le championnat de 2027 à 2032.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-08T10:20:18+00:00",
+    "titres_sources": [
+      "Droits TV de Ligue 1 : Disney+ ou BeIN Sports, l’heure du choix est-elle arrivée ?",
+      "Ligue 1 : le conseil d'administration se réunit ce mardi, pour décider des futurs droits TV"
+    ]
   }
 ]
