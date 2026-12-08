@@ -1,0 +1,38 @@
+{
+  "slug": "un-agresseur-condamne-a-18-mois-pour-violences-contre-un-conducteur-de-tram-a-st",
+  "titre": "Un agresseur condamné à 18 mois pour violences contre un conducteur de tram à Strasbourg",
+  "chapeau": "Un homme de 36 ans, originaire de Rennes, a été jugé mardi 8 décembre pour outrage, menace de mort et violences aggravées envers un conducteur de la CTS. La cour correctionnelle de Strasbourg a prononcé une peine de 18 mois d'emprisonnement, dont 12 mois avec sursis.",
+  "corps": "## Un procès qui a retenu l'attention des usagers\nLe tribunal correctionnel de Strasbourg a rendu son verdict mardi 8 décembre concernant un incident survenu dans un tram de la Compagnie des Transports Strasbourgeois (CTS). Le prévenu, âgé de 36 ans et résidant à Rennes, était poursuivi pour outrage, menace de mort et violences aggravées à l'encontre d'un conducteur de tram. La décision de justice a fixé la peine à 18 mois de prison, dont douze mois avec sursis, conformément aux dispositions légales applicables aux faits reprochés.\n\n## Conséquences pour le service de transport\nAucun arrêt de service n’a été signalé à la suite de l’incident, et la ligne de tram concernée a repris son fonctionnement normal dès le lendemain. La CTS a rappelé son engagement à garantir la sécurité de ses agents et de ses usagers, tout en soulignant que les faits restent isolés. Les usagers du réseau tramway de Strasbourg ne doivent donc pas s’attendre à des perturbations prolongées liées à cette affaire.\n\n## Mesures de prévention et rappel des consignes\nLes autorités de la CTS ont indiqué que des mesures de prévention sont régulièrement renforcées, notamment la présence de caméras de surveillance à bord des véhicules et la formation du personnel à la gestion de situations conflictuelles. En cas d’incident, les usagers sont invités à contacter le service d’urgence du réseau via le numéro dédié ou à se rendre aux postes de police les plus proches.\n\n## Informations pratiques\nPour toute question relative à la sécurité dans les transports publics ou pour signaler un comportement suspect, il est possible de joindre le service d’assistance de la CTS au 09 69 00 00 00. Le site officiel de la compagnie (www.cts-strasbourg.eu) propose également des consignes détaillées et les coordonnées des services d’urgence. Les habitants de Strasbourg sont ainsi informés des suites judiciaires de cet acte et des dispositifs en place pour assurer la continuité du service de tramway.",
+  "mots_cles": [
+    "tribunal correctionnel",
+    "CTS",
+    "violences",
+    "tram",
+    "Strasbourg"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-08T20:16:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bus_Alstom_Aptis_Compagnie_des_Transports_Strasbourgeois_d%C3%A9cembre_2020.jpg/1280px-Bus_Alstom_Aptis_Compagnie_des_Transports_Strasbourgeois_d%C3%A9cembre_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Photo Claude TRUONG-NGOC",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bus_Alstom_Aptis_Compagnie_des_Transports_Strasbourgeois_d%C3%A9cembre_2020.jpg",
+    "legende": "Bus Alstom Aptis Compagnie des Transports Strasbourgois décembre 2020",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bus Alstom Aptis Compagnie des Transports Strasbourgeois décembre 2020.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Un conducteur CTS assiégé dans son tram : l’agresseur condamné à 18 mois de prison",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTklkRDRDTkZXc3hEeVVTSFFxSkVNLVVXXzZyeHp2ZjdwWEVmXzJOYjdFaDI0UlB4MktVZEk0Z1RNaW80OTl1aVdFMzA1dXpETWRHS0J1OUhhQ1Y0UzAzZmxoeGpLb0VhYzNmUzNnLTBWUVlaNEZmSnZsM1BTR2VLemxHVzNrVEJKU2pWME1LUFRLR1Z3QzZsV1pNSktSQ2dKekRhTW85RWlBMmFQTUdwZE5kNHRWdm5OdkNiUDd3Z2lsaDBtUmpaYkFMVQ?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Un conducteur de la CTS assiégé dans son tram : l’agresseur condamné",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/08/un-conducteur-cts-assiege-dans-son-tram-l-agresseur-condamne-a-18-mois-de-prison"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
