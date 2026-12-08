@@ -207,5 +207,23 @@
     "titres_sources": [
       "Pour la Coupe du monde de biathlon au Grand-Bornand, la neige arrive par camion"
     ]
+  },
+  {
+    "titre": "Macron annonce huit nouveaux réacteurs EPR2 dans quatre sites français",
+    "texte": "Le président a présenté le mardi 8 décembre les quatre sites qui accueilleront chacun deux réacteurs EPR2 : Chinon, Nogent‑sur‑Seine, le Blayais et Creys‑Mépieu. Cette décision porte le parc nucléaire de six à quatorze réacteurs.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-08T13:59:30+00:00",
+    "titres_sources": [
+      "8 nouveaux EPR2 annoncés par Macron en France : où seront construits ces réacteurs ? (carte)"
+    ]
+  },
+  {
+    "titre": "Plus d'une mère sur deux estime gérer seule l'organisation de Noël",
+    "texte": "Une enquête auprès de 3 000 femmes révèle que 64 % établissent seules la liste des cadeaux et que huit mères sur dix constatent une hausse de leur charge mentale à Noël. Plus d'une mère sur deux estime que l'organisation des fêtes repose principalement sur elle.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-08T13:59:30+00:00",
+    "titres_sources": [
+      "\"Penser à tout ce qu’il faut faire\" : plus d'une mère sur deux a le sentiment que l’organisation de Noël repose principalement sur elle"
+    ]
   }
 ]
