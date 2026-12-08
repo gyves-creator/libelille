@@ -34,5 +34,24 @@
     "titres_sources": [
       "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »"
     ]
+  },
+  {
+    "titre": "Tokyo enregistre son année la plus pluvieuse depuis 1875",
+    "texte": "En 2026, Tokyo a connu 37 jours consécutifs de pluie, portant les précipitations du centre de la ville à 2 230 mm, le record depuis le début des relevés en 1875. Le mois de septembre a reçu près de 70 cm, soit trois fois la moyenne habituelle.",
+    "rubrique": "international",
+    "publie_le": "2026-12-08T06:40:55+00:00",
+    "titres_sources": [
+      "La ville de Tokyo a enregistré un pic de précipitations en 2026, avec notamment 37 jours consécutifs de pluie en fin d'été",
+      "La ville de Tokyo, qui a connu trente-sept jours consécutifs de pluie, a enregistré un pic de précipitations en 2026"
+    ]
+  },
+  {
+    "titre": "Glucksmann promet la proportionnelle avant une éventuelle dissolution",
+    "texte": "Le candidat social‑démocrate Raphaël Glucksmann a annoncé le 6 décembre son intention d’instaurer le scrutin proportionnel avant de dissoudre l’Assemblée nationale s’il accède à la présidence. Cette proposition, jugée difficile à faire adopter dans un Parlement fragmenté, vise à rompre avec la pratique actuelle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-08T06:40:55+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique jupitérienne d’Emmanuel Macron"
+    ]
   }
 ]
