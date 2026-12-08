@@ -93,5 +93,25 @@
       "Rugby : Bernard Laporte victime d’une arnaque en Suisse",
       "Un ex-sélectionneur du XV de France visé par une arnaque à hauteur de 60.000 euros en Suisse"
     ]
+  },
+  {
+    "titre": "Présidentielle 2027 : décision fin février, Lisnard devance le reste",
+    "texte": "Edouard Philippe indique que le choix du candidat de la droite se fera d’ici fin février. Selon le dernier sondage Ipsos BVA‑CESI, le candidat de Nouvelle Énergie, David Lisnard, devance largement Philippe, Gabriel Attal et Bruno Retailleau.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-08T09:50:59+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
+      "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre"
+    ]
+  },
+  {
+    "titre": "Conseil d'État annule l'élection de Vars pour deepfake",
+    "texte": "Le Conseil d'État a déclaré nulle l'élection municipale de Vars (Hautes‑Alpes) après la diffusion d'une vidéo deepfake ayant influencé le scrutin. Un nouveau vote devra être organisé dans les trois mois qui suivent.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-08T09:50:59+00:00",
+    "titres_sources": [
+      "Le Conseil d'État annule l'élection municipale de Vars dans les Hautes-Alpes, à cause d’un deepfake",
+      "VRAI OU FAUX. À quelques mois de la présidentielle, une élection municipale annulée à cause d'un deepfake"
+    ]
   }
 ]
