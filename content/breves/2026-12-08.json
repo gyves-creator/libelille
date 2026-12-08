@@ -316,5 +316,24 @@
     "titres_sources": [
       "Manifestations lycéennes et étudiantes : stop ou encore ?"
     ]
+  },
+  {
+    "titre": "Mort de Quentin Deranque : le député LFI Arnault nie toute responsabilité",
+    "texte": "Le militant d'extrême droite Quentin Deranque est décédé à Lyon en février 2026. Le député LFI du Vaucluse, Raphaël Arnault, affirme n’être responsable de rien et dénonce une instrumentalisation, tandis que les appels à sa démission se multiplient.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-08T18:02:10+00:00",
+    "titres_sources": [
+      "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+      "Mort de Quentin Deranque : «Je ne suis responsable de rien dans ce drame», se défend Raphaël Arnault"
+    ]
+  },
+  {
+    "titre": "Budget social 2027 au Maroc : exonérations et hausse des retraites",
+    "texte": "Le projet de loi de finances voté le 7 décembre prévoit un budget social pour 2027, élargissant les exonérations fiscales et augmentant les pensions de retraite, sans modifier les prévisions de croissance à 3,7 % ni le déficit à 3 %.",
+    "rubrique": "international",
+    "publie_le": "2026-12-08T18:02:10+00:00",
+    "titres_sources": [
+      "Au Maroc, la première ministre Fatima Ezzahra El-Mansouri promet un « budget social » pour 2027, sans rupture franche"
+    ]
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "slug": "arrestations-a-montpellier-dans-un-reseau-de-viols-d-enfants-en-ligne",
+  "titre": "Arrestations à Montpellier dans un réseau de viols d’enfants en ligne",
+  "chapeau": "Quatorze personnes ont été interpellées dans le cadre d’une opération nationale visant des viols d’enfants commandités en ligne, dont plusieurs détentions se seraient déroulées à Montpellier. L’enquête, conduite par la justice parisienne, vise à démanteler un réseau exploitant des mineurs philippins sur internet.",
+  "corps": "## Une opération coordonnée au niveau national\nLe mardi 8 décembre, la procureure de Paris, Laure Beccuau, aurait annoncé l’interpellation de quatorze individus dans le cadre d’une enquête portant sur des viols d’enfants commandités en ligne. Parmi les lieux concernés, la région de Montpellier figure parmi les zones où les autorités auraient procédé à des arrestations, aux côtés de Nîmes et de Perpignan. L’action s’inscrit dans une coopération entre la police judiciaire, la gendarmerie et des partenaires internationaux afin de démanteler un réseau exploitant des enfants philippins sur internet.\n\n## Conséquences pour les habitants de Montpellier\nAucun dispositif de sécurité particulier n’a été mis en place dans la ville et aucune voie publique n’a été fermée. Les forces de l’ordre ont simplement renforcé leur présence dans les quartiers où les investigations ont eu lieu, afin d’assurer le maintien de l’ordre et de répondre aux éventuelles sollicitations du public. Les résidents sont invités à rester vigilants et à signaler tout comportement suspect, notamment en ligne, aux autorités compétentes.\n\n## Le contexte de l’exploitation sexuelle en ligne\nL’exploitation sexuelle d’enfants sur internet constitue une priorité pour la justice française, qui dispose de dispositifs légaux spécifiques pour poursuivre les auteurs de ces crimes. Les enquêtes de ce type mobilisent souvent des unités spécialisées, telles que la brigade de protection des mineurs, et peuvent impliquer des échanges d’informations avec des services de police étrangers. Le réseau visé par l’opération aurait utilisé des plateformes numériques pour commander des actes de violence sexuelle à l’encontre d’enfants résidant aux Philippines.\n\n## Informations pratiques\nLes habitants souhaitant apporter des informations utiles à l’enquête peuvent contacter le numéro d’urgence 17 ou se rendre dans le commissariat le plus proche. Le site internet de la préfecture de l’Hérault propose également une rubrique dédiée aux signalements en ligne. Les autorités rappellent que toute collaboration du public contribue à la détection et à la prévention de ces crimes graves.",
+  "mots_cles": [
+    "arrestations",
+    "Montpellier",
+    "exploitation sexuelle en ligne"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-08T18:01:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Assortiment_de_fromages%2C_Gabie_restaurant%2C_Montpellier%2C_France.jpg/1280px-Assortiment_de_fromages%2C_Gabie_restaurant%2C_Montpellier%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sharon Hahn Darlin",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assortiment_de_fromages,_Gabie_restaurant,_Montpellier,_France.jpg",
+    "legende": "Assortiment de fromages, Gabie restaurant, Montpellier, France 🇫🇷",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assortiment de fromages, Gabie restaurant, Montpellier, France.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Viols d’enfants philippins commandités en ligne : quatorze interpellations en France, notamment dans les régions de Montpellier, Nîmes et Perpignan",
+      "url": "https://www.midilibre.fr/2026/12/08/viols-denfants-philippins-commandites-en-ligne-quatorze-interpellations-en-france-notamment-dans-les-regions-de-montpellier-nimes-et-perpignan-13692912.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
