@@ -1,0 +1,38 @@
+{
+  "slug": "trump-menace-de-suspendre-l-aide-americaine-a-l-ukraine-en-cas-de-shutdown",
+  "titre": "Trump menace de suspendre l'aide américaine à l'Ukraine en cas de shutdown",
+  "chapeau": "Le Pentagone prépare un scénario de réduction du soutien à Kiev si le Congrès n'évite pas une paralysie budgétaire avant vendredi. Le président Donald Trump a réaffirmé cette position alors que le président ukrainien se rend à Helsinki pour un sommet sur la défense civile.",
+  "corps": "## Risque de suspension de l'aide militaire\nUn projet de note du ministère de la Défense américain, rendu public par le Wall Street Journal, indique que le Pentagone envisage de mettre fin à son appui à l'Ukraine si le gouvernement fédéral se retrouve en situation de shutdown. Cette éventualité dépend de l'absence d'accord du Congrès sur le financement de l'administration d'ici la fin de la semaine, date butoir fixée à vendredi. Le texte interne signale que les responsables militaires évaluent les conséquences d'une interruption du financement fédéral sur les programmes d'assistance à Kiev.\n\n## Le président Trump réitère la menace\nLe président Donald Trump a rappelé, lors d'une déclaration publique, que la continuité de l'aide à l'Ukraine était conditionnée à la capacité du Congrès à assurer le financement du gouvernement. Face à la perspective d'une paralysie budgétaire, il a indiqué que les États‑Unis pourraient réduire ou suspendre les livraisons d'équipement et de soutien financier destinés à l'Ukraine. Aucun chiffre précis n'est fourni quant à l'ampleur de la réduction envisagée.\n\n## Contexte diplomatique et militaire\nAlors que les discussions budgétaires se poursuivent à Washington, le président ukrainien Volodymyr Zelensky se rend à Helsinki pour participer à un sommet international dédié à la défense civile. Cette rencontre, prévue mardi, rassemble plusieurs chefs d'État et responsables de la sécurité afin d'échanger sur les stratégies de résilience face aux menaces extérieures, notamment le conflit en cours avec la Russie. Le déplacement de Zelensky intervient dans un contexte où le soutien occidental, notamment américain, joue un rôle clé dans la capacité de l'Ukraine à maintenir ses défenses.\n\n## Implications d'un shutdown\nUn shutdown du gouvernement fédéral aurait des répercussions au-delà du financement de l'aide à l'Ukraine. Il toucherait l'ensemble des programmes gouvernementaux, les services publics et les employés fédéraux. Dans le secteur de la défense, l'interruption du financement pourrait retarder la production et la livraison d'armes, ainsi que le soutien logistique aux forces ukrainiennes. La décision finale dépendra de l'issue des négociations budgétaires au Congrès avant la date limite de vendredi.",
+  "mots_cles": [
+    "aide Ukraine",
+    "shutdown",
+    "Pentagone",
+    "Donald Trump",
+    "Zelensky Helsinki"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-08T05:16:56+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Basile Morin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+    "legende": "Howard X and Dennis Alan, impersonators of Kim Jong-un and Donald Trump during the 2018 North Korea–United States summit in Singapore",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kim Jong-un and Donald Trump impersonators.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
+      "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+      "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

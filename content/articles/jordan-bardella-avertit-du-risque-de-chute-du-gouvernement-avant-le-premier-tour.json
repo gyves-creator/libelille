@@ -1,0 +1,32 @@
+{
+  "slug": "jordan-bardella-avertit-du-risque-de-chute-du-gouvernement-avant-le-premier-tour",
+  "titre": "Jordan Bardella avertit du risque de chute du gouvernement avant le premier tour",
+  "chapeau": "Jordan Bardella, président du Rassemblement national, a rappelé le 7 décembre que la chute d’un gouvernement à quelques semaines du premier tour de l’élection présidentielle de 2027 représente un risque. Il a indiqué que le parti, bien que n’ayant pas encore tranché sur la question de la censure, votera contre le projet de budget.",
+  "corps": "## Risque de crise gouvernementale\nLe président du Rassemblement national a souligné que la proximité du premier tour de la présidentielle, prévu au printemps 2027, rend la stabilité de l’exécutif particulièrement sensible. Selon ses propos, la perte de la majorité ou la démission du gouvernement à quelques semaines du scrutin pourrait engendrer des incertitudes majeures pour le pays, d’autant que le débat budgétaire se déroule en même temps que la campagne électorale.\n\n## Position du parti sur la censure et le désordre\nDans l’interview accordée à l’émission télévisée \"20 Heures\", le dirigeant a indiqué que le RN n’a pas encore arrêté de décision définitive concernant la censure. Il a toutefois précisé que le parti ne « choisira pas le désordre », laissant entendre une volonté de préserver l’ordre public tout en débattant des mesures envisagées. Aucun détail supplémentaire n’a été fourni sur les modalités de cette position.\n\n## Vote prévu contre le budget 2027\nJordan Bardella a clairement annoncé que le Rassemblement national votera contre le projet de loi de finances pour 2027. Cette décision s’inscrit dans une ligne de conduite opposée aux propositions budgétaires du gouvernement actuel, sans que des arguments spécifiques sur le contenu du budget ne soient évoqués dans les propos rapportés. Le parti attend ainsi de marquer son désaccord lors du vote parlementaire qui précèdera le premier tour de la présidentielle.\n\n## Contexte électoral\nL’élection présidentielle de 2027 constitue le principal événement politique de l’année, avec un premier tour qui déterminera les deux candidats en lice pour le second tour. Les partis en compétition, dont le RN, préparent leurs programmes et leurs stratégies de campagne dans un climat où les questions économiques et institutionnelles occupent une place centrale. Le débat budgétaire, qui se déroule parallèlement, constitue un terrain de confrontation supplémentaire entre les forces politiques avant le scrutin.\n\nCes éléments montrent que le RN, sous la direction de Jordan Bardella, se positionne de façon critique vis-à-vis du budget proposé tout en exprimant une préoccupation quant à la stabilité gouvernementale à l’approche du scrutin présidentiel.",
+  "mots_cles": [
+    "Jordan Bardella",
+    "Rassemblement national",
+    "budget 2027",
+    "élection présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-08T05:16:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jordan_Bardella_-_Strasbourg_European_Parliament_September_2022.jpg/1280px-Jordan_Bardella_-_Strasbourg_European_Parliament_September_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "BootEXE",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jordan_Bardella_-_Strasbourg_European_Parliament_September_2022.jpg",
+    "legende": "Jordan Bardella au Parlement Européen de Strasbourg en septembre 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jordan Bardella - Strasbourg European Parliament September 2022.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Budget 2027 : \"Nous sommes conscients du risque que ferait courir la chute d'un gouvernement à quelques semaines du premier tour de l'élection présidentielle\", assure Jordan Bardella",
+      "url": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
