@@ -429,5 +429,23 @@
     "titres_sources": [
       "Mort du petit Émile : aucun membre de la famille testé lors de nouveaux prélèvements ADN ce mardi"
     ]
+  },
+  {
+    "titre": "Des data centers réutilisent leur chaleur pour le chauffage",
+    "texte": "En Suisse, la chaleur dégagée par les serveurs d’un centre de données est récupérée pour chauffer des logements. À Nantes, un centre de données flottant fonctionne sans climatisation, limitant ainsi sa consommation énergétique.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-08T21:07:39+00:00",
+    "titres_sources": [
+      "\"Un data center, c'est une chaudière\" : en Suisse, la chaleur des serveurs est utilisée pour chauffer des logements"
+    ]
+  },
+  {
+    "titre": "Steven Cheung quitte la direction de la communication de Trump",
+    "texte": "Steven Cheung, directeur de la communication du président Donald Trump, quittera ses fonctions au début de l’année prochaine pour le secteur privé. Sous son impulsion, l’administration a adopté une stratégie de communication agressive, ponctuée de provocations et très axée sur les réseaux sociaux.",
+    "rubrique": "international",
+    "publie_le": "2026-12-08T21:07:39+00:00",
+    "titres_sources": [
+      "Le directeur de la communication de Donald Trump quitte la Maison Blanche"
+    ]
   }
 ]
