@@ -16,5 +16,23 @@
     "titres_sources": [
       "Services publics : un observatoire pour mesurer les reculs et mettre en avant les mobilisations locales"
     ]
+  },
+  {
+    "titre": "Sortie du livre « Kôgun » sur l’armée impériale japonaise",
+    "texte": "L’historien Franck Michelin publie Kôgun, une étude inédite de l’armée impériale japonaise. L’ouvrage couvre son évolution du milieu du XIXe siècle à la mi‑XXe, de sa modernisation à l’occidentale à ses victoires qui présagent la défaite.",
+    "rubrique": "international",
+    "publie_le": "2026-12-08T06:18:25+00:00",
+    "titres_sources": [
+      "« Kôgun », de Franck Michelin, est une inédite histoire de l’armée impériale japonaise, de la mi-XIXᵉ à la mi-XXᵉ siècle"
+    ]
+  },
+  {
+    "titre": "Alerte de Télécom Paris sur le risque d’une coupure d’Internet",
+    "texte": "Des chercheurs en cybersécurité et cryptographie de Télécom Paris, dans une tribune au Monde, signalent que l’intelligence artificielle menace la cryptologie, pilier des échanges numériques. Ils indiquent qu’une coupure temporaire d’Internet pourrait être envisagée si trop de systèmes essentiels étaient jugés vulnérables.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-08T06:18:25+00:00",
+    "titres_sources": [
+      "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »"
+    ]
   }
 ]
