@@ -411,5 +411,23 @@
     "titres_sources": [
       "Une influenceuse franco-camerounaise assignée à résidence au Kazakhstan risque 25 jours de prison"
     ]
+  },
+  {
+    "titre": "Barcelone - Manchester City s'égalent, Bayern reste en lice",
+    "texte": "Il semblerait que, ce mardi, la sixième journée de la Ligue des champions ait débuté avec un match nul entre le FC Barcelone et Manchester City. Le Bayern Munich aurait également encaissé un match nul, maintenant ainsi son espoir de qualification.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-08T20:36:10+00:00",
+    "titres_sources": [
+      "EN DIRECT - Ligue des Champions : le Barça et Manchester City se neutralisent, le Bayern Munich accroché"
+    ]
+  },
+  {
+    "titre": "Nouveaux tests ADN sur le petit Émile n'identifient pas les traces",
+    "texte": "Les autorités indiqueraient que, suite à de nouveaux prélèvements ADN ce mardi, aucune correspondance n’aurait été trouvée parmi les traces sur les vêtements du petit Émile. Quatre personnes supplémentaires auraient été convoquées, portant le total des tests à plus d’une centaine.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-08T20:36:10+00:00",
+    "titres_sources": [
+      "Mort du petit Émile : aucun membre de la famille testé lors de nouveaux prélèvements ADN ce mardi"
+    ]
   }
 ]
