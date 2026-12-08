@@ -298,5 +298,23 @@
     "titres_sources": [
       "\"Les gens devraient se souvenir de notre passé\" : des manifestants bouleversés par la victoire régionale de l'extrême droite en Allemagne"
     ]
+  },
+  {
+    "titre": "LFI propose 400 000 logements annuels, dont 200 000 publics",
+    "texte": "Le député François Piquemal (LFI, Haute‑Garonne) a annoncé que le parti vise la construction de 400 000 logements chaque année, dont 200 000 de logements sociaux. Le plan prévoit la mise en location de logements vacants et un programme de rénovation pour faciliter l’accès à la propriété.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-08T17:38:52+00:00",
+    "titres_sources": [
+      "LFI veut construire 400 000 logements par an, dont 200 000 logements publics"
+    ]
+  },
+  {
+    "titre": "Nouvelles mesures gouvernementales pour lycéens et étudiants après blocages",
+    "texte": "Ce matin, des blocages persistants ont été signalés dans plusieurs lycées et universités. Le gouvernement, le 7 décembre, a présenté de nouvelles mesures destinées aux lycéens et aux étudiants, sans préciser si le mouvement de protestation se poursuivra.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-08T17:38:52+00:00",
+    "titres_sources": [
+      "Manifestations lycéennes et étudiantes : stop ou encore ?"
+    ]
   }
 ]
