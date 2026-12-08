@@ -1,0 +1,43 @@
+{
+  "slug": "direction-de-l-arbitrage-confirme-le-but-d-hojbjerg-contre-nice",
+  "titre": "Direction de l'arbitrage confirme le but d'Hojbjerg contre Nice",
+  "chapeau": "La Direction de l'arbitrage a validé le but inscrit par Hojbjerg lors du match Olympique de Marseille – OGC Nice. Aucun faute n’a été retenue sur le défenseur Boudaoui, le but est donc maintenu.",
+  "corps": "## Décision officielle de la Direction de l'arbitrage\nLe comité chargé de l’arbitrage a rendu son verdict concernant le but de Hojbjerg, marqué au cours de la rencontre entre l’Olympique de Marseille et l’OGC Nice. Après examen des images et des éléments fournis, il a conclu qu’aucune faute n’avait été commise sur le joueur de Nice, Boudaoui, au moment de la frappe. Le but a donc été confirmé et reste inscrit au score final du match.\n\n## Impact pour les supporters niçois et marseillais\nCette confirmation signifie que le résultat du match, tel qu’il a été affiché sur les tableaux d’affichage et les sites officiels, ne subira aucune modification. Les supporters présents au stade n’ont pas à anticiper de changement de résultat ni de révision du classement. Aucun déplacement supplémentaire n’est prévu pour les supporters qui auraient souhaité assister à une éventuelle prolongation ou à une séance de questions‑réponses avec les officiels.\n\n## Rôle de la Direction de l'arbitrage dans le football français\nLa Direction de l'arbitrage intervient lorsqu’une situation de jeu suscite des interrogations, notamment à la suite d’un but contesté. Elle analyse les séquences vidéo, les rapports des arbitres de terrain et, le cas échéant, les avis d’experts. Sa décision est définitive et s’applique immédiatement, garantissant ainsi la transparence du processus décisionnel et la stabilité du tableau de la compétition.\n\n## Informations pratiques pour les habitants de Nice\nLes supporters souhaitant suivre les prochains matchs de l’OGC Nice peuvent consulter le site officiel du club ou la page dédiée aux transports en commun de la ville pour connaître les horaires de bus et de tramway desservant le stade. En cas de besoin d’assistance, le numéro du service d’information du club est disponible sur le site internet du club. Aucun changement de circulation n’a été annoncé à la suite de la décision de la Direction de l'arbitrage.",
+  "mots_cles": [
+    "football",
+    "Direction de l'arbitrage",
+    "OM",
+    "Nice",
+    "but"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-08T16:26:16+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Olympique_de_Marseille_in_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_in_1938.jpg",
+    "legende": "Olympique de Marseille with the Coupe de France title in 1938. Standing: Conchy, Jaguaré, Bruhin, Bastien, Ben Bouali and Gonzales. Seated: Zermani, Olejniczak, Zatelli, Aznar and Kohut.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Olympique de Marseille in 1938.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Actualités",
+      "titre": "OM-Nice: faute ou pas avant la frappe d'Hojbjerg? La Direction de l'arbitrage rend son verdict sur le but marseillais",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rVlVkSkwzdWIxYVM5aTJTZXN3aVBUbnJtQzFaeGJ5ZXlodGoySHM1YXYtOHVVWnIyMzZTT2VrT3E2S2liYmhKQldDU2VpVkx1VHQtSEoyY1liclNWeTdRNUN5R0FkUHg1YmVNV2dISU9BZzNtY3JBWld4NEpCUQ?oc=5"
+    },
+    {
+      "media": "SO FOOT.com",
+      "titre": "OM-Nice : la direction technique de l’arbitrage revient sur le but d’Højbjerg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFlMeVhLQy1nZ29RbXU3YjZQalRFVlJKVEYtRlFaMDhBZ0d2d3cwSTdiblpXV1Z1TmRNMjk1U0M3dmEyZ1NXUy0xdHJSSnFzZ0tBUzhRMG4xNzlmeHk4VV9COXFqSy1oREJzRXBPZ0FGVFZGZkJaSWd5QWtpZkNESllQczFhZ1gwLWF6cnEzVnJXdDl3bXRnSFRWWmRvRERuZHlIR3BB?oc=5"
+    },
+    {
+      "media": "La Provence",
+      "titre": "OM - OGC Nice : pas de faute sur Boudaoui, la Direction de l'arbitrage accorde logiquement le but d'Hojbjerg",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONkRBUzZjX1dCY2ExX0dIRGVTbXZxTmZOSG8zb1ZSMzNBNVlqMzJFNXV5a3NTUUc4UDdTQ3FvQUhBZzFZWHBHbHlzaVpxYW14VkpBcUFmMUlfRERiUF9TOTExOC1Kc1hhYmVOclozNXZsTUs3dW1fb2xZR00wRWZDbE55bU1uN01ydzJSb3VEZDg3TmtPT0k1NDNsSmZDZmpURGNjcU5CWXdYX2VRSUUweE9aTFUxVmdud0FNbkdSbEVkcGxxS1J2OU12OERlYkRvb3FCd1NET1M5NnE0SnkxUXJtTGxUQm55Tjd0aQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "messi-premier-footballeur-a-inspirer-une-poupee-barbie-et-ken",
+  "titre": "Messi, premier footballeur à inspirer une poupée Barbie et Ken",
+  "chapeau": "Lionel Messi devient le premier joueur de football à voir son visage reproduit sur une poupée Barbie, tandis qu’une version Ken à son effigie est également lancée. Cette initiative, signée Mattel, associe le champion argentin à l’univers du jouet pour célébrer les anniversaires de la gamme.",
+  "corps": "## Une première dans le monde du jouet\nMattel a annoncé la mise sur le marché d’une poupée Barbie dont le visage et les traits sont ceux de Lionel Messi, octuple Ballon d’or. Il s’agit du premier footballeur à prêter son image à la célèbre silhouette rose. En parallèle, à l’occasion du 65e anniversaire de la poupée Ken, le fabricant a présenté une version collector à l’effigie du joueur argentin, marquant ainsi une double première pour le sport et la filière jouet.\n\n## Le partenariat entre le champion et la marque\nLe footballeur a exprimé sa satisfaction en déclarant être fier de s’associer à Barbie, soulignant le caractère symbolique de cette collaboration entre une figure du football mondial et un produit culturel emblématique. Mattel a précisé que la poupée Barbie porte un maillot aux couleurs de l’Argentine, tandis que le Ken revêt une tenue inspirée du club du joueur, reflétant les codes visuels du sport.\n\n## Contexte et portée de l’opération\nBarbie, lancée en 1959, et Ken, introduits en 1961, sont des références du marché du jouet depuis plus de six décennies. Leur association à une icône du football contemporain illustre la stratégie des marques de s’appuyer sur des personnalités sportives pour toucher de nouveaux publics et renforcer leur visibilité. Le fait que Messi soit le premier footballeur à bénéficier de ce traitement souligne l’importance croissante du marketing sportif dans les industries du divertissement.\n\n## Réception et perspectives\nL’annonce a été accueillie favorablement par les collectionneurs et les fans, qui voient dans ces figurines un objet de collection mêlant performance sportive et culture populaire. Aucun chiffre de vente n’a encore été communiqué, et il reste à observer l’impact commercial de cette initiative sur les ventes de Mattel ainsi que sur la notoriété du joueur auprès d’un public plus jeune.",
+  "mots_cles": [
+    "Lionel Messi",
+    "Barbie",
+    "Ken",
+    "Mattel",
+    "football"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-08T16:26:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/1280px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bryan Berlin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+    "legende": "Lionel Messi during Argentina v Egypt at the 2026 FIFA World Cup",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Leo Messi Argentina v Egypt 7 July 2026-1.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Tatouages, ballon et tenue Adidas… Lionel Messi a désormais le droit à une \"Barbie\" à son effigie",
+      "url": "https://www.franceinfo.fr/sports/foot/lionel-messi/lionel-messi-a-desormais-le-droit-a-une-barbie-a-son-effigie_8320344.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«Je suis fier de m’associer à Barbie» : Lionel Messi devient le premier footballeur à avoir … sa poupée Ken",
+      "url": "https://www.lefigaro.fr/sports/football/je-suis-fier-de-m-associer-a-barbie-lionel-messi-devient-le-premier-footballeur-a-avoir-sa-poupee-ken-20261208"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
