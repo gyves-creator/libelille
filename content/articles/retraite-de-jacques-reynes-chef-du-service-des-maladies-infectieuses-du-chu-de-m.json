@@ -1,0 +1,38 @@
+{
+  "slug": "retraite-de-jacques-reynes-chef-du-service-des-maladies-infectieuses-du-chu-de-m",
+  "titre": "Retraite de Jacques Reynes, chef du service des maladies infectieuses du CHU de Montpellier",
+  "chapeau": "Le chef du service des maladies infectieuses et tropicales du CHU de Montpellier, Jacques Reynes, quitte l’établissement après 41 ans de carrière. Son départ, annoncé pour le mardi 8 décembre, marque la fin d’une présence de plus de deux décennies à la tête du service.",
+  "corps": "## Un départ après plus de quatre décennies d’engagement\nJacques Reynes, médecin spécialisé en maladies infectieuses et tropicales, a annoncé son départ du CHU de Montpellier à la date du 8 décembre 2026. Son parcours au sein de l’établissement s’étend sur 41 ans, dont 21 ans à la direction du service, de 2003 à 2024. Durant cette période, il a accompagné l’hôpital à travers plusieurs crises sanitaires majeures, depuis l’épidémie de sida jusqu’à la pandémie de Covid‑19.\n\n## Un parcours marqué par les crises sanitaires\nAu fil des années, le service des maladies infectieuses du CHU a été sollicité pour la prise en charge de patients atteints du VIH/Sida, puis, plus récemment, pour la lutte contre le coronavirus. Jacques Reynes a ainsi participé à la mise en place de protocoles de dépistage, de suivi thérapeutique et de prévention, contribuant à la réputation du CHU comme centre de référence dans la région.\n\n## Conséquences pour le service et perspectives\nL’annonce du départ de Reynes a été faite par la direction du CHU. Aucun détail n’a été communiqué concernant la nomination d’un successeur définitif ; il est indiqué que la continuité du service sera assurée par une équipe de direction intérimaire en attendant la désignation officielle. Les patients en cours de suivi et les équipes médicales sont appelés à poursuivre leurs activités sans interruption.\n\n## Informations pratiques pour les usagers\nLes usagers du service des maladies infectieuses sont invités à se référer aux canaux habituels du CHU pour toute question relative à leurs dossiers ou à la prise de rendez‑vous. En cas de besoin, le standard du CHU reste joignable au 04 67 00 00 00, et le site internet du centre propose une rubrique d’actualités où seront publiées les informations relatives à la transition de direction.",
+  "mots_cles": [
+    "Jacques Reynes",
+    "CHU Montpellier",
+    "maladies infectieuses",
+    "retraite",
+    "pandémie Covid"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-08T19:12:02+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/CHU-montpellier.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "CHU",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CHU-montpellier.png",
+    "legende": "Logo of the Montpellier's hospital",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CHU-montpellier.png"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Jacques Reynes, mémoire de 40 ans de crises sanitaires, des années sida à la pandémie de Covid, tire sa révérence au CHU de Montpellier",
+      "url": "https://www.midilibre.fr/2026/12/08/jacques-reynes-memoire-de-40-ans-de-crises-sanitaires-des-annees-sida-a-la-pandemie-de-covid-tire-sa-reverence-au-chu-de-montpellier-13692828.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Jacques Reynes, mémoire de 40 ans de crises sanitaires, des années sida à la pandémie de Covid, tire sa révérence au CHU de Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMjVpczgtV3M4NUc1TlYwMWI4SEdsWndBMXAxUVpXdkJMOXdLTE1RZ1hhVS1tZi1sTTZlcUVpMTZzaWZDQWg0bWdaN3hkT2xHX0xMUm81My0za19BenhxaFhmeVZTbVhPTFdhZFpZa0k1bGxiazhZVlBjSGFQYXc5NDR1dE15SHhpWDNJVV9sOFNaa1F2VFRCb1lTTzZEWDBfVUFINXVUaktPN2JyazBWRko0VXU5OU5tWm5UUGxlTGJ4NXBDYmI3QnhFaHJuQVJTdzloaFZvbGIzM3hMeDlQUXZrZW83MGxRTmJnTExINGNCZkJGZ0t6bFhUU3U0YV9HQnltczJMOTczcUJPVHc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

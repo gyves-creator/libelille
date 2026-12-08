@@ -1,0 +1,33 @@
+{
+  "slug": "edouard-philippe-critique-l-instabilite-ministerielle-et-le-deficit-francais",
+  "titre": "Edouard Philippe critique l'instabilité ministérielle et le déficit français",
+  "chapeau": "Le candidat du parti Horizons, Edouard Philippe, a dénoncé lors d’une interview télévisée l’instabilité du gouvernement et le niveau du déficit public. Il a rappelé que la France reste le seul pays européen à ne pas atteindre un déficit inférieur à 5 % du PIB.",
+  "corps": "## Déclarations d'Edouard Philippe\n\nInvité sur France 5, Edouard Philippe, qui se présente à la présidentielle de 2027 sous l’étiquette du parti Horizons, a exprimé son mécontentement vis‑à‑vis du second mandat d’Emmanuel Macron. Il a qualifié la période de « instabilité ministérielle » et d’« immobilisme », estimant que ces phénomènes ont entraîné une perte de temps pour la France. Le candidat a également souligné que, selon lui, la France demeure le seul pays d’Europe à ne pas réussir à ramener le déficit public en dessous de 5 % du produit intérieur brut.\n\n## Contexte politique\n\nL’élection présidentielle de 2027 s’inscrit dans le cadre constitutionnel français, où le suffrage universel direct désigne le chef de l’État pour un mandat de cinq ans. Plusieurs personnalités politiques se sont déjà déclarées candidates, parmi lesquelles Edouard Philippe représente le parti Horizons, formation issue du centre‑droit. Le parti se positionne comme une alternative aux partis traditionnels, mettant en avant la stabilité institutionnelle et la maîtrise des finances publiques.\n\nLe déficit public, mesuré en pourcentage du PIB, constitue un indicateur économique régulièrement débattu dans le paysage politique français. Les institutions européennes fixent un plafond de 3 % du PIB, mais la plupart des pays de l’Union européenne se situent autour de ce seuil. Selon les propos de Philippe, la France se démarque en restant au-dessus de 5 %, ce qui, d’après lui, reflète une faiblesse de la gouvernance économique du mandat en cours.\n\n## Réactions attendues\n\nLes remarques d’Edouard Philippe interviennent à un moment où les électeurs évaluent les performances du gouvernement actuel. S’il n’a pas été précisé dans la dépêche si d’autres responsables ont commenté ces affirmations, il est probable que le sujet du déficit et de la stabilité ministérielle figure parmi les thèmes de campagne. Les candidats devront ainsi justifier leurs positions sur la gestion budgétaire et proposer des mesures visant à réduire le déficit, afin de répondre aux exigences de l’Union européenne et aux attentes des électeurs.\n\nDans le cadre du processus électoral, les modalités d’inscription sur les listes électorales et les conditions de vote sont détaillées sur le site officiel du service public. Les électeurs sont invités à consulter ces informations pour exercer leur droit de vote lors du premier tour prévu en 2027.",
+  "mots_cles": [
+    "Élection présidentielle 2027",
+    "Edouard Philippe",
+    "déficit public",
+    "instabilité ministérielle",
+    "Horizons"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-08T19:11:54+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%C3%89douard_philippe_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Napoléonempereur",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_philippe_.jpg",
+    "legende": "Édouard Philippe à Boulogne-billancourt en juin 2017",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Édouard philippe .jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
