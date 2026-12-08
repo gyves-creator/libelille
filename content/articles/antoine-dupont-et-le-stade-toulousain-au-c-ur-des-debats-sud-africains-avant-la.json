@@ -1,0 +1,38 @@
+{
+  "slug": "antoine-dupont-et-le-stade-toulousain-au-c-ur-des-debats-sud-africains-avant-la",
+  "titre": "Antoine Dupont et le Stade Toulousain au cœur des débats sud-africains avant la Champions Cup",
+  "chapeau": "Le passage d’Antoine Dupont avec le Stade Toulousain en Champions Cup suscite déjà de vives réactions. La presse sud-africaine et ses supporters commentent largement cet événement sportif.",
+  "corps": "## Une visite très attendue\nLe sextuple champion du monde de rugby, Antoine Dupont, s’apprête à évoluer avec le Stade Toulousain lors de la prochaine édition de la Champions Cup. Cette compétition, qui réunit chaque année les meilleures équipes de clubs européens, représente un moment fort du calendrier rugby et attire l’attention au-delà des frontières françaises. La présence du demi de mêlée français, reconnu pour son influence décisive sur le jeu, alimente les discussions dans la ville de Toulouse, où les supporters attendent avec impatience les performances de leur équipe.\n\n## Réactions de la presse sud-africaine\nDes médias sud-africains ont récemment publié des articles évoquant l’impact de la venue d’Antoine Dupont. Selon leurs propos, l’arrivée du joueur « jette de l’huile sur le feu » en amont du match, suggérant une montée de la tension et de l’excitation parmi les supporters du continent africain. Les commentateurs sud-africains soulignent également que la notoriété de Dupont pourrait influencer l’ambiance dans les tribunes, en particulier du côté des supporters sud-africains qui suivent de près la compétition.\n\n## Conséquences pour les habitants de Toulouse\nBien que les informations disponibles ne précisent pas d’éventuelles modifications de la circulation ou des transports, la visibilité accrue de la ville liée à cet événement pourrait entraîner une augmentation du nombre de visiteurs. Les autorités locales restent vigilantes afin d’assurer la sécurité et le bon déroulement des matchs, et les habitants sont invités à suivre les consignes officielles en cas de perturbations éventuelles. Les sites institutionnels de la mairie et de la préfecture restent les sources d’information privilégiées pour toute mise à jour.\n\n## Contexte général\nLe Stade Toulousain, club emblématique du rugby français, possède une longue tradition de succès en Europe. Antoine Dupont, qui évolue également au sein de l’équipe nationale française, a été désigné à plusieurs reprises meilleur joueur du monde. Son rôle dans la Champions Cup est donc naturellement scruté par les observateurs étrangers, notamment les médias sud-africains, pays où le rugby occupe une place importante. Cette attention internationale renforce la notoriété de la ville de Toulouse sur la scène sportive mondiale.",
+  "mots_cles": [
+    "Antoine Dupont",
+    "Champions Cup",
+    "Stade Toulousain",
+    "presse sud-africaine",
+    "rugby"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-08T15:16:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ST_vs_Gloucester_-_Match_-_23.JPG/1280px-ST_vs_Gloucester_-_Match_-_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "PierreSelim",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ST_vs_Gloucester_-_Match_-_23.JPG",
+    "legende": "Luke Burgess introduces the ball into the scrum.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:ST vs Gloucester - Match - 23.JPG"
+  },
+  "sources": [
+    {
+      "media": "Rugbynistere",
+      "titre": "''Antoine Dupont va hanter les supporters sud-africains'' : le voyage de Toulouse en Champions Cup fait déjà parler",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZkxRWXB1cnFfTjJJZUpxMDN4VDVsOEJzakF4eVlSQWF2MlRSTjhEaHJQb1ZuaF91cVBEaUFkMWd5dU9TNXltX1VSRXkySHZHTXljOXRQbUhQOFFxZ3hVNWdFWm8wb3pOaE5fWnEzaE9fUXZHbmFIRFpHM2UzVlVzcFhqTU1aTk9ZTmtoZWU5WF9pU0Exc3daVWJLS2ZudDdrNkd1T1J5cXJlQlJqN1RlQnMzRWxQek1LMUM3c1NiVGpOOHR4Z05Id2RtUDRkSlItMFlCaC0xNGpKNmpuNkE?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Champions Cup : La presse sud-africaine jette de l'huile sur le feu avant la venue d'Antoine Dupont avec Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV3NvRVBmYXM1WlZRYm9CVTBjdWRxbXlQQW9OYnF0ZklKUm5nZ2E1cmlMNFgyazBkYUtOU1JwN2JVc3ZBMEM0WXRuRk5yaTBhSk9NQmtfeXV6UDY4S205R0dVV0IwN0FmeXdGSFVZaVpHQ0thc3FhN2tDWEJXTnFLWHlia0ptZWVHU3hCejVEMmhueHdUVThTaWt2dlhiU1F1aFlxTGI0bExSLXhpRV80SlhkcVJmQzMwSkNTZlA3aW00SEhmVmVVZlNyUUFFUGt2RUp5NGpDbl9qcDFabmE2MFZwSGh1RktlY0ttLWw5MVRyMFVwNFVRcEZ6akI?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

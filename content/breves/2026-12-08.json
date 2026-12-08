@@ -225,5 +225,23 @@
     "titres_sources": [
       "\"Penser à tout ce qu’il faut faire\" : plus d'une mère sur deux a le sentiment que l’organisation de Noël repose principalement sur elle"
     ]
+  },
+  {
+    "titre": "David Lisnard invité dans L'Heure de vérité sur France 2",
+    "texte": "Caroline Roux recevra le candidat à l’élection présidentielle David Lisnard dans l’émission L’Heure de vérité diffusée sur France 2. Le débat est prévu jeudi 10 décembre à 20 h 40.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-08T15:17:14+00:00",
+    "titres_sources": [
+      "\"L'heure de vérité\". Avec David Lisnard"
+    ]
+  },
+  {
+    "titre": "Rapport parlementaire : deux millions de seniors pauvres en France",
+    "texte": "Un rapport de l’Assemblée nationale indique que deux millions de personnes âgées vivent dans la pauvreté en France. Le texte note que la moitié des allocataires ne la demandent pas et recommande de lever les freins et d’ajouter environ 300 euros mensuels.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-08T15:17:14+00:00",
+    "titres_sources": [
+      "La France compte deux millions de séniors pauvres, selon un rapport parlementaire : « Si la famille nous invite. On dit qu’on est pris. Offrir des cadeaux, on ne peut pas »"
+    ]
   }
 ]

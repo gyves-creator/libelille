@@ -1,0 +1,38 @@
+{
+  "slug": "alexandria-ocasio-cortez-se-presente-au-senat-de-new-york-pour-2028",
+  "titre": "Alexandria Ocasio-Cortez se présente au Sénat de New York pour 2028",
+  "chapeau": "La représentante new-yorkaise Alexandria Ocasio‑Cortez a confirmé son intention de briguer le siège sénatorial de l'État en 2028, mettant fin aux rumeurs d'une possible candidature présidentielle. Le sénateur en place, Chuck Schumer, a indiqué qu'il ne se représentera pas lors de l'élection prévue dans deux ans.",
+  "corps": "## Annonce de la candidature d'Alexandria Ocasio‑Cortez\n\nAlexandria Ocasio‑Cortez, députée de la 14ᵉ circonscription de New‑York depuis 2019, a officiellement déclaré qu'elle se présentera aux élections sénatoriales de l'État pour le mandat qui débutera en 2029. Cette décision met un terme aux spéculations qui la plaçaient déjà en lice pour une éventuelle candidature à la présidence dès cette même année. La politicienne, reconnue comme l'une des figures les plus en vue de la gauche américaine, a indiqué que son objectif était de porter les priorités progressistes au sein de la chambre haute du Congrès.\n\n## Retrait du sénateur sortant Chuck Schumer\n\nParallèlement, le sénateur Chuck Schumer, actuel chef de la majorité démocrate au Sénat et représentant de l'État de New‑York depuis 1999, a annoncé qu'il ne se présentera pas à sa réélection lors du cycle électoral de 2028. Âgé de 76 ans, il a précisé que cette décision était motivée par le souhait de laisser place à une nouvelle génération de dirigeants. Son départ ouvrira donc la voie à une course ouverte pour le siège, dans laquelle la candidature d'Ocasio‑Cortez constitue l'une des plus médiatisées.\n\n## Contexte électoral et implications\n\nLes élections sénatoriales aux États‑Unis se tiennent tous les six ans, chaque État disposant de deux sénateurs. Le mandat de New‑York, l'un des plus influents du pays, attire régulièrement l'attention nationale en raison de son poids démographique et économique. La perspective d'un remplacement du sénateur Schumer, figure centrale du parti démocrate au Congrès, suscite un intérêt particulier tant au sein du parti que chez les observateurs politiques.\n\nLa candidature d'Ocasio‑Cortez, qui a bâti sa notoriété sur des positions progressistes en matière de climat, de justice sociale et d'économie, pourrait redéfinir les priorités du caucus démocrate au Sénat si elle venait à être élue. Le déroulement de la campagne, les alliances internes au parti et les réactions des adversaires républicains resteront à suivre au cours des prochains mois, alors que les deux acteurs principaux se préparent à la prochaine échéance électorale.",
+  "mots_cles": [
+    "Alexandria Ocasio-Cortez",
+    "Chuck Schumer",
+    "Sénat",
+    "Élections 2028",
+    "New York"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-08T15:16:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/1280px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Franmarie Metzler; U.S. House Office of Photography",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+    "legende": "Photo of Rep. Alexandria Ocasio-Cortez (D-NY14)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Alexandria Ocasio-Cortez Official Portrait.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "La figure de la gauche américaine Alexandria Ocasio-Cortez candidate au Sénat en 2028",
+      "url": "https://www.franceinfo.fr/monde/usa/la-figure-de-la-gauche-americaine-alexandria-ocasio-cortez-candidate-au-senat-en-2028_8320206.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
