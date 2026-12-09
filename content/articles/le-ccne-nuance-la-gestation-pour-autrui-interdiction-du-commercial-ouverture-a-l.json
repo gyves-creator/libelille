@@ -1,0 +1,38 @@
+{
+  "slug": "le-ccne-nuance-la-gestation-pour-autrui-interdiction-du-commercial-ouverture-a-l",
+  "titre": "Le CCNE nuance la gestation pour autrui : interdiction du commercial, ouverture à l'altruiste intrafamilial",
+  "chapeau": "Le Comité consultatif national d'éthique a publié un nouvel avis sur la gestation pour autrui, réaffirmant le refus du modèle commercial. Il envisage toutefois une forme de GPA dite « altruiste » dans un cadre familial restreint pour les femmes privées d'utérus.",
+  "corps": "## Rejet du modèle commercial\nDans son dernier avis, le Comité consultatif national d'éthique (CCNE) a une nouvelle fois rejeté toute forme de gestation pour autrui (GPA) dite commerciale. L'instance souligne que « asservissement du corps de la femme par la puissance de l'argent est contraire à sa dignité », rappelant ainsi les arguments éthiques qui ont guidé les précédentes décisions du comité.\n\n## Vers une GPA altruiste encadrée\nParallèlement à ce refus catégorique du commercial, le même avis indique que la pratique n'est plus rejetée en bloc lorsqu'elle s'inscrit dans un cadre altruiste et intrafamilial. Cette ouverture concerne spécifiquement les femmes privées d'utérus qui pourraient recourir à une mère porteuse appartenant à leur cercle familial. Le texte précise que la GPA envisagée doit être dépourvue de toute contrepartie financière, se limitant à une aide matérielle ou morale.\n\n## Contexte législatif et perspectives\nLe débat sur la GPA s'inscrit dans le renouvellement de la loi de bioéthique, régulièrement révisée pour prendre en compte les évolutions médicales et sociétales. Jusqu'à présent, la législation française prohibait toute forme de GPA, invoquant le respect de la dignité de la femme et la protection de l'enfant. L'avis du CCNE, sans pouvoir législatif, influence néanmoins les travaux parlementaires et les discussions publiques.\n\n## Implications pratiques\nSi le cadre altruiste est accepté, il devra être encadré par des procédures strictes afin d'éviter tout détournement vers un marché noir. Les autorités sanitaires et juridiques seront susceptibles de définir des critères d'éligibilité, des contrôles médicaux et un suivi psychologique pour les parties concernées. En l'absence de législation précise, la mise en œuvre de cette forme de GPA reste conditionnelle et dépendra des futures décisions législatives.\n\nLe nouveau positionnement du CCNE marque donc une évolution notable : il maintient la prohibition du modèle commercial tout en laissant la porte ouverte à une pratique strictement altruiste et familiale, sous réserve d'un encadrement rigoureux.",
+  "mots_cles": [
+    "gestation pour autrui",
+    "bioéthique",
+    "CCNE",
+    "GPA altruiste",
+    "législation française"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-09T15:51:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ha%C3%AFm_Korsia_par_Claude_Truong-Ngoc_octobre_2014.jpg/1280px-Ha%C3%AFm_Korsia_par_Claude_Truong-Ngoc_octobre_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Claude Truong-Ngoc",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ha%C3%AFm_Korsia_par_Claude_Truong-Ngoc_octobre_2014.jpg",
+    "legende": "Haïm Korsia , né le 27 septembre 1963 à Lyon, est un rabbin français, aumônier en chef du culte israélite des armées et de l'École polytechnique, administrateur du Souvenir français et ancien membre d",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Haïm Korsia par Claude Truong-Ngoc octobre 2014.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Une réflexion sur la GPA \"altruiste\" est envisagée par une partie du comité consultatif national d'éthique",
+      "url": "https://www.franceinfo.fr/societe/loi-sur-la-famille/gestation-pour-autrui/une-reflexion-sur-la-gpa-medicale-est-envisagee-par-une-partie-du-comite-national-d-ethique_8321388.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Le Figaro - France : Toute l'actualité en France",
+      "titre": "Le comité d’éthique entrouvre la porte à une GPA «altruiste»",
+      "url": "https://www.lefigaro.fr/actualite-france/le-comite-d-ethique-entrouvre-la-porte-a-une-gpa-altruiste-20261207"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

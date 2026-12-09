@@ -191,5 +191,23 @@
       "Le personnel diplomatique taliban bientôt à l'ambassade afghane à Paris",
       "France - Taliban : liaisons dangereuses ?"
     ]
+  },
+  {
+    "titre": "Abattement fiscal des retraités : le plafond pourrait passer à 1 000 €",
+    "texte": "La Fédération nationale des associations de retraités estime que limiter à 1 000 € l’abattement fiscal des retraités n’est pas déraisonnable. Le gouvernement prévoit, dans le projet de budget de la Sécurité sociale, de ramener ce plafond, aujourd’hui de 4 439 € par foyer, à 1 000 €.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-09T15:51:26+00:00",
+    "titres_sources": [
+      "Plafonner l'abattement fiscal des retraités à 1 000 euros n'est \"pas si stupide que ça\", estime la Fédération nationale des associations de retraités"
+    ]
+  },
+  {
+    "titre": "Candidats à la présidentielle visés par désinformation russe sur l’Ukraine",
+    "texte": "Un rapport de NewsGuard indique que Raphaël Glucksmann, Gabriel Attal et Édouard Philippe ont fait l’objet d’une campagne de désinformation russe concernant leur soutien à l’Ukraine. Depuis juillet, 230 fausses informations les ont visés, selon l’étude.",
+    "rubrique": "international",
+    "publie_le": "2026-12-09T15:51:26+00:00",
+    "titres_sources": [
+      "Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude"
+    ]
   }
 ]

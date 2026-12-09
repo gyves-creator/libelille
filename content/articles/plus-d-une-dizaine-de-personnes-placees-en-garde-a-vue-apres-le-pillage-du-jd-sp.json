@@ -1,0 +1,38 @@
+{
+  "slug": "plus-d-une-dizaine-de-personnes-placees-en-garde-a-vue-apres-le-pillage-du-jd-sp",
+  "titre": "Plus d'une dizaine de personnes placées en garde à vue après le pillage du JD Sports à Nice",
+  "chapeau": "Une nouvelle vague d'interpellations a eu lieu ce mercredi matin à Nice, suite aux dégradations du magasin JD Sports sur l'avenue Jean Médecin. Les suspects sont actuellement en garde à vue en attendant d'être entendus par la justice.",
+  "corps": "## Des arrestations successives dans le centre de Nice\nLe mardi 9 décembre 2026, les forces de l'ordre ont procédé à une série d'arrestations sur l'avenue Jean Médecin, après les actes de vandalisme qui ont visé le magasin JD Sports. Plus d'une dizaine de personnes, identifiées comme des pilleurs et casseurs présumés, ont été placées en garde à vue dès le matin. Elles seront entendues dans les prochains jours afin de clarifier les faits et de répondre des éventuelles infractions commises.\n\n## Contexte des faits\nCes interpellations s'inscrivent dans la continuité d'une série d'incidents survenus dans le même quartier, dont le pillage d'un magasin Decathlon quelques jours auparavant. Les autorités locales ont indiqué que les deux épisodes sont liés à des groupes organisés, mais aucune précision supplémentaire n'a été fournie quant à l'identité des auteurs ou à leurs motivations.\n\n## Suite de l'enquête\nLes personnes mises en garde à vue restent sous la responsabilité du parquet, qui décidera des suites judiciaires à donner à chaque dossier. La police poursuit son enquête pour identifier d'éventuels complices et déterminer l'ampleur du préjudice subi par les commerçants. Aucun autre détournement de la voie publique ou perturbation du trafic n’a été signalé dans les dépêches consultées.\n\n## Informations pratiques pour les riverains\nLes habitants et les usagers du centre-ville sont invités à rester vigilants et à signaler tout comportement suspect aux services de police. En cas d'urgence, le numéro d'appel d'urgence national (17) reste disponible, tandis que les demandes d'information non urgentes peuvent être adressées à la police municipale de Nice. Le site de la mairie de Nice propose également des mises à jour sur la sécurité du centre-ville.",
+  "mots_cles": [
+    "pillage",
+    "Nice",
+    "interpellations",
+    "avenue Jean Médecin",
+    "JD Sports"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-09T15:51:11+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/JD_Sports%2C_Westfield_Carousel%2C_December_2018.jpg/1280px-JD_Sports%2C_Westfield_Carousel%2C_December_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Samuel Wiki",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:JD_Sports,_Westfield_Carousel,_December_2018.jpg",
+    "legende": "JD Sports store in Westfield Carousel , Perth",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:JD Sports, Westfield Carousel, December 2018.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Nouvelle vague d’interpellations après les pillages du 17 octobre avenue Jean Médecin à Nice, plus d’une dizaine de suspects en garde à vue",
+      "url": "https://www.nicematin.com/faits-divers/nouvelle-vague-d-interpellations-apres-les-pillages-du-17-octobre-avenue-jean-medecin-a-nice-plus-d-une-dizaine-de-suspects-en-garde-a-vue-10773724"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Nouvelle vague d’interpellations après les pillages du 17 octobre avenue Jean Médecin à Nice, plus d’une dizaine de suspects en garde à vue",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOblpjQXNlQXU2bW9vd1dsVmFzWFVIS3hvMzJLQlZXVnVabElhallhWXVpbk1vRFBtYlYzLXh5bkpmRkM1VUYySVR6RHJVb21xMGc4dUhSVnZLazB5TDFCQl8wd3NIVWR2MEt0MmItamgycUszM0RWamFUQ3dhREZSZWFCNVo2NE5ZTkU5TW1QZm51VXBNUU10X3pxYThtREN4bHNtbENjbDJJNnNTNlFzaHRHSjA1aFczWXVqeUVPeGVQd0w5RndnUUZtc2xlR1lWTlYwckI0M09NNEZodERXR2labV94OTRjWFdVQXViNE5BdTlxa2h1NzNaY1o0T1haOHhhNkJhNUppNm05cUpYbV92T0Y?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

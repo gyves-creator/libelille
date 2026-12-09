@@ -1,0 +1,38 @@
+{
+  "slug": "iran-decrete-un-jour-ferie-le-9-decembre-pour-economiser-l-energie",
+  "titre": "Iran décrète un jour férié le 9 décembre pour économiser l’énergie",
+  "chapeau": "Iran a déclaré un jour férié national le mercredi 9 décembre afin de réduire la consommation d’énergie. Toutes les administrations, établissements publics, écoles et commerces sont fermés dans le cadre de cette mesure d’urgence face à des pénuries de gaz aggravées par les tensions géopolitiques.",
+  "corps": "## Contexte énergétique\nL’Iran, malgré d’importantes réserves de pétrole et de gaz, connaît depuis plusieurs années des difficultés d’approvisionnement en gaz naturel sur le territoire national. Les restrictions liées aux sanctions internationales, combinées à des infrastructures vieillissantes, ont limité la capacité de production et de distribution. Cette situation s’est aggravée récemment en raison du climat de tension avec les États-Unis et Israël, dont les répercussions économiques et sécuritaires ont accentué les contraintes sur le réseau énergétique.\n\n## Décision de déclarer un jour férié\nLe gouvernement a décrété que le mercredi 9 décembre 2026 serait un jour férié national. En application de ce décret, les administrations publiques, les établissements scolaires, les hôpitaux administratifs ainsi que les commerces non essentiels sont tenus de rester fermés. L’objectif affiché est de réduire la demande en énergie pendant les heures de pointe, en limitant les déplacements et l’usage des installations publiques, afin de préserver les réserves de gaz disponibles.\n\n## Antécédents de mesures similaires\nDes restrictions temporaires de ce type ont déjà été mises en œuvre lors de précédentes crises énergétiques. Le pays avait, à plusieurs reprises, annoncé la fermeture partielle ou totale de certains services publics pour maîtriser la consommation. Ces précédents montrent que la décision du 9 décembre s’inscrit dans une stratégie récurrente visant à gérer les pénuries de manière ponctuelle.\n\n## Impacts immédiats sur la population\nLa suspension des activités administratives et commerciales entraîne un arrêt des services de proximité, obligeant les citoyens à reporter leurs démarches et achats. Les écoles fermées affectent les familles, qui doivent organiser la garde des enfants. Malgré ces désagréments, les autorités estiment que la réduction de la consommation d’énergie pendant cette journée contribuera à éviter des coupures plus sévères dans les jours suivants. Aucun chiffre officiel n’a encore été publié quant aux économies d’énergie attendues.",
+  "mots_cles": [
+    "Iran",
+    "énergie",
+    "pénurie de gaz",
+    "jour férié",
+    "conflit"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-09T15:51:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Shahbanu_of_Iran.jpg/1280px-Shahbanu_of_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ghazarians",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Shahbanu_of_Iran.jpg",
+    "legende": "Farah Pahlavi- former Queen (Shahbanu) of Iran",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Shahbanu of Iran.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Pénuries d’énergie : l’Iran décrète un jour férié pour faire des économies",
+      "url": "https://www.franceinfo.fr/monde/conflit-israel-iran/penuries-d-energie-l-iran-decrete-un-jour-ferie-pour-faire-des-economies_8321898.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
