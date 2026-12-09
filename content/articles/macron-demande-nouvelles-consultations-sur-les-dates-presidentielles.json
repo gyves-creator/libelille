@@ -1,0 +1,43 @@
+{
+  "slug": "macron-demande-nouvelles-consultations-sur-les-dates-presidentielles",
+  "titre": "Macron demande nouvelles consultations sur les dates présidentielles",
+  "chapeau": "Le président Emmanuel Macron a demandé au ministre de l'Intérieur Laurent Nuñez d'ouvrir de nouvelles consultations avec les candidats et les partis sur le calendrier de l'élection présidentielle de 2027. Cette initiative a été accueillie favorablement par l'entourage du candidat LR Bruno Retailleau, qui souhaitait éloigner le second tour des manifestations du 1er mai.",
+  "corps": "## Demande du Président\nLe porte‑parole du gouvernement, Mathieu Lefèvre, a indiqué que le chef de l’État a chargé le ministre de l’Intérieur, Laurent Nuñez, de mener \"nouvelles consultations\" avec les partis et les candidats afin de \"dégager un consensus\" sur les dates du premier et du second tour de la présidentielle. Cette démarche intervient alors que le calendrier électoral, habituellement fixé plusieurs mois à l’avance, fait l’objet de débats en raison du contexte social prévu pour le printemps 2027.\n\n## Réactions des partis et des syndicats\nDes responsables politiques et syndicaux, dont le candidat du parti Les Républicains Bruno Retailleau, avaient déjà appelé à un décalage du second tour afin d’éviter qu’il ne coïncide avec les manifestations prévues le 1er mai. L’entourage de Retailleau a déclaré être \"satisfait\" que le sujet des dates soit à nouveau \"remis sur la table\" par le président. Aucun autre parti n’a exprimé de position contraire dans les informations disponibles.\n\n## Contexte électoral\nEn France, l’élection présidentielle se déroule en deux tours distincts, généralement à deux mois d’intervalle, avec un premier tour suivi d’un second tour si aucun candidat n’obtient la majorité absolue. Les dates sont fixées par le ministère de l’Intérieur après concertation avec les forces politiques, afin de garantir la régularité du scrutin et la disponibilité des moyens logistiques. La réouverture des discussions sur le calendrier de 2027 constitue donc une étape normale du processus, bien que le timing de la demande soit lié aux enjeux sociaux anticipés.\n\n## Perspectives\nLe ministre de l’Intérieur doit désormais organiser les consultations annoncées, en incluant les représentants des partis et les organisations syndicales. Le résultat de ces échanges pourra conduire à une modification officielle du calendrier électoral, soumise à validation par le Conseil constitutionnel. Les observateurs rappellent que toute modification devra respecter les délais légaux prévus pour la campagne et le vote.",
+  "mots_cles": [
+    "Présidentielle 2027",
+    "dates du scrutin",
+    "Macron",
+    "Laurent Nuñez",
+    "Bruno Retailleau"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-09T11:49:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Emmanuel_Macron%2C_en_juin_2021.jpg/1280px-Emmanuel_Macron%2C_en_juin_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Влада на Република Северна Македонија",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron,_en_juin_2021.jpg",
+    "legende": "Emmanuel Macron in June 2021.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron, en juin 2021.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Présidentielle 2027 : l'entourage de Bruno Retailleau se dit \"satisfait\" que le sujet des dates de l'élection \"soit remis sur la table\" par Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Présidentielle 2027 : Macron a demandé à Nuñez de \"nouvelles consultations\" sur les dates de l'élection",
+      "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de « nouvelles consultations » sur les dates de l’élection",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-de-la-securite-sociale-suivez-les-reactions-apres-l-annonce-du-recours-au-49-3-par-sebastien-lecornu-sur-la-premiere-partie-du-texte_6819389_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

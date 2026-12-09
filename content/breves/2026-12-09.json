@@ -115,5 +115,25 @@
       "Tennis : l’avis très tranché de Nadal sur le 25e titre du Grand Chelem de Djokovic",
       "Nadal estime que Djokovic ne remportera jamais un 25e Grand Chelem"
     ]
+  },
+  {
+    "titre": "Appels à la grève à l'ADP et Air France avant Noël",
+    "texte": "Les syndicats de l'Aéroports de Paris et d'Air France ont annoncé des mouvements de grève avant Noël. Les préavis couvrent du 17 au 20 décembre pour ADP et du 17 au 26 décembre pour la compagnie aérienne, menaçant les vols.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-09T11:50:02+00:00",
+    "titres_sources": [
+      "Des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+      "Aéroports de Paris, Air France : des appels à la grève menacent les vols autour de Noël"
+    ]
+  },
+  {
+    "titre": "Lille et Lens en Ligue des champions : enjeux du 9 décembre",
+    "texte": "Ce mercredi 9 décembre, le LOSC affronte Stuttgart en Ligue des champions après sa victoire contre le Bayern, tandis que le RC Lens rencontre Bodo/Glimt, cherchant à stopper une série négative. Les deux clubs du Nord misent sur ces matchs pour rester en lice.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-09T11:50:02+00:00",
+    "titres_sources": [
+      "Ligue des champions : Lille pour rêver, Lens pour sauver l’honneur … Quels enjeux pour les clubs du Nord mercredi ?",
+      "Quels enjeux pour les clubs nordiques en ligue des champions ?"
+    ]
   }
 ]
