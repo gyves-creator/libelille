@@ -230,5 +230,25 @@
       "Des bottes Decathlon qui ressemblent aux bottes Gucci",
       "Decathlon ou Gucci ? Ces bottes qui affolent les réseaux"
     ]
+  },
+  {
+    "titre": "1 000 élèves exclus définitivement pour violences dans le mouvement lycéen",
+    "texte": "Le ministre de l’Éducation nationale, Édouard Geffray, a indiqué que 1 000 lycéens ont été exclus définitivement d’établissements pour des faits de violence liés à la mobilisation lycéenne. Ce chiffre porte à plus de 400 le total annoncé fin novembre, sur environ 3 000 procédures disciplinaires.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-09T17:42:27+00:00",
+    "titres_sources": [
+      "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+      "Depuis le début du mouvement lycéen, plus de 1 000 élèves ont été exclus définitivement en raison d'actes de violences, selon Edouard Geffray"
+    ]
+  },
+  {
+    "titre": "Le PSG mis en examen dans l'affaire des «barbouzeries»",
+    "texte": "Le club parisien Paris Saint‑Germain a été mis en examen dans le dossier qualifié de «barbouzeries», enquête ouverte depuis septembre 2022 à Paris. Son avocat a déclaré que le club conteste fermement cette mise en examen.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-09T17:42:27+00:00",
+    "titres_sources": [
+      "Football : le PSG mis en examen dans l'affaire des barbouzeries",
+      "Foot : le PSG officiellement mis en examen dans l'affaire dite des «barbouzeries» autour du club"
+    ]
   }
 ]

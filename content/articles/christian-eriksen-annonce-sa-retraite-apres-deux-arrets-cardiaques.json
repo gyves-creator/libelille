@@ -1,0 +1,42 @@
+{
+  "slug": "christian-eriksen-annonce-sa-retraite-apres-deux-arrets-cardiaques",
+  "titre": "Christian Eriksen annonce sa retraite après deux arrêts cardiaques",
+  "chapeau": "Le milieu de terrain danois Christian Eriksen a confirmé mettre un terme à sa carrière. Cette décision fait suite à un premier arrêt cardiaque en plein match lors de l'Euro 2020 et à un second malaise en juin.",
+  "corps": "## Un parcours marqué par un drame cardiaque\nLe 12 juin 2021, lors de la phase finale de l'Euro 2020, Christian Eriksen s'est effondré sur le terrain à cause d'un arrêt cardiaque. L'incident, survenu pendant le match, a interrompu la compétition et a conduit le joueur à recevoir un stimulateur cardiaque. Malgré cet épisode, le Danois a repris sa carrière au plus haut niveau, évoluant notamment avec Tottenham Hotspur et Manchester United.\n\n## Un nouveau malaise et la décision de raccrocher les crampons\nEn juin, plusieurs mois avant l'annonce de sa retraite, Eriksen a de nouveau été victime d'un malaise lors d'un match amical. Il a expliqué que cette seconde expérience l'avait profondément affecté, le poussant à considérer que sa carrière était terminée. Il a déclaré que la décision était entièrement la sienne, soulignant l'impact mental du deuxième incident.\n\n## Annonce officielle de la retraite\nMercredi, à l'âge de 34 ans, le footballeur a officiellement déclaré mettre un terme à sa carrière professionnelle. L'annonce, faite en même temps que la confirmation de son état de santé, a été relayée sans mention de plans futurs. Le joueur, qui a été l'un des visages les plus reconnaissables du football européen ces dernières années, a ainsi clôturé son parcours sportif après plus d'une décennie d'activité au plus haut niveau.\n\n## Contexte et retombées\nChristian Eriksen, international danois depuis plusieurs années, était considéré comme l'un des milieux de terrain les plus créatifs de sa génération. Son arrêt cardiaque lors de l'Euro 2020 avait déjà suscité une large mobilisation médicale et médiatique, mettant en lumière les risques cardiaques chez les athlètes de haut niveau. Le second incident, intervenu cinq ans plus tard, a rappelé les enjeux de la santé cardiaque dans le sport professionnel. La décision de prendre sa retraite souligne l'importance accordée aux considérations de santé et de bien‑être, même pour les joueurs les plus talentueux.\n\nCette retraite marque la fin d'une carrière exceptionnelle, ponctuée de succès en club et en sélection, mais également d'épreuves médicales qui ont profondément influencé le parcours du joueur.",
+  "mots_cles": [
+    "Christian Eriksen",
+    "arrêt cardiaque",
+    "retraite",
+    "football"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-09T17:42:05+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eriksen20162%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Дмитрий Голубович",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eriksen20162(cropped).jpg",
+    "legende": "Eriksen in action during CSKA Moscow - Tottenham in 2016.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eriksen20162(cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "12 juin 2021, le jour où le cœur de Christian Eriksen s’est arrêté",
+      "url": "https://www.lefigaro.fr/sports/football/euro/12-juin-2021-le-jour-ou-le-coeur-de-christian-eriksen-s-est-arrete-20261209"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le footballeur danois Christian Eriksen, victime d’un arrêt cardiaque en plein match en 2021, annonce sa retraite",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/09/le-footballeur-danois-christian-eriksen-victime-d-un-arret-cardiaque-en-plein-match-en-2021-annonce-sa-retraite_6819805_3242.html"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Le footballeur Christian Eriksen, victime de deux arrêts cardiaques en jouant, annonce sa retraite",
+      "url": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
