@@ -54,5 +54,25 @@
     "titres_sources": [
       "REPORTAGE. \"Je suis super fière qu'il ait réussi\" : en Allemagne, les soutiens de l'AfD manifestent leur joie après la victoire d'Ulrich Siegmund"
     ]
+  },
+  {
+    "titre": "Vote de confiance à la Knesset sur le gouvernement d'urgence d'Eisenkot",
+    "texte": "La Knesset se réunira jeudi pour statuer sur la confiance accordée à Gadi Eisenkot, ancien chef d’état-major. Il prévoit instaurer un gouvernement d’urgence minoritaire pour remplacer l’actuel cabinet de Benjamin Netanyahu.",
+    "rubrique": "international",
+    "publie_le": "2026-12-09T09:39:38+00:00",
+    "titres_sources": [
+      "Le Parlement israélien se réunira jeudi pour un vote de confiance sur la formation d'un gouvernement par Gadi Eisenkot",
+      "Israël : la Knesset se réunira jeudi pour un vote de confiance sur la formation d’un gouvernement par Gadi Eisenkot"
+    ]
+  },
+  {
+    "titre": "Budget 2027 : le déficit de la Sécurité sociale révisé à 14 milliards",
+    "texte": "Le projet de loi de finances 2027 prévoit un déficit de 14 milliards d’euros pour la Sécurité sociale, après des corrections qui le majorent de 1,3 milliard sous la pression du RN. Le gouvernement a annoncé des dépenses supplémentaires pouvant atteindre une dizaine de milliards d’euros.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-09T09:39:38+00:00",
+    "titres_sources": [
+      "Budget de la « Sécu » : contraint à des concessions, Sébastien Lecornu aboutit à un déficit prévisionnel de 14 milliards d’euros en 2027",
+      "Comment Sébastien Lecornu compte-t-il financer ses nouvelles concessions sur le budget 2027 ?"
+    ]
   }
 ]
