@@ -1,0 +1,38 @@
+{
+  "slug": "budget-2027-le-deficit-de-la-securite-sociale-grimpe-de-1-3-milliard-d-euros",
+  "titre": "Budget 2027 : le déficit de la Sécurité sociale grimpe de 1,3 milliard d'euros",
+  "chapeau": "Sous la pression de l'opposition, le gouvernement a modifié son projet de loi de finances, entraînant un déficit prévisionnel de 14 milliards d'euros pour 2027. Les nouvelles concessions, estimées à près de dix milliards d'euros, soulèvent la question de leur financement.",
+  "corps": "## Des ajustements sous l'effet de l'opposition\nLe texte budgétaire présenté pour 2027 a fait l'objet de plusieurs révisions après que les partis d'opposition, dont le Rassemblement national, ont exprimé leurs réserves. Les modifications apportées ont fait monter le déficit prévu de la Sécurité sociale de 1,3 milliard d'euros par rapport à la version initiale, portant le total à 14 milliards d'euros pour l'exercice à venir.\n\n## Un coût supplémentaire d'une dizaine de milliards d'euros\nPour parvenir à un compromis, le gouvernement a annoncé un ensemble de dépenses additionnelles. Le montant cumulé de ces nouvelles mesures pourrait s'élever à environ dix milliards d'euros, selon les estimations officielles. Ces dépenses supplémentaires sont présentées comme nécessaires pour répondre aux exigences des partenaires sociaux et aux engagements de politique sociale.\n\n## Le financement reste à préciser\nLe ministre chargé du budget, Sébastien Lecornu, n'a pas détaillé les mécanismes précis qui permettront de couvrir ces nouvelles concessions. L'augmentation du déficit et le volume des dépenses supplémentaires laissent toutefois entrevoir le recours à des arbitrages fiscaux ou à des réallocations au sein du budget global. Aucun plan de financement définitif n'a été communiqué à ce stade, et les débats parlementaires devraient clarifier les sources de financement dans les semaines à venir.\n\n## Perspectives pour le parlement\nLes députés devront examiner ces ajustements lors de la discussion du projet de loi de finances. Le débat portera notamment sur la viabilité du déficit annoncé et sur la capacité du gouvernement à absorber les coûts additionnels sans alourdir la charge fiscale. Le résultat de ces discussions déterminera l'orientation budgétaire de la France pour l'année 2027.",
+  "mots_cles": [
+    "budget 2027",
+    "déficit",
+    "Sécurité sociale",
+    "Sébastien Lecornu",
+    "concessions"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-09T10:02:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/S%C3%A9bastien_Lecornu_2024_%28cropped%29.jpg/1280px-S%C3%A9bastien_Lecornu_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Secretary of Defense",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu_2024_(cropped).jpg",
+    "legende": "Secretary of Defense Lloyd J. Austin III and French Minister of the Armed Forces Sébastien Lecornu stand for the playing of the U.S. and French national anthems prior to a bilateral exchange at the Fr",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sébastien Lecornu 2024 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Budget de la « Sécu » : contraint à des concessions, Sébastien Lecornu aboutit à un déficit prévisionnel de 14 milliards d’euros en 2027",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/budget-de-la-secu-contraint-a-des-concessions-sebastien-lecornu-aboutit-a-un-deficit-de-14-milliards-d-euros-en-2027_6819754_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Comment Sébastien Lecornu compte-t-il financer ses nouvelles concessions sur le budget 2027 ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/comment-sebastien-lecornu-compte-t-il-financer-ses-nouvelles-concessions-sur-le-budget-2027_8298558.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

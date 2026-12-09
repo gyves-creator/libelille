@@ -1,0 +1,43 @@
+{
+  "slug": "le-gouvernement-francais-revoit-a-la-baisse-ses-previsions-de-croissance-2026-20",
+  "titre": "Le gouvernement français revoit à la baisse ses prévisions de croissance 2026-2027",
+  "chapeau": "Le ministre de l'Économie, Roland Lescure, a annoncé une réduction nette des prévisions de croissance pour les deux prochaines années. Le déficit prévu reste quant à lui fixé à 5 % pour l'exercice suivant.",
+  "corps": "## Réduction des perspectives de croissance\r\nLe gouvernement a revu à la baisse ses estimations de croissance du produit intérieur brut. La prévision pour 2026 passe de 0,5 % à 0,2 %, tandis que celle pour 2027 est ramenée de 1 % à 0,5 %. Cette révision intervient dans un contexte d’incertitudes macroéconomiques jugées \"extrêmement risqué\" par le ministre de l’Économie.\r\n\r\n## Maintien du déficit public\r\nParallèlement à ces ajustements, le niveau du déficit public prévu pour l’an prochain demeure fixé à 5 % du PIB, sans modification annoncée. Le gouvernement indique que cet objectif de déficit reste compatible avec les exigences européennes, tout en soulignant la nécessité de rechercher de nouvelles économies budgétaires.\r\n\r\n## Contexte et enjeux\r\nCes nouvelles perspectives s’inscrivent dans un environnement économique mondial marqué par une inflation persistante, des tensions sur les marchés de l’énergie et une croissance ralentie dans les principales économies partenaires. Le ministre Lescure a rappelé que la France doit désormais identifier des marges de manœuvre supplémentaires pour préserver la soutenabilité des finances publiques. Aucun détail supplémentaire n’a été fourni sur les mesures envisagées.\r\n\r\n## Réactions attendues\r\nLes acteurs économiques attendent des précisions sur les politiques à mettre en œuvre pour atteindre les économies annoncées. Le gouvernement n’a pas encore communiqué de plan d’action concret, laissant planer une incertitude quant aux répercussions de ces prévisions sur les entreprises et les ménages.",
+  "mots_cles": [
+    "croissance",
+    "déficit",
+    "Roland Lescure",
+    "prévisions économiques",
+    "France"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-09T10:01:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Visit_of_Roland_Lescure%2C_Minister_attached_to_the_French_Minister_for_Economics%2C_to_the_European_Commission_-_2022_%28cropped%29.jpg/1280px-Visit_of_Roland_Lescure%2C_Minister_attached_to_the_French_Minister_for_Economics%2C_to_the_European_Commission_-_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lukasz Kobus / European Union, 2022 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Roland_Lescure,_Minister_attached_to_the_French_Minister_for_Economics,_to_the_European_Commission_-_2022_(cropped).jpg",
+    "legende": "On 29 September 2022, Maroš Šefčovič , Vice-President of the European Commission in charge of Interinstitutional relations and Foresight, received Roland Lescure , Minister attached to the French Mini",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Visit of Roland Lescure, Minister attached to the French Minister for Economics, to the European Commission - 2022 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Le gouvernement abaisse sa prévision de croissance à 0,2% en 2026 et 0,5% en 2027, annonce Roland Lescure",
+      "url": "https://www.lefigaro.fr/conjoncture/le-gouvernement-abaisse-sa-prevision-de-croissance-a-0-2-en-2026-et-0-5-en-2027-annonce-roland-lescure-20261209"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "La prévision de croissance sera de 0,2% en 2026 et de 0,5% en 2027, déclare le ministre de l'Economie",
+      "url": "https://www.franceinfo.fr/economie/la-prevision-de-croissance-pour-2027-sera-a-0-5-plutot-que-1-declare-ministre-de-l-economie_8321205.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

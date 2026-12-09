@@ -1,0 +1,38 @@
+{
+  "slug": "exclusions-definitives-de-deux-lyceens-a-marseille-apres-des-mobilisations",
+  "titre": "Exclusions définitives de deux lycéens à Marseille après des mobilisations",
+  "chapeau": "Deux élèves de lycée ont été exclus de façon permanente après leur participation à des actions de mobilisation. Parents et enseignants ont rapidement dénoncé ces décisions, les qualifiant d’excessives.",
+  "corps": "## Des exclusions permanentes à l’issue de mobilisations étudiantes\nDes élèves d’un lycée marseillais ont vu leur statut scolaire révoqué de façon définitive suite à leur engagement dans des actions de mobilisation. Les faits se sont produits dans le cadre de protestations qui ont entraîné des blocus dans la ville. La décision d’exclusion a été prise par l’établissement, sans qu’il soit indiqué s’il s’agit d’une mesure disciplinaire ordinaire ou d’une sanction exceptionnelle.\n\n## Réactions des parents et du corps enseignant\nDans les heures qui ont suivi, des représentants de parents d’élèves et des enseignants se sont exprimés pour critiquer la sévérité de la sanction. Ils ont souligné que la mesure prive les jeunes de leur droit à l’éducation et qu’elle ne tient pas compte du contexte de mobilisation, jugé par certains comme légitime. Aucun détail n’a été fourni quant aux procédures de recours engagées ou à la possibilité d’une révision de la décision.\n\n## Cadre juridique et procédures d’exclusion\nEn France, l’exclusion définitive d’un élève est une mesure exceptionnelle, encadrée par le Code de l’éducation. Elle doit être motivée, notifiée par écrit et peut être contestée devant le conseil de discipline, voire le tribunal administratif. Les parents disposent d’un délai de recours pour saisir l’autorité académique. Dans le cas présent, aucune information n’a été communiquée sur l’ouverture d’une telle procédure.\n\n## Conséquences pour les jeunes et les familles\nPour les deux lycéens concernés, la décision implique la perte de leur place au sein de l’établissement et la nécessité de trouver une scolarisation alternative, souvent difficile à organiser rapidement. Les familles, quant à elles, sont invitées à se rapprocher du rectorat ou de la direction académique pour connaître les démarches de réintégration ou de reclassement. Les services d’aide juridique des associations de défense des droits des élèves peuvent également être sollicités.\n\nEn l’absence d’informations complémentaires sur les raisons précises de l’exclusion ou sur les suites judiciaires éventuelles, les parents et les enseignants restent vigilants et appellent à une réévaluation de la sanction. Les autorités locales n’ont pas encore communiqué de consignes spécifiques aux habitants de Marseille concernant cet incident.",
+  "mots_cles": [
+    "exclusion scolaire",
+    "mobilisation",
+    "Marseille",
+    "parents",
+    "enseignants"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-09T10:02:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vieux_Port_de_Marseille_01.jpg/1280px-Vieux_Port_de_Marseille_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_01.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "www.lamarseillaise.fr",
+      "titre": "À Marseille, deux lycéens exclus définitivement pour s’être mobilisés",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUhRakkxY3JUZXJSLWdHOHRwQjVSamlscWk0TTIzb3B6UUxDRGIycmlIamF4UTZqemVRZTN6Zy1yUVltQlRBZWZvSkpScFZsWDFUNGdDbzlzSGM2Q3RwcENVd1BvR05KWU9lS3pWQU95VVktYnRWckwtd1pMMHFxM3ZOQ0lOTHpZUVpLMF9BbVcwbEE2T0RyX2NpenZuaXBoVTF3cXhfYXpjVG5hSjBnTjJfSmx0dkla?oc=5"
+    },
+    {
+      "media": "ici.fr",
+      "titre": "Après les blocus à Marseille, des parents et des enseignants dénoncent les exclusions de lycéens mobilisés",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSEJmazZ1NEhQOWZETmcycGlYanZJSTVuOUFMWHpuQXZEYVFXb0M0d2tIdVNUcWw1ZVR6MWcwMm4xTUhJX1J6Qmh1eUppUF8wTUp4X244YmJlTlp5eE1yWjhERDE1M2xhUGR5YXNJYW1GMzBjOVhsZ3NFTHNpdTl2c2NyMVRwQ2k5VkExSktyQnVjZHBJTXgxcmlpaXR1UmdHUjhtTUlVYTBUdkFkekdRQzFIQTA0X2xmSmZVWGk1RDRKUXVDOE5wMWQ3dmtiOGFIU3NGd1ZCRjQ4bUdyTXhyakxlRmlTUURiRG1MV2pjYTU4MmMxTzNHdnZiMjQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
