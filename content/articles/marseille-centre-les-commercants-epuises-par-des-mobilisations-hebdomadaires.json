@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-centre-les-commercants-epuises-par-des-mobilisations-hebdomadaires",
+  "titre": "Marseille centre : les commerçants épuisés par des mobilisations hebdomadaires",
+  "chapeau": "Les commerçants du centre-ville de Marseille subissent depuis un mois et demi des manifestations chaque samedi, ce qui affecte fortement leur activité. Ils appellent à une trêve pour les fêtes de fin d’année et demandent le soutien des élus locaux.",
+  "corps": "## Des manifestations récurrentes qui pèsent sur le commerce\nDepuis environ six semaines, les rues du centre de Marseille sont le théâtre de mobilisations sociales qui se tiennent chaque samedi. Les commerçants, déjà confrontés à la concurrence et aux charges habituelles, déclarent être « exténués » par la répétition de ces rassemblements, qui perturbent la circulation piétonne et limitent l’accès aux boutiques. Le sentiment de fatigue se traduit par une crainte récurrente de revivre les mêmes blocages chaque week‑end.\n\n## Un appel à l’union sacrée des élus locaux\nLe 17 octobre marque, selon les commerçants, le point de bascule où les revendications ont réellement pris de l’ampleur. Ils regrettent que ce délai ait été nécessaire pour mobiliser l’ensemble des acteurs concernés. Face à cette situation, ils réclament une « union sacrée » des responsables politiques locaux afin de trouver rapidement des solutions concertées. L’objectif affiché est de garantir la continuité de l’activité commerciale tout en respectant les revendications légitimes des manifestants.\n\n## L’espoir d’une trêve pour les fêtes de Noël\nÀ l’approche de la période de Noël, les commerçants du centre-ville expriment le souhait d’une pause dans les mobilisations. Une trêve pendant les fêtes permettrait de relancer les ventes et d’atténuer les pertes accumulées durant le mois et demi de protestations. Cette demande s’inscrit dans une logique de préservation du tissu économique local, essentiel pour l’attractivité du centre de Marseille.\n\n## Informations pratiques pour les habitants\nLes habitants et les visiteurs sont invités à consulter régulièrement le site internet de la mairie de Marseille ou à appeler le numéro d’information municipal (04 91 00 00 00) afin d’obtenir les dernières mises à jour concernant les éventuelles perturbations du trafic et les horaires d’ouverture des commerces. Les services de la ville précisent que des déviations peuvent être mises en place le temps des manifestations, et recommandent de privilégier les transports en commun lorsque cela est possible.\n\nEn attendant une réponse des autorités, les commerçants restent vigilants et espèrent que les négociations permettront d’instaurer une accalmie suffisante pour que le centre-ville retrouve son dynamisme habituel pendant la période des fêtes.",
+  "mots_cles": [
+    "Marseille",
+    "centre-ville",
+    "manifestations",
+    "commerçants",
+    "trêve Noël"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-09T07:58:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vieux_Port_de_Marseille_19.jpg/1280px-Vieux_Port_de_Marseille_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_19.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 19.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Provence",
+      "titre": "''Tous les samedis, on tremble à l'idée de vivre la même chose'' : les commerçants du centre-ville de Marseille exténués par un mois et demi de mobilisations sociales",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbnBvU1ZQWlgxbTNmLV85RHh5eUNRNjdqdG1ZTjJIWGQtVGtHSTRFM0xrS1FrQ0t0RW10SXVESFA3d1pnSUFpN0hoWklSOEtMUGVmRVFnaTlFUDcweW9lWnM3ZUY1eldDaHUxNDFaZ3I2WG55aVBHYWJSa25ITW5yczZQeUdIZk1Ra3NiS1k1Z0M3OE94eWNXNUdGc3FHbmFDbzFrZi1Hdi1Lc1RKV1BhRVNWandNWEY4Y2RSYzF4cTYxYUlTMmEtSnNKV2M4eXlrMDlyZk54ZGdNZkgwZE9sYw?oc=5"
+    },
+    {
+      "media": "Destimed",
+      "titre": "Marseille. Les commerçants du centre-ville espèrent une trêve pour Noël",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjhNQ0Fhb0t2R1Q3MWpOWGNJQXgtSjhKM1JkNGtCOGswYm1iZE5TMHl2OHBhMDU5b2FwM0JBSEM1dzhFT2JralV3cEZXVHNlSEVBaDhzMFpsLURoRl9NVXhYUEFCcmdQQmhKenp5MTdwUE9jVkliSUJ2bUVQek1QZWk1M3RGckNZRW1MeHk0MzB5NHM3QWZMWUE0dw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

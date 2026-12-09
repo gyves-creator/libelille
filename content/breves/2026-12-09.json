@@ -35,5 +35,24 @@
     "titres_sources": [
       "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal"
     ]
+  },
+  {
+    "titre": "Croissance française prévue à 0,2 % en 2026 et 0,5 % en 2027",
+    "texte": "Le ministre de l’Économie a indiqué que le gouvernement réviserait à la baisse ses prévisions de croissance, les estimant à 0,2 % pour 2026. Il a ajouté que le contexte macroéconomique, jugé extrêmement risqué, imposerait de rechercher de nouvelles économies.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-09T07:58:36+00:00",
+    "titres_sources": [
+      "Le gouvernement abaisse sa prévision de croissance à 0,2% en 2026 et 0,5% en 2027, annonce Roland Lescure",
+      "La prévision de croissance sera de 0,2% en 2026 et de 0,5% en 2027, déclare le ministre de l'Economie"
+    ]
+  },
+  {
+    "titre": "L'AfD prend la tête de la Saxe-Anhalt, droite radicale depuis 1945",
+    "texte": "Des militants de l’AfD ont exprimé leur joie après la victoire d’Ulrich Siegmund à la tête de la Saxe-Anhalt. Ce succès constituerait la première fois depuis 1945 qu’un parti d’extrême droite dirige une région allemande.",
+    "rubrique": "international",
+    "publie_le": "2026-12-09T07:58:36+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Je suis super fière qu'il ait réussi\" : en Allemagne, les soutiens de l'AfD manifestent leur joie après la victoire d'Ulrich Siegmund"
+    ]
   }
 ]
