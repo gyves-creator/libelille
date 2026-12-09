@@ -171,5 +171,25 @@
     "titres_sources": [
       "Nucléaire : l’enjeu incontournable de la maîtrise des coûts et des délais"
     ]
+  },
+  {
+    "titre": "L'UE prépare ReadyEU, dispositif de réponse économique immédiate",
+    "texte": "Le vice-président de la Commission européenne, Stéphane Séjourné, a présenté ReadyEU, un mécanisme destiné à réagir immédiatement aux menaces ou attaques économiques d'un pays tiers contre l'Europe. Ce dispositif renforcerait la capacité de l'UE à répondre rapidement économiquement en cas de conflit commercial.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-09T15:22:56+00:00",
+    "titres_sources": [
+      "Commerce : Bruxelles dévoile «ReadyEU», un mécanisme «pour réagir immédiatement» aux actes hostiles",
+      "L'Union européenne propose un mécanisme \"pour réagir immédiatement\" aux actes hostiles en cas de conflit commercial avec un pays tiers"
+    ]
+  },
+  {
+    "titre": "Diplomates talibans envisagés pour l'ambassade afghane de Paris",
+    "texte": "Le personnel diplomatique taliban pourrait prochainement remplacer l'équipe actuelle de l'ambassade afghane à Paris. Cet échange serait conditionné à une facilitation du renvoi des ressortissants afghans de France vers l'Afghanistan, leur accordant ainsi l'accès aux fonctions diplomatiques.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-09T15:22:56+00:00",
+    "titres_sources": [
+      "Le personnel diplomatique taliban bientôt à l'ambassade afghane à Paris",
+      "France - Taliban : liaisons dangereuses ?"
+    ]
   }
 ]
