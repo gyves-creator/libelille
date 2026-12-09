@@ -250,5 +250,25 @@
       "Football : le PSG mis en examen dans l'affaire des barbouzeries",
       "Foot : le PSG officiellement mis en examen dans l'affaire dite des «barbouzeries» autour du club"
     ]
+  },
+  {
+    "titre": "L'Assemblée adopte la loi d'imprescriptibilité des crimes sexuels",
+    "texte": "L'Assemblée nationale a adopté le projet de loi protégeant les enfants, qui rend imprescriptibles les crimes sexuels sur mineurs. Conçu d'abord pour la crise de l'aide sociale à l'enfance, le texte se focalise désormais sur la pédocriminalité et sera examiné par le Sénat.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-09T18:44:00+00:00",
+    "titres_sources": [
+      "L’Assemblée nationale adopte le projet de loi de protection des enfants, dont l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+      "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs"
+    ]
+  },
+  {
+    "titre": "MaPrimeRénov' ne financera plus les petits travaux d'économie d'énergie",
+    "texte": "Le ministre du Logement a annoncé que MaPrimeRénov' ne financera plus les petits travaux d'économie d'énergie. L'enveloppe destinée aux rénovations globales sera réduite à 872 millions d'euros, couvrant 31 130 foyers modestes.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-09T18:44:00+00:00",
+    "titres_sources": [
+      "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+      "Logement : MaPrimeRénov’ ne financera plus les petits travaux d’économie d’énergie, annonce le ministre du Logement"
+    ]
   }
 ]
