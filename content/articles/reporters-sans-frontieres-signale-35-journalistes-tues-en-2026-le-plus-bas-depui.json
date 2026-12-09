@@ -1,0 +1,38 @@
+{
+  "slug": "reporters-sans-frontieres-signale-35-journalistes-tues-en-2026-le-plus-bas-depui",
+  "titre": "Reporters sans frontières signale 35 journalistes tués en 2026, le plus bas depuis 20 ans",
+  "chapeau": "Le rapport annuel de l'ONG indique 35 journalistes assassinés cette année, un chiffre historiquement bas mais jugé trompeur. Le même document recense également 474 détenus, 141 disparus et 16 otages parmi les professionnels de l'information.",
+  "corps": "## Bilan 2026 des risques encourus par les journalistes\nLe dernier rapport publié par Reporters sans frontières recense 35 journalistes tués dans le monde en 2026, le niveau le plus faible observé depuis deux décennies. Cette diminution s'accompagne d'une baisse de 49 % de la mortalité des journalistes par rapport à l'année précédente. Le texte précise toutefois que cette amélioration masque des réalités plus complexes, qualifiant la tendance de « baisse en trompe-l'œil ». \n\nOutre les décès, le rapport recense 474 journalistes toujours détenus, 141 disparus, dont 50 cas de disparition forcée, ainsi que 16 professionnels retenus en otage. Ces chiffres illustrent la persistance de menaces graves pesant sur les acteurs de l'information, même lorsque les statistiques de mortalité semblent s'améliorer.\n\n## Contexte géopolitique et impact de la guerre à Gaza\nLe directeur général de l'organisation, Thibaut Bruttin, a souligné que le lourd tribut payé par les professionnels de l'information résulte en grande partie des conflits qui ont suivi la guerre à Gaza entre 2023 et 2025. Selon lui, ces épisodes ont fortement contribué aux pertes humaines recensées dans le présent rapport. Aucun autre détail chiffré n’est fourni concernant la part exacte de ces conflits dans le total des victimes.\n\n## Perspectives et suivi\nReporters sans frontières continue de surveiller la situation et d’appeler les autorités à garantir la protection des journalistes. Le rapport annuel, publié le 9 décembre, sert de référence pour les organisations de défense des droits humains et les instances internationales afin d’évaluer les progrès et les défis persistants dans la lutte contre les violences faites aux médias.\n\nLes données présentées offrent un aperçu quantitatif des risques encourus par les journalistes en 2026, tout en rappelant que les baisses apparentes peuvent masquer des dynamiques de violence plus profondes, notamment dans les zones de conflit récents.",
+  "mots_cles": [
+    "journalistes",
+    "mortalité",
+    "Reporters sans frontières",
+    "détenus",
+    "guerre à Gaza"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-09T05:45:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%22Reporters_Sans_Fronti%C3%A8res%22_sign%2C_Si%C3%A8ge_de_RSF_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Justice.RSF",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Reporters_Sans_Fronti%C3%A8res%22_sign,_Si%C3%A8ge_de_RSF_(cropped).jpeg",
+    "legende": "Siège de RSF",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:\"Reporters Sans Frontières\" sign, Siège de RSF (cropped).jpeg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "En 2026, 35 journalistes ont été tués dans le monde, chiffre le plus bas depuis vingt ans mais une \"baisse en trompe-l'œil\", selon RSF",
+      "url": "https://www.franceinfo.fr/economie/medias/en-2026-35-journalistes-ont-ete-tues-dans-le-monde-chiffre-le-plus-bas-depuis-20-ans-mais-une-baisse-en-trompe-l-il-selon-rsf_8320815.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Avec 35 journalistes tués dans le monde en 2026, Reporters sans frontières souligne une « baisse en trompe-l’œil »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/avec-35-journalistes-tues-dans-le-monde-en-2026-reporters-sans-frontieres-souligne-une-baisse-en-trompe-l-il_6819727_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
