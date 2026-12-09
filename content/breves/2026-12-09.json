@@ -94,5 +94,26 @@
       "Tennis : la saison très prometteuse du prodige Moïse Kouame en chiffres",
       "La saison 2026 très prometteuse de Moise Kouame"
     ]
+  },
+  {
+    "titre": "Macron demande consultations sur les dates de la présidentielle 2027",
+    "texte": "Le président Emmanuel Macron a demandé au ministre de l'Intérieur Laurent Nuñez de lancer de nouvelles consultations sur les dates des deux tours de la présidentielle 2027, fixés au 18 avril et au 2 mai. L’objectif est d’obtenir un consensus pour éloigner le second tour du 1er mai.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-09T11:24:26+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de \"nouvelles consultations\" sur les dates de l'élection, actuellement fixées au 18 avril et au 2 mai",
+      "Présidentielle 2027 : Macron a demandé à Nuñez de \"nouvelles consultations\" sur les dates de l'élection",
+      "EN DIRECT, présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de « nouvelles consultations » sur les dates de l’élection"
+    ]
+  },
+  {
+    "titre": "Nadal estime que Djokovic ne remportera jamais son 25e Grand Chelem",
+    "texte": "Rafael Nadal a déclaré dans une interview au magazine Country Life qu’il ne croyait pas que Novak Djokovic puisse décrocher un 25e titre du Grand Chelem. Il a ajouté que l’âge du Serbe et l’émergence d’une nouvelle génération de joueurs rendaient cet exploit improbable.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-09T11:24:26+00:00",
+    "titres_sources": [
+      "Tennis : l’avis très tranché de Nadal sur le 25e titre du Grand Chelem de Djokovic",
+      "Nadal estime que Djokovic ne remportera jamais un 25e Grand Chelem"
+    ]
   }
 ]
