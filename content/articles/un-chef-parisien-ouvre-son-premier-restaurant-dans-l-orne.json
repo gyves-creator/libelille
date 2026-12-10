@@ -1,0 +1,38 @@
+{
+  "slug": "un-chef-parisien-ouvre-son-premier-restaurant-dans-l-orne",
+  "titre": "Un chef parisien ouvre son premier restaurant dans l’Orne",
+  "chapeau": "Un cuisinier originaire de Paris, fort d’une expérience dans des établissements renommés, inaugure sa première affaire commerciale dans le département de l’Orne. L’ouverture marque son premier pas hors de la capitale et promet de dynamiser l’offre gastronomique locale.",
+  "corps": "## Un chef parisien s’installe en Orne\nUn cuisinier, décrit comme « titi parisien » et ayant exercé dans de grandes maisons, décide d’ouvrir son premier établissement dans le département de l’Orne, en Normandie. Aucun nom, ni adresse précise n’est communiqué, mais l’information indique clairement qu’il s’agit de la première aventure entrepreneuriale du professionnel hors de la capitale.\n\n## Contexte et portée locale\nL’Orne, département rural du nord-ouest de la France, accueille régulièrement des initiatives visant à renforcer son attractivité touristique et économique. L’arrivée d’un chef formé dans les cuisines parisiennes peut contribuer à diversifier l’offre culinaire, attirer des visiteurs et soutenir les producteurs locaux. Ce type de projet s’inscrit dans une tendance plus large où des chefs issus de la métropole choisissent de s’établir en province, cherchant à concilier visibilité médiatique et cadre de vie plus calme.\n\n## Impacts attendus pour les habitants\nL’ouverture d’un nouveau restaurant peut générer des effets directs sur l’emploi local, notamment en créant des postes en cuisine, en salle et dans la gestion. Elle peut également entraîner une légère modification du trafic routier aux heures d’affluence, bien que aucune déviation ou restriction de circulation n’ait été annoncée. Les riverains sont invités à se tenir informés via les canaux habituels de la mairie ou du service de l’urbanisme pour connaître d’éventuelles mesures d’accompagnement.\n\n## Informations pratiques\nPour obtenir des précisions sur les horaires d’ouverture, les réservations ou les éventuelles mesures de stationnement, il est recommandé de consulter le site internet de la mairie de la commune concernée ou de contacter le service d’accueil municipal. Les autorités locales restent disponibles pour répondre aux questions des habitants et assurer le bon déroulement de ce nouveau projet gastronomique.",
+  "mots_cles": [
+    "chef",
+    "Orne",
+    "restaurant",
+    "Paris",
+    "gastronomie"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-10T07:37:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/D%C3%A9partement_Orne_Kantone_2017.png/1280px-D%C3%A9partement_Orne_Kantone_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tschubby",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9partement_Orne_Kantone_2017.png",
+    "legende": "Gemeinden und Kantone im Departement Orne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Département Orne Kantone 2017.png"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "« Ouvrir à Paris n’avait pas de sens » : le titi parisien chef cuisinier passé par de grandes maisons ouvre sa première affaire dans l’Orne",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNd3NhOF85NWFWRXdvVHJoRHdHY2pFMUVrckk1YVBndlJfVVBvbHlMcmtOZGtvZl9zVklIbWk3WWVaNjFZOTdZQzBIV3ZZemVXYkdZQXhqNkdGeGVhOWpRVlNJdXZ6US1iRFkxaXBiUFJYeEVYbHU4TUpHb3pKOHl4X193MDB1VGJrQUFBRC1Nbm5BTlhXeEhPTEczMDJjcHJkV0JoYlExdXJvMHpEendKUEFNcFYxU0FSTUhSVlRsaFh6QmZBTTZjc3RVbVJMRzRZYjlkdDdZeTRqZlV3aW5UbHluNTlsTkpmc1ZYNS1kR3JMbnNuZTJidThxckdJTnZjR2l6VmRRM094TmhicktjeWNFNHJvZUZHUmZpTzlkLUVZdw?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "« Ouvrir à Paris n’avait pas de sens » : le titi parisien chef cuisinier passé par de grandes maisons ouvre sa première affaire dans l’Orne",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQkNxczFNVnVRb05Qb0xoc09mNTYyZmY1aDBXZ0ZJTzBJVnNPbTdGOVFfRTBTSzI4Y1pTUEttYmdJWVl6N0lTTmVUQWF0bnJkcUpTaWcwSkM0V0RmampkSDg5OEtoLXl2aEhOUVAxcUtBeTJpaWlheDVmSy13M0g4ZXh3X29ZczlhRVZnTFl0VkV1YlBEUDFMOF9jWXc0a1VlclVEQ3JsaHRjOFZkZnhwMjlfNDBSNzV5S2E3bmNoek5rUUljMENoclVxdWNBaVFzekNYZVZHWS1yTGpoMnVSQjA3TlpxNUpSTlJRQXlxT1hPNE1hejNBVWFPMEhpa1hSQkZoZVZ1aVZGQWNxVk1FWkh5a0pFd2lXX0QwSWh3cWpkUzdJdzk3ZnNlY0ROTVpNOWx0djNmenFfdEV2MkZwXw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

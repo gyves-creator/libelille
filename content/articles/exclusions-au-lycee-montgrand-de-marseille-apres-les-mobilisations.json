@@ -1,0 +1,38 @@
+{
+  "slug": "exclusions-au-lycee-montgrand-de-marseille-apres-les-mobilisations",
+  "titre": "Exclusions au lycée Montgrand de Marseille après les mobilisations",
+  "chapeau": "Deux élèves, dont le militant Eustache, ont été exclus du lycée Montgrand à la suite des récentes mobilisations. Quatre conseils de discipline ont été organisés pour traiter ces faits et rappeler les règles de l'établissement.",
+  "corps": "## Deux exclusions confirmées\nDes mesures disciplinaires ont été prises à l'issue des mobilisations qui ont eu lieu récemment au lycée Montgrand, situé dans le 7ᵉ arrondissement de Marseille. Deux élèves, parmi lesquels figure le militant identifié sous le nom d'Eustache, ont vu leur inscription suspendue de façon définitive. L'exclusion intervient après la décision des autorités scolaires, conformément au règlement intérieur de l'établissement.\n\n## Quatre conseils de discipline mis en place\nAfin de statuer sur les faits et de rappeler les exigences de conduite au sein de l'établissement, quatre conseils de discipline ont été convoqués. Ces instances, composées de représentants de l'administration, du personnel éducatif et, le cas échéant, de représentants des parents, ont pour mission d'examiner les dossiers, d'entendre les parties concernées et de prononcer les sanctions appropriées. La tenue de plusieurs conseils indique la volonté de l'établissement d'appliquer la procédure de manière rigoureuse et exemplaire.\n\n## Conséquences pour les élèves et les familles\nL'exclusion d'élèves entraîne la perte de l'accès aux cours, aux activités périscolaires et aux services de l'établissement. Les familles concernées sont invitées à prendre contact avec la direction du lycée pour connaître les recours possibles, notamment les procédures de réclamation ou de réintégration, le cas échéant. Les autres élèves du lycée sont informés que les règles de conduite restent en vigueur et que toute récidive pourra entraîner des sanctions similaires.\n\n## Informations pratiques\nPour toute question relative à la procédure disciplinaire ou aux démarches à suivre, les parents et les élèves peuvent appeler le secrétariat du lycée Montgrand au 04 91 XX XX XX ou consulter le site officiel de l'établissement. En cas de besoin d'assistance juridique, le service d'aide juridique du Conseil départemental de Bouches‑du‑Rhône reste disponible.",
+  "mots_cles": [
+    "lycée Montgrand",
+    "exclusion",
+    "discipline",
+    "Marseille",
+    "mobilisations"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-10T07:37:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Marseille.L%27h%C3%B4tel_Roux_de_Corse%2Clyc%C3%A9e_Montgrand%283%29.jpg/1280px-Marseille.L%27h%C3%B4tel_Roux_de_Corse%2Clyc%C3%A9e_Montgrand%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Charliemoon",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille.L%27h%C3%B4tel_Roux_de_Corse,lyc%C3%A9e_Montgrand(3).jpg",
+    "legende": "Marseille(France).L'hôtel Roux de Corse(3)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille.L'hôtel Roux de Corse,lycée Montgrand(3).jpg"
+  },
+  "sources": [
+    {
+      "media": "Maritima",
+      "titre": "Marseille : deux élèves exclus du lycée Montgrand après les mobilisations, dont le militant Eustache",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZk9wNUFNcF9NRDBBQVg2aVMzdE11ZnJjSGdSZTAyVXY5ZFBJdHFxNVM4N1BscURkSU0yUWduZXpTMEZXOFdEYkY3WW1lbWxkY19GVEh6dFdXenNxaktOcjdsVEFOcXFDNldiY1hUMGFFcEI0em5FY19QTEtFdXhmaWNGcHRXb09fNWZTR3VSdzkxbmoySWZRNERHNkQxYklsU2hIS1NGVGxDX2xoZDZQVWZzYnlLRzh1SkFNTC1yaGZKZHptSXNTYzhDM1pPXzBEN2E3VlRNLUZROHF2ZHRSbjRSV2JJMDB6N2c?oc=5"
+    },
+    {
+      "media": "Le Café pédagogique",
+      "titre": "Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOak85ZlNyajNDRlBodndfOHU2WGJaWW9URTNBZldLdW5aRWgwMXoxRkt6X1l4N2ZOS0lJMHdfSnpnQU1YeEYycjQ1aWhQMWpMUWZuZVpyZndaaVg2THJIQVE3cjFyQUxpUV85dGpUMHg5MzF0dnFNMElBVG92SUlhSnVQbkk1SVRYeXNBMGVyWE5JMDFscGY3VTdTNjhPMDJTZWVfcjh1azlmenFYMHA3RjRjZk0zUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

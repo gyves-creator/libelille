@@ -1,0 +1,38 @@
+{
+  "slug": "jensen-huang-accepte-un-salaire-symbolique-de-1-apres-son-retour-chez-nvidia",
+  "titre": "Jensen Huang accepte un salaire symbolique de 1 $ après son retour chez Nvidia",
+  "chapeau": "Le dirigeant de Nvidia a accepté de ne percevoir qu'un dollar de salaire annuel, renonçant à toute rémunération en actions jusqu'en 2028. Cette décision intervient après son réintégration à la tête de l'entreprise, dans un contexte de scandale personnel et d'accusations d'espionnage commercial.",
+  "corps": "## Un salaire symbolique au cœur d'une controverse\nJensen Huang, fondateur et chef de la multinationale américaine Nvidia, a annoncé qu'il ne toucherait plus qu'un dollar par an comme rémunération salariale. En parallèle, il a indiqué qu'il ne recevra aucune compensation sous forme d'actions jusqu'en 2028. Cette mesure a été prise après son retour à la direction de l'entreprise, à la suite d'une période où il avait été poussé à la démission suite à la révélation d'une liaison controversée.\n\n## Contexte juridique et commercial\nLe retour de Huang s'inscrit dans un climat tendu, marqué par des allégations d'espionnage et de contrebande de puces électroniques destinées à la Chine. Bien que les investigations soient toujours en cours, ces accusations ont alimenté les pressions internes et publiques qui ont conduit à la décision de réduire son salaire à un montant symbolique.\n\n## Une fortune parmi les plus importantes du monde\nMalgré la réduction de sa rémunération, le patrimoine personnel de Jensen Huang reste estimé à 116 milliards de dollars, le plaçant à la seizième place du classement mondial des fortunes. Cette évaluation provient d'une source reconnue pour son suivi des richesses individuelles. Le contraste entre la valeur de son patrimoine et le salaire minimal choisi souligne la dimension symbolique de la mesure, destinée à répondre aux attentes de gouvernance et de responsabilité au sein de l'entreprise.\n\n## Implications pour Nvidia\nLa décision de Huang, combinée à la levée de la suspension de son mandat, vise à stabiliser la gouvernance de Nvidia après une période de turbulences. En renonçant à une partie de sa rémunération, le dirigeant cherche à restaurer la confiance des actionnaires et des partenaires, tout en maintenant la stratégie de l'entreprise dans le secteur des processeurs graphiques et de l'intelligence artificielle.",
+  "mots_cles": [
+    "Jensen Huang",
+    "Nvidia",
+    "salaire symbolique",
+    "fortune mondiale",
+    "espionnage commercial"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-10T07:37:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg/1280px-Jensen_huang_stanford_2026-04-30_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
+    "legende": "Jensen Huang, co-founder and CEO of Nvidia, speaks at Stanford University's CS 153 course on April 30, 2026.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jensen huang stanford 2026-04-30 005.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
+      "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+      "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

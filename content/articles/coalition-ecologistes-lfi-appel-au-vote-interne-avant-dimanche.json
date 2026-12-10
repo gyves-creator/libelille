@@ -1,0 +1,32 @@
+{
+  "slug": "coalition-ecologistes-lfi-appel-au-vote-interne-avant-dimanche",
+  "titre": "Coalition écologistes‑LFI : appel au vote interne avant dimanche",
+  "chapeau": "Marine Tondelier a invité les membres du parti écologiste à se prononcer sur l’accord de coalition signé avec La France Insoumise. Le scrutin interne se poursuit jusqu’à dimanche, alors que le texte prévoit une éventuelle participation des écologistes au gouvernement en cas de victoire de Jean‑Luc Mélenchon à l’élection présidentielle de 2027.",
+  "corps": "## Appel de Marine Tondelier aux adhérents\nMarine Tondelier, porte‑parole du parti écologiste, a lancé un appel à tous les adhérents afin qu’ils expriment leur avis sur l’accord conclu avec La France Insoumise (LFI). Elle a rappelé que la consultation interne se déroule jusqu’à dimanche et que chaque voix compte pour déterminer le soutien du parti à la coalition. L’objectif, selon ses propos, est de garantir que la décision reflète la volonté collective des militants avant les échéances électorales.\n\n## Enjeux de l’accord de coalition\nLe texte d’alliance signé entre les écologistes et LFI prévoit que, si le candidat de LFI, Jean‑Luc Mélenchon, remporte la présidentielle de 2027, le parti écologiste pourrait intégrer le futur gouvernement. Cette disposition ouvre la possibilité à des membres du parti écologiste d’occuper des postes ministériels, conformément aux négociations menées entre les deux formations. L’accord vise également à consolider une alliance de la gauche en vue de présenter un front commun lors des scrutins nationaux.\n\n## Contexte de la présidentielle 2027\nL’élection présidentielle de 2027 se déroulera en deux tours, conformément au mode de scrutin en vigueur en France. Les partis politiques s’organisent dès les premiers mois de la campagne pour former des coalitions susceptibles d’influencer la composition du futur exécutif. Dans ce cadre, les accords entre formations de gauche, comme celui entre les écologistes et LFI, sont étudiés comme des leviers potentiels pour peser sur les négociations post‑électorales. La participation éventuelle des écologistes au gouvernement dépendra du résultat du vote interne et, à terme, du résultat du second tour de la présidentielle.\n\n## Perspectives et suite du processus interne\nLe décompte des votes internes sera publié après la clôture du scrutin dimanche. En fonction du résultat, le parti écologiste annoncera sa position définitive vis‑à‑vis de la coalition avec LFI. Cette décision pourra influencer les dynamiques de campagne des deux formations et, le cas échéant, les négociations de partage du pouvoir en cas de victoire de Jean‑Luc Mélenchon.",
+  "mots_cles": [
+    "coalition",
+    "écologistes",
+    "LFI",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-10T07:37:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Huma2023MarineTondelier.jpg/1280px-Huma2023MarineTondelier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Selbymay",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier.jpg",
+    "legende": "Marine Tondelier à la Fête de l'Humanité 2023",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Huma2023MarineTondelier.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
