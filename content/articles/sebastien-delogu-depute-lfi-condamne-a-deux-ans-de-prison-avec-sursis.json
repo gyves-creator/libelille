@@ -1,0 +1,43 @@
+{
+  "slug": "sebastien-delogu-depute-lfi-condamne-a-deux-ans-de-prison-avec-sursis",
+  "titre": "Sébastien Delogu, député LFI, condamné à deux ans de prison avec sursis",
+  "chapeau": "Le député marseillais Sébastien Delogu, membre de La France insoumise, a été condamné à deux ans de prison avec sursis et à une inéligibilité d’un an, sans exécution immédiate. La décision du tribunal correctionnel de Marseille fait suite à des accusations de recel et de diffusion de documents privés volés à un chef d’entreprise lors d’un conflit social.",
+  "corps": "## Faits reprochés\nSébastien Delogu, élu de la circonscription de Marseille, a été mis en examen pour recel et pour la publication de documents privés. Les pièces incriminées auraient été dérobées à un chef d’entreprise dans le cadre d’un différend social. Le tribunal a considéré que le député avait utilisé sa fonction pour rendre publics ces documents, ce qui a conduit à la qualification de recel de données confidentielles.\n\n## Décision du tribunal correctionnel\nLe tribunal correctionnel de Marseille a prononcé une peine de deux ans de prison avec sursis, assortie d’une inéligibilité d’un an, sans exécution immédiate. Le jugement précise que le parlementaire a « trahi » sa fonction de parlementaire. Une autre remarque du magistrat indique que l’élu « s'est montré indigne, a sali sa fonction ». Le tribunal a également souligné que la diffusion des documents avait exposé le chef d’entreprise à une « vindicte populaire en le stigmatisant et en mettant sa vie en danger ».\n\n## Conséquences de la condamnation\nL’inéligibilité d’un an empêche M. Delogu de se présenter à toute élection durant cette période. La suspension de la peine de prison signifie que la peine n’est pas exécutée tant que le condamné ne commet pas de nouvelle infraction pendant la durée du sursis. La décision s’inscrit dans le cadre juridique français qui prévoit la suspension de la peine d’emprisonnement lorsqu’une condamnation est assortie d’une condition de bonne conduite.\n\n## Contexte politique\nSébastien Delogu était l’un des députés de La France insoumise, parti de gauche présent à l’Assemblée nationale. Cette condamnation intervient dans un contexte où plusieurs élus sont sous le feu des juridictions pour des faits liés à l’usage de leurs fonctions à des fins personnelles. Le cas de M. Delogu rappelle les exigences de probité imposées aux parlementaires, notamment en matière de respect du secret professionnel et de la protection des données privées.\n\nLe verdict du tribunal de Marseille clôture la procédure judiciaire engagée à la suite du conflit social qui a conduit au vol des documents, mais il pourra faire l’objet d’un appel conformément aux dispositions du code de procédure pénale.",
+  "mots_cles": [
+    "Sébastien Delogu",
+    "condamnation",
+    "La France insoumise",
+    "tribunal correctionnel de Marseille",
+    "documents privés"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-11T20:50:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/S%C3%A9bastien_Delogu.jpg/1280px-S%C3%A9bastien_Delogu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AN2303",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Delogu.jpg",
+    "legende": "Sébastien Delogu prend la parole à la fin de la manifestation en soutien à Gaza devant l'hôtel de ville de Marseille le 2 juin 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sébastien Delogu.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d'un an sans exécution immédiate",
+      "url": "https://www.franceinfo.fr/societe/justice/sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-sans-execution-immediate_8325807.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le député LFI Sébastien Delogu condamné pour avoir divulgué des documents privés dérobés à un chef d’entreprise",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-depute-lfi-sebastien-delogu-condamne-pour-avoir-divulgue-des-documents-prives-derobes-a-un-chef-d-entreprise_6820716_823448.html"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
+      "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
