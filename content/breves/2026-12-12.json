@@ -20,5 +20,27 @@
       "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
       "L’hommage national à Ginette Kolinka aura lieu jeudi matin"
     ]
+  },
+  {
+    "titre": "Champions Cup : La Rochelle et Toulouse victorieux à l'extérieur",
+    "texte": "Lors de la deuxième journée, le Stade Rochelais s'est imposé face aux Saracens à Londres, tandis que Toulouse a battu les Lions à Johannesburg. Montpellier et Clermont ont en revanche essuyé des revers contre les Blue Bulls et Leicester.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-12T21:04:20+00:00",
+    "titres_sources": [
+      "Rugby, Champions Cup : en vidéo, le résumé de l’exploit du Stade Rochelais sur la pelouse des Saracens",
+      "Rugby, Champions Cup : tombeur des Saracens, le Stade Rochelais frappe fort",
+      "Saracens-La Rochelle : le résumé de l’irrespirable victoire des Maritimes dans le nord de Londres",
+      "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent"
+    ]
+  },
+  {
+    "titre": "Budget 2027 : l'État prendra en charge l'essentiel de l'effort",
+    "texte": "L'État et ses opérateurs supporteront la majorité des quatre milliards d'euros d'économies additionnelles prévues pour contenir le déficit public. La plupart des ministères contribueront, hormis l'éducation, l'enseignement supérieur et l'agriculture.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-12T21:04:20+00:00",
+    "titres_sources": [
+      "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+      "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs"
+    ]
   }
 ]
