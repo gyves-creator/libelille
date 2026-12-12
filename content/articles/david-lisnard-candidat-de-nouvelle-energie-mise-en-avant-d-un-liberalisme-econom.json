@@ -1,0 +1,33 @@
+{
+  "slug": "david-lisnard-candidat-de-nouvelle-energie-mise-en-avant-d-un-liberalisme-econom",
+  "titre": "David Lisnard, candidat de Nouvelle Energie, mise en avant d’un libéralisme économique et d’une conservatisme sociétal pour 2027",
+  "chapeau": "Le maire de Cannes se présente comme le porte‑parole d’une réforme sociétale profonde, en associant libéralisme économique et positions conservatrices sur les questions de société. Son programme, présenté comme une rupture, soulève des interrogations sur les fondements du contrat social français.",
+  "corps": "## Un positionnement hybride pour répondre aux attentes citoyennes\nLe programme du candidat de Nouvelle Energie s’articule autour d’une double orientation : une politique économique libérale, visant à dynamiser le marché, et un conservatisme sur les sujets sociétaux. Cette combinaison vise à répondre à ce que certains observateurs décrivent comme une aspiration des Français à une réforme sociétale profonde, prévue comme l’un des enjeux majeurs du scrutin du printemps 2027. L’enjeu, selon les analyses, serait de concilier croissance économique et préservation de valeurs traditionnelles, tout en risquant de remettre en cause certains piliers du contrat social français.\n\n## Un parcours politique long et controversé\nDavid Lisnard, actuel maire de Cannes, possède une longue carrière au sein de la vie politique française. Avant de devenir le visage d’un libéralisme à la française, il aurait été perçu comme un « vieux routier du libéralisme » sous le costume d’un homme neuf. Son ascension s’est accompagnée d’un phénomène de sondage à l’automne, qui a mis en lumière son profil auprès de l’électorat. Malgré les doutes initiaux exprimés par certains observateurs, il s’est imposé comme le nouveau champion d’un libéralisme national, cherchant à marier les exigences du marché avec une vision conservatrice de la société.\n\n## Les implications d’une rupture perçue comme floue\nLe caractère « flou » de la rupture annoncée par le candidat repose sur la difficulté à définir précisément les contours de cette double approche. D’une part, le discours libéral en économie promet des réformes structurelles ; d’autre part, le conservatisme sociétal soulève des questions quant à la compatibilité avec les attentes d’une population en quête de changement. Cette ambiguïté pourrait conduire à des débats sur la cohérence du projet et sur la manière dont il pourrait affecter les fondements du pacte social en France.\n\n## Perspectives pour le printemps 2027\nAlors que la campagne électorale s’intensifie, le positionnement de David Lisnard constitue un point de convergence et de divergence parmi les électeurs. Son profil de maire de Cannes, combiné à une image de libéralisme économique et de conservatisme sociétal, offre une alternative aux programmes traditionnels. Les observateurs soulignent que la capacité du candidat à clarifier sa vision et à articuler les liens entre ces deux dimensions sera déterminante pour son attractivité lors du scrutin prévu au printemps 2027.",
+  "mots_cles": [
+    "David Lisnard",
+    "présidentielle 2027",
+    "Nouvelle Energie",
+    "libéralisme économique",
+    "réforme sociétale"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-12T11:02:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/D_Lisnard_11_nov_2024_Cannes.jpg/1280px-D_Lisnard_11_nov_2024_Cannes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Abxbay",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:D_Lisnard_11_nov_2024_Cannes.jpg",
+    "legende": "David Lisnard commém 11 nov 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:D Lisnard 11 nov 2024 Cannes.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : la rupture libérale floue et démagogique de David Lisnard",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

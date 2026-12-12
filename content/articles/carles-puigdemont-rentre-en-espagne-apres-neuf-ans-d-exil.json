@@ -1,0 +1,42 @@
+{
+  "slug": "carles-puigdemont-rentre-en-espagne-apres-neuf-ans-d-exil",
+  "titre": "Carles Puigdemont rentre en Espagne après neuf ans d’exil",
+  "chapeau": "Carles Puigdemont, figure de l’indépendantisme catalan, est revenu en Espagne ce samedi, à Barcelone, après neuf ans d’exil en Belgique. La justice espagnole l’a définitivement blanchi fin novembre et a levé le mandat d’arrêt grâce à une loi d’amnistie soutenue par le Premier ministre sortant Pedro Sánchez.",
+  "corps": "## Un retour après une amnistie\nAprès une longue période d’exil, le leader indépendantiste catalan a franchi les frontières espagnoles en provenance de Belgique. La décision de la justice, rendue à la fin du mois de novembre, a mis un terme au mandat d’arrêt qui pesait sur lui depuis la tentative d’indépendance de la Catalogne en 2017. Cette mesure s’inscrit dans le cadre d’une loi d’amnistie adoptée avec le soutien du gouvernement socialiste dirigé par le Premier ministre sortant Pedro Sánchez. L’ancien président de la Generalitat de Catalogne a ainsi pu regagner la ville de Barcelone, où il a été accueilli par ses partisans.\n\n## Contexte de la crise catalane\nEn 2017, la Catalogne a organisé un référendum sur son statut, jugé illégal par les institutions espagnoles. La proclamation d’une indépendance unilatérale a conduit à l’arrestation de plusieurs dirigeants du mouvement, dont Puigdemont, qui a choisi l’exil pour échapper à la détention. Pendant près de neuf ans, il a résidé en Belgique, tout en restant actif sur la scène politique internationale, défendant la cause catalane et appelant à la reconnaissance du droit à l’autodétermination.\n\n## Implications politiques\nLe retour de Puigdemont intervient à un moment où son parti, Junts per Catalunya, a enregistré un résultat décevant aux élections législatives du 29 novembre. Malgré ce revers, le leader a indiqué son intention de reprendre le combat politique, laissant entendre que la stratégie du mouvement indépendantiste pourrait se réorienter. Les observateurs notent que la levée du mandat d’arrêt ouvre la voie à une participation plus directe aux activités publiques, mais que la dynamique électorale reste incertaine.\n\n## Perspectives d’avenir\nL’amnistie et le retour du principal porte‑voix de l’indépendantisme catalan soulèvent des questions sur la stabilité du dialogue entre Madrid et Barcelone. Les autorités espagnoles n’ont pas encore précisé les conditions d’une éventuelle réintégration de Puigdemont dans le cadre institutionnel. De son côté, le dirigeant semble déterminé à mobiliser à nouveau ses partisans, tout en évaluant les leçons tirées du récent scrutin. Le prochain trimestre pourrait ainsi être marqué par de nouvelles initiatives du mouvement, ainsi que par des négociations entre les deux gouvernements sur les revendications catalanes.",
+  "mots_cles": [
+    "Carles Puigdemont",
+    "indépendantisme catalan",
+    "amnistie",
+    "exil"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-12T11:02:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Carles_Puigdemont_a_Elna_en_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "DrGiRu",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Carles_Puigdemont_a_Elna_en_2024.jpg",
+    "legende": "Carles Puigdemont in campaign, may 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Carles Puigdemont a Elna en 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "L'indépendantiste catalan Carles Puigdemont est rentré en Espagne, après neuf années d'exil",
+      "url": "https://www.franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Après neuf ans d'exil, l'indépendantiste catalan Carles Puigdemont de retour en Espagne",
+      "url": "https://www.france24.com/fr/europe/20261212-apr%C3%A8s-neuf-ans-exil-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-espagne"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
