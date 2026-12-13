@@ -574,5 +574,23 @@
     "titres_sources": [
       "Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes"
     ]
+  },
+  {
+    "titre": "Lyon-Marseille : l'OL accueille l'OM au Groupama Stadium",
+    "texte": "L’Olympique Lyonnais devrait recevoir l’Olympique de Marseille ce dimanche soir, clôture de la 14e journée de Ligue 1. L’ambiance serait électrique mais sans débordements signalés.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T20:03:28+00:00",
+    "titres_sources": [
+      "EN DIRECT - Lyon-Marseille : l’OL dangereux d’entrée, une ambiance de feu mais pas d’accueil houleux pour Bruno Génésio"
+    ]
+  },
+  {
+    "titre": "Real Madrid affronte Osasuna au Bernabeu pour la 16e journée",
+    "texte": "Le Real Madrid devrait recevoir Osasuna ce dimanche soir au stade Bernabeu, match de la 16e journée de Liga. Les Merengues visent des points cruciaux, tout comme Mbappé.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T20:03:28+00:00",
+    "titres_sources": [
+      "EN DIRECT - Real Madrid-Osasuna : des points importants à prendre pour Mbappé et les Merengue"
+    ]
   }
 ]
