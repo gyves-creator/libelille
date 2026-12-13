@@ -1,0 +1,38 @@
+{
+  "slug": "strasbourg-la-fin-de-la-gratuite-de-l-eau-et-le-gel-du-transport-senior",
+  "titre": "Strasbourg : la fin de la gratuité de l'eau et le gel du transport senior",
+  "chapeau": "Les autorités locales ont annoncé la suppression de la gratuité des quinze premiers mètres cubes d'eau et le report du dispositif gratuit de transport pour les plus de soixante‑cinq ans. Ces mesures, présentées comme un réalignement des ambitions affichées en début d'année, touchent directement les usagers du réseau d'eau et les seniors de la ville et de son agglomération.",
+  "corps": "## Retour sur les engagements initiaux\nAu cours des premiers mois de l'année, l'équipe dirigée par Catherine Trautmann avait présenté un programme ambitieux pour Strasbourg et son agglomération. Parmi les promesses figurait la gratuité des quinze premiers mètres cubes d'eau consommés chaque mois, ainsi qu'un projet visant à offrir un accès gratuit aux transports en commun aux personnes âgées de plus de soixante‑cinq ans. Ces mesures devaient permettre de soutenir les ménages modestes et de favoriser la mobilité des seniors.\n\n## Les ajustements annoncés\nLes services municipaux ont indiqué que la gratuité de l'eau ne sera plus appliquée. Désormais, chaque foyer devra payer la totalité de sa consommation, y compris les quinze premiers mètres cubes qui étaient auparavant offerts. Parallèlement, le dispositif d’accès gratuit aux transports pour les seniors a été suspendu. Le report de ce projet implique que les personnes de plus de soixante‑cinq ans devront continuer à s’acquitter du tarif habituel pour leurs déplacements en bus, tramway et trains régionaux.\n\n## Conséquences pour les habitants\nCes décisions modifient le cadre budgétaire des ménages strasbourgeois. Les foyers qui bénéficiaient de la gratuité de l'eau devront désormais intégrer ce coût dans leurs dépenses courantes. De même, les seniors qui comptaient sur le transport gratuit devront prévoir le paiement des titres de transport, ce qui peut impacter leur mobilité quotidienne. Les autorités ont rappelé que ces révisions s’inscrivent dans une volonté de réalignement des priorités financières de la collectivité.\n\n## Informations pratiques\nPour toute question relative à la facturation de l'eau, les usagers peuvent contacter le service clientèle de la société d’eau de Strasbourg. Les informations concernant les tarifs de transport et les éventuelles aides restent disponibles sur le site officiel de la ville de Strasbourg. En cas de besoin, le numéro du service d’accueil municipal est également indiqué en ligne.\n\nLes habitants sont invités à consulter régulièrement le site de la mairie pour suivre l’évolution de ces mesures et connaître les éventuelles alternatives ou aides proposées aux ménages les plus affectés.",
+  "mots_cles": [
+    "Strasbourg",
+    "eau gratuite",
+    "transport senior",
+    "Catherine Trautmann",
+    "politique locale"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-13T07:34:07+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Catherine_Trautmann_par_Claude_Truong-Ngoc_f%C3%A9vrier_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Photo Claude TRUONG-NGOC",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catherine_Trautmann_par_Claude_Truong-Ngoc_f%C3%A9vrier_2016.jpg",
+    "legende": "Catherine Trautmann par Claude Truong-Ngoc février 2016",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Catherine Trautmann par Claude Truong-Ngoc février 2016.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Le dessin de la semaine par Yannick Lefrançois : les promessses VS la réalité",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXpMNnFkNGlnMHRyU0U3S1dwYi1uLWp4Z0NKaGZ2Ul85c3otazRaNkdMeFg1SHBRSUJJcVhWMXhkMU44ajlSMlE0RXZGM1dFX2ZqYlU4Z3ZjN3h4eG5pREQzRGJRMlpWMUpGOUNTbDczMXVqWjhrS1hMQzBjUmpucE96cUJWb1RHZWtwN0tiSnF6UFAzQVlITi1US2gtRnhOYVFjRGs1UU85OG55dHFBU1d3dw?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Le dessin de la semaine par Yannick Lefrançois : les promessses VS la réalité",
+      "url": "https://www.dna.fr/societe/2026/12/12/le-dessin-de-la-semaine-par-yannick-lefrancois-les-promessses-vs-la-realite"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

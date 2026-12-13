@@ -89,5 +89,23 @@
     "titres_sources": [
       "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale"
     ]
+  },
+  {
+    "titre": "Conseils pour réduire la pollution plastique au quotidien",
+    "texte": "Un spécialiste du climat propose des gestes concrets pour limiter l’usage du plastique au quotidien. Parmi les recommandations, privilégier les produits réutilisables, éviter les emballages superflus et recycler correctement les déchets.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-13T07:34:22+00:00",
+    "titres_sources": [
+      "Comment diminuer notre pollution plastique ? OnVousRépond Climat"
+    ]
+  },
+  {
+    "titre": "Survivante d’une fusillade à 15 ans pendant l’insurrection de Varsovie",
+    "texte": "Jolanda, résistante polonaise de quinze ans, a été fusillée lors de l’insurrection de Varsovie en août 1944, mais a survécu à une balle dans la tête. Quatre‑vingts ans plus tard, sa fille Christine Bernard raconte ce drame familial.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T07:34:22+00:00",
+    "titres_sources": [
+      "Fusillée à 15 ans à Varsovie : de mère en fille, l'histoire d'une survivante de la barbarie nazie"
+    ]
   }
 ]

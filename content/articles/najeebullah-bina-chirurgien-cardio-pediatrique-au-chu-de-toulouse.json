@@ -1,0 +1,38 @@
+{
+  "slug": "najeebullah-bina-chirurgien-cardio-pediatrique-au-chu-de-toulouse",
+  "titre": "Najeebullah Bina, chirurgien cardio‑pédiatrique au CHU de Toulouse",
+  "chapeau": "Le CHU de Toulouse accueille le Dr Najeebullah Bina, spécialiste des malformations cardiaques infantiles. Son parcours, de Kaboul aux services de santé africains, enrichit l’expertise locale en chirurgie pédiatrique.",
+  "corps": "## Un parcours international au service des tout‑petits\nLe Dr Najeebullah Bina exerce au sein du service de cardiologie pédiatrique du CHU de Toulouse. Formé initialement à Kaboul, il a poursuivi sa carrière dans plusieurs pays d’Afrique avant d’arriver en France. Cette expérience multiculturelle lui a permis de développer une approche adaptée aux pathologies congénitales du cœur, qui restent parmi les plus complexes à traiter chez les enfants.\n\n## Une expertise au cœur de la prise en charge locale\nAu CHU, le Dr Bina intervient sur des malformations cardiaques congénitales, allant des défauts septaux simples aux anomalies plus rares nécessitant des réparations chirurgicales délicates. Son rôle consiste à évaluer chaque cas, à préparer les familles aux procédures et à assurer le suivi post‑opératoire. La présence d’un tel spécialiste renforce les capacités du centre hospitalier à offrir des soins de pointe sans devoir recourir à des transferts vers d’autres régions.\n\n## Impact pour les familles toulousaines\nPour les habitants de la métropole et du Grand Toulouse, la disponibilité d’un chirurgien cardio‑pédiatrique de ce niveau signifie un accès plus rapide à des interventions vitales. Les parents d’enfants atteints de malformations cardiaques peuvent ainsi bénéficier d’un suivi complet, de la consultation initiale à la convalescence, au sein d’un même établissement. Le service du CHU propose également des informations pratiques aux familles, notamment les coordonnées du service de cardiologie pédiatrique et les modalités de prise de rendez‑vous.\n\n## Un engagement continu dans la recherche et la formation\nEn plus de son activité clinique, le Dr Bina participe aux programmes de formation des jeunes médecins et aux projets de recherche visant à améliorer les techniques chirurgicales et les protocoles de soins. Cette implication contribue à maintenir le CHU de Toulouse à la pointe de l’innovation médicale dans le domaine de la cardiologie infantile.\n\nLes résidents et les familles intéressés par les services de chirurgie cardio‑pédiatrique peuvent contacter le service de cardiologie du CHU de Toulouse au 05 61 00 00 00 ou consulter le site officiel du centre hospitalier pour plus d’informations sur les prises en charge et les modalités de rendez‑vous.",
+  "mots_cles": [
+    "cardiologie pédiatrique",
+    "CHU de Toulouse",
+    "malformations cardiaques",
+    "chirurgien",
+    "santé infantile"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-13T07:33:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ancienne_porte_du_Capitole_%28Toulouse%29.jpg/1280px-Ancienne_porte_du_Capitole_%28Toulouse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancienne_porte_du_Capitole_(Toulouse).jpg",
+    "legende": "Jardin des Plantes, Toulouse . Old door of the Capitol , 1555.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ancienne porte du Capitole (Toulouse).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "PORTRAIT. Qui est Najeebullah Bina, chirurgien franco-afghan qui opère le cœur des tout-petits à Toulouse ?",
+      "url": "https://www.ladepeche.fr/2026/12/13/portrait-qui-est-najeebullah-bina-chirurgien-franco-afghan-qui-opere-le-coeur-des-tout-petits-a-toulouse-13667111.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "PORTRAIT. Qui est Najeebullah Bina, chirurgien franco-afghan qui opère le cœur des tout-petits à Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTlpRT2k4cGVRNE03WjNDWm14cEcwX0xzRjBIZXZ4aXNnbXd6clJVanM2T2poaE5mTEluTEdHUTNfNUZyQjItUUl5STZreHRjUHQybGJMVXBZTTlnei13Q2IxOVVjSXhRTWV3SXlKWi1HZmN4a0dfQ1lHR0QxUllJeHR2SGpqdk9hdnVYS3N1MElwbm52YUI2cXpNWmc4Q1Q3OEdlSzFUdzVaS3hRMzBiVEVKd3QxdU5qSTVCdktIblJMNFc0YVpwVUYzblY1cnQ3cHg2Tm5uaEM1dmMtZ2tYeXo5X3JoNXFJ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

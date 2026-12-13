@@ -1,0 +1,33 @@
+{
+  "slug": "lyon-face-au-defi-du-chauffage-abordable-cet-hiver",
+  "titre": "Lyon face au défi du chauffage abordable cet hiver",
+  "chapeau": "Avec la chute des températures et la hausse des tarifs énergétiques, les habitants de Lyon cherchent des solutions pour se chauffer sans exploser leur budget. Une enquête locale examine les équipements disponibles, recueille les témoignages des résidents et visite un immeuble de la métropole dépourvu de radiateurs.",
+  "corps": "## Un constat d’urgence énergétique\nL’arrivée du froid s’accompagne d’une augmentation notable des factures d’énergie, ce qui place de nombreux foyers lyonnais devant le dilemme de garder leur logement à une température vivable sans dépasser leurs moyens financiers. Le problème, largement partagé dans la région Auvergne‑Rhône‑Alpes, pousse les autorités locales et les associations de consommateurs à s’interroger sur les alternatives existantes.\n\n## Une enquête qui fait le point sur les solutions\nDans le cadre d’une investigation dédiée, plusieurs types d’équipements de chauffage ont été comparés afin d’évaluer leur efficacité économique et leur impact environnemental. Des témoignages de résidents ont été recueillis pour illustrer les difficultés quotidiennes rencontrées, notamment dans les habitations où les installations sont anciennes ou inadaptées. Parmi les visites réalisées, un immeuble lyonnais dépourvu de radiateurs a servi de cas d’étude pour mettre en lumière les solutions de substitution possibles, telles que les poêles à bois, les pompes à chaleur ou les systèmes de chauffage d’appoint.\n\n## Implications pour les habitants et les réponses proposées\nLes résultats de l’enquête soulignent l’importance d’une démarche d’accompagnement pour les locataires et les propriétaires. Les services municipaux encouragent notamment le recours aux aides publiques destinées à la rénovation énergétique, ainsi qu’à la mise en place de diagnostics thermiques afin d’identifier les travaux prioritaires. Les habitants sont invités à se rapprocher du service d’information énergie de la mairie, qui propose des conseils personnalisés et oriente vers les dispositifs d’aide financière disponibles.\n\n## Informations pratiques\nPour obtenir des renseignements supplémentaires sur les aides au chauffage, les résidents peuvent consulter le site officiel de la ville de Lyon ou contacter le service d’information énergie de la mairie. Les informations relatives aux démarches, aux critères d’éligibilité et aux contacts utiles sont régulièrement mises à jour afin de faciliter l’accès aux solutions les plus adaptées.",
+  "mots_cles": [
+    "chauffage",
+    "lyon",
+    "hiver",
+    "coût énergie",
+    "logement"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-13T07:33:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage.jpg/1280px-Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Romainbehar",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage.jpg",
+    "legende": "Pointe de la Presqu'île : bitte d'amarrage.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon 2e - Pointe de la Presqu'île - Bitte d'amarrage.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Enquête. Se chauffer sans se ruiner, le grand défi de l’hiver",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/13/se-chauffer-sans-se-ruiner-le-grand-defi-de-l-hiver"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

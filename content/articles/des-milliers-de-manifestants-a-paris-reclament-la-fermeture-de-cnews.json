@@ -1,0 +1,33 @@
+{
+  "slug": "des-milliers-de-manifestants-a-paris-reclament-la-fermeture-de-cnews",
+  "titre": "Des milliers de manifestants à Paris réclament la fermeture de CNews",
+  "chapeau": "Une foule nombreuse s’est rassemblée dans la capitale pour demander la suppression de la chaîne d’information CNews, qu’ils associent à l’empire médiatique de Vincent Bolloré. Les protestataires ont brandi des pancartes et scandé des slogans contre le groupe de médias.",
+  "corps": "## Une mobilisation importante dans la capitale\nDes milliers de personnes se sont réunies à Paris pour exprimer leur opposition à la chaîne d’information CNews. Le rassemblement, organisé sous le slogan « À bas l’empire Bolloré », visait à réclamer la fermeture du média, jugé par les manifestants comme le porte‑voix d’une ligne éditoriale favorable aux intérêts du groupe Bolloré. Aucun détail supplémentaire n’a été communiqué quant à l’itinéraire exact du cortège ou aux mesures de sécurité prises par les autorités.\n\n## Le contexte de la polémique médiatique\nCNews, chaîne d’information en continu, appartient au groupe Bolloré, un conglomérat dirigé par l’homme d’affaires Vincent Bolloré. Le groupe possède plusieurs actifs dans les secteurs du transport, de la logistique et des médias, ce qui suscite régulièrement des débats sur la concentration du pouvoir médiatique en France. Les critiques reprochent à CNews de diffuser une ligne éditoriale perçue comme partiale, notamment en matière de couverture politique et économique. Cette perception alimente régulièrement des mobilisations citoyennes visant à questionner la pluralité des sources d’information.\n\n## Réactions et suite éventuelle\nAucun porte‑parole officiel n’a encore commenté la manifestation, et aucune décision concrète n’a été annoncée quant à la fermeture de la chaîne. Les autorités locales restent vigilantes, mais aucune information n’a été fournie sur d’éventuelles perturbations du trafic ou des transports publics. Les organisateurs ont appelé les participants à rester pacifiques et à suivre les consignes des forces de l’ordre.\n\n## Informations pratiques pour les habitants\nLes habitants de Paris souhaitant se tenir informés de l’évolution de la situation sont invités à consulter les sites officiels de la préfecture de police ou de la mairie de Paris. En cas de besoin, le numéro d’urgence de la police nationale (17) reste disponible pour signaler tout incident lié à la manifestation.",
+  "mots_cles": [
+    "manifestation",
+    "CNews",
+    "Bolloré",
+    "Paris",
+    "médias"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-13T07:33:28+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/W2565_CNews_MikaelChailloux_VendeeGlobe_20170311-175729N930.jpg/1280px-W2565_CNews_MikaelChailloux_VendeeGlobe_20170311-175729N930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Llann Wé²",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:W2565_CNews_MikaelChailloux_VendeeGlobe_20170311-175729N930.jpg",
+    "legende": "Mikaël Chailloux , CNews , interview direct Sébastien Destremau , 18° du Vendée Globe .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:W2565 CNews MikaelChailloux VendeeGlobe 20170311-175729N930.jpg"
+  },
+  "sources": [
+    {
+      "media": "Bondy Blog",
+      "titre": "« À bas l’empire Bolloré » : à Paris, des milliers de manifestants réclament la fermeture de CNews",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcy1kc3pVSkZETUVZTmlHejhHdWZBNERlUVN1Y3RNaXgzYkJsei1tNU1aaUlCZXM3cU5QOHkxN2VjWmx2MmVEbmJ4UTJGNnBubmo1WUtxN0IzZkxfUjgwQWdFVk54blREZVp6a1RFWDJ0MGxIX0FoakxHZFFTTzhiZEtiY3FTTUtvVm94R1diNjVHMVJiRzJGNDB6YlNZanZNR3dnUXBTMFFVTlp6M0xlTmoxdmp5V2FFSi1LWVJaRmt0VlhPMlE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
