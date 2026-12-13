@@ -107,5 +107,25 @@
     "titres_sources": [
       "Fusillée à 15 ans à Varsovie : de mère en fille, l'histoire d'une survivante de la barbarie nazie"
     ]
+  },
+  {
+    "titre": "Serbie : trois jours de deuil après l’explosion d’une usine d’explosifs",
+    "texte": "La Serbie décrète trois jours de deuil à partir de dimanche après l’explosion d’une usine d’explosifs près de Belgrade, qui a fait au moins onze morts, dont un pompier et une gendarme. 1 800 blessés, dont près de 180 hospitalisés, et le sabotage n’est pas exclu.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T08:03:45+00:00",
+    "titres_sources": [
+      "Serbie : deuil national de trois jours après l'explosion meurtrière",
+      "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+      "REPORTAGE. \"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion"
+    ]
+  },
+  {
+    "titre": "Macron conclut sa tournée aux Antilles, rencontre à Marie‑Galante",
+    "texte": "Le président Emmanuel Macron a achevé sa visite dans les Antilles, où il a rencontré les habitants de Marie‑Galante, en exprimant des excuses et en annonçant de nouvelles mesures. Marine Le Pen et Jean‑Luc Mélenchon sont aussi dans les territoires ultramarins pour la campagne présidentielle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-13T08:03:45+00:00",
+    "titres_sources": [
+      "Emmanuel Macron achève sa visite aux Antilles, entre mea culpa et nouvelles promesses"
+    ]
   }
 ]

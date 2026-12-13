@@ -1,0 +1,38 @@
+{
+  "slug": "ouigo-lance-un-train-direct-strasbourg-marseille-des-le-13-decembre-2026",
+  "titre": "Ouigo lance un train direct Strasbourg‑Marseille dès le 13 décembre 2026",
+  "chapeau": "Un nouveau service Ouigo relie directement Strasbourg à Marseille à partir du dimanche 13 décembre 2026. La liaison partira de la gare Saint‑Charles et vient enrichir l’offre de transport ferroviaire pour les habitants de la région.",
+  "corps": "## Un nouveau lien ferroviaire à grande vitesse\nLe réseau Ouigo ajoute une liaison directe entre Strasbourg et Marseille, mise en service le 13 décembre 2026. Cette ligne s’inscrit dans le programme d’extension du service, qui prévoit également une liaison Lyon‑Bordeaux à compter de juillet 2027. Le nouveau trajet relie les deux capitales régionales sans correspondance, au départ de la gare Saint‑Charles à Marseille.\n\n## Impacts pour les usagers marseillais\nPour les voyageurs de la métropole et du sud‑est, la création de ce service direct signifie une alternative supplémentaire aux trains classiques, avec des horaires adaptés aux déplacements professionnels et de loisirs. La gare Saint‑Charles, principale porte d’entrée ferroviaire de la ville, sera le point de départ de la plupart des circulations, facilitant l’accès aux réseaux urbains et aux services de mobilité locale. Les billets seront commercialisés via les canaux habituels de la SNCF, notamment le site internet, l’application mobile et les guichets en gare.\n\n## Consignes pratiques\nLes usagers sont invités à consulter les horaires dès leur mise en ligne pour anticiper leurs déplacements. En cas de modification d’horaire ou de besoin d’assistance, le service clientèle de la SNCF reste disponible via les numéros habituels et le site officiel. Les informations relatives aux éventuelles perturbations ou travaux sur les voies seront diffusées par les canaux de communication de la compagnie. Les résidents peuvent ainsi planifier leurs trajets en toute sérénité, en profitant d’une liaison directe qui réduit le besoin de correspondances.\n\n## Perspectives pour le réseau local\nL’ajout de la ligne Strasbourg‑Marseille s’inscrit dans une dynamique d’amélioration de la connectivité du sud‑est français. En élargissant le réseau à grande vitesse, Ouigo contribue à la mobilité durable et à la compétitivité du territoire, tout en offrant aux habitants de Marseille une option de voyage supplémentaire vers le nord‑est du pays.",
+  "mots_cles": [
+    "Ouigo",
+    "train direct",
+    "Strasbourg",
+    "Marseille",
+    "transport"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-13T08:03:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fa%C3%A7ade_de_la_gare_de_Marseille-Saint-Charles-7689.jpg/1280px-Fa%C3%A7ade_de_la_gare_de_Marseille-Saint-Charles-7689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_de_la_gare_de_Marseille-Saint-Charles-7689.jpg",
+    "legende": "Façade de la gare de Marseille-Saint-Charles",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Façade de la gare de Marseille-Saint-Charles-7689.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon-Bordeaux direct en Ouigo dès juillet 2027, et un Strasbourg-Marseille dès ce dimanche",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHAwZW9uTHhDX1Q5TzFNYjVfNnA5c1lxZ2txYW8zSHRCQnlRODNJbXU4clBjajJOVklfSDc3YW9Rb2VNVGxWTENTMVhiZXVNUmRTb0RYSHJqQXJpWlJ2V3pHNWphdWJDVkhGTUxsRkE1VU9jS2FIUjU4M25qSHZXUWw0aW85X0ZWc1J4OXZpQ1dSdjI4UUhqUjRWSEZYXy1xLWxXWWNUdlZVX04yaE5JRlhRc1hldnFhT0huQkNQYlIzTWxoODBV?oc=5"
+    },
+    {
+      "media": "business-times.fr",
+      "titre": "Ouigo Strasbourg Marseille : train direct dès le 13 décembre",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41VW1wU3dZRWdXdVNnZXlXZm1BWm9nNXpzbzJHMFVmY2JXSlVadng2Wi0yTHJfRXJyRU56dUtGc1JqMThTRzh3RlFHdDAtNmR2VWJaNVA1dTR6NUt6TUJHd2tDUGdXTWF3TGEzS3hnX3BJZU5K?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
