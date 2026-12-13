@@ -1,0 +1,38 @@
+{
+  "slug": "mont-saint-michel-sous-la-responsabilite-exclusive-de-son-etablissement-public",
+  "titre": "Mont‑Saint‑Michel sous la responsabilité exclusive de son établissement public",
+  "chapeau": "Un décret publié le 13 décembre 2026 transfère la gestion de l’abbaye et des remparts du Centre des monuments nationaux à l’établissement public du Mont‑Saint‑Michel. Cette réorganisation met fin à la gouvernance partagée qui existait depuis plusieurs années.",
+  "corps": "## Un nouveau cadre de gestion\nLe texte officiel signé le 13 décembre 2026 réaffirme la compétence exclusive de l’établissement public du Mont‑Saint‑Michel, auparavant limité à la prise en charge des abords du site, sur l’ensemble du patrimoine bâti du lieu. L’abbaye, classée au patrimoine mondial de l’UNESCO, ainsi que les remparts qui l’entourent, quittent le Centre des monuments nationaux, organisme chargé de la conservation de nombreux sites historiques en France. Le décret précise que la transition s’opère immédiatement, sans indication de période transitoire ou de mesures d’accompagnement.\n\n## Implications de la réforme\nCette modification de gouvernance vise à simplifier l’administration du site, en concentrant les responsabilités sous une seule entité. Le Centre des monuments nationaux ne sera plus responsable de la préservation, de la valorisation ou de l’accueil des visiteurs au cœur du Mont‑Saint‑Michel. L’établissement public, déjà familiarisé avec la gestion du périmètre environnant, devra désormais assurer la maintenance, la restauration et la mise en valeur de l’ensemble du complexe architectural. Aucun chiffre ni détail budgétaire n’a été communiqué dans le texte officiel.\n\n## Contexte institutionnel\nLe Mont‑Saint‑Michel, site emblématique du patrimoine français, attire chaque année des millions de touristes et constitue un enjeu économique majeur pour la région. La gestion bicéphale, qui séparait la prise en charge des abords et du cœur historique, était le résultat d’une évolution historique de la protection du site. La décision de regrouper toutes les missions sous l’établissement public s’inscrit dans une logique de cohérence administrative, bien que les effets concrets sur les pratiques de conservation et sur l’expérience des visiteurs restent à observer.\n\n## Perspectives d’avenir\nLes autorités locales et les acteurs du tourisme attendent la mise en œuvre de la nouvelle organisation pour évaluer son impact sur la fréquentation, la préservation du patrimoine et la dynamique économique locale. La continuité des projets de restauration en cours, ainsi que la coordination avec les services de l’État, seront déterminantes pour garantir la pérennité du site. Aucun communiqué ne précise si des ajustements seront apportés aux équipes ou aux partenariats existants.",
+  "mots_cles": [
+    "Mont-Saint-Michel",
+    "gouvernance",
+    "décret",
+    "patrimoine",
+    "établissement public"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-13T16:03:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mont_St_Michel_in_the_afternoon.jpg/1280px-Mont_St_Michel_in_the_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lynx1211",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg",
+    "legende": "Mont-Saint-Michel in the afternoon, view from the sea level.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mont St Michel in the afternoon.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Le Mont-Saint-Michel change officiellement de gouvernance",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
