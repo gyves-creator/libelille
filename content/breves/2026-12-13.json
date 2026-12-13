@@ -127,5 +127,23 @@
     "titres_sources": [
       "Emmanuel Macron achève sa visite aux Antilles, entre mea culpa et nouvelles promesses"
     ]
+  },
+  {
+    "titre": "Alexandre Pesey publie Le Réveil français",
+    "texte": "L’entrepreneur Alexandre Pesey, engagé à droite, a sorti Le Réveil français, un ouvrage qui décrit l’émergence d’une nouvelle génération d’intellectuels et de responsables politiques de droite.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-13T08:33:35+00:00",
+    "titres_sources": [
+      "Alexandre Pesey, accoucheur de vocations à droite et combattant de l’hégémonie culturelle de la gauche"
+    ]
+  },
+  {
+    "titre": "PSG l’emporte 2-0 face à Paris FC au derby",
+    "texte": "Le Paris Saint‑Germain a battu le Paris FC 2-0 au Parc des Princes samedi, les observateurs soulignant l’option supplémentaire de Ndjantou, l’hommage rendu à Thiago Silva et la timidité du Paris FC.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T08:33:35+00:00",
+    "titres_sources": [
+      "PSG-Paris FC : une option de plus avec Ndjantou, Thiago Silva honoré, un PFC trop timide… Coups de cœur et coups de griffe"
+    ]
   }
 ]
