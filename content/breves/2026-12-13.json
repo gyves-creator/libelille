@@ -628,5 +628,25 @@
     "titres_sources": [
       "Des vidéos générées par intelligence artificielle s'emparent de la campagne présidentielle"
     ]
+  },
+  {
+    "titre": "Olympico : l'OM l'emporte face à l'OL au Groupama Stadium",
+    "texte": "Selon les informations, l'OM aurait remporté le match contre l'OL au Groupama Stadium, clôturant la 14e journée de Ligue 1. Amine Gouiri aurait vu double et les supporters lyonnais auraient rendu hommage à Lloris.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T21:03:30+00:00",
+    "titres_sources": [
+      "EN DIRECT - Lyon-Marseille : Gouiri voit double, l’OM écœure l’OL dans un «Olympico» plein de rebondissements, les supporters lyonnais rendent hommage à Lloris",
+      "Lyon-Marseille : Amine Gouiri en feu, le coup de canon d’Athekame… Les meilleurs moments de l’«Olympico»"
+    ]
+  },
+  {
+    "titre": "Paris Basketball domine l'Asvel, Nantes inflige la première défaite du PSG",
+    "texte": "Il semblerait que le Paris Basketball ait largement battu l'Asvel lors de la 11e journée de championnat, tandis que Nantes aurait dominé le Paris Saint‑Germain en Starligue, infligeant à ce dernier sa première défaite de la saison.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T21:03:30+00:00",
+    "titres_sources": [
+      "Basket : Paris s'impose en patron sur le parquet de l’Asvel",
+      "Hand : Nantes inflige au PSG sa première défaite en championnat de la saison"
+    ]
   }
 ]
