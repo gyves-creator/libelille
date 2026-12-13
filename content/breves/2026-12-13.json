@@ -273,5 +273,25 @@
     "titres_sources": [
       "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris"
     ]
+  },
+  {
+    "titre": "Lou Jeanmonnot triomphe en mass start à Grand-Bornand",
+    "texte": "La biathlète française a remporté dimanche la mass start de 12,5 km à Grand-Bornand, sa première victoire de la saison, devançant la Norvégienne Maren Kirkeeide. Elle confirme ainsi son statut de détentrice du globe de cristal.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T12:33:27+00:00",
+    "titres_sources": [
+      "Biathlon : en démonstration, Lou Jeanmonnot remporte la mass start du Grand-Bornand",
+      "Biathlon : Lou Jeanmonnot remporte la mass start du Grand-Bornand, sa première victoire de l'hiver",
+      "Lou Jeanmonnot remporte la mass start du Grand Bornand en Coupe du monde de biathlon, sa première victoire de la saison"
+    ]
+  },
+  {
+    "titre": "Gicquel et Delrue s’inclinent en finale mixte de badminton",
+    "texte": "La paire française a été battue 16-21, 9-21 par les Chinois Feng Yan Zhe et Huang Dong Ping en finale des Finals, ne décrochant ainsi aucun titre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T12:33:27+00:00",
+    "titres_sources": [
+      "Badminton : pas d’or aux Finals pour Gicquel et Delrue battus en double mixte"
+    ]
   }
 ]
