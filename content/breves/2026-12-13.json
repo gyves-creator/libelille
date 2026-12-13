@@ -293,5 +293,23 @@
     "titres_sources": [
       "Badminton : pas d’or aux Finals pour Gicquel et Delrue battus en double mixte"
     ]
+  },
+  {
+    "titre": "Vol de roches lunaires d'une valeur de 21 M$ à la NASA",
+    "texte": "Il aurait été rapporté que, il y a vingt ans, des employés de la NASA ont détourné près de huit kilogrammes d’échantillons lunaires et un fragment de météorite martienne, évalués à 21 millions de dollars (≈19 M€). Ce vol, le plus spectaculaire, aurait inspiré un best‑seller.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T13:03:40+00:00",
+    "titres_sources": [
+      "Le jour où des employés de la Nasa ont dérobé pour 21 millions de dollars de roches lunaires"
+    ]
+  },
+  {
+    "titre": "Explosion d’une usine près de Belgrade fait 13 morts",
+    "texte": "Il aurait été indiqué que le bilan de l’explosion d’une usine située près de la capitale serbe serait passé à treize victimes. Les autorités avaient initialement compté onze morts et près de 1 800 blessés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T13:03:40+00:00",
+    "titres_sources": [
+      "Un nouveau bilan fait état de 13 morts après l'explosion de l'usine près de la capitale serbe"
+    ]
   }
 ]
