@@ -163,5 +163,23 @@
     "titres_sources": [
       "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »"
     ]
+  },
+  {
+    "titre": "Justice bloque la transformation du parc East Potomac en golf",
+    "texte": "La justice aurait interdit la fermeture de l’East Potomac Park, que le président Donald Trump envisage de transformer en parcours de golf haut de gamme destiné à accueillir des compétitions de haut niveau. L’administration fédérale avait sollicité cette fermeture en novembre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T09:33:29+00:00",
+    "titres_sources": [
+      "La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme"
+    ]
+  },
+  {
+    "titre": "Collectif scientifique lance la plasticologie contre le plastique",
+    "texte": "Un collectif de scientifiques aurait introduit la plasticologie, une approche humoristique destinée à illustrer les risques du plastique. Il met en scène, entre autres, le canard en plastique pour souligner la menace que représente la surconsommation de ce matériau pour l’avenir de l’humanité.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-13T09:33:29+00:00",
+    "titres_sources": [
+      "\"Plasticologie\", pour comprendre comment un canard en plastique peut menacer l’humanité"
+    ]
   }
 ]
