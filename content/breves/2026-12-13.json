@@ -461,5 +461,26 @@
     "titres_sources": [
       "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World"
     ]
+  },
+  {
+    "titre": "Quatre morts, dont une fillette, lors de tirs israéliens à Gaza",
+    "texte": "Quatre personnes, dont une fillette de sept ans, auraient été tuées par des tirs israéliens à Gaza. Ces frappes surviennent quelques jours après l'investiture du gouvernement de Gadi Eisenkot, successeur de Netanyahu.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T17:33:31+00:00",
+    "titres_sources": [
+      "Gaza : quatre morts, dont une fillette de sept ans, dans des tirs israéliens",
+      "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans"
+    ]
+  },
+  {
+    "titre": "L'UBB bat les Stormers 31-17 et décroche le bonus offensif",
+    "texte": "L'Union Bordeaux Bègles a remporté son match de la deuxième journée de la Champions Cup face aux Stormers sud-africains, 31-17, à Chaban-Delmas. Cette victoire, obtenue avec le bonus offensif, suit le nul de l'équipe à Gloucester en ouverture du tournoi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T17:33:31+00:00",
+    "titres_sources": [
+      "Rugby, Champions Cup : «L’essentiel était là, la mentalité pour aller chercher ces 5 points», souligne Yannick Bru",
+      "UBB-Stormers : revivez le succès bonifié des Girondins",
+      "Rugby, Champions Cup : longtemps accrochée, l’UBB finit par décrocher le bonus contre les Stormers"
+    ]
   }
 ]
