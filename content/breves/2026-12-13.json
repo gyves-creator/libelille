@@ -34,5 +34,23 @@
     "titres_sources": [
       "Mercedes Erra, publicitaire : « Une fois passé la frontière franco-espagnole, je n’ai plus été la même »"
     ]
+  },
+  {
+    "titre": "Gabriel Attal décrit le choc de la dissolution de l'Assemblée",
+    "texte": "Gabriel Attal a déclaré avoir été surpris en apprenant la dissolution de l'Assemblée nationale. Une série documentaire rassemble douze anciens Premiers ministres qui analysent l’équilibre du couple exécutif et dévoilent les coulisses du pouvoir.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-13T06:03:34+00:00",
+    "titres_sources": [
+      "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale"
+    ]
+  },
+  {
+    "titre": "Le « neuralese » des IA suscite des inquiétudes chez les spécialistes",
+    "texte": "Le terme « neuralese », désignant le langage interne des intelligences artificielles, inquiète les spécialistes qui redoutent une incompréhension humaine. Le dirigeant de Microsoft a souligné que ce mode de communication pourrait rendre les raisonnements des IA moins transparents et présenter des risques.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T06:03:34+00:00",
+    "titres_sources": [
+      "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes"
+    ]
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "slug": "ecologistes-vote-interne-sur-une-alliance-avec-melenchon-avant-2027",
+  "titre": "Ecologistes : vote interne sur une alliance avec Mélenchon avant 2027",
+  "chapeau": "Les adhérents du parti écologiste sont appelés à se prononcer sur une possible alliance avec Jean‑Luc Mélenchon pour la présidentielle de 2027. Le résultat, attendu dimanche matin, pourrait entraîner le retrait de Marine Tondelier comme candidate.",
+  "corps": "## Consultation interne des écologistes\nDepuis jeudi, environ douze mille membres du parti écologiste sont invités à voter sur la stratégie à adopter pour les élections présidentielles et législatives de 2027. Deux options sont proposées : maintenir une candidature autonome, incarnée jusqu’à présent par Marine Tondelier, ou se rallier à la formation La France Insoumise, dirigée par Jean‑Luc Mélenchon. Le scrutin se déroule dans un contexte de débat interne intense, chaque camp cherchant à convaincre les adhérents du bien‑fait d’une coalition ou de l’indépendance du parti.\n\n## Enjeux et contexte politique\nUne alliance avec LFI pourrait permettre aux écologistes d’unir leurs forces avec un mouvement de gauche déjà présent sur la scène nationale, augmentant ainsi leurs chances de visibilité et d’influence. En revanche, le maintien d’une candidature autonome serait perçu comme une affirmation de l’identité propre du parti, notamment sur les questions environnementales et sociales qui le distinguent. Le résultat de la consultation, qui doit être publié dimanche matin, déterminera si Marine Tondelier se retire de la course présidentielle au profit du candidat « insoumis ».\n\n## Révélations médiatiques en arrière‑plan\nLe vote interne s’inscrit également dans une période de tension médiatique. Des enquêtes publiées par Mediapart ont mis en lumière six messages antisémites partagés sur les pages Facebook du chef de file de LFI. Ces révélations ont alimenté le débat au sein du parti écologiste, certains membres exprimant des réserves quant à un rapprochement avec un leader dont les réseaux sociaux ont été critiqués.\n\n## Perspectives après le dépouillement\nQuel que soit le choix exprimé par les adhérents, la décision aura des répercussions sur la configuration de la gauche française à l’approche de la présidentielle de 2027. Une alliance pourrait redessiner les alliances électorales, tandis qu’une candidature autonome maintiendrait la singularité du parti écologiste dans le paysage politique. Le dépouillement prévu pour dimanche matin sera donc scruté de près par les observateurs nationaux.",
+  "mots_cles": [
+    "écologistes",
+    "alliance",
+    "présidentielle 2027",
+    "Jean‑Luc Mélenchon",
+    "Marine Tondelier"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-13T06:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marine_Tondelier_mars_2015_1.jpg/1280px-Marine_Tondelier_mars_2015_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Supporterhéninois",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_Tondelier_mars_2015_1.jpg",
+    "legende": "Marine Tondelier, conseillère municipal EELV d'opposition à Hénin-Beaumont, en mars 2015.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marine Tondelier mars 2015 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des Ecologistes bientôt dévoilé",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
