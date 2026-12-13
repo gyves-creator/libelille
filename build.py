@@ -659,7 +659,7 @@ def flux_et_sitemaps(actus, guides, pages, optique):
 <pubDate>{format_datetime(dt(a['publie_le']))}</pubDate><category>{e(nom_rub(a['rubrique']))}</category>
 <description>{e(a['chapeau'])}</description></item>""" for a in actus[:50])
     ecrire("/rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>{e(SITE['nom'])}</title><link>{e(absolu('/'))}</link>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/><atom:link rel="self" type="application/rss+xml" href="{e(absolu('/rss.xml'))}"/><title>{e(SITE['nom'])}</title><link>{e(absolu('/'))}</link>
 <description>{e(SITE['slogan'])}</description><language>fr-fr</language>{items}</channel></rss>""")
 
     def url_xml(u, lastmod=None):
