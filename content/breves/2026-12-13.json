@@ -350,5 +350,25 @@
     "titres_sources": [
       "Voiture autonome : l’IA prend le volant"
     ]
+  },
+  {
+    "titre": "Le nouveau ministre israélien de la diplomatie promet un virage",
+    "texte": "Yaïr Lapid, nouveau ministre des Affaires étrangères d’Israël, a annoncé un changement d’approche face aux violences en Cisjordanie et à la crise à Gaza. Il a qualifié les agresseurs de criminels, sort des Gazaouis de tragédie humaine, et exclu la création d’un État palestinien prochainement.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T14:33:25+00:00",
+    "titres_sources": [
+      "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+      "En Israël, Yaïr Lapid, le nouveau chef de la diplomatie promet une nouvelle approche et déplore les violences en Cisjordanie"
+    ]
+  },
+  {
+    "titre": "Le FLNKS soutient Jean‑Luc Mélenchon pour la présidentielle 2027",
+    "texte": "Le Front de libération nationale kanak et socialiste a officialisé son appui à Jean‑Luc Mélenchon lors de son congrès du 12 décembre. Le mouvement espère ainsi que la victoire du candidat de LFI conduira à l’indépendance de la Nouvelle‑Calédonie d’ici 2028.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-13T14:33:25+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du Parti socialiste et misent sur Jean-Luc Mélenchon",
+      "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle"
+    ]
   }
 ]
