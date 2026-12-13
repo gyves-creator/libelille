@@ -236,5 +236,24 @@
     "titres_sources": [
       "Trois ministères victimes de cyberattaques, dont Bercy une nouvelle fois"
     ]
+  },
+  {
+    "titre": "État accorde un prêt de 4 M€ à Duralex pour soutenir sa relance",
+    "texte": "L’État, via Bpifrance, octroie à Duralex un prêt de quatre millions d’euros pour soutenir la reprise de l’entreprise. Le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui reprend la société par sa holding Tomé.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-13T11:33:28+00:00",
+    "titres_sources": [
+      "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+      "L'Etat va accorder un prêt de quatre millions d'euros à l'entreprise Duralex"
+    ]
+  },
+  {
+    "titre": "Tensions chez DC Studios entre dirigeants et réalisateur sur l’utilisation du Batman",
+    "texte": "James Gunn et Peter Safran, co-dirigeants, ont envisagé d’intégrer le Batman de Robert Pattinson dans des projets Superman, ce qui a provoqué la colère de Matt Reeves, réalisateur de The Batman.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T11:33:28+00:00",
+    "titres_sources": [
+      "Guerre froide chez DC : James Gunn voulait absorber le Batman de Robert Pattinson, Matt Reeves a vu rouge"
+    ]
   }
 ]
