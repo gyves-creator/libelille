@@ -1,0 +1,33 @@
+{
+  "slug": "natacha-polony-lance-officiellement-sa-candidature-a-l-election-presidentielle-2",
+  "titre": "Natacha Polony lance officiellement sa candidature à l'élection présidentielle 2027",
+  "chapeau": "La journaliste Natacha Polony a annoncé sa participation à la présidentielle de 2027 lors d'un premier meeting à Paris. Elle a dénoncé la « disparition du bien commun » et s'est présentée comme la porteuse d'une « civilisation à la française ».",
+  "corps": "## Un premier pas officiel dans la campagne\nLe samedi dernier, la journaliste Natacha Polony a tenu son premier rassemblement de campagne à Paris, marquant ainsi le lancement de son projet de candidature à l'élection présidentielle prévue en 2027. L'événement, ouvert aux soutiens et aux médias, a permis à la candidate de présenter les grandes lignes de son programme et d'affirmer son positionnement dans le paysage politique.\n\n## Un discours centré sur le bien commun\nAu cours de son intervention, Polony a déclaré être « la candidate de cette civilisation à la française », soulignant ainsi son attachement à des valeurs qu'elle juge essentielles pour la France. Elle a également exprimé son inquiétude face à ce qu'elle qualifie de « disparition du bien commun », appelant à un renouveau de la solidarité et de l'intérêt collectif. Aucun détail supplémentaire sur les mesures envisagées n'a été fourni dans le compte rendu disponible.\n\n## Absence de réactions officielles à ce stade\nAucun autre acteur politique n'a immédiatement commenté la prise de parole de Polony. Les instances de la campagne n'ont pas publié de réponses ou de critiques, et aucune organisation n'a encore annoncé un soutien officiel. Le déroulement de la campagne et les positions précises de la candidate resteront à suivre au fur et à mesure que les échéances électorales s'approchent.\n\n## Le contexte de la présidentielle 2027\nL'élection présidentielle française de 2027 s'inscrit dans le cadre habituel du mandat de cinq ans, avec une première tournée de campagne qui débute généralement plusieurs mois avant le premier tour de vote. Les modalités d'inscription sur les listes électorales, les dates de vote et les procédures de dépouillement sont détaillées sur le site officiel du service public. Les candidats doivent respecter les exigences légales relatives à la déclaration de leurs candidatures et à la collecte de signatures de soutiens.\n\nCette première apparition publique de Natacha Polony dans la course à la présidence constitue un élément supplémentaire du paysage électoral, dont l'évolution sera observée par les électeurs et les analystes au cours des prochains mois.",
+  "mots_cles": [
+    "Natacha Polony",
+    "élection présidentielle 2027",
+    "candidature",
+    "bien commun",
+    "Paris"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-13T05:03:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Georges Biard",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
+    "legende": "Natacha Polony au festival de Cannes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Natacha Polony Cannes 2015.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+      "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
