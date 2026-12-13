@@ -519,5 +519,24 @@
     "titres_sources": [
       "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC"
     ]
+  },
+  {
+    "titre": "Handball féminin : la France perd 23-22 contre l’Allemagne",
+    "texte": "Les Bleues ont été battues 23-22 par l’Allemagne dimanche, subissant ainsi leur première défaite du tournoi. Elles conservent toutefois leurs chances de se qualifier pour les demi-finales.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T19:02:47+00:00",
+    "titres_sources": [
+      "Euro de handball (F) : les Bleues subissent leur première défaite du tournoi face à l’Allemagne",
+      "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball"
+    ]
+  },
+  {
+    "titre": "Lille : Ancelotti justifie l'exclusion d'Ethan Mbappé",
+    "texte": "Davide Ancelotti a indiqué que l’écart d’Ethan Mbappé du groupe du LOSC faisait suite à la défaite 2-0 contre Lorient. Il a toutefois souligné sa confiance envers le jeune attaquant.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T19:02:47+00:00",
+    "titres_sources": [
+      "Ligue 1 : Davide Ancelotti explique la mise à l’écart d’Ethan Mbappé au LOSC"
+    ]
   }
 ]

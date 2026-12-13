@@ -1,0 +1,32 @@
+{
+  "slug": "les-partis-accusent-les-algorithmes-des-reseaux-sociaux-d-inverser-la-balance-el",
+  "titre": "Les partis accusent les algorithmes des réseaux sociaux d’inverser la balance électorale",
+  "chapeau": "À l'approche de l'élection présidentielle de 2027, chaque formation politique affirme que les algorithmes des plateformes numériques favorisent l'opposition. Cette perception s'inscrit dans un climat de méfiance généralisée envers les médias en ligne pendant la campagne.",
+  "corps": "## Une plainte commune à tous les bords\n\nÀ l’issue de la première moitié de la campagne, les responsables des principaux partis ont exprimé, de façon récurrente, leur conviction que les algorithmes qui régissent la diffusion des contenus sur les réseaux sociaux désavantagent leurs messages. Cette accusation, formulée tant par la droite que par la gauche, repose sur l’observation d’une moindre visibilité des publications officielles et d’une plus grande diffusion des contenus provenant de l’adversaire.\n\n## Le rôle des algorithmes dans la visibilité des contenus\n\nLes plateformes numériques utilisent des systèmes automatisés pour sélectionner les publications présentées aux utilisateurs, en s’appuyant sur des critères d’engagement, de pertinence et de personnalisation. Aucun parti ne dispose d’un accès direct aux paramètres exacts de ces algorithmes, ce qui alimente les doutes quant à leur impartialité. Les critiques avancent que les mécanismes de recommandation peuvent, de façon non intentionnelle, amplifier les messages qui suscitent davantage de réactions, souvent ceux provenant de l’opposition.\n\n## Réactions des acteurs institutionnels\n\nLes responsables de la campagne ont demandé davantage de transparence de la part des géants du numérique, tout en réclamant la mise en place de mesures visant à garantir une répartition équitable du trafic d’information. Aucun communiqué officiel n’a confirmé ou infirmé ces allégations, et les plateformes concernées n’ont pas encore publié de réponse détaillée.\n\n## Contexte électoral et enjeux médiatiques\n\nL’élection présidentielle de 2027 s’inscrit dans un contexte où les médias en ligne occupent une place centrale dans la stratégie de communication des candidats. La méfiance envers les algorithmes s’ajoute aux préoccupations habituelles liées à la désinformation et à la manipulation de l’opinion publique. Cette situation rappelle les débats précédents où chaque campagne a pointé du doigt les réseaux sociaux comme facteur de désavantage, sans qu’une preuve concrète ne soit généralement avancée.\n\nEn l’absence de données publiques précises, il demeure difficile de quantifier l’impact réel de ces systèmes automatisés sur la visibilité des messages politiques. Le débat reste donc largement théorique, mais il souligne la nécessité d’un dialogue continu entre les acteurs politiques et les plateformes numériques afin d’assurer un cadre équitable pour la diffusion de l’information pendant les périodes électorales.",
+  "mots_cles": [
+    "algorithmes",
+    "réseaux sociaux",
+    "élection présidentielle",
+    "campagne électorale"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-13T19:02:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Social_media_collection_2020s.png/1280px-Social_media_collection_2020s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ibrahim.ID",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Social_media_collection_2020s.png",
+    "legende": "Social media collection icons in 2020s",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Social media collection 2020s.png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
