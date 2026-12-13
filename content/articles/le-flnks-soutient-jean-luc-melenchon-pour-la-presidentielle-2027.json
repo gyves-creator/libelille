@@ -1,0 +1,37 @@
+{
+  "slug": "le-flnks-soutient-jean-luc-melenchon-pour-la-presidentielle-2027",
+  "titre": "Le FLNKS soutient Jean‑Luc Mélenchon pour la présidentielle 2027",
+  "chapeau": "Le Front de libération nationale kanak et socialiste (FLNKS) a officialisé son appui à Jean‑Luc Mélenchon lors d’un congrès le 12 décembre 2026. Cette décision s’inscrit dans la perspective d’une indépendance de la Nouvelle‑Calédonie prévue pour 2028.",
+  "corps": "## Soutien officiel du FLNKS à Jean‑Luc Mélenchon\nLe congrès du FLNKS, tenu le samedi 12 décembre 2026, a abouti à une résolution qui place le leader de La France Insoumise, Jean‑Luc Mélenchon, comme candidat soutenu par le mouvement indépendantiste calédonien. Cette décision a été présentée comme le fruit d’une dynamique portée par une nouvelle génération de militants au sein du FLNKS. Le texte adopté lors du congrès indique clairement que le parti mise désormais sur le programme de Mélenchon pour porter ses revendications à l’échelle nationale. Des membres historiques du mouvement ont exprimé des critiques à l’égard de ce revirement d’alliance, soulignant des divergences de vues internes.\n\n## Objectifs d’indépendance et contexte politique\nLe FLNKS a rappelé que son soutien à Mélenchon s’inscrit dans le cadre d’un projet plus large visant à obtenir l’indépendance de la Nouvelle‑Calédonie d’ici 2028. Le mouvement considère que la présence d’un candidat favorable à la décolonisation dans la course présidentielle peut renforcer la visibilité de la cause kanak au sein du débat public français. Cette ambition s’appuie sur les accords de Nouméa, qui prévoient des référendums d’autodétermination, et sur les précédents scrutins où la population calédonienne a exprimé son souhait d’autonomie ou d’indépendance.\n\n## Réactions et perspectives\nLes critiques internes au FLNKS soulignent le risque d’une fragmentation du mouvement, certains anciens dirigeants estimant que le soutien à un parti national pourrait diluer les revendications spécifiques du FLNKS. Le parti, quant à lui, affirme que l’alliance avec Mélenchon vise à créer un levier politique supplémentaire pour faire avancer le processus d’indépendance. Aucun autre parti ou candidat n’a été mentionné comme bénéficiaire de ce soutien. Les électeurs calédoniens inscrits sur les listes électorales françaises devront se rendre aux urnes le jour de l’élection présidentielle, conformément aux modalités disponibles sur le site officiel du service public.",
+  "mots_cles": [
+    "FLNKS",
+    "Jean‑Luc Mélenchon",
+    "indépendance Nouvelle‑Calédonie",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-13T15:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tombe_d%27%C3%89loi_Machoro.jpg/1280px-Tombe_d%27%C3%89loi_Machoro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Godin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tombe_d%27%C3%89loi_Machoro.jpg",
+    "legende": "Tombe d'Éloi Machoro à la tribu de Nakety, commune de Canala, Nouvelle-Calédonie (2019).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tombe d'Éloi Machoro.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du Parti socialiste et misent sur Jean-Luc Mélenchon",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+      "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

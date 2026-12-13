@@ -1,0 +1,38 @@
+{
+  "slug": "le-pere-de-marion-wagon-sollicite-un-decret-macron-pour-integrer-l-adn-de-sa-fil",
+  "titre": "Le père de Marion Wagon sollicite un décret Macron pour intégrer l’ADN de sa fille au fichier national",
+  "chapeau": "Michel Wagon, père de la jeune disparue en 1996, interpelle le président Emmanuel Macron afin que la loi prévoyant l’enregistrement des empreintes génétiques des victimes de crimes non élucidés soit appliquée. Il réclame la création d’un décret d’application pour intégrer l’ADN de sa fille au fichier national automatisé.",
+  "corps": "## Un appel direct au chef de l’État\nDans le cadre d’un entretien accordé à la presse régionale, Michel Wagon a exprimé son mécontentement face à l’absence de mise en œuvre d’un dispositif législatif destiné à recenser les empreintes génétiques des victimes de crimes non résolus. Il a rappelé que la loi, adoptée il y a plusieurs années, prévoit précisément l’insertion de ces données dans un fichier national automatisé, mais que le texte d’application n’a toujours pas été publié. Confronté à ce vide juridique, le père de la jeune disparue a décidé de solliciter directement le président de la République, Emmanuel Macron, pour qu’il signe le décret nécessaire.\n\n## Le contexte juridique et les enjeux de l’ADN\nLe dispositif visé par le père Wagon s’inscrit dans une politique plus large de lutte contre les affaires non élucidées. En France, un fichier national automatisé des empreintes génétiques a été créé pour faciliter les investigations, notamment en matière de crimes graves. La loi prévoit que les victimes de crimes non résolus puissent voir leurs données génétiques consignées, afin d’éventuellement les comparer aux profils relevés lors de nouvelles enquêtes. Cependant, l’absence de décret d’application empêche concrètement cette inscription, laissant les familles dans l’attente d’une avancée technique qui pourrait, selon les autorités, contribuer à résoudre des affaires anciennes.\n\n## Une démarche qui souligne la persistance de la disparition\nMarion Wagon, disparue en 1996, demeure aujourd’hui une affaire non élucidée. Le souhait de son père d’ajouter l’ADN de sa fille au fichier national reflète la volonté de nombreuses familles de victimes de profiter des outils modernes de criminalistique. En l’absence de décret, les autorités ne peuvent pas procéder à cette intégration, ce qui limite les possibilités de recoupement avec d’éventuels relevés futurs. Le recours à la plus haute autorité, le président de la République, témoigne de la frustration ressentie face à un dispositif législatif qui, bien que prévu, reste inactif.\n\n## Perspectives et attentes\nMichel Wagon a indiqué qu’il se tient à la disposition du gouvernement pour fournir les éléments nécessaires à l’inclusion de l’ADN de sa fille dans le fichier. Il espère qu’un décret d’application sera rapidement signé, permettant ainsi de mettre en pratique la loi et d’ouvrir, potentiellement, de nouvelles pistes d’enquête. Cette demande s’inscrit dans un débat plus large sur l’efficacité des bases de données génétiques et leur rôle dans la résolution de crimes anciens, un sujet qui continue d’alimenter les discussions au sein des instances judiciaires et politiques.",
+  "mots_cles": [
+    "Marion Wagon",
+    "ADN",
+    "décret",
+    "fichier national",
+    "disparition"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-13T15:03:37+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Marion_Cty%2C_Iowa_Farmer_w_mule_drawn_wagon%2C_1920s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Late grandfather of JGKlein , inherited by father of JGKlein , used with permission",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marion_Cty,_Iowa_Farmer_w_mule_drawn_wagon,_1920s.jpg",
+    "legende": "Iowa farmer driving mule-drawn wagon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marion Cty, Iowa Farmer w mule drawn wagon, 1920s.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Disparition de Marion Wagon : le père demande à Emmanuel Macron l’intégration de l’ADN de sa fille au fichier national automatisé des empreintes génétiques",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/13/disparition-de-marion-wagon-le-pere-demande-a-emmanuel-macron-l-integration-de-l-adn-de-sa-fille-au-fichier-national-automatise-des-empreintes-genetiques_6821360_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
