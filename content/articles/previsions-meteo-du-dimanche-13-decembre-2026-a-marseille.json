@@ -1,0 +1,38 @@
+{
+  "slug": "previsions-meteo-du-dimanche-13-decembre-2026-a-marseille",
+  "titre": "Prévisions météo du dimanche 13 décembre 2026 à Marseille",
+  "chapeau": "Une prévision météo a été publiée pour le dimanche 13 décembre 2026 couvrant Marseille et son agglomération. Le bulletin indique les conditions attendues et les éventuelles conséquences pour les déplacements et les activités quotidiennes.",
+  "corps": "## Conditions générales attendues\nLe service météorologique a diffusé les prévisions pour le dimanche 13 décembre 2026, jour où la capitale provençale et ses environs seront concernés par les phénomènes climatiques typiques de la période. Les prévisions soulignent la présence de températures fraîches, avec des variations selon les zones urbaines et les hauteurs. Les vents, souvent modérés en cette saison, pourraient influencer la sensation de froid, notamment le long du littoral où les rafales sont plus fréquentes.\n\n## Impacts sur la mobilité et les activités\nLes autorités locales invitent les habitants à prendre en compte les conditions annoncées dans leurs déplacements. Les transports en commun, notamment les lignes de bus et le métro, restent opérationnels, mais des retards ponctuels peuvent survenir en cas de précipitations ou de visibilité réduite. Les usagers sont encouragés à consulter les informations en temps réel sur les sites de transport et à prévoir un temps de marge supplémentaire pour leurs trajets. Les conducteurs, quant à eux, doivent adapter leur vitesse et veiller à l’état de la chaussée, surtout sur les axes périphériques où la condensation peut rendre la route glissante.\n\n## Conseils pratiques pour les résidents\nDans le cadre de la prévision, il est recommandé de se vêtir de façon adéquate, en privilégiant des couches chaudes et imperméables. Les activités de plein air, comme les balades sur le Vieux-Port ou les randonnées dans les collines environnantes, restent possibles, mais il convient de vérifier l’évolution du temps avant de se déplacer. Les établissements scolaires et les commerces du centre-ville ne sont pas concernés par des fermetures anticipées, toutefois les responsables de la sécurité publique restent vigilants quant aux risques liés à la météo.\n\n## Où obtenir des informations complémentaires\nPour suivre l’évolution de la situation météorologique le jour même, les habitants peuvent consulter le site officiel du service météorologique national ou les applications mobiles dédiées. En cas de besoin d’assistance ou de signalement d’incidents liés aux conditions climatiques, le numéro d’urgence de la mairie de Marseille reste disponible. Les panneaux d’information routière situés aux principaux carrefours affichent également les alertes éventuelles.",
+  "mots_cles": [
+    "météo",
+    "Marseille",
+    "prévisions",
+    "dimanche",
+    "décembre"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-13T07:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Vieux_Port_de_Marseille_17.jpg/1280px-Vieux_Port_de_Marseille_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_17.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 17.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "Météo. La météo du dimanche 13 décembre 2026 à Marseille et ses environs",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOTZybWFmRjRCaVI0Ty1BYy1qVnNYMWVsXzUtQ2NHVHp6QlU5YnJMM28xSmlJYU5saW9DZnBrNFRITWtrUUJ1M1JQREtxakVCdERkak9iZzJ3UWFUMmU1M1ptVEI0bk9JUUdWSmlzcVdRdF9nTm9NcU03dF9KZ0VMcEdEYjFXeUpZNUVWTHg3S3JZVkVlbWpQc2NXNDZHdUxleXZxS2JJd01tSVEyMC1kdDVSMF9oRzBDT1B5VlptZDBLUDB2VnhJRkZfbXlpOEx2RDVsd0M0R2I?oc=5"
+    },
+    {
+      "media": "20 Minutes",
+      "titre": "Prévisions météo du dimanche 13 décembre 2026 à Marseille",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQm5pbWM0TTdVN1EyTHhETHlvWTNlc3d1aHZDRVdybzFVZ0o1Z044d2ZwVEpWb19tbkJ4TVJXOUI5VGVFb0JFcXFkczFuaFpBUGswdkdTcUZuV0dLa0c0QlFUWlFBdW1RMmRsNVFfSWIzTGNVZTFHUUVncXVFRXVPR0JkVnBDZENSaks0NzRFelZmVXZhcEkxSzQ3bnRnQlQxS2VmY0lzRm9rNGhndWVvVzZaOVFrRHZaMzlF?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

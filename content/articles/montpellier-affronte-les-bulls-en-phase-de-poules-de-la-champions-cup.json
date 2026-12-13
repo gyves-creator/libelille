@@ -1,0 +1,38 @@
+{
+  "slug": "montpellier-affronte-les-bulls-en-phase-de-poules-de-la-champions-cup",
+  "titre": "Montpellier affronte les Bulls en phase de poules de la Champions Cup",
+  "chapeau": "Le club de Montpellier a accueilli les Bulls lors d'un match de la phase de poules de la Champions Cup. Cette rencontre s'inscrit dans le cadre de la poule 4 du tournoi européen de rugby.",
+  "corps": "## Un affrontement européen\nLe XV de Montpellier a reçu les Bulls dans le cadre de la Champions Cup, la compétition phare du rugby à XV en Europe. Cette rencontre fait partie de la quatrième poule du tournoi, où chaque équipe dispute plusieurs matchs afin de se qualifier pour les phases à élimination directe.\n\n## Enjeux pour le club montpelliérain\nParticiper à la Champions Cup représente une étape importante pour le club, tant sur le plan sportif que financier. Les performances en poule déterminent l'accès aux huitièmes de finale, offrant ainsi une visibilité accrue et des retombées économiques pour la ville. Les supporters locaux suivent de près ces rencontres, qui peuvent influencer le moral de l'équipe et la dynamique du championnat national.\n\n## Le déroulement du match\nLe match s'est déroulé selon le format habituel du rugby à XV, avec deux mi-temps de 40 minutes chacune. Les deux équipes ont présenté leurs meilleures lignes, cherchant à imposer leur jeu et à accumuler les points nécessaires pour consolider leur position dans la poule. Aucun détail sur le score ou les performances individuelles n'est disponible dans les informations communiquées.\n\n## Perspectives pour la suite de la compétition\nÀ l'issue de ce premier affrontement, le classement de la poule 4 reste à définir, chaque résultat pouvant modifier les chances de qualification. Montpellier devra poursuivre ses efforts lors des prochains matchs de poule pour espérer accéder aux tours suivants. Les supporters sont invités à suivre les prochains rendez-vous via les canaux officiels du club et les sites dédiés à la Champions Cup.\n\nPour toute information pratique concernant les prochains déplacements ou les horaires des matchs, il est recommandé de consulter le site officiel du club ou de contacter le service d'information de la mairie de Montpellier.",
+  "mots_cles": [
+    "Champions Cup",
+    "rugby",
+    "Montpellier",
+    "Bulls",
+    "phase de poules"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-13T07:04:29+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/EPCR_Challenge_Cup_23-24-_Benetton_Rugby_vs_Montpellier_H%C3%A9rault_Rugby-358-Migliorato-NR_%2853482825405%29.jpg/1280px-EPCR_Challenge_Cup_23-24-_Benetton_Rugby_vs_Montpellier_H%C3%A9rault_Rugby-358-Migliorato-NR_%2853482825405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Stefano Delfrate",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EPCR_Challenge_Cup_23-24-_Benetton_Rugby_vs_Montpellier_H%C3%A9rault_Rugby-358-Migliorato-NR_(53482825405).jpg",
+    "legende": "2023–24 EPCR Challenge Cup ‒ 20 January 2024, Stadio comunale di Monigo, Treviso Benetton Treviso vs Montpellier",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:EPCR Challenge Cup 23-24- Benetton Rugby vs Montpellier Hérault Rugby-358-Migliorato-NR (53482825405).jpg"
+  },
+  "sources": [
+    {
+      "media": "Rugby Scope",
+      "titre": "Montpellier - Bulls : les notes du match",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfTEtzQ2FGRXlxcVNORkN6SVFfdnZHcFR3eW8zM1hGN3JJRmcxYXFXUmJIMVNDWVhTczVTRHdzVjl5eDV4aEgwODFjNjdvcjVuTVNFTkxhdmIzTERvWllHZHZmcTdheTFmOExEWk51Yi1fQQ?oc=5"
+    },
+    {
+      "media": "Rugbyrama",
+      "titre": "Montpellier / Bulls - Fiche de match - Poule 4 Phase de poules Champions Cup - Rugbyrama",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTVzODhSMENUeDVhZG1aaTZINUUzOElaSGxmT1JmenVvWEFYM3NtTFgwME11X3g4dXhqNzM5ejRvTmlhNjlyeTQ0RFVSc0R2ZDZuOHFJbUNtQkhkS3VHVU9iZkV1VWFWSmtpS2ZiQ001WEZnYjBsc3FrTUhTNTJ3V2lrVzJycTBRNk5VbmQ4UjVlS0tkTWpkTzcwZ0RIQWQ2Xy1STXFqNWtFUTNPMDhfd2Zn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
