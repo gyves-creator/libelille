@@ -217,5 +217,24 @@
     "titres_sources": [
       "Rugby : le Bayonnais Rouane Sioné exclu après deux coups de tête pour son premier match chez les pros"
     ]
+  },
+  {
+    "titre": "Biathlètes dénoncent huées du public français à Grand-Bornand",
+    "texte": "Deux biathlètes auraient dénoncé des huées et sifflements de la part d’une partie du public français lors de l’épreuve de Coupe du monde à Grand-Bornand, le 12 décembre. Ils auraient indiqué que ces réactions les avaient dérangés pendant leurs tirs.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T11:03:36+00:00",
+    "titres_sources": [
+      "Biathlon : «Décevant de la part du public français», des huées et des sifflets au Grand-Bornand contre des athlètes étrangers ?",
+      "«C’est agaçant de se faire huer après un tir» : deux biathlètes se plaignent du comportement du public français au Grand-Bornand"
+    ]
+  },
+  {
+    "titre": "Trois ministères touchés par des cyberattaques, Bercy à nouveau",
+    "texte": "Trois ministères, dont le Trésor, auraient subi des cyberattaques, les services informatiques de la direction du Trésor ayant été mis hors ligne à titre préventif pendant les investigations. L’incident soulignerait la persistance des menaces numériques contre les administrations françaises.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-13T11:03:36+00:00",
+    "titres_sources": [
+      "Trois ministères victimes de cyberattaques, dont Bercy une nouvelle fois"
+    ]
   }
 ]

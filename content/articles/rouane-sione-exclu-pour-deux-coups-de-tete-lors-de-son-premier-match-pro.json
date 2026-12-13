@@ -1,0 +1,33 @@
+{
+  "slug": "rouane-sione-exclu-pour-deux-coups-de-tete-lors-de-son-premier-match-pro",
+  "titre": "Rouane Sioné exclu pour deux coups de tête lors de son premier match pro",
+  "chapeau": "Le talonneur du Bayonnais, Rouane Sioné, a été renvoyé aux vestiaires après avoir donné deux coups de tête à un joueur d'Ulster. L'incident s'est produit lors de son premier match en professionnel, le samedi 12 décembre.",
+  "corps": "## Un début de carrière marqué par une sanction\nLe premier passage de Rouane Sioné dans le rang des professionnels a été interrompu prématurément. En plein regroupement, le talonneur a été accusé d'avoir porté deux coups de tête à un adversaire de l'équipe d'Ulster, ce qui a entraîné son exclusion du terrain et son renvoi aux vestiaires. L'arbitre a ainsi appliqué la règle qui sanctionne les gestes de violence physique, notamment les coups de tête, considérés comme dangereux pour la sécurité des joueurs.\n\n## Le cadre de l'incident\nL'affrontement s'est déroulé lors du match opposant le Bayonnais à l'Ulster, un club de la ligue irlandaise. La rencontre, qui a eu lieu le samedi 12 décembre, était la première pour Sioné en tant que professionnel. Le poste de talonneur, qu'il occupe, implique une présence constante dans les phases de ruck et de maul, où les contacts sont fréquents et intenses. C'est précisément dans ce type de regroupement que les deux coups de tête ont été commis.\n\n## Conséquences disciplinaires\nL'exclusion immédiate du terrain constitue la première mesure disciplinaire prise par l'arbitre. Selon les règles du rugby, un tel geste peut également donner lieu à une suspension supplémentaire après examen du comité de discipline, bien que les détails de toute sanction future n'aient pas encore été communiqués. L'incident souligne la vigilance des officiels quant au respect des normes de conduite sur le terrain.\n\n## Réaction du club et perspectives\nLe Bayonnais, club de la ville de Bayonne, n'a pas encore publié de commentaire officiel sur les suites de l'incident. Aucun autre joueur n'a été signalé comme impliqué, et le match s'est poursuivi après l'exclusion de Sioné. Cette première expérience professionnelle restera marquée par cet épisode, et il appartiendra au joueur et à son encadrement de gérer les retombées sportives et disciplinaires.\n\nLe rugby, sport de contact où la sécurité des participants est primordiale, prévoit des sanctions strictes pour les actes violents. L'affaire Rouane Sioné s'inscrit ainsi dans le cadre des mesures prises pour préserver l'intégrité du jeu.",
+  "mots_cles": [
+    "Rugby",
+    "exclusion",
+    "coup de tête",
+    "talonneur",
+    "Bayonnais"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-13T11:03:29+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Stade%2C_Hansehafen_--_2018_--_2961.jpg/1280px-Stade%2C_Hansehafen_--_2018_--_2961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stade,_Hansehafen_--_2018_--_2961.jpg",
+    "legende": "Hanse harbour, Stade , Lower Saxony , Germany",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Stade, Hansehafen -- 2018 -- 2961.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Rugby : le Bayonnais Rouane Sioné exclu après deux coups de tête pour son premier match chez les pros",
+      "url": "https://www.lefigaro.fr/sports/rugby/rugby-le-bayonnais-rouane-sione-exclu-apres-deux-coups-de-tete-pour-son-premier-match-chez-les-pros-20261213"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
