@@ -331,5 +331,24 @@
       "Foot : sifflé et insulté à Amiens, Wissam Ben Yedder répond par une célébration provocatrice",
       "Ligue 3 : sifflé et insulté, Wissam Ben Yedder provoque le public d'Amiens"
     ]
+  },
+  {
+    "titre": "Zelensky rappelle que la Russie est l'agresseur avant le G20",
+    "texte": "Le président ukrainien aurait publié sur les réseaux sociaux un appel à ne pas oublier que la Russie est l’agresseur, à la veille du sommet du G20. Il n’a pas été convié à la réunion de Miami, tandis que le chef russe devrait participer par visioconférence.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T14:03:33+00:00",
+    "titres_sources": [
+      "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+      "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle le G20 à ne « pas oublier » que la Russie est l’agresseur"
+    ]
+  },
+  {
+    "titre": "Vote décisif sur la voiture autonome prévu à Bruxelles le 15 décembre",
+    "texte": "Un vote majeur concernant le statut de la voiture autonome devrait avoir lieu le 15 décembre à Bruxelles. Cette échéance est annoncée dans le cadre d’un partenariat avec le magazine Sciences et Avenir.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T14:03:33+00:00",
+    "titres_sources": [
+      "Voiture autonome : l’IA prend le volant"
+    ]
   }
 ]
