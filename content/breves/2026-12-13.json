@@ -145,5 +145,23 @@
     "titres_sources": [
       "PSG-Paris FC : une option de plus avec Ndjantou, Thiago Silva honoré, un PFC trop timide… Coups de cœur et coups de griffe"
     ]
+  },
+  {
+    "titre": "Un combattant finlandais emprisonné du Burkina à la Russie",
+    "texte": "Selon les autorités, Daniel Grekin, né en Estonie en 1972 et résidant en Finlande, aurait combattu pour l'Ukraine fin 2022 avant de se rendre au Burkina Faso où il aurait été arrêté. Détenteur d’un passeport russe, il aurait ensuite été transféré en Russie et condamné.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T09:03:33+00:00",
+    "titres_sources": [
+      "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine"
+    ]
+  },
+  {
+    "titre": "Daniel Gros incite l’Europe à tirer les leçons de l’affaire Nvidia",
+    "texte": "Dans une tribune, l’économiste Daniel Gros soutient que les États‑Unis misent davantage sur leur puissance militaire et économique que sur leur avance technologique pour dominer l’IA. Il invite l’Europe à exploiter sa maîtrise des équipements de fabrication de puces IA.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T09:03:33+00:00",
+    "titres_sources": [
+      "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »"
+    ]
   }
 ]
