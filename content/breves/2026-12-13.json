@@ -610,5 +610,23 @@
     "titres_sources": [
       "Ligue 1 : le Stade Rennais a «encore une marge forte» de progression, estime Sébastien Tambouret"
     ]
+  },
+  {
+    "titre": "Grève du RER A et des lignes L et J du Transilien, trafic perturbé",
+    "texte": "Une grève du RER A et des lignes L et J du Transilien a perturbé le trafic lundi. Les salariés protestent contre l’ouverture à la concurrence, invoquant la défense de leurs droits sociaux.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-13T20:33:25+00:00",
+    "titres_sources": [
+      "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence"
+    ]
+  },
+  {
+    "titre": "Vidéos IA parodiques envahissent la campagne présidentielle",
+    "texte": "Des vidéos générées par intelligence artificielle mettant en scène les candidats dans des situations absurdes ont accumulé des millions de vues sur les réseaux sociaux. Si elles divertissent les internautes, elles suscitent également des interrogations sur leur possible influence électorale.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T20:33:25+00:00",
+    "titres_sources": [
+      "Des vidéos générées par intelligence artificielle s'emparent de la campagne présidentielle"
+    ]
   }
 ]
