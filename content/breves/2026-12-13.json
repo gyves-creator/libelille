@@ -181,5 +181,23 @@
     "titres_sources": [
       "\"Plasticologie\", pour comprendre comment un canard en plastique peut menacer l’humanité"
     ]
+  },
+  {
+    "titre": "Meta lance Muse en France, Free dévoile kit 5G pour Freebox",
+    "texte": "Meta a lancé le service d'IA Muse en France, et Free propose un kit 5G pour la Freebox. OpenAI offre une adresse e‑mail Dotmail, Google commercialise des « minis » pour les entreprises, et Anthropic rend Claude Duet disponible dans plus de 150 pays, hors Europe.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-13T10:03:41+00:00",
+    "titres_sources": [
+      "Muse en France, Kit 5G pour Freebox et Mozart des maths – le récap tech de la semaine"
+    ]
+  },
+  {
+    "titre": "La Chine n’a pas de ligne directrice claire au Moyen‑Orient",
+    "texte": "Selon les analystes, la Chine ne disposerait pas encore d’une politique clairement définie au Moyen‑Orient. Pékin se limite à critiquer les errements de Washington dans la région, sans proposer d’une alternative cohérente.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T10:03:41+00:00",
+    "titres_sources": [
+      "« La Chine n’a toujours pas de politique claire au Moyen-Orient »"
+    ]
   }
 ]

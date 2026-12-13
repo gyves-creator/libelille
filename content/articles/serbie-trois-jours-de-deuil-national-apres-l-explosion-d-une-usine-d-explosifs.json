@@ -1,0 +1,43 @@
+{
+  "slug": "serbie-trois-jours-de-deuil-national-apres-l-explosion-d-une-usine-d-explosifs",
+  "titre": "Serbie : trois jours de deuil national après l’explosion d’une usine d’explosifs",
+  "chapeau": "Le pays a décrété un deuil national de trois jours à compter de dimanche, suite à l’explosion d’une usine d’explosifs près de Belgrade qui a fait au moins onze victimes et près de 1 800 blessés. Les autorités envisagent la possibilité d’un sabotage et la solidarité se mobilise dans les villes environnantes.",
+  "corps": "## Une explosion meurtrière dans la nuit de samedi\nDans la nuit de samedi, une déflagration d’une puissance exceptionnelle a secoué une usine d’explosifs située à la périphérie de Belgrade. Le sinistre a entraîné la mort d’au moins onze personnes, dont un pompier et une gendarme, et a laissé environ 1 800 personnes blessées, parmi lesquelles près de 180 ont dû être hospitalisées. Des dizaines de maisons voisines ont été partiellement ou totalement détruites, plongeant la zone dans le chaos.\n\n## Réactions officielles et hypothèse de sabotage\nLe ministre de l’Intérieur par intérim, Ivica Dacic, a confirmé le bilan humain et précisé que la piste d’un sabotage n’est pas exclue, sans toutefois apporter de détails supplémentaires sur les investigations en cours. Dans le même temps, le gouvernement a décrété un deuil national de trois jours, qui débute ce dimanche, afin d’honorer les victimes et de permettre à la population de se recueillir.\n\n## Mobilisation de la solidarité nationale\nFace à l’ampleur du drame, les villes situées autour de l’usine ont rapidement organisé des actions de secours et de soutien aux rescapés. Des équipes de secours, des volontaires et des associations locales se sont mobilisés pour fournir nourriture, vêtements et assistance médicale aux blessés. Les autorités locales ont également mis en place des centres d’accueil pour les familles des victimes.\n\n## Contexte et portée du drame\nLa Serbie, pays des Balkans, a connu par le passé des épisodes de violence industrielle, mais cet incident se distingue par son intensité et le nombre élevé de victimes civiles et de forces de l’ordre. L’explosion d’une usine d’explosifs soulève des questions de sécurité industrielle et de prévention des actes de sabotage, des enjeux qui seront probablement au cœur des enquêtes à venir.\n\nLe deuil national, la mobilisation de la solidarité et l’ouverture d’enquêtes sur les causes de l’explosion marquent les premiers pas d’une société qui cherche à faire face à une tragédie d’une ampleur exceptionnelle.",
+  "mots_cles": [
+    "Serbie",
+    "explosion",
+    "deuil national",
+    "usine d'explosifs",
+    "solidarité"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-13T10:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1280px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Petar Milošević",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+    "legende": "Church of Saint Sava (Belgrade, Serbia) with the monument to Karađorđe, leader of first Serbian uprising against the Turks",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Church of Saint Sava (Belgrade, Serbia).jpg"
+  },
+  "sources": [
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Serbie : deuil national de trois jours après l'explosion meurtrière",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "REPORTAGE. \"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

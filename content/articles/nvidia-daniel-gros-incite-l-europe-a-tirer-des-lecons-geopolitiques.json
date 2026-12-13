@@ -1,0 +1,33 @@
+{
+  "slug": "nvidia-daniel-gros-incite-l-europe-a-tirer-des-lecons-geopolitiques",
+  "titre": "Nvidia : Daniel Gros incite l’Europe à tirer des leçons géopolitiques",
+  "chapeau": "L’économiste Daniel Gros, dans une tribune du Monde, analyse l’affaire Nvidia et le détournement de ses puces vers la Chine. Il invite l’Europe à exploiter sa maîtrise des équipements de fabrication de microprocesseurs IA, alors que les États‑Unis misent davantage sur leur poids militaire et économique.",
+  "corps": "## Une affaire qui relance le débat géopolitique\nDans une tribune publiée dans le quotidien Le Monde, l’économiste Daniel Gros examine le scandale lié à la société américaine Nvidia, dont certaines puces destinées à l’intelligence artificielle auraient été détournées vers la Chine. Cette situation, selon lui, doit pousser les responsables européens à repenser leurs stratégies face à la compétition mondiale dans le domaine de l’IA.\n\n## Le positionnement des États‑Unis\nLe titre de la tribune souligne que, pour gagner la course à l’intelligence artificielle, les États‑Unis s’appuient davantage sur leur puissance militaire et économique que sur une supériorité technologique pure. Cette approche implique que la domination américaine repose sur des leviers de pouvoir plus larges que la seule avancée des puces.\n\n## Le rôle potentiel de l’Europe\nGros rappelle que l’Europe possède déjà une maîtrise des machines nécessaires à la fabrication des microprocesseurs destinés à l’IA. Il suggère que le continent pourrait transformer cet atout technique en un avantage géopolitique, en développant une filière souveraine capable de réduire sa dépendance aux fournisseurs extérieurs et de sécuriser ses chaînes d’approvisionnement.\n\n## Enjeux pour la souveraineté technologique\nL’auteur insiste sur le fait que la capacité à produire les équipements de lithographie et les plateformes de conception de puces constitue un facteur clé de souveraineté. En capitalisant sur ces compétences, l’Europe pourrait non seulement renforcer son autonomie dans le secteur de l’intelligence artificielle, mais aussi offrir une alternative aux modèles de domination basés sur la puissance militaire ou économique.",
+  "mots_cles": [
+    "Nvidia",
+    "intelligence artificielle",
+    "Europe",
+    "microprocesseurs",
+    "géopolitique"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-13T10:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg/1280px-Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bechology",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg",
+    "legende": "Nintendo Switch 2 NVIDIA SoC, GMLX30-A1 (Also known as Tegra T239)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nintendo Switch 2 NVIDIA SoC GMLX30-A1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
