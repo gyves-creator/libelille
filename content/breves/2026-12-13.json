@@ -648,5 +648,23 @@
       "Basket : Paris s'impose en patron sur le parquet de l’Asvel",
       "Hand : Nantes inflige au PSG sa première défaite en championnat de la saison"
     ]
+  },
+  {
+    "titre": "Des soldats ukrainiens s’engagent dans d’anciens gazoducs à Koupiansk",
+    "texte": "Il semblerait que, dans la région de Koupiansk, les troupes ukrainiennes utilisent les anciens gazoducs russo-ukrainiens pour se soustraire aux drones ennemis, avançant ainsi dans des conduits étroits. Cette tactique expose les combattants à des conditions extrêmes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-13T21:33:29+00:00",
+    "titres_sources": [
+      "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs"
+    ]
+  },
+  {
+    "titre": "Crystal Palace bat Manchester United grâce à un doublé de Mateta",
+    "texte": "Il semblerait que Jean‑Philippe Mateta ait inscrit deux buts, permettant à Crystal Palace de l’emporter sur Manchester United ce dimanche. Cette défaite accentue la crise que traverse le club anglais.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-13T21:33:29+00:00",
+    "titres_sources": [
+      "Premier League : Jean-Philippe Mateta et Crystal Palace enfoncent Manchester United"
+    ]
   }
 ]
