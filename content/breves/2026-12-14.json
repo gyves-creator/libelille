@@ -108,5 +108,23 @@
     "titres_sources": [
       "NBA : auteur de 46 points, Wembanyama rebondit vite et fort"
     ]
+  },
+  {
+    "titre": "PSG en tête du classement Ligue 1, Genesio salué par la rédaction",
+    "texte": "Le Paris Saint‑Germain occupe la première place du classement de la Ligue 1 à la mi‑saison. La rédaction souligne le rôle décisif de l’entraîneur Genesio, qualifié de faiseur de miracles, et analyse les moments forts et les faiblesses du premier semestre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T08:04:00+00:00",
+    "titres_sources": [
+      "Ligue 1 : le PSG aux commandes, Genesio faiseur de miracles, triste spectacle… Coups de cœur et coups de griffe à la trêve"
+    ]
+  },
+  {
+    "titre": "Grève massive à la SNCF perturbe l’ouverture de la ligne L en Île‑de‑France",
+    "texte": "Une grève d’envergure frappe la SNCF ce lundi matin, perturbant l’ouverture à la concurrence de la ligne L en Île‑de‑France. Les lignes J et L, qui transportent 600 000 voyageurs par jour, ainsi que certaines branches du RER A, sont concernées.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T08:04:00+00:00",
+    "titres_sources": [
+      "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France"
+    ]
   }
 ]

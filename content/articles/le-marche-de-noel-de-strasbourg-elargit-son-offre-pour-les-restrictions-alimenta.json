@@ -1,0 +1,38 @@
+{
+  "slug": "le-marche-de-noel-de-strasbourg-elargit-son-offre-pour-les-restrictions-alimenta",
+  "titre": "Le marché de Noël de Strasbourg élargit son offre pour les restrictions alimentaires",
+  "chapeau": "Le célèbre marché de Noël de Strasbourg propose désormais des alternatives adaptées aux régimes végétarien, végan, sans gluten et sans lactose. Les habitants peuvent ainsi profiter des festivités culinaires sans renoncer à leurs contraintes alimentaires.",
+  "corps": "## Une offre élargie pour tous les goûts\nLe marché de Noël strasbourgeois, connu pour ses spécialités traditionnelles comme la charcuterie, le bretzel et le fromage fondu, a intégré chaque année de nouvelles options afin de répondre aux besoins spécifiques des visiteurs. Cette évolution permet aux personnes suivant un régime végétarien ou végan, ainsi qu’à celles qui doivent éviter le gluten ou le lactose, de trouver des produits adaptés parmi les nombreux stands du centre-ville.\n\n## Quels choix sont disponibles ?\nParmi les propositions, on retrouve des plats préparés sans produits d’origine animale, des pâtisseries sans gluten et des desserts sans lactose. Les exposants mettent en avant des ingrédients locaux et de saison, tout en respectant les exigences nutritionnelles des différents régimes. Cette diversité culinaire s’inscrit dans la volonté du marché de rester inclusif et d’attirer un public toujours plus large.\n\n## Impact pour les habitants et les visiteurs\nPour les Strasbourgeois, ces alternatives signifient la possibilité de participer pleinement aux animations du marché sans contrainte. Les familles dont un membre suit un régime particulier peuvent ainsi se déplacer ensemble, profiter des animations et découvrir de nouvelles saveurs. Les commerçants, quant à eux, bénéficient d’une clientèle élargie, ce qui contribue à la vitalité économique du centre-ville pendant la période des fêtes.\n\n## Informations pratiques\nLe marché de Noël s’installe chaque décembre dans le centre historique de Strasbourg, autour des places principales de la ville. Les visiteurs sont invités à consulter le site officiel de la mairie de Strasbourg pour connaître les horaires d’ouverture, les modalités d’accès et les éventuelles mesures de sécurité. En cas de besoin d’assistance ou de renseignements complémentaires, le service d’information de la mairie reste disponible via le numéro unique de la ville.\n\nEn résumé, l’élargissement de l’offre alimentaire du marché de Noël permet à chacun de profiter des traditions festives tout en respectant ses contraintes diététiques, renforçant ainsi le caractère convivial et inclusif de l’événement.",
+  "mots_cles": [
+    "marché de Noël",
+    "Strasbourg",
+    "régimes alimentaires",
+    "vegan",
+    "sans gluten"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-14T08:03:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/March%C3%A9_de_No%C3%ABl_de_Strasbourg_ferm%C3%A9-Place_de_la_Cath%C3%A9drale-13_d%C3%A9cembre_2018_%284%29.jpg/1280px-March%C3%A9_de_No%C3%ABl_de_Strasbourg_ferm%C3%A9-Place_de_la_Cath%C3%A9drale-13_d%C3%A9cembre_2018_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ji-Elle",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:March%C3%A9_de_No%C3%ABl_de_Strasbourg_ferm%C3%A9-Place_de_la_Cath%C3%A9drale-13_d%C3%A9cembre_2018_(4).jpg",
+    "legende": "Place de la Cathédrale à Strasbourg. Marché de Noël fermé le jeudi 13 décembre 2018, à la suite de la fusillade du mardi 11 décembre.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marché de Noël de Strasbourg fermé-Place de la Cathédrale-13 décembre 2018 (4).jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Végans, végétariens, sans gluten ou lactose… Oui, vous pouvez quand même manger au marché de Noël",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS0t6ZmJmdzlYUXBzbk1CMVhCQWtGY21fdHg4SFRuUUpyXzJ0WkxhdnVLOERzeGFLSEc4c3NUMVFTaUdnbGRENUNyZUhQU3pFempHRXMxYU5uRm9adXhFekFtSE5OVWJWY3l4Q1FmUjN0LVlFX0NLNmk5YWZ2SjcyMlRIMzQtaHVLMzlXNG9QakYyaVNuajROUGU2T3p6UUVuU24xNDVuSE5CT1RsMENFeW5yaXQwLWhLMFE3aDJrcXNvS0ZNaEFlVEhZak45VmhQbUlvMjRB?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Végans, végétariens, sans gluten ou lactose… Oui, vous pouvez quand même manger au marché de Noël",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/14/vegans-vegetariens-sans-gluten-ou-lactose-oui-vous-pouvez-quand-meme-manger-au-marche-de-noel"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

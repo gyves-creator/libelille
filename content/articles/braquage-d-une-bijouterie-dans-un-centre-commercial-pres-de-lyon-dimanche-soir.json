@@ -1,0 +1,38 @@
+{
+  "slug": "braquage-d-une-bijouterie-dans-un-centre-commercial-pres-de-lyon-dimanche-soir",
+  "titre": "Braquage d’une bijouterie dans un centre commercial près de Lyon dimanche soir",
+  "chapeau": "Une bijouterie située dans un centre commercial proche de Lyon a été la cible d’un braquage dimanche soir, peu avant la fermeture du magasin. Les forces de l’ordre ont ouvert une enquête et appellent les habitants à rester vigilants.",
+  "corps": "## Un vol signalé en fin de journée\nDimanche, peu avant l’heure de fermeture habituelle, un individu ou plusieurs individus ont pénétré dans une bijouterie implantée dans un centre commercial de l’aire lyonnaise. Le magasin, spécialisé dans la vente d’articles précieux, a été la cible d’un braquage. Aucun détail supplémentaire n’a été communiqué sur le déroulement de l’incident, le nombre d’auteur·e·s ou les biens emportés.\n\n## Intervention des autorités\nLes services de police ont été immédiatement alertés et se sont rendus sur les lieux. Une enquête a été ouverte afin d’identifier les responsables et de déterminer les circonstances exactes du fait. Les enquêteurs ont procédé à des constatations sur place et recueilli les premiers témoignages, mais aucune information supplémentaire n’a été rendue publique à ce stade.\n\n## Conséquences pour les riverains\nAucun renseignement n’a été fourni concernant d’éventuelles perturbations de la circulation ou des transports en commun autour du centre commercial. Les autorités n’ont pas annoncé de déviations ou de fermetures de voies. Les habitants sont toutefois invités à rester attentifs aux communications officielles et à signaler tout comportement suspect aux services de police.\n\n## Conseils pratiques et coordonnées utiles\nDans le cadre de cette enquête, les forces de l’ordre recommandent aux riverains de ne pas hésiter à contacter le poste de police le plus proche en cas d’informations complémentaires. Le numéro national d’urgence (112) reste disponible pour toute situation nécessitant une intervention immédiate. Pour suivre l’évolution de l’enquête, les citoyens peuvent consulter le site internet de la préfecture ou celui de la police nationale.\n\nEn attendant les conclusions de l’enquête, il est conseillé aux commerçants du secteur de renforcer les mesures de sécurité habituelles et aux clients de rester vigilants lors de leurs déplacements dans le centre commercial.",
+  "mots_cles": [
+    "bijouterie",
+    "braquage",
+    "Lyon",
+    "centre commercial",
+    "enquête"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-14T08:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_%28FR69%29_-_2026-03-07_-_1.jpg/1280px-Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_%28FR69%29_-_2026-03-07_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_(FR69)_-_2026-03-07_-_1.jpg",
+    "legende": "Bus TCL de la ligne C13 à l'arrêt de bus Terrasses Presqu'île, rue Grenette, Lyon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bus TCL Ligne C13 Arrêt Bus Terrasses Presqu'île Rue Grenette - Lyon II (FR69) - 2026-03-07 - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "LYON 1ère",
+      "titre": "Près de Lyon : une bijouterie braquée ce dimanche",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlF4R1prQW9Hc3h4TVpaQnhLSjF6d1J2bmN4cmpuOWlPcjg2aTU4RXh4TnZzNy02c1FETGRkTUpKMzdDb1Zid1NuQUJBV01kWm1tWnRTNGpYZXZMdm1SeFpZYl9FSS1NZkFyYkc0Z2NRVWtsWGVBVXJKd3FsUkttX1lHOHNZVkFmU196MHBDbG1jblU?oc=5"
+    },
+    {
+      "media": "Radio SCOOP",
+      "titre": "Près de Lyon : une bijouterie braquée peu avant la fermeture dans un centre commercial",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0hDM1c2RlhRSUZQeWJHV29lWlBoM2VTWTZ4LTBxLUtidDROVmJ1X2JGWW51a1p2dE83a1NPX0FHYm80V2VsdEZYdkt0WWFIZFB3RGhHb0g2MHpncDVWMDRlUHJMTDJOZ2ctUXFENGJHRm9qUmlCOWJaV2FMQ0VwMG9Zb2Z2TUJWcHpxT3RwS0JCNEFfRG01QnJJNU9vWUF5VWY0Ukl4RTNjN29uTldWdzhWbGFseXFsU2F1ZUdIcFgyZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
