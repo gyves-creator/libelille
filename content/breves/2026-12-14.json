@@ -490,5 +490,25 @@
     "titres_sources": [
       "Plus de CDI ni de CDD : le contrat de travail unique proposé par David Lisnard pourrait-il vraiment faciliter les embauches ?"
     ]
+  },
+  {
+    "titre": "IA de santé publique et mesures d'économies dans le budget 2027",
+    "texte": "Le gouvernement prévoit de lancer, dès 2027, un assistant virtuel de santé géré par l'Assurance maladie, qui répondra aux questions sans exploiter les données personnelles. Il prévoit de réduire plusieurs avantages fiscaux et de supprimer des postes dans la fonction publique pour contenir le budget.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T19:33:44+00:00",
+    "titres_sources": [
+      "Le gouvernement veut une IA publique de conseil en santé dès 2027",
+      "Budget 2027 : Canal+ dénonce «l'hostilité persistante» du gouvernement, qui veut relever sa TVA",
+      "Baisse de l'abattement pour les retraités, suppression de postes dans la fonction publique… Comment le gouvernement compte-t-il faire des économies dans le budget 2027 ?"
+    ]
+  },
+  {
+    "titre": "Tondelier demande à Mélenchon un discours fort contre l'antisémitisme",
+    "texte": "Marine Tondelier, secrétaire nationale des écologistes, a exhorté Jean‑Luc Mélenchon à prononcer des propos percutants contre l’antisémitisme, en insistant sur l’émotion et la sincérité. Elle précise que le parti écologiste soutient désormais LFI à l’élection présidentielle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-14T19:33:44+00:00",
+    "titres_sources": [
+      "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme"
+    ]
   }
 ]
