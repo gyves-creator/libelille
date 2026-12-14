@@ -352,5 +352,25 @@
       "Interdiction des réseaux sociaux aux moins de 15 ans : la Commission européenne laisse la voie libre à la France pour appliquer son projet de loi",
       "La Commission européenne laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans"
     ]
+  },
+  {
+    "titre": "Fuite de données personnelles chez Cerballiance",
+    "texte": "Le réseau de laboratoires Cerballiance, qui regroupe 700 sites en France, aurait subi une fuite de données suite à une faille de sécurité. Les informations exposées comprendraient l’état civil, les coordonnées et le numéro de Sécurité sociale des patients, qui ont reçu un courriel d’alerte.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-14T14:33:30+00:00",
+    "titres_sources": [
+      "Cerballiance signale une fuite de données personnelles après une « faille de sécurité »",
+      "Le réseau de laboratoires Cerballiance annonce avoir été victime d'une fuite de données à cause d'une \"faille de sécurité\""
+    ]
+  },
+  {
+    "titre": "Cheslin Kolbe revient sur son contre contre Ramos",
+    "texte": "L’ailier sud-africain Cheslin Kolbe aurait expliqué, lors du podcast Boks Unpacked, les circonstances de son contre controversé sur Thomas Ramos. Ce geste, décisif lors du quart de finale de la Coupe du monde 2023 entre la France et l’Afrique du Sud, aurait marqué le match.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T14:33:30+00:00",
+    "titres_sources": [
+      "Rugby : pour la première fois depuis 2023, Cheslin Kolbe évoque son contre polémique sur Thomas Ramos",
+      "France-Afrique du Sud 2023: Cheslin Kolbe raconte son légendaire contre sur Thomas Ramos"
+    ]
   }
 ]
