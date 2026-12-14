@@ -332,5 +332,25 @@
     "titres_sources": [
       "Boulanger divise par deux le prix du Dreame Matrix10 Ultra, le robot aspirateur qui change tout seul de serpillière"
     ]
+  },
+  {
+    "titre": "Kevin Escoffier condamné à deux ans de prison avec sursis",
+    "texte": "Le navigateur Kevin Escoffier a été condamné à deux ans de prison avec sursis pour agressions sexuelles sur deux femmes, accusations formulées par quatre victimes entre 2017 et 2023. Il devra également s’abstenir de toute compétition nautique pendant deux ans.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T13:33:29+00:00",
+    "titres_sources": [
+      "Le navigateur Kevin Escoffier condamné à 2 ans de prison avec sursis pour agressions sexuelles",
+      "Le navigateur Kevin Escoffier condamné à deux ans de prison avec sursis pour des agressions sexuelles sur deux femmes"
+    ]
+  },
+  {
+    "titre": "Commission européenne autorise la France à interdire les réseaux sociaux aux moins de 15 ans",
+    "texte": "La Commission européenne a donné son accord à la France pour appliquer son projet de loi visant à interdire l’accès aux réseaux sociaux aux moins de 15 ans. Cette mesure fait suite à la révision du texte après son rejet par le Conseil constitutionnel.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-14T13:33:29+00:00",
+    "titres_sources": [
+      "Interdiction des réseaux sociaux aux moins de 15 ans : la Commission européenne laisse la voie libre à la France pour appliquer son projet de loi",
+      "La Commission européenne laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans"
+    ]
   }
 ]
