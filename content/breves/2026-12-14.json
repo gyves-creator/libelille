@@ -549,5 +549,24 @@
     "titres_sources": [
       "Rugby : l'enquête sur le transfert de Melvyn Jaminet au Stade Toulousain confiée à un juge d'instruction"
     ]
+  },
+  {
+    "titre": "Escroquerie aux cryptomonnaies démantelée, 2 600 victimes en Europe",
+    "texte": "Le parquet de Troyes aurait indiqué que 2 600 personnes, dont 600 en France, ont été touchées par une fraude liée aux cryptomonnaies. Le préjudice global serait estimé à 48 millions d’euros, dont 11 millions pour les victimes françaises.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T21:03:36+00:00",
+    "titres_sources": [
+      "Une vaste escroquerie aux cryptomonnaies démantelée, 2 600 victimes identifiées en Europe dont 600 en France",
+      "Une vaste escroquerie à l’investissement en cryptomonnaies démantelée, 2600 victimes identifiées en Europe"
+    ]
+  },
+  {
+    "titre": "Xenia Fedorova exclue de France, accusée de propagande russe",
+    "texte": "Les autorités françaises auraient expulsé Xenia Fedorova, ancienne dirigeante de RT France, au cours de l’été 2026, en la soupçonnant de diffuser la propagande du Kremlin. Elle était auparavant chroniqueuse régulière sur CNews et Europe 1.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T21:03:36+00:00",
+    "titres_sources": [
+      "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?"
+    ]
   }
 ]
