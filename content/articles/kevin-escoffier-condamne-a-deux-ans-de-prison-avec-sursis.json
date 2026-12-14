@@ -1,0 +1,37 @@
+{
+  "slug": "kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis",
+  "titre": "Kevin Escoffier condamné à deux ans de prison avec sursis",
+  "chapeau": "Le skipper breton Kevin Escoffier a été condamné à deux ans de prison avec sursis pour des faits d’agressions sexuelles. Il a également reçu une interdiction de deux ans de participer à des compétitions nautiques sportives, décision qu’il compte contester en appel.",
+  "corps": "## Détails de la condamnation\nLe tribunal a prononcé à l’encontre de Kevin Escoffier, navigateur originaire de Bretagne, une peine de deux ans d’emprisonnement avec sursis. Cette condamnation fait suite à des accusations d’attouchements à caractère sexuel. Les informations disponibles indiquent que le nombre de plaignantes varie selon les sources : l’une mentionne deux femmes, tandis qu’une autre indique quatre victimes. Au-delà de la peine de prison, le jugement impose à Escoffier une interdiction d’une durée de deux ans de prendre part, en tant que marin ou organisateur, à toute compétition nautique sportive.\n\n## Réactions et suite du procès\nImmédiatement après le prononcé du verdict, Kevin Escoffier a annoncé son intention de faire appel de la décision. Aucun détail supplémentaire n’a été fourni quant aux arguments qui seront présentés lors de la procédure d’appel. L’interdiction sportive, qui touche directement la carrière du skipper, s’appliquera dès la notification du jugement. Aucun autre commentaire officiel n’a été publié par les autorités judiciaires ou sportives à ce stade.\n\n## Contexte du sportif\nKevin Escoffier est connu dans le milieu de la voile pour ses participations à des courses d’environnements exigeants, notamment des régates offshore. Son parcours, jusque‑là marqué par des performances reconnues, est désormais interrompu par la décision judiciaire. La suspension de deux ans de toute activité compétitive représente une mesure disciplinaire courante dans le sport lorsqu’un athlète est reconnu coupable d’infractions graves, afin de protéger l’intégrité des compétitions et la sécurité des participants.\n\nLes procédures d’appel en matière pénale en France permettent à la personne condamnée de solliciter la révision du jugement devant une cour d’appel. La durée de l’examen dépendra du calendrier judiciaire et des éléments présentés par la défense. En attendant le résultat de cet appel, la peine de prison reste suspendue, conditionnée à l’absence de nouveaux faits incriminants pendant la période d’exécution de la sanction.",
+  "mots_cles": [
+    "Kevin Escoffier",
+    "condamnation",
+    "agressions sexuelles",
+    "interdiction sportive"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-14T19:03:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tonnerres_de_Brest_2012_Krys571.JPG/1280px-Tonnerres_de_Brest_2012_Krys571.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Larvor",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tonnerres_de_Brest_2012_Krys571.JPG",
+    "legende": "Tonnerres de brest 2012 Krys Ocean Race",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tonnerres de Brest 2012 Krys571.JPG"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Le navigateur Kevin Escoffier condamné à deux ans de prison avec sursis pour des agressions sexuelles sur deux femmes",
+      "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-des-agressions-sexuelles-sur-deux-femmes_8328771.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le navigateur Kevin Escoffier condamné à deux ans de prison avec sursis pour agressions sexuelles",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

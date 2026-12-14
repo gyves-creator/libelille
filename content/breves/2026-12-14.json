@@ -472,5 +472,23 @@
     "titres_sources": [
       "Courses au supermarché, double plafond… Ce que la réforme des tickets-restaurants va changer pour vous"
     ]
+  },
+  {
+    "titre": "L'Espagne gèlerait des réformes européennes",
+    "texte": "Selon la presse, la droite et l'extrême droite espagnoles profiteraient de la transition politique pour paralyser plusieurs négociations au sein de l'Union européenne. Cette situation permettrait notamment à la cheffe du gouvernement italien d'infléchir la stratégie environnementale des Vingt-Sept.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T19:05:03+00:00",
+    "titres_sources": [
+      "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe"
+    ]
+  },
+  {
+    "titre": "David Lisnard suggère un contrat de travail unique",
+    "texte": "D'après les médias, le prétendant libéral à la présidence préconise la suppression des CDD et des CDI au profit d'une formule unique aux droits progressifs. L'élu affirme que ce dispositif simplifierait grandement l'accès au marché du travail pour un premier poste.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T19:05:03+00:00",
+    "titres_sources": [
+      "Plus de CDI ni de CDD : le contrat de travail unique proposé par David Lisnard pourrait-il vraiment faciliter les embauches ?"
+    ]
   }
 ]
