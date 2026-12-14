@@ -372,5 +372,25 @@
       "Rugby : pour la première fois depuis 2023, Cheslin Kolbe évoque son contre polémique sur Thomas Ramos",
       "France-Afrique du Sud 2023: Cheslin Kolbe raconte son légendaire contre sur Thomas Ramos"
     ]
+  },
+  {
+    "titre": "Sanctions financières record de l'Arcom contre CNews",
+    "texte": "L'Arcom inflige 650 000 euros d'amendes cumulées à CNews pour des manquements relatifs aux conflits à Gaza, en Ukraine et à une séquence visant le maire de Saint-Denis. La chaîne d'information conteste ces sanctions devant le Conseil d'État.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T15:37:05+00:00",
+    "titres_sources": [
+      "Gaza, Saint-Denis, Ukraine… CNews écope de deux amendes records d’un montant total de 650 000 euros",
+      "La chaîne CNews écope de deux amendes d'un total de 650 000 euros pour des séquences sur la guerre en Ukraine et sur Gaza"
+    ]
+  },
+  {
+    "titre": "Moscou décrète des trêves en Ukraine pour les fêtes",
+    "texte": "La Russie annonce l'interruption totale de ses attaques sur le territoire ukrainien durant neuf jours répartis en trois périodes distinctes. Ces cessez-le-feu couvrent les célébrations de Noël, du Nouvel An et du Noël orthodoxe.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T15:37:05+00:00",
+    "titres_sources": [
+      "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
+      "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année"
+    ]
   }
 ]
