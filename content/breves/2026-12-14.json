@@ -218,5 +218,24 @@
     "titres_sources": [
       "Sonic 4 : sa première bande-annonce pulvérise un record historique avant même sa sortie au cinéma"
     ]
+  },
+  {
+    "titre": "Formule 1 : Frédéric Vasseur quitte la direction de Ferrari",
+    "texte": "Frédéric Vasseur a démissionné de son poste de directeur chez Ferrari, après avoir débuté en 2023. Le dirigeant français conclut son parcours au sein de l'écurie de Maranello avec un bilan de huit victoires.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T10:07:56+00:00",
+    "titres_sources": [
+      "Formule 1 : révolution chez Ferrari, le Français Frédéric Vasseur démissionne de son poste de directeur",
+      "Formule 1: le Français Frédéric Vasseur, patron de Ferrari, démissionne de l'écurie italienne"
+    ]
+  },
+  {
+    "titre": "Des jeux vidéo conçus avec ChatGPT se multiplient sur X",
+    "texte": "Depuis le lancement de GPT-6.3 Astra le 11 décembre 2026, de nombreuses créations vidéoludiques générées grâce à cette intelligence artificielle sont partagées sur le réseau social X. Parmi ces projets figurent notamment une simulation du métro parisien et une adaptation marseillaise.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-14T10:07:56+00:00",
+    "titres_sources": [
+      "Un GTA à Marseille, un simulateur du métro parisien… Les jeux vidéo créés avec ChatGPT sont bluffants"
+    ]
   }
 ]

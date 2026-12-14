@@ -1,0 +1,37 @@
+{
+  "slug": "budget-2027-quatre-motions-de-censure-examinees-contre-le-gouvernement-lecornu",
+  "titre": "Budget 2027 : quatre motions de censure examinées contre le gouvernement Lecornu",
+  "chapeau": "Le Premier ministre Sébastien Lecornu doit répondre à quatre motions de censure déposées par la gauche lors du débat du budget 2027. Deux d'entre elles portent sur le recours à l'article 49.3 pour la partie « recettes » du budget de la Sécurité sociale, les deux autres concernent le même dispositif appliqué au budget de l'État.",
+  "corps": "## Première séance : deux motions sur le budget de la Sécurité sociale\n\nDepuis 9 h du matin, l'Assemblée nationale examine deux motions de censure déposées par les groupes de la gauche. Elles contestent l'usage de l'article 49.3 pour faire adopter sans vote la section « recettes » du budget de la Sécurité sociale. Le Premier ministre, qui a présenté le texte, a dénoncé ces initiatives en les qualifiant de « bal des faux‑culs de la politique française ». Aucun vote n’a encore eu lieu, la discussion se poursuit dans le cadre de la procédure législative habituelle.\n\n## Après‑midi : deux motions sur le budget de l'État\n\nÀ la mi‑journée, la séance se poursuit avec l'examen de deux nouvelles motions de censure, toujours formulées par les formations de gauche. Celles‑ci ciblent le recours au même article 49.3 pour le volet « recettes » du budget de l'État. Le texte budgétaire, présenté dans le cadre du cycle 2027, prévoit ainsi une utilisation similaire du mécanisme parlementaire, ce qui suscite de nouveau des oppositions au sein de la majorité.\n\n## Contexte institutionnel\n\nL'article 49.3 de la Constitution permet au gouvernement d'engager sa responsabilité sur un texte de loi, entraînant son adoption si aucune motion de censure n'est adoptée. Son emploi est souvent critiqué comme limitant le débat parlementaire. Dans le cas présent, le gouvernement a choisi ce recours pour deux parties distinctes du budget 2027, ce qui a déclenché les quatre motions de censure actuellement en cours d'examen. Le résultat de ces votes déterminera si le gouvernement pourra maintenir son texte budgétaire ou devra le renégocier avec le Parlement.\n\nLe déroulement de la journée reste donc centré sur ces débats, chaque motion devant être votée séparément. Les enjeux fiscaux et politiques du budget 2027 sont ainsi au cœur de l'arène législative, avec une attention particulière portée sur la légitimité de l'usage du 49.3.",
+  "mots_cles": [
+    "budget 2027",
+    "motions de censure",
+    "article 49.3",
+    "Sébastien Lecornu"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-14T10:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/S%C3%A9bastienLECORNU2CD27.jpg/1280px-S%C3%A9bastienLECORNU2CD27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ArnoD27",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastienLECORNU2CD27.jpg",
+    "legende": "Président du Conseil départemental de l'Eure Sébastien Lecornu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:SébastienLECORNU2CD27.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Budget 2027 : le Premier ministre Sébastien Lecornu fustige le \"bal des faux-culs de la politique française\", avant le vote des motions de censure",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Budget : Sébastien Lecornu affronte quatre nouvelles motions de censure",
+      "url": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
