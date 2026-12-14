@@ -568,5 +568,23 @@
     "titres_sources": [
       "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?"
     ]
+  },
+  {
+    "titre": "Le Maroc désigne sa première ambassadrice en Israël",
+    "texte": "Le Maroc a nommé sa première ambassadrice en Israël suite à l'arrivée de Gadi Eisenkot à la tête du gouvernement israélien. Le roi Mohammed VI estime que cette nomination pourrait permettre de tourner la page de la coalition précédente de Benjamin Netanyahou.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T21:33:31+00:00",
+    "titres_sources": [
+      "Le Maroc nomme pour la première fois une ambassadrice en Israël après l'arrivée au pouvoir de Gadi Eisenkot"
+    ]
+  },
+  {
+    "titre": "Les Français réclament plus de justice fiscale",
+    "texte": "De nombreux Français jugent les prélèvements obligatoires trop élevés et parfois mal employés, ce qui alimente un sentiment de mécontentement. À l'approche de l'élection présidentielle, salariés, retraités et agents du service public expriment leurs attentes en matière de réforme fiscale.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T21:33:31+00:00",
+    "titres_sources": [
+      "Taxes : les Français veulent plus de justice fiscale"
+    ]
   }
 ]
