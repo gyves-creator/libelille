@@ -255,5 +255,24 @@
     "titres_sources": [
       "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021"
     ]
+  },
+  {
+    "titre": "Péages : Vinci envisage un recours judiciaire contre l'État",
+    "texte": "Le gestionnaire Vinci Autoroutes conteste le projet d'une nouvelle taxe prévue dans le budget 2027 et menace d'engager une action en justice contre l'État. En réponse, l'avocat d'usagers Christophe Lèguevaques dénonce une tentative de pression sur les autorités.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T11:35:10+00:00",
+    "titres_sources": [
+      "L'entreprise Vinci se dit prêt à batailler en justice contre l'État sur le tarif des autoroutes",
+      "Tarif des autoroutes : \"C'est une provocation, c'est encore une fois Vinci qui utilise la justice pour faire peur au gouvernement\", observe un avocat"
+    ]
+  },
+  {
+    "titre": "Mélenchon réplique à Lisnard lors d'un déplacement en Martinique",
+    "texte": "Selon les propos rapportés depuis son meeting antillais, le candidat de La France insoumise Jean-Luc Mélenchon a vivement critiqué David Lisnard. Cette réaction fait suite aux déclarations du maire de Cannes, qui avait qualifié les membres du mouvement insoumis de néofascistes.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-14T11:35:10+00:00",
+    "titres_sources": [
+      "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard"
+    ]
   }
 ]
