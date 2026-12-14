@@ -453,5 +453,24 @@
       "Jusqu'à 225 euros pour quatre heures : la hausse du stationnement pour les non-résidents dans Paris décriée",
       "225 euros pour 4h de stationnement à Paris ?"
     ]
+  },
+  {
+    "titre": "Commission d’enquête israélienne sur le 7 octobre et les otages",
+    "texte": "Une commission a été créée pour enquêter sur les attaques du 7 octobre, les failles sécuritaires et les négociations visant la libération de 251 otages israéliens, après trois ans d’attente des familles. Elle examinera également les choix de Benjamin Netanyahou et de plusieurs ministres du gouvernement.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T18:33:41+00:00",
+    "titres_sources": [
+      "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
+      "En Israël, Gadi Eisenkot approuve une commission d’enquête sur les massacres du 7 Octobre"
+    ]
+  },
+  {
+    "titre": "La réforme du titre-restaurant adoptée par le Parlement français",
+    "texte": "Le Parlement a validé lundi la loi visant à moderniser et rééquilibrer le titre-restaurant, après accord en commission mixte paritaire la semaine précédente. La mesure introduit notamment un double plafond et modifie les règles d’utilisation dans les supermarchés.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T18:33:41+00:00",
+    "titres_sources": [
+      "Courses au supermarché, double plafond… Ce que la réforme des tickets-restaurants va changer pour vous"
+    ]
   }
 ]
