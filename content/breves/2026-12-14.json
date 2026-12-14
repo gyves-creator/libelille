@@ -52,5 +52,24 @@
     "titres_sources": [
       "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile"
     ]
+  },
+  {
+    "titre": "Séisme de magnitude 5,8 dans le Gansu : 61 morts, secours quasi achevés",
+    "texte": "Un séisme de magnitude 5,8 a frappé la province du Gansu, faisant 61 morts et une centaine de blessés. Les opérations de recherche et de secours sont presque terminées, le président Xi ayant ordonné la mobilisation de toutes les ressources.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T06:33:30+00:00",
+    "titres_sources": [
+      "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+      "Un séisme de magnitude 5,8 fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine"
+    ]
+  },
+  {
+    "titre": "Ligue 1, 14e journée : PSG en tête, OM deuxième, Le Havre dernier",
+    "texte": "Après la 14e journée, le Paris Saint‑Germain conserve la première place du championnat, suivi de l’Olympique de Marseille. Le Havre reste relégué en bas du classement.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T06:33:30+00:00",
+    "titres_sources": [
+      "Ligue 1 : le PSG creuse l’écart, bataille serrée pour le podium, Le Havre espère… Le classement après la 14e journée"
+    ]
   }
 ]
