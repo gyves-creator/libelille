@@ -1,0 +1,32 @@
+{
+  "slug": "david-lisnard-intensifie-son-discours-sur-l-immigration-a-lyon",
+  "titre": "David Lisnard intensifie son discours sur l’immigration à Lyon",
+  "chapeau": "Le maire de Cannes, David Lisnard, a présenté ses propositions économiques et sociales devant une foule estimée à 15 000 personnes près de Lyon. Il a également adopté un ton plus ferme sur les questions d’immigration et de sécurité, affirmant vouloir élargir son attractivité au sein de la droite.",
+  "corps": "## Un meeting à fort enjeu régional\nLe dimanche 13 décembre, David Lisnard, actuel maire de Cannes, s’est exprimé lors d’un rassemblement organisé dans la métropole lyonnaise. Les organisateurs ont indiqué qu’environ quinze mille participants étaient présents, ce qui témoigne d’une mobilisation importante pour un premier grand meeting de campagne. Au cours de son intervention, le candidat a exposé les grandes lignes de son programme économique et social, en insistant sur la nécessité de mesures destinées à soutenir la croissance et à renforcer le pouvoir d’achat.\n\n## Une position plus stricte sur l’immigration et la sécurité\nParallèlement à ses propositions économiques, Lisnard a durci son discours concernant l’immigration et la sécurité intérieure. Il a souligné la volonté de mettre en place des dispositifs plus rigoureux afin de répondre aux préoccupations citoyennes sur ces sujets. Cette orientation se veut, selon le candidat, un moyen d’attirer un électorat de droite désireux d’un positionnement plus ferme sur ces thèmes.\n\n## Ambitions présidentielles et stratégie électorale\nEn se présentant comme un acteur capable de peser dans la course à la présidentielle de 2027, David Lisnard cherche à élargir son audience au sein de la droite traditionnelle et à se distinguer des autres prétendants. Cette ambition s’inscrit dans le cadre habituel de la campagne, qui débute plusieurs mois avant le premier tour prévu en avril 2027, suivi d’un second tour en mai si aucun candidat n’obtient la majorité absolue. Les modalités d’inscription sur les listes électorales et les conditions de vote sont détaillées sur le site officiel service‑public.gouv.fr.\n\n## Contexte général de l’élection présidentielle\nLa présidentielle française de 2027 sera la prochaine échéance majeure du calendrier politique, avec un scrutin en deux tours destiné à élire le chef de l’État pour un mandat de cinq ans. Les candidats doivent réunir au moins 500 signatures de parlementaires ou d’élus locaux pour se présenter. Le débat sur l’immigration, la sécurité et les politiques économiques reste central dans les programmes des divers partis, reflétant les préoccupations récurrentes des électeurs.\n\nCe meeting marque ainsi une étape significative dans la visibilité de David Lisnard, qui mise sur un discours plus tranché pour consolider son positionnement au sein du paysage politique français.",
+  "mots_cles": [
+    "David Lisnard",
+    "immigration",
+    "sécurité",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-14T05:03:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David_Lisnard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marie tavares",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard.jpg",
+    "legende": "David Lisnard",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:David Lisnard.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+      "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
