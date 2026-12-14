@@ -1,0 +1,38 @@
+{
+  "slug": "presidentielle-2027-campagne-des-candidats-en-outre-mer",
+  "titre": "Présidentielle 2027 : campagne des candidats en Outre-mer",
+  "chapeau": "Marine Le Pen et Jean‑Luc Mélenchon intensifient leurs visites dans les territoires ultramarins à l’approche du premier tour. Les deux programmes s’affrontent notamment sur la question de l’immigration et sur la stratégie électorale dans ces régions.",
+  "corps": "## Une visite décisive à Mayotte\nLe 12 décembre, Marine Le Pen s’est rendue à Mayotte, département d’outre‑mer où elle avait obtenu 43 % des suffrages au premier tour de l’élection présidentielle de 2022, son meilleur score. L’objectif affiché était de débattre de la politique migratoire, thème central de son programme. Au cours de son intervention, la candidate a accusé son principal rival, Jean‑Luc Mélenchon, de vouloir « larguer » l’Outre‑mer, insinuant que ce dernier négligeait les enjeux spécifiques de ces territoires.\n\n## Le contre‑tour de Mélenchon dans les Antilles\nDans le même temps, Jean‑Luc Mélenchon a entrepris une tournée dans les Antilles, région où il avait enregistré des performances record lors de l’élection législative de 2022. Son déplacement vise à consolider le soutien local et à présenter son approche de la politique sociale et économique, contrastant avec le discours de Le Pen sur l’immigration. Aucun chiffre précis n’a été communiqué sur les intentions de vote dans ces îles, mais la présence du candidat y est perçue comme un signal fort.\n\n## Fact‑check des promesses électorales\nParallèlement aux déplacements, les Décodeurs du « Monde » ont publié une série de vérifications portant sur les principales affirmations des candidats à la présidentielle de 2027 et de leurs soutiens. Cette initiative a consisté à confronter les déclarations publiques aux données de référence disponibles, afin d’évaluer leur exactitude. Aucun résultat détaillé n’est fourni dans les informations reçues, mais la démarche souligne l’importance accordée à la transparence des propos dans le contexte de la campagne.\n\n## Contexte électoral ultramarin\nLes territoires d’outre‑mer occupent une place stratégique dans le calcul des scores nationaux, chaque région pouvant influer sur le résultat final du premier tour. Mayotte, département à forte proportion d’immigrés, représente un enjeu majeur pour les programmes axés sur la maîtrise des flux migratoires. Les Antilles, quant à elles, ont montré une sensibilité aux propositions sociales et économiques, ce qui explique l’intérêt particulier des candidats pour ces zones. Les deux visites s’inscrivent donc dans une logique de mobilisation des électeurs ultramarins avant le scrutin.",
+  "mots_cles": [
+    "Présidentielle 2027",
+    "Outre-mer",
+    "Marine Le Pen",
+    "Jean‑Luc Mélenchon",
+    "immigration"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-14T17:03:39+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Plaque_banc_h%C3%A9micycle_Assembl%C3%A9e_nationale_Marie-Madeleine_Dienesch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Chris93",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_banc_h%C3%A9micycle_Assembl%C3%A9e_nationale_Marie-Madeleine_Dienesch.jpg",
+    "legende": "Historic plaque placed on the bench formerly used by Marie-Madeleine Dienesch in the Chamber of the National Assembly.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Plaque banc hémicycle Assemblée nationale Marie-Madeleine Dienesch.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "40 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Présidentielle 2027 : bras de fer entre les candidats en Outre-mer",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-bras-de-fer-entre-les-candidats-en-outre-mer"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
