@@ -126,5 +126,25 @@
     "titres_sources": [
       "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France"
     ]
+  },
+  {
+    "titre": "Le Royaume‑Uni accuse la Russie d’une cyberattaque sur son énergie",
+    "texte": "Le gouvernement britannique affirme que le Centre 16 du FSB russe a mené en juin une cyberattaque contre les infrastructures énergétiques du pays. Selon Downing Street, il s’agit de la première attaque d’origine étatique russe ciblant le secteur énergétique britannique.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T08:33:40+00:00",
+    "titres_sources": [
+      "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique en juin",
+      "\"Cela montre jusqu'où le Kremlin est prêt à aller\" : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
+      "EN DIRECT, guerre en Ukraine : le Royaume-uni accuse la Russie d’une cyberattaque contre son secteur énergétique en juin"
+    ]
+  },
+  {
+    "titre": "Podcast du 14 décembre : partiels, ambitions de Lisnard, Nekfeu sur Alpha Wann",
+    "texte": "Le podcast du lundi 14 décembre évoque le début des partiels à l’université et la perspective de David Lisnard de dépasser Jean‑Luc Mélenchon au premier tour de la présidentielle. Il signale aussi qu’Alpha Wann a invité Nekfeu sur son dernier album.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-14T08:33:40+00:00",
+    "titres_sources": [
+      "PODCAST. Partiels à la fac, David Lisnard en meeting, Nekfeu sur l'album d'Alpha Wann : ça dit quoi ce lundi 14 décembre ?"
+    ]
   }
 ]

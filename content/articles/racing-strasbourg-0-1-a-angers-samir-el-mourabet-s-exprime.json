@@ -1,0 +1,38 @@
+{
+  "slug": "racing-strasbourg-0-1-a-angers-samir-el-mourabet-s-exprime",
+  "titre": "Racing Strasbourg 0-1 à Angers, Samir El Mourabet s'exprime",
+  "chapeau": "Le Racing Club de Strasbourg a été battu 0-1 lors de son déplacement à Angers. Le capitaine Samir El Mourabet, promu suite à la blessure d'Ismaël Doukouré, a commenté la défaite depuis les tribunes du stade Raymond‑Kopa.",
+  "corps": "## Une défaite à l’extérieur\n\nLe match de Ligue 1 opposant le Racing Club de Strasbourg à Angers s’est soldé par une perte d’un point, le score final étant de 0-1 en faveur des visiteurs. La rencontre s’est déroulée au stade Raymond‑Kopa, où les supporters strasbourgeois ont pu suivre le déroulement du jeu depuis les gradins. Aucun but n’a été inscrit par l’équipe alsacienne, qui a vu son espoir de victoire s’évanouir dans les dernières minutes de la partie.\n\n## Le capitaine prend la parole\n\nAprès le coup de sifflet final, Samir El Mourabet, qui occupe le poste de capitaine depuis la mise hors jeu d’Ismaël Doukouré lors d’un précédent match contre Le Havre, s’est présenté dans les travées du stade pour répondre aux questions des médias. Il n’a pas évité d’aborder le « nouveau revers » de son club, soulignant les points à améliorer et la nécessité de rebondir rapidement. Aucun commentaire direct n’a été publié, mais la présence du capitaine indique que la direction du Racing souhaite communiquer de manière transparente avec ses supporters.\n\n## Conséquences pour le club et les supporters\n\nCette défaite vient s’ajouter à une série de résultats mitigés qui ont récemment affecté le classement du Racing en Ligue 1. Pour les habitants de Strasbourg, cela signifie une pression accrue sur l’équipe à domicile, notamment lors du prochain match qui se tiendra au stade de la Meinau. Les supporters sont invités à rester vigilants quant aux informations de transport et de stationnement, car les flux de fans peuvent être modifiés en fonction des performances sportives.\n\n## Perspectives à court terme\n\nLe club doit désormais préparer son prochain déplacement tout en travaillant sur les aspects tactiques évoqués par le capitaine. L’absence d’Ismaël Doukouré, toujours en convalescence, continue d’influencer la composition de l’effectif. Les supporters strasbourgeois sont encouragés à suivre les annonces officielles du club via le site internet ou les réseaux sociaux pour connaître les horaires des entraînements, les éventuelles déviations de trafic autour du stade et les numéros d’urgence en cas de besoin.\n\nEn attendant le prochain rendez‑vous, le Racing Club de Strasbourg reste engagé à redresser la situation et à offrir à ses fans des performances plus convaincantes sur le terrain.",
+  "mots_cles": [
+    "Racing Strasbourg",
+    "Ligue 1",
+    "Samir El Mourabet",
+    "défaite à Angers",
+    "Ismaël Doukouré"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-14T08:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Racing_Club_de_Strasbourg%2C_Septembre_2016.jpg/1280px-Racing_Club_de_Strasbourg%2C_Septembre_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "KOBI FRANCK",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Racing_Club_de_Strasbourg,_Septembre_2016.jpg",
+    "legende": "tifo et kop RCSA Racing Club de Strasbourg Alsace au stade de la Meinau. photo Franck KOBI / Haguenau port 06.81.38.09.98",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Racing Club de Strasbourg, Septembre 2016.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Ligue 1. Après l'euphorie avec le Racing Club de Strasbourg, les turbulences : Samir El Mourabet ne se défile pas",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR01IUW13UkJCUTVNRmxOSEl4RnIwMmxEeVBST1FGZVV1blF4V2h2MG5mOW5CT0o4bE5FZnBPTm5ldjhWVUFHeGNPbzZBdDlxdGFOMERaTzJReWt5TGtxd3p6czJyY0pTQ2twaXRMWWZKRnRFOG5oUTl6NEJQc1ZqbVlZQ0xwZG5qM1lCY0F1cVlvT095NnBPVXh3dVBYOHBtWmdsLURQOU5Xa0J1LUZlejAzb2hnVzBCQ1hnT2pyOGRDbnZ0T0pxMzNQWXpERXdOUXJj?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Ligue 1. Après l'euphorie avec le Racing Club de Strasbourg, les turbulences : Samir El Mourabet ne se défile pas",
+      "url": "https://www.dna.fr/sport/2026/12/14/apres-l-euphorie-avec-le-racing-club-de-strasbourg-les-turbulences-samir-el-mourabet-ne-se-defile-pas"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
