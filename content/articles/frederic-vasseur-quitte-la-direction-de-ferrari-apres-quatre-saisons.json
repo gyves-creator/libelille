@@ -1,0 +1,43 @@
+{
+  "slug": "frederic-vasseur-quitte-la-direction-de-ferrari-apres-quatre-saisons",
+  "titre": "Frédéric Vasseur quitte la direction de Ferrari après quatre saisons",
+  "chapeau": "Le Français Frédéric Vasseur a présenté sa démission du poste de directeur d'équipe de Ferrari. Sa sortie met un terme à une aventure de quatre ans ponctuée de huit victoires mais sans titre de champion du monde.",
+  "corps": "## Un mandat marqué par des succès ponctuels\nFrédéric Vasseur, ingénieur et dirigeant français, a pris la tête de l'écurie italienne en 2023. En quatre saisons, il a conduit la Scuderia à huit victoires en Grand Prix, un résultat respectable pour une équipe qui cherchait à renouer avec le sommet après plusieurs années de résultats modestes. Aucun championnat des constructeurs ni des pilotes n’a toutefois été remporté sous sa direction.\n\n## La démission officielle\nL'annonce officielle du départ de Vasseur a été faite le lundi 14 décembre 2026. Le communiqué indique que la décision a été prise pour « raisons personnelles ». Aucun détail supplémentaire n’a été fourni quant aux motifs exacts de la démission, et aucune déclaration publique du directeur n’a été citée.\n\n## Une saison 2026 tumultueuse\nLa dernière année à la tête de Ferrari a été qualifiée de mouvementée. Les relations entre les deux pilotes de l’écurie, Lewis Hamilton et Charles Leclerc, ont été décrites comme tendues, un facteur qui a contribué à l’atmosphère difficile au sein du groupe. Ces frictions ont été mentionnées comme l’un des éléments marquant le calendrier de la saison 2026.\n\n## Perspectives pour l’écurie italienne\nLa démission de Vasseur laisse la Scuderia Ferrari sans team principal, un poste clé pour la stratégie et la gestion quotidienne de l’équipe. La direction devra désormais identifier un successeur capable de stabiliser les relations internes et de poursuivre les objectifs de performance à long terme. Aucun calendrier précis n’a été communiqué concernant la nomination d’un nouveau directeur.",
+  "mots_cles": [
+    "Ferrari",
+    "Frédéric Vasseur",
+    "Formule 1",
+    "départ",
+    "team principal"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-14T11:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ferrari_F430_Scuderia_1X7A7332.jpg/1280px-Ferrari_F430_Scuderia_1X7A7332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferrari_F430_Scuderia_1X7A7332.jpg",
+    "legende": "Ferrari F430 Scuderia in Stuttgart",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ferrari F430 Scuderia 1X7A7332.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Formule 1 : révolution chez Ferrari, le Français Frédéric Vasseur démissionne de son poste de directeur",
+      "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-revolution-chez-ferrari-le-francais-frederic-vasseur-demissionne-de-son-poste-de-directeur-20261214"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "F1 : Frédéric Vasseur démissionne de son poste de directeur d'équipe chez Ferrari",
+      "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/frederic-vasseur-demissionne-de-son-poste-de-team-principal-de-ferrari_8328483.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En F1, Frédéric Vasseur démissionne de son poste de directeur de Ferrari pour « raisons personnelles »",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-f1-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari-pour-raisons-personnelles_6821549_3242.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
