@@ -1,0 +1,37 @@
+{
+  "slug": "quatre-stations-de-la-ligne-1-du-metro-de-marseille-fermees-suite-a-un-incident",
+  "titre": "Quatre stations de la ligne 1 du métro de Marseille fermées suite à un incident technique",
+  "chapeau": "Un incident technique survenu à la station Malpassé a entraîné la fermeture de quatre stations de la ligne 1 du métro de Marseille. Les usagers doivent donc chercher des solutions de rechange pour leurs déplacements.",
+  "corps": "## Fermeture de quatre stations sur la ligne 1\nLe réseau de métro de Marseille a été partiellement paralysé le 14 décembre 2026 lorsqu’un problème technique a affecté la station Malpassé, située sur la ligne 1. En conséquence, les quatre stations situées en amont de ce point d’incident ont été mises hors service. Aucun détail supplémentaire n’a été communiqué sur la nature exacte de la panne ni sur la durée prévue de la fermeture.\n\n## Conséquences pour les usagers\nLes habitants du quartier concerné, ainsi que les voyageurs réguliers de la ligne 1, se retrouvent confrontés à une interruption de service qui modifie leurs habitudes de déplacement. Les autorités de transport recommandent de consulter les informations diffusées sur le site officiel du réseau de transports marseillais pour connaître les alternatives disponibles, telles que les bus de substitution ou les itinéraires détournés. Les lignes de bus qui assurent habituellement la liaison entre les stations concernées peuvent être renforcées afin de limiter les désagréments.\n\n## Informations pratiques\nEn attendant le rétablissement du service, les usagers sont invités à se tenir informés via les canaux habituels de communication du réseau (site internet, applications mobiles, panneaux d’information dans les stations encore ouvertes). Pour toute question relative aux perturbations, il est possible de contacter le service clientèle du transport public au numéro indiqué sur le site officiel. Les usagers sont également priés de respecter les consignes de sécurité et de suivre les indications du personnel présent dans les stations encore en activité.\n\n## Perspectives de réouverture\nAucune date précise n’a été annoncée pour la remise en service des stations concernées. Les équipes techniques travaillent pour identifier la cause de l’incident et rétablir la circulation normale le plus rapidement possible. Une fois les réparations terminées, les usagers seront informés de la reprise du trafic et des éventuelles mesures de suivi mises en place.",
+  "mots_cles": [
+    "métro Marseille",
+    "ligne 1",
+    "incident technique",
+    "stations fermées"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-14T07:33:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Marseille_Porte_dAix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fenerty at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Porte_dAix.jpg",
+    "legende": "This is a photo of the Porte d'Aix gate in Marseille, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Porte dAix.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Provence",
+      "titre": "Métro à Marseille : quatre stations non desservies sur la ligne 1 en raison d'un incident technique",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeUZQQ3pTZVFVOThPRllxSTU4cHY2QlN5NHdsOG9pM0w4eVFHOUN6R3ExM2dvUEtPU0NMdC0yMnAwRmJSWmJFajM5RG9EaV84SmNRLURiOXJLaE5TUm13ejEtc1Q0QXBpNUFfNmZ0R20xVC1ZLXZKU2FsSnJ1Sm55a0ItRnlqTTVZN2Q2bTY1RmZoaVVNbmMwcHp0TVduU3pTd0RpdlNLVUktQ3dkb0xKXzU1YS0zTzVRYXBLTFlURS1UWmQxMzlDN3E4QzE5bGdDUkNTUDQ1ZlVhMS1zNHdpbW9SemhqWTZXbnZF?oc=5"
+    },
+    {
+      "media": "Maritima",
+      "titre": "Marseille : quatre stations du métro M1 fermées après un incident technique à Malpassé",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVTA5R2tTWXZmOWdSNWJQbURBWlBCNWtEdFlkMWVPNWZsTF9ZWDR0WDBwaTREclhUMFdpMGlPbmZpYk0tRkZSblo2TElaNzNvem5XZllnUW5LcU9CNmw4OFZfUnRpNEx5ekxhb3NxU0JWb0dfQWFXREdLMjFVamJHbTJfOElYVGpKVTRmWnVHX3k3eGVkcTRQMk5ueHRLR28tV0I0ZmV4S3o2emFGaDUwTi1XLWdxeVVYaGowcFBlZmpPZThMOXR3alFEVkJqUnlZeHR6QU1HNHo?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

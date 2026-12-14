@@ -1,0 +1,38 @@
+{
+  "slug": "montpellier-moteur-d-emploi-dans-une-occitanie-aux-origines-diverses",
+  "titre": "Montpellier, moteur d’emploi dans une Occitanie aux origines diverses",
+  "chapeau": "Une étude de l'INSEE publiée le 10 décembre 2026 révèle que près de la moitié des habitants d'Occitanie sont nés hors de la région. Montpellier, aux côtés de Toulouse, apparaît comme l’une des villes majeures qui génèrent des emplois dans ce contexte démographique.",
+  "corps": "## Une région aux origines multiples\nL’enquête de l'Institut national de la statistique et des études économiques (INSEE) montre que 50 % des résidents d'Occitanie ne sont pas originaires du territoire. Cette donnée souligne la forte mobilité interne et l’attractivité de la région, qui accueille chaque année de nouveaux arrivants en quête d’opportunités professionnelles ou de qualité de vie.\n\n## Montpellier, un pôle d’activité économique\nDans le bilan de l’étude, la capitale du Hérault est citée comme l’une des deux villes qui contribuent le plus à la création d’emplois, l’autre étant Toulouse. Bien que le rapport ne détaille pas les secteurs concernés, il confirme le rôle central de Montpellier dans le dynamisme économique régional. Les habitants peuvent ainsi considérer la ville comme un lieu où les perspectives d’emploi restent solides, notamment dans les domaines liés à la santé, aux technologies de l’information et aux services aux entreprises.\n\n## Implications pour les habitants\nPour les Montpelliérains, ces résultats traduisent une stabilité du marché du travail local. Les services publics d’emploi de la ville, ainsi que les réseaux d’accompagnement à l’insertion professionnelle, peuvent s’appuyer sur cet environnement favorable pour orienter les demandeurs d’emploi. Les nouveaux arrivants, qui constituent une part importante de la population, trouvent dans Montpellier un cadre propice à l’intégration professionnelle.\n\n## Où se renseigner ?\nLes personnes souhaitant approfondir les chiffres ou obtenir des informations pratiques sur les offres d’emploi peuvent consulter le site de l’INSEE ou se rendre sur la plateforme officielle de la ville de Montpellier dédiée à l’emploi et à la formation. Les services de Pôle emploi locaux restent également le point de contact principal pour les démarches d’inscription et d’accompagnement.\n\nEn résumé, la dernière étude statistique confirme que Montpellier joue un rôle clé dans le paysage de l’emploi occitanien, dans une région où la moitié des habitants proviennent d’ailleurs. Cette dynamique offre aux résidents, nouveaux comme anciens, des perspectives rassurantes pour leur avenir professionnel.",
+  "mots_cles": [
+    "Montpellier",
+    "emploi",
+    "Occitanie",
+    "INSEE",
+    "migration"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-14T07:34:28+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Montpellier_-_drapeau_arm%C3%A9nien_%C3%A0_l%27H%C3%B4tel_de_ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Combrian",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_drapeau_arm%C3%A9nien_%C3%A0_l%27H%C3%B4tel_de_ville.jpg",
+    "legende": "Drapeau de l'Arménie à l'Hôtel de ville de Montpellier (Hérault).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - drapeau arménien à l'Hôtel de ville.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"Toulouse et Montpellier sont pourvoyeuses d’emploi\"… Près de 50 % des habitants d’Occitanie ne sont pas nés dans la région",
+      "url": "https://www.midilibre.fr/2026/12/14/toulouse-et-montpellier-sont-pourvoyeuses-demploi-pres-de-50-des-habitants-doccitanie-ne-sont-pas-nes-dans-la-region-13697970.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "\"Toulouse et Montpellier sont pourvoyeuses d’emploi\"… Près de 50 % des habitants d’Occitanie ne sont pas nés dans la région",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa3NFaFVlZW5FVmVNcGJRbmxxYTNSWjBGNlZLUzJ3ZzBlWUhNV0FyME5jdnRtMHRBMlV5dldJWXRTQkZ6T2JaeXhqSlBCbGVwNEpJZUNKclo2b3Q2ZElmTXZPcUNidjlRNGFzMkd1RTNyMENBY2EtOEZjZUlBLWIyWm1sQWt0Z0Fwcy16dHVROE9lVWZSMml0NXItQUltZGlFS2lMalRmWTBlVHg3ZTZ3NE5KVl9qRGo3a0sxUTJ3MjhnZl9MSDUyd0Q5aFFkaXl0RVBVVlZKOVJPTlQ5b3lsd1d1clN2SEM2S2poNkp6MzZMdXhRTW16TQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

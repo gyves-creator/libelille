@@ -1,0 +1,38 @@
+{
+  "slug": "urgences-du-chu-de-nice-menacees-par-saturation-et-vieillissement",
+  "titre": "Urgences du CHU de Nice menacées par saturation et vieillissement",
+  "chapeau": "Des soignants, élus et usagers se sont réunis au CHU de Nice à l’initiative du SAMU-Urgences de France pour alerter sur la situation des urgences. Le diagnostic souligne une saturation des parcours, un vieillissement record des équipements et une perte de sens pour les équipes.",
+  "corps": "## Un constat partagé au cœur du CHU de Nice\nUne réunion a été organisée au Centre Hospitalier Universitaire de Nice sous l’égide du SAMU-Urgences de France. Elle a réuni des professionnels de santé, des représentants élus et des usagers du service d’urgence. Tous ont présenté un tableau sans détour du fonctionnement actuel du service, mettant en avant des difficultés structurelles majeures.\n\n## Les principaux constats\nLe premier point soulevé porte sur la saturation des parcours de prise en charge. Les flux de patients dépassent les capacités d’accueil, générant des temps d’attente prolongés et une pression accrue sur le personnel. Un deuxième élément met en avant le vieillissement record des infrastructures et du matériel médical, limitant l’efficacité des interventions. Enfin, les participants ont évoqué une perte de sens ressentie par les équipes, qui se traduirait par une démotivation croissante et un risque de dégradation de la qualité des soins.\n\n## Implications pour les habitants de Nice\nCes constats laissent entrevoir des répercussions potentielles sur la rapidité et la qualité de la prise en charge des urgences pour les résidents. Si les difficultés identifiées ne sont pas traitées, elles pourraient entraîner des délais supplémentaires dans la prise en charge médicale d’urgence, affectant ainsi la sécurité des patients. Les usagers sont invités à rester attentifs aux éventuelles consignes de la préfecture ou de la mairie concernant l’accès aux services d’urgence.\n\n## Perspectives et suites attendues\nLe SAMU-Urgences de France, à l’origine de la réunion, a souligné la nécessité d’une réflexion globale sur le modèle actuel afin d’éviter une aggravation de la situation. Les autorités locales et les responsables hospitaliers sont susceptibles d’examiner des mesures d’ajustement, telles que le renforcement des effectifs, la modernisation des équipements ou la réorganisation des flux de patients. Aucun plan concret n’a encore été annoncé, mais le diagnostic partagé constitue un point de départ pour les discussions à venir.\n\nPour toute information complémentaire ou signalement d’incident, les habitants peuvent contacter le service d’accueil du CHU de Nice ou consulter le site officiel de la mairie de Nice.",
+  "mots_cles": [
+    "urgences",
+    "CHU de Nice",
+    "saturation",
+    "SAMU",
+    "soignants"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-14T07:34:10+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/CHU-Cimiez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Chudenice",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CHU-Cimiez.jpg",
+    "legende": "Centre Hospitalier Universitaire",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CHU-Cimiez.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Crise des urgences et du SAMU : au CHU de Nice, les soignants alertent sur un système au bord de l’asphyxie",
+      "url": "https://www.nicematin.com/sante/crise-des-urgences-et-du-samu-au-chu-de-nice-les-soignants-alertent-sur-un-systeme-au-bord-de-l-asphyxie-10774246"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Crise des urgences et du SAMU : au CHU de Nice, les soignants alertent sur un système au bord de l’asphyxie",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVG16S0twaVdEbmtfNno4TVVWUEVUVUx2aFBicnB4Mjk5ZWR5Wm5VV1l2eFNUeTRnUDhmMWVYbkpiR2p1MWZVWTJiZjRpNFVOc3RCOXY4Z0JlSEtoMUtDeHRXckhLZnhqMWVOVlF5UFVCcXdUNS1UUW1hOUVZTlRCdlZfNzF6R055SmdJQ0cxY1E2WWNvQ2ZnY0lTbXlULVlnRmVCc0VrVnNVb0F3NVhhaFkwZ1h5dVNmaDZYUHNRUks4aFduYXlXQWpsTVpNRXRBOWNjR0RkbEdYVFBpSFE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

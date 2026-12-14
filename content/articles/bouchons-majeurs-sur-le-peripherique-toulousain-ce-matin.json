@@ -1,0 +1,38 @@
+{
+  "slug": "bouchons-majeurs-sur-le-peripherique-toulousain-ce-matin",
+  "titre": "Bouchons majeurs sur le périphérique toulousain ce matin",
+  "chapeau": "Un trafic très dense perturbe les grands axes de la ville dès les premières heures du lundi. Les automobilistes sont invités à éviter le périphérique et à consulter les informations en temps réel.",
+  "corps": "## Un matin difficile pour les usagers\nLes premiers rapports indiquent une paralysie partielle du trafic sur les voies principales de Toulouse dès le début de la matinée. Les embouteillages, qualifiés de « XXL », touchent notamment le périphérique, qui constitue l’artère principale de circulation autour de la ville. Cette situation entraîne des ralentissements importants pour les déplacements domicile‑travail et les livraisons.\n\n## Conseils pour limiter les désagréments\nLes services de mobilité recommandent aux conducteurs de privilégier les routes secondaires et d’utiliser les alternatives proposées par les plateformes d’information routière. Les applications de navigation en temps réel ainsi que les panneaux d’affichage sur le réseau autoroutier diffusent des mises à jour régulières sur les zones congestionnées. En cas d’urgence, il est possible de contacter le numéro dédié à la circulation pour obtenir des indications personnalisées.\n\n## Impact sur les transports en commun et les riverains\nLes perturbations du trafic automobile peuvent se répercuter sur les lignes de bus qui empruntent les mêmes corridors, entraînant des retards ponctuels. Les riverains des quartiers traversés par le périphérique sont également susceptibles de constater une hausse du bruit et de la pollution atmosphérique pendant les heures de pointe. Les autorités municipales surveillent la situation et ajustent, si nécessaire, les horaires de certains services de transport afin de réduire les effets collatéraux.\n\n## Perspectives pour la journée\nLes équipes de la police de la route et les services de la ville restent mobilisées pour fluidifier le trafic et sécuriser les déplacements. Les usagers sont encouragés à rester informés via les sites officiels de la mairie et les bulletins d’information routière. Une amélioration progressive est attendue au fur et à mesure que les flux de véhicules se répartissent sur des itinéraires alternatifs.\n\nEn cas de besoin, les conducteurs peuvent consulter le site internet de la mairie de Toulouse ou appeler le centre d’information routière au 09 72 71 72 71 pour obtenir les dernières consignes et connaître les déviations en cours.",
+  "mots_cles": [
+    "trafic",
+    "Toulouse",
+    "bouchons",
+    "périphérique",
+    "mobilité"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-14T07:33:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%28Toulouse%29_Dent_de_lion_perc%C3%A9e_-_Grotte_Duruthy_-_Mus%C3%A9e_de_Toulouse_MHNT.PRE2010.0.13.3.jpg/1280px-%28Toulouse%29_Dent_de_lion_perc%C3%A9e_-_Grotte_Duruthy_-_Mus%C3%A9e_de_Toulouse_MHNT.PRE2010.0.13.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Toulouse)_Dent_de_lion_perc%C3%A9e_-_Grotte_Duruthy_-_Mus%C3%A9e_de_Toulouse_MHNT.PRE2010.0.13.3.jpg",
+    "legende": "Cave lion canine ( Panthera spelaeaa ) Pierced to be worn as an ornament. - Different views of the same specimen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:(Toulouse) Dent de lion percée - Grotte Duruthy - Musée de Toulouse MHNT.PRE2010.0.13.3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Direct \"Le trafic est paralysé ce matin\" : des bouchons XXL sur les grands axes à Toulouse ce matin",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU2R5NGFBcHNCVnBZdV91NDlyS2Y5b2RZYnZHYmdzZXBJaGpCTkYtUUxiX2RtcjhhX29weDltX3lvX3JxbTBzRHFOZVBiTi1jLVVCS1ZoVzZWcFMxdTAzQ19QM252MHpnT1d4enZhZlFNclAtY3M4bThqWUZHbUJKTkFyb1FPT1p3OE56T1RkOGo3cWNxM29WZVJmdnlUWmtNamwzS0IyeDFqVzB0dXdvb3pDMm1mOVJ5VEdiWEZXNWtVc21lOGJvN0toc1l4YVdXLXdVSVBmM3MyQTQ?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Bouchons du matin autour de Toulouse : un lundi chargé sur le périphérique, on vous dit où ça coince",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS1JuZlhKUG1VdTh1T2MzQ05BcDNnbzltZ0xsS2sxOWFhbEFhYThGUTk1YUM3VmphUDNfQklmYnA1TEdHbjR4NFRLVHlpTm83Z3VZVzVCVTFrOUE4dmRBT2FMSjN6Q2loc0Y2ZDZSV0tseFozTVdUdGVkZ0g0V29id2sxQ3d1RzYwazZhZTNta2Vuc0pYdUFIWFRQcjduZEZkOGxLTFRPMExEeFNLRm0tYk92VElPRUZQUXZJbkFNaDlGMGtwWTB3aTMxYi00a29RSXJkdWdDbDY3NGdEdHVZ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

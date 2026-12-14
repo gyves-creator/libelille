@@ -90,5 +90,23 @@
     "titres_sources": [
       "SNCF : une panne nationale perturbe l’achat des billets de train régionaux"
     ]
+  },
+  {
+    "titre": "RN prévoit une visite à La Réunion le 14 décembre",
+    "texte": "Le Rassemblement national devrait recevoir sa candidate à La Réunion le lundi 14 décembre, ville où elle avait obtenu l’un de ses meilleurs scores au second tour de l’élection présidentielle de 2022. Le parti y verrait également affluer de nouveaux militants, renforçant sa présence locale.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-14T07:34:41+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : à La Réunion, le RN veut croire à un « cyclone Marine »"
+    ]
+  },
+  {
+    "titre": "Wembanyama réalise 46 points contre les Clippers",
+    "texte": "Victor Wembanyama devrait avoir inscrit 46 points en dominant les Clippers, avec des rebonds rapides et puissants, après la défaite de son équipe en finale de la NBA Cup. Cette performance renforcerait sa réputation de pivot vedette des Spurs.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T07:34:41+00:00",
+    "titres_sources": [
+      "NBA : auteur de 46 points, Wembanyama rebondit vite et fort"
+    ]
   }
 ]
