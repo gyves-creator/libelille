@@ -1,0 +1,43 @@
+{
+  "slug": "fc-nantes-et-fc-annecy-separent-sur-un-nul-le-coach-poirier-reconnait-des-carenc",
+  "titre": "FC Nantes et FC Annecy séparent sur un nul, le coach Poirier reconnaît des carences",
+  "chapeau": "Le match opposant le FC Nantes au FC Annecy s'est soldé par un match nul, laissant les supporters sur une impression mitigée. Le coach Poirier a reconnu des carences dans la performance de son équipe et un résumé vidéo du match est disponible pour les fans.",
+  "corps": "## Un match nul qui laisse des interrogations\nLe duel footballistique entre le FC Nantes et le FC Annecy s'est conclu sur un score égal, sans qu'aucune des deux formations ne prenne l'avantage. Aucun détail supplémentaire sur le déroulement du jeu n'a été communiqué, mais l'issue neutre du match a suscité des réactions au sein du club nantais.\n\n## Le coach Poirier pointe des \"carences\"\nÀ la suite de la rencontre, le responsable de l'équipe, Poirier, a admis que son effectif présentait des \"carences\". Cette prise de parole, publiée dans les médias, indique que le staff technique estime que des améliorations sont nécessaires pour les prochains engagements. Aucun autre commentaire n'a été fourni sur les aspects précis à corriger.\n\n## Un résumé vidéo à l'intention des supporters\nUn condensé audiovisuel du match a été mis en ligne, offrant aux supporters la possibilité de revivre les moments clés de la rencontre. Cette vidéo résume les actions majeures et constitue une ressource pour les fans qui souhaitent analyser la performance de leur équipe.\n\n## Que faire à Nantes ce week-end ?\nParallèlement à l'actualité sportive, les habitants de Nantes disposent d'une sélection d'activités proposées pour le week-end. Bien que le détail de ces propositions ne soit pas développé, il est rappelé que la ville propose régulièrement des événements culturels, des marchés et des animations qui peuvent intéresser les résidents et les visiteurs.\n\nPour les supporters souhaitant approfondir le contenu du match, le résumé vidéo est accessible via les plateformes officielles du club. Les informations complémentaires concernant les prochains matchs ou les mesures prises suite aux \"carences\" signalées seront communiquées par le club en temps voulu.",
+  "mots_cles": [
+    "FC Nantes",
+    "FC Annecy",
+    "match nul",
+    "coach Poirier",
+    "résumé vidéo"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-14T09:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nantes_-_Passerelle_Victor-Schoelcher_02.jpg/1280px-Nantes_-_Passerelle_Victor-Schoelcher_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_Passerelle_Victor-Schoelcher_02.jpg",
+    "legende": "Passerelle Victor-Schoelcher, avec la Loire en crue. (Nantes, Loire-Atlantique, Pays de la Loire, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nantes - Passerelle Victor-Schoelcher 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "FC Annecy",
+      "titre": "Le résumé vidéo de FC Nantes - FC Annecy",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV29lMEp0VjFWcjNXMkdnczJJMjRJcTJoNGtsdm9RRHRzY1dWOXVtRU9fYVljNEFjeGJKc05rdnlHV0hiQm1tSmplNVZfVjVnNFBkVW1LUWNtNGJtWDkyX09GYUl5bHdMNFFQZ2J0YUJZU09wME9vcVhZOHFDQl9uZE5aUDYtZkFZZDFzYg?oc=5"
+    },
+    {
+      "media": "Mediasportif",
+      "titre": "FC Nantes : Poirier admet des « carences » après le nul contre Annecy",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVk9wUWwtTlNHM0FCbjdRcnZlMmtaUDJaTnhwZjRiVVdxamVLdTg1ZmdNVHIxQVNEcnVENUk5RllfTTQ1b2lHcHNjWlIyUlJKX3NyX0lSMXptXy1feldPSEpwZHA3MDk3ZkZrTkJGWkJTb0hvTmRmSXV0MW5CMF9DYVp5ekVYQW91Ym8wdzRuaHZDS1MyNzRsLVBIcmxETDV4ZHhGMWdB?oc=5"
+    },
+    {
+      "media": "Unidivers",
+      "titre": "Que faire à Nantes ce week-end ?",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50RzJ3SDVNQjhGUDhkN2hvLTdxb0Q0YWJBamZIa3oteE5BbkZNTWZNV2FoWTdPbVZsLWZBR3F1NUo1MjJ3czRubDlsNVJMZ0VtWVNvbEZnN1hnN21Kc2NsRHJR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
