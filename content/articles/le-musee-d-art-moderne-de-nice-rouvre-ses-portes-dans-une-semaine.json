@@ -1,0 +1,38 @@
+{
+  "slug": "le-musee-d-art-moderne-de-nice-rouvre-ses-portes-dans-une-semaine",
+  "titre": "Le musée d’art moderne de Nice rouvre ses portes dans une semaine",
+  "chapeau": "Après trois ans de fermeture, le musée d’art moderne et d’art contemporain de Nice ouvrira à nouveau ses vitrines la semaine prochaine. Six des neuf espaces d’exposition seront accessibles au public, tandis que les travaux se poursuivent dans les trois salles restantes.",
+  "corps": "Le plus grand musée d’art moderne de la ville, fermé depuis janvier 2024, s’apprête à accueillir les Niçois à nouveau. La réouverture, prévue dans une semaine, intervient suite à la promesse faite par le nouveau maire, Éric Ciotti, lors de son programme électoral. Les visiteurs pourront découvrir les collections permanentes dans six salles, dont les espaces dédiés à l’art contemporain et aux expositions temporaires qui ont fait la renommée de l’établissement.\n\n## Réouverture progressive du musée\n\nLe dispositif prévoit une ouverture partielle : sur les neuf salles prévues, seules six seront opérationnelles dès le premier jour. Les trois espaces restants restent en travaux, le calendrier de leur mise en service n’étant pas encore fixé. Cette approche graduelle vise à garantir la sécurité du public tout en poursuivant les aménagements nécessaires.\n\n## Réactions des partenaires sociaux\n\nLa CGT, syndicat présent dans le secteur culturel, a exprimé des réserves quant aux conditions de travail des équipes du musée et à la nature exacte des travaux entrepris. Le syndicat souligne que le terme « toilettage » utilisé par les autorités ne reflète pas l’ampleur des interventions, et demande des garanties sur la santé et la sécurité des salariés. Aucun incident n’a été signalé à ce jour, et les autorités municipales n’ont pas encore commenté ces préoccupations.\n\n## Conséquences pour les visiteurs\n\nLes usagers du musée devront tenir compte de la configuration temporaire des espaces d’exposition. Les itinéraires habituels seront modifiés, et certaines œuvres restent inaccessibles jusqu’à la fin des travaux. Aucun changement d’horaire d’ouverture n’a été annoncé, mais il est recommandé de vérifier les informations actualisées sur le site officiel du musée ou auprès du service d’accueil avant de se déplacer. En cas de besoin, le numéro du service d’information du musée reste disponible pour répondre aux questions relatives aux accès et aux éventuelles dérogations.\n\nCette réouverture marque une étape importante pour la vie culturelle niçoise, offrant aux habitants et aux touristes un accès anticipé à une partie du patrimoine artistique de la ville, tout en laissant entrevoir la finalisation prochaine des travaux restants.",
+  "mots_cles": [
+    "musée Nice",
+    "réouverture",
+    "art contemporain",
+    "CGT",
+    "travaux"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-14T07:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sculpture_from_C%C3%A9sar_Baldaccini_in_Musee_d%27Art_Moderne_et_d%27Art_Contemporain_de_Nice.jpg/1280px-Sculpture_from_C%C3%A9sar_Baldaccini_in_Musee_d%27Art_Moderne_et_d%27Art_Contemporain_de_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc-Lautenbacher",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_from_C%C3%A9sar_Baldaccini_in_Musee_d%27Art_Moderne_et_d%27Art_Contemporain_de_Nice.jpg",
+    "legende": "Sculpture from César Baldaccini in the MAMAC museum, called \"Musee d'Art Moderne et d'Art Contemporain de Nice\" in France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sculpture from César Baldaccini in Musee d'Art Moderne et d'Art Contemporain de Nice.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Ce n’est pas un simple toilettage qu’on a fait » : dans les coulisses du plus grand musée de Nice, fermé depuis trois ans, qui rouvre dans une semaine",
+      "url": "https://www.nicematin.com/culture/ce-n-est-pas-un-simple-toilettage-qu-on-a-fait-dans-les-coulisses-du-plus-grand-musee-de-nice-ferme-depuis-trois-ans-qui-rouvre-dans-une-semaine-10774451"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Ce n’est pas un simple toilettage qu’on a fait » : dans les coulisses du plus grand musée de Nice, fermé depuis trois ans, qui rouvre dans une semaine",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUm1lV1FWRE5qOHF4WVNZMzZrOVUxU0JIT1MyNHJWSXhrSTNyaXJDa0JXRG9RVGZaQTVmYm9DUGw1cTcyQmJjLUNEWHJuaXNZbC1fZE5WaEx5Y1dzNVVyX05lWFhNdUcwME1sUnVLOExaQUx4dzFPaWZTakdJNFVxN3MzNXBseVN2NE9yTWVZLXNkN0R2MWR4ZVRfUmd4QzhKSVA1YUJLWFNSZXJSU2VhbkJuTG1pU0dOUmQtSmk3V25ULWczWnR3THlMVWY1MWVQdVhWMm9hbWZ1TnNoZGZ1aXQzdzZxQTh4cXBKTDBIR1h2aGlmN2ZhN1c4TUpxT0I4eEV3NWVfYUk0Nk5mOTllSEpQZjRiZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

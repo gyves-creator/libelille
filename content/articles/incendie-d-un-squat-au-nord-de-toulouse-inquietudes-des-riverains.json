@@ -1,0 +1,33 @@
+{
+  "slug": "incendie-d-un-squat-au-nord-de-toulouse-inquietudes-des-riverains",
+  "titre": "Incendie d’un squat au nord de Toulouse : inquiétudes des riverains",
+  "chapeau": "Un incendie a ravagé un squat situé dans le secteur nord de la ville, plongeant le quartier déjà en difficulté dans l’inquiétude. Les habitants redoutent des représailles et dénoncent la détérioration du cadre de vie.",
+  "corps": "## Un feu qui aggrave la situation du quartier\nDans le nord de Toulouse, un bâtiment occupé illégalement a été le théâtre d’un incendie dont l’origine n’est pas précisée. L’incendie a entraîné des dégâts matériels importants et a renforcé le sentiment de précarité qui prévalait déjà dans ce secteur. Le quartier, décrit comme en perte de repères, voit ainsi s’intensifier les tensions entre les occupants du squat et les riverains.\n\n## Les riverains expriment leurs craintes\nDes habitants du voisinage ont déclaré craindre des représailles à la suite de cet épisode, soulignant que la situation les place « dans un autre monde ». Cette appréhension reflète le climat de méfiance qui règne depuis plusieurs années, alors que le quartier est perçu comme en déclin. Aucun détail n’est fourni quant à l’implication éventuelle des forces de l’ordre ou à l’ouverture d’une enquête, mais la crainte de représailles montre que les habitants se sentent vulnérables face à des actes de vandalisme ou à des conflits potentiels.\n\n## Contexte des squats et des quartiers en difficulté\nLes squats, occupations de bâtiments vacants sans autorisation, apparaissent fréquemment dans des zones où le tissu urbain est fragilisé. Ils sont souvent le symptôme d’un manque d’investissements publics et d’une offre de logements insuffisante. Dans le cas présent, l’incendie vient s’ajouter aux problèmes déjà signalés par les riverains, qui dénoncent un « quartier qui décroît ». Cette description reflète une perception largement partagée des difficultés sociales et économiques qui touchent certaines parties de la métropole toulousaine.\n\n## Vers quelles mesures ?\nAucun communiqué officiel n’a été publié concernant les suites de l’incident. Les autorités locales n’ont pas encore indiqué de mesures concrètes pour sécuriser le site ou apaiser les tensions. En attendant, les habitants sont invités à rester vigilants et à signaler tout comportement suspect aux services de police.\n\n*Pour toute information complémentaire, les riverains peuvent contacter les services de la police municipale de Toulouse.*",
+  "mots_cles": [
+    "incendie",
+    "squat",
+    "Toulouse",
+    "riverains",
+    "quartier en difficulté"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-14T07:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/31_-_Toulouse_-_Basilique_Saint-Sernin_-_Facade.jpg/1280px-31_-_Toulouse_-_Basilique_Saint-Sernin_-_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:31_-_Toulouse_-_Basilique_Saint-Sernin_-_Facade.jpg",
+    "legende": "Basilica of St. Sernin, Toulouse , Facade.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:31 - Toulouse - Basilique Saint-Sernin - Facade.jpg"
+  },
+  "sources": [
+    {
+      "media": "ladepeche.fr",
+      "titre": "Squat au nord de Toulouse : après l'incendie, des riverains qui ont \"peur des représailles\" au milieu d'un quartier qui \"décroche\".. \"On est dans un autre monde !\"",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTmtBc0dyUXF0UldqLXBMbmpUY3Brd1UtQ1AwdXRVQ3dRQWgzeWVTcXpfdkNpMU9FVHY3QW5ZeUVPMkhwaENSUk5uSVFJSjRZdjlHODc0TF9VdlRQVjNfTzU3Nms3RFF0bDhPbFF4V2FOMU5XSG9DUE9fOVVOM2JWM0c5MmdXclJLaFZYY2Y0SnhSTzhtcUx0b2JxVm5jN3RHWGFncmlvcEprNkpoSzdMaWJtYjhTOHJFd2t4eVRLaWZUMXpzcjgwUTZDRV8wYzlrcFBxYllpYVU0VWVsOFhPSXdYVjVrYTh6cmRUTHZ1UVhwemNfX1JSaTF2TDA4cG5ldlNFcUtWcWtwN2hocl9Wb1hmN3FxNjdEVUNSYlEwa19PM0E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

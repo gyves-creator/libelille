@@ -71,5 +71,24 @@
     "titres_sources": [
       "Ligue 1 : le PSG creuse l’écart, bataille serrée pour le podium, Le Havre espère… Le classement après la 14e journée"
     ]
+  },
+  {
+    "titre": "Aston Martin rompt son partenariat avec le fabricant de drones Ondas",
+    "texte": "Aston Martin F1 a annoncé la rupture immédiate de son partenariat avec le fabricant de drones Ondas, lié aux forces armées israéliennes. Cette décision intervient après la diffusion d’informations indiquant le départ de salariés de l’équipe.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T07:04:37+00:00",
+    "titres_sources": [
+      "Formule 1 : Aston Martin rompt un partenariat «avec effet immédiat» avec un fabricant de drones militaires lié à Israël",
+      "Aston Martin annonce la rupture «immédiate» de son partenariat avec un fabricant de drones militaires lié à Israël"
+    ]
+  },
+  {
+    "titre": "Panne informatique nationale perturbe la vente de billets TER",
+    "texte": "SNCF a signalé ce lundi matin une panne informatique généralisée qui empêche l’achat de billets pour les trains régionaux. Plusieurs usagers de TER ont signalé des difficultés sur les réseaux sociaux.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T07:04:37+00:00",
+    "titres_sources": [
+      "SNCF : une panne nationale perturbe l’achat des billets de train régionaux"
+    ]
   }
 ]
