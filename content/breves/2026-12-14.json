@@ -274,5 +274,23 @@
     "titres_sources": [
       "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard"
     ]
+  },
+  {
+    "titre": "Police nationale revisite le slogan ACAB en vidéo",
+    "texte": "La Police nationale aurait publié le 13 décembre une vidéo sur X, détournant l’acronyme ACAB habituellement antisystème. Le clip propose la lecture «Agir avec Courage, Affronter avec Bravoure» à la place de «All Cops Are Bastards».",
+    "rubrique": "societe",
+    "publie_le": "2026-12-14T12:03:30+00:00",
+    "titres_sources": [
+      "«ACAB» : la Police nationale détourne le slogan anti-police dans une vidéo de communication"
+    ]
+  },
+  {
+    "titre": "Isabelle Knafou désignée directrice de la tour Eiffel",
+    "texte": "Isabelle Knafou aurait été nommée directrice générale de la tour Eiffel, succédant à la polémique liée à l’éviction d’employées. Elle occupait depuis mars 2022 le poste d’administratrice générale des Catacombes de Paris, rattachées aux musées parisiens.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T12:03:30+00:00",
+    "titres_sources": [
+      "Isabelle Knafou nommée directrice générale de la tour Eiffel après l'affaire de l'éviction d'employées"
+    ]
   }
 ]
