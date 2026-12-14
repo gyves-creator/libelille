@@ -1,0 +1,38 @@
+{
+  "slug": "cnews-condamnee-a-650-000-d-amendes-par-l-arcom-pour-contenus-sur-l-ukraine-la-p",
+  "titre": "CNews condamnée à 650 000 € d'amendes par l'Arcom pour contenus sur l'Ukraine, la Palestine et Saint‑Denis",
+  "chapeau": "L'Arcom a infligé à la chaîne d'information CNews deux amendes totalisant 650 000 € pour des séquences jugées non conformes. La chaîne doit diffuser un communiqué d'excuse et a annoncé son intention de contester la décision devant le Conseil d’État.",
+  "corps": "## Sanctions infligées par l'Arcom\nL'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) a prononcé deux sanctions pécuniaires à l'encontre de CNews, portant le montant cumulé à 650 000 €. Les infractions concernent la diffusion de séquences traitant de la guerre en Ukraine, du conflit israélo‑palestinien à Gaza, ainsi qu'un reportage jugé « dégradant » à l'égard du maire de Saint‑Denis, Bally Bagayoko. L'organisme de régulation a estimé que la chaîne avait manqué à son obligation de traitement de l'information et à son devoir de maîtrise de l'antenne, exigences légales imposées aux diffuseurs français.\n\nEn complément des amendes, l'Arcom a requis que CNews lise à l'antenne un communiqué détaillant les manquements relevés. Cette mesure vise à assurer la transparence vis‑à‑vis du public et à corriger les dysfonctionnements identifiés dans la ligne éditoriale de la chaîne.\n\n## Réaction de la chaîne CNews\nImmédiatement après l'annonce des sanctions, la direction de CNews a déclaré son intention de déposer un recours auprès du Conseil d’État, l'instance judiciaire compétente pour les contentieux relatifs aux décisions administratives. La chaîne a ainsi exprimé son désaccord avec les conclusions de l'Arcom et a indiqué qu'elle allait contester les montants et les motifs des amendes.\n\nCette démarche d'appel s'inscrit dans la procédure habituelle permettant aux acteurs du secteur audiovisuel de solliciter une révision des décisions de l'Arcom. Le recours devra être présenté dans les délais légaux, sous peine de perdre la possibilité de le déposer.\n\n## Contexte réglementaire\nEn France, les chaînes de télévision sont soumises à un cadre juridique strict qui impose le respect de la dignité des personnes, la neutralité de l'information et la protection du public contre les contenus jugés offensants ou diffamatoires. L'Arcom, en tant que régulateur, veille à la conformité de ces exigences et peut sanctionner les diffuseurs en cas de manquement. Les amendes prononcées à CNews constituent, selon les informations disponibles, l'une des sanctions les plus élevées appliquées à un média d'information en 2026.\n\nLe cas de CNews illustre la vigilance accrue des autorités face aux contenus sensibles liés aux conflits internationaux et aux personnalités publiques, rappelant aux acteurs du secteur la nécessité d'un contrôle rigoureux de leurs productions avant diffusion.",
+  "mots_cles": [
+    "CNews",
+    "Arcom",
+    "amende",
+    "régulation audiovisuelle",
+    "recours"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-14T16:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Paris_All%C3%A9gorie_Justice_bourse_2012.jpg/1280px-Paris_All%C3%A9gorie_Justice_bourse_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JLPC",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_All%C3%A9gorie_Justice_bourse_2012.jpg",
+    "legende": "The consular justice, (1851) allegory by Francisque-Joseph Duret (1804-1865), before French stock-exchange, place de la Bourse, Paris (2nd arrondissement), France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Allégorie Justice bourse 2012.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "La chaîne CNews écope de deux amendes d'un total de 650 000 euros pour des séquences sur la guerre en Ukraine et sur la Palestine",
+      "url": "https://www.franceinfo.fr/economie/medias/la-chaine-cnews-ecope-de-deux-amendes-d-un-total-de-650-000-euros-pour-des-sequences-sur-la-guerre-en-ukraine-et-sur-gaza_8328966.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Gaza, Saint-Denis, Ukraine… CNews écope de deux amendes records d’un montant total de 650 000 euros",
+      "url": "https://www.lefigaro.fr/medias/gaza-saint-denis-ukraine-cnews-ecope-de-plusieurs-sanctions-de-l-arcom-20261214"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

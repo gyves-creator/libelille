@@ -392,5 +392,26 @@
       "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
       "Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d'année"
     ]
+  },
+  {
+    "titre": "Le Paris Saint-Germain dévoile ses résultats financiers 2025-2026",
+    "texte": "Le Paris Saint-Germain a présenté ce lundi 14 décembre son bilan financier pour la saison 2025-2026. Malgré des recettes commerciales historiques, le club francilien reste déficitaire en raison d'importantes contraintes structurelles.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T16:37:21+00:00",
+    "titres_sources": [
+      "PSG : malgré des revenus commerciaux records, pourquoi Paris continue de perdre de l’argent",
+      "PSG : revenus records, partenaires, chiffre d’affaires… Les résultats financiers de 2025-26 en chiffres",
+      "PSG : voici les chiffres des résultats financiers de la saison 2025-2026 du club de la capitale"
+    ]
+  },
+  {
+    "titre": "La Fédération française de judo réorganise son encadrement",
+    "texte": "Le président de la FFJDA, Stéphane Nomis, a officialisé ce lundi 14 décembre le remplacement de l'encadrement des équipes de France. Cette restructuration intervient après des Mondiaux décevants, en vue des Jeux olympiques de Los Angeles.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-14T16:37:21+00:00",
+    "titres_sources": [
+      "Judo : après l’échec des Mondiaux et à un an et demi des Jeux de Los Angeles, la Fédération française change tout",
+      "La Fédération française de judo fait sa révolution et change toute son organisation"
+    ]
   }
 ]
