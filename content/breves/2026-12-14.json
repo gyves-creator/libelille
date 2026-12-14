@@ -237,5 +237,23 @@
     "titres_sources": [
       "Un GTA à Marseille, un simulateur du métro parisien… Les jeux vidéo créés avec ChatGPT sont bluffants"
     ]
+  },
+  {
+    "titre": "Sortie du film Avengers : Doomsday prévue le 16 décembre",
+    "texte": "Le nouveau film Avengers : Doomsday sera projeté en France dès mercredi 16 décembre à 00 h 01 dans plusieurs salles. Il réunit les super‑héros Marvel pour affronter la menace du Dr Doom, incarné par Robert Downey Jr.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-14T10:35:18+00:00",
+    "titres_sources": [
+      "Avengers Doomsday : suivez le lancement en direct, des films à revoir aux premières critiques"
+    ]
+  },
+  {
+    "titre": "Quasiment 40 % des salariés du privé ont perdu pouvoir d’achat depuis 2021",
+    "texte": "Une étude publiée le 14 décembre indique que près de quatre salariés sur dix du secteur privé ont vu leur pouvoir d’achat diminuer depuis 2021. La hausse salariale enregistrée entre 2021 et 2026 n’a pas suffi à compenser l’inflation, selon les auteurs de l’enquête.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-14T10:35:18+00:00",
+    "titres_sources": [
+      "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021"
+    ]
   }
 ]
