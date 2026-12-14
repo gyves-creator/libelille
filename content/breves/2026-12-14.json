@@ -200,5 +200,23 @@
     "titres_sources": [
       "RATP : que vont devenir les vieilles rames de la ligne 7 bis, remplacées par le nouveau métro MF19 ?"
     ]
+  },
+  {
+    "titre": "Explosion dans une mine indienne, deux morts, plusieurs mineurs bloqués",
+    "texte": "Une explosion le dimanche 13 décembre dans une mine de charbon indienne aurait causé au moins deux morts et bloqué une cinquantaine de mineurs. Les secours ne pourraient pas accéder au 13ᵉ niveau, où 28 mineurs restent piégés, à cause d’un taux de monoxyde de carbone.",
+    "rubrique": "international",
+    "publie_le": "2026-12-14T09:33:42+00:00",
+    "titres_sources": [
+      "Inde : une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués"
+    ]
+  },
+  {
+    "titre": "Bande-annonce de Sonic 4 établit un record de démarrage en 24 h",
+    "texte": "La première bande-annonce de Sonic 4, présentée par Paramount le mercredi 9 décembre, aurait établi le meilleur démarrage en 24 heures jamais enregistré pour un film adapté d’un jeu vidéo. Le record, qualifié d’historique, souligne la popularité persistante du hérisson bleu de Sega.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-14T09:33:42+00:00",
+    "titres_sources": [
+      "Sonic 4 : sa première bande-annonce pulvérise un record historique avant même sa sortie au cinéma"
+    ]
   }
 ]
