@@ -1,0 +1,33 @@
+{
+  "slug": "deux-hommes-arretes-a-marseille-avec-des-petards-et-mortiers-d-artifice-lors-d-u",
+  "titre": "Deux hommes arrêtés à Marseille avec des pétards et mortiers d'artifice lors d'une manifestation",
+  "chapeau": "Le 5 décembre, la police de Marseille a interpellé deux individus en possession d'un attirail de pétards et de mortiers d'artifice. L'arrestation s'est déroulée en marge d'une manifestation qui se tenait dans la ville.",
+  "corps": "## Interpellation et saisie de matériel explosif\nLe vendredi 5 décembre, deux hommes ont été placés en garde à vue par les forces de l'ordre marseillaises. Les policiers ont découvert, à leur encontre, un stock de pétards et de mortiers d'artifice, des engins classés comme explosifs et interdits sans autorisation. L'opération a eu lieu alors qu'une manifestation se déroulait dans la ville, mais les faits se sont produits en dehors du périmètre principal du rassemblement.\n\n## Contexte sécuritaire lors des manifestations\nEn France, la détention et l'usage d'articles pyrotechniques non autorisés sont strictement réglementés. Les autorités locales renforcent régulièrement les contrôles lors d'événements publics afin de prévenir tout risque d'incendie ou de débordement. La présence d'engins explosifs, même à des fins de divertissement, constitue une infraction passible de sanctions pénales, notamment lorsqu'ils sont portés à proximité de manifestations où la densité de personnes peut rendre leur usage particulièrement dangereux.\n\n## Réactions et suites de l'enquête\nLes deux personnes interpellées ont été conduites au poste de police pour être interrogées. Aucun détail supplémentaire n'a été communiqué concernant les motifs de leur présence ni l'origine du matériel saisi. L'enquête se poursuit afin de déterminer s'il existe un lien avec l'organisation de la manifestation ou s'il s'agit d'une initiative isolée. Les autorités n'ont pas indiqué de poursuites immédiates, laissant le processus judiciaire suivre son cours.\n\n## Consignes aux riverains et usagers\nBien que l'incident ne semble pas avoir perturbé le déroulement de la manifestation, les habitants de Marseille sont invités à rester vigilants face à tout objet suspect, notamment durant les rassemblements publics. En cas de doute, il convient de signaler rapidement les faits aux forces de l'ordre. Les services de police restent mobilisés pour assurer la sécurité dans les zones où se tiennent des manifestations ou d'autres événements de grande affluence.",
+  "mots_cles": [
+    "Marseille",
+    "manifestation",
+    "arrestation",
+    "pétards",
+    "sécurité"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-15T09:33:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vieux_Port_de_Marseille_20.jpg/1280px-Vieux_Port_de_Marseille_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_20.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 20.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Provence",
+      "titre": "Marseille : 2 hommes arrêtés le 5 décembre avec un attirail de pétards et mortiers d'artifices en marge de la manifestation",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWXZEWkxDcU15YThxdjJYbGFYUG1iVlJXYzNsZ2Rocy1ZVFJzVjZpN1hFQThnT202bVp0Q2NDWFpJd2tZRzdDQld0NDJzemhfV0F6R2tOakY5MnNWTmhyYWtzMU96SVdRWTFCSlpLaWFyWHllOHl2NGYxTmNORDBUYWZJNkt4ZEN1ZUJQckdoRXEzSmpEcGtkMHEzd0g0eklqTmFXUkVNWWpRYnIteFM0Q1hBeEM2MjV5eDNMb2drRjhqWnhuRkFBWFdBZ0RPb0NNbXlfcEtsU21YVXVIWldtaksyUGtOZDc5ZUNSc1BHdzZrSjZuWnJueTQ1bE9ueUQwNFVFMkpqbFRWN3hYeExWX2FTVjFYU2dzLW1j?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

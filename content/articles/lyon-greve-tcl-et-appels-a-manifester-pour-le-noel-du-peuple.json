@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-greve-tcl-et-appels-a-manifester-pour-le-noel-du-peuple",
+  "titre": "Lyon : grève TCL et appels à manifester pour le Noël du peuple",
+  "chapeau": "La circulation et les transports en commun connaissent d'importantes perturbations dans l'agglomération lyonnaise en cette période de fin d'année. Entre un mouvement social sur le réseau urbain et des rassemblements prévus avant les fêtes, le quotidien des usagers s'annonce bousculé.",
+  "corps": "Le réseau des Transports en commun lyonnais (TCL) fait face à un mouvement de grève qui affecte les déplacements des habitants de la métropole. Dès ce mardi, les usagers doivent composer avec des fréquences réduites et des adaptations sur plusieurs lignes de bus, de métros ou de tramways, compliquant l'accès aux différents quartiers de la ville.\n\n## Une mobilisation annoncée pour le « Noël du peuple »\n\nAu-delà des difficultés dans les transports en semaine, le week-end à venir s'annonce également sous tension dans les rues de la capitale des Gaules. Des appels à manifester circulent en vue de rassemblements baptisés « Noël du peuple », programmés pour le samedi 19 décembre.\n\nCette date correspond au tout dernier samedi précédant les célébrations de fin d'année, un moment d'ordinaire marqué par une forte affluence dans le centre-ville et les zones commerçantes. L'organisation de tels défilés pourrait ainsi entraîner des restrictions de circulation et des déviations temporaires pour les automobilistes et les piétons.\n\n## Anticiper ses déplacements dans l'agglomération\n\nFace à ces perturbations successives, il reste conseillé d'anticiper ses trajets dans le centre lyonnais, en particulier lors des pics de fréquentation. Les usagers des transports en commun sont invités à consulter les prévisions de trafic sur les plateformes officielles du réseau TCL afin d'adapter leurs itinéraires.",
+  "mots_cles": [
+    "Lyon",
+    "TCL",
+    "grève",
+    "manifestation",
+    "transports"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-15T09:35:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage_2.jpg/1280px-Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Romainbehar",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Pointe_de_la_Presqu%27%C3%AEle_-_Bitte_d%27amarrage_2.jpg",
+    "legende": "Pointe de la Presqu'île : bitte d'amarrage.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon 2e - Pointe de la Presqu'île - Bitte d'amarrage 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Capitale",
+      "titre": "Manifestations à Lyon : à quoi s'attendre le 19 décembre pour le \"Noël du peuple\" ?",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzd5U1pZOVBwQ2V6RjRBamwwUnlTX0ZSSlMxMmJwaE1HdUxOeXJneEZwemlJOFRFekhRblEzOUxSRHdpYl80TDdYM21RRjIzSzlTOG12MjZPVVVjYnF3ZTdFVm5pR3RWbm1GYXJfb2M4YnhYSXVIOTJwRk5QR1RCNW5QUW5lbk12SEFDektiRWhjcFV3ZThiTS1NdnJvUU8yNGpMRXFSbkcxenI4NmZ1dk41cHh5Zw?oc=5"
+    },
+    {
+      "media": "Lyon Mag",
+      "titre": "\"Noël du peuple\" : de nouveaux appels à manifester à Lyon pour le 19 décembre, dernier samedi avant les fêtes",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZEV5T2NfU0FwMXBCS0x6SWlVdHF5TEkyQjg2RG1kUXV6UVpUWElwUWtIVmU3TnFYNkVyMGw5ZEw5ZVlYaWlhX2k0dWZMaHQ0dGNxWGRydWgybzZ1ODl5MU4wZnhqUENsTXh0NVhaRXg2WklIQ21XT1BhTWdQVE1HZ1NsZlBrdGpETnk2RFRLZU9keGhkTXh0OXItcXc0LXl6Q1lkZ2xvaC1JelJDMTUwR1NLV3Q2eC1oWERtUi1TN3NZNzVtZWdyeUZEeHVlOC1zQi1VZ0R6MDcxaTA?oc=5"
+    }
+  ],
+  "modele": "gemini/gemini-3.8-flash"
+}
