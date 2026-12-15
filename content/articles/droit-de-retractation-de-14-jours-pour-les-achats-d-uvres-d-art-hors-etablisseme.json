@@ -1,0 +1,32 @@
+{
+  "slug": "droit-de-retractation-de-14-jours-pour-les-achats-d-uvres-d-art-hors-etablisseme",
+  "titre": "Droit de rétractation de 14 jours pour les achats d’œuvres d’art hors établissement",
+  "chapeau": "L’acquéreur d’une œuvre d’art repérée lors d’un salon peut annuler son achat dans un délai de quatorze jours. Cette possibilité s’applique lorsque le contrat est conclu en dehors des locaux du vendeur.",
+  "corps": "## Cadre juridique du droit de rétractation\nEn France, le Code de la consommation prévoit un droit de rétractation de quatorze jours calendaires pour tout contrat conclu hors établissement. Cette règle vise à protéger le consommateur lorsqu’il n’a pas la possibilité de comparer les produits dans le cadre habituel du commerce. L’achat d’une œuvre d’art repérée sur un salon mais finalisé après le salon entre dans cette catégorie, dès lors que la transaction se réalise à distance, par téléphone ou lors d’un rendez‑vous ultérieur.\n\n## Conditions d’application pour les œuvres d’art\nLe droit de rétractation s’applique uniquement si le contrat a été conclu hors des locaux du vendeur, c’est‑à‑dire en dehors du salon même si l’objet a été découvert sur le stand. L’acquéreur doit alors notifier sa décision de se rétracter au vendeur dans le délai imparti, sans avoir à justifier son choix. La notification doit être claire et peut être faite par courrier, courriel ou tout autre moyen écrit reconnu. Le vendeur est tenu de rembourser le prix payé, ainsi que les frais de livraison le cas échéant, dans les trente jours suivant la réception de la demande de rétractation.\n\n## Exceptions et limites\nCertaines ventes d’œuvres d’art peuvent être exclues du droit de rétractation, notamment lorsque l’objet a été personnalisé selon les spécifications du client ou lorsqu’il a été ouvert et ne peut plus être revendu. Toutefois, l’obligation de transparence du vendeur reste en vigueur : il doit informer l’acheteur de l’existence ou de l’absence du droit de rétractation avant la conclusion du contrat. En l’absence d’information claire, le consommateur peut bénéficier du délai de quatorze jours même si le vendeur prétendait le contraire.\n\n## Implications pour les exposants et les collectionneurs\nLes organisateurs de salons et les exposants doivent adapter leurs pratiques commerciales pour se conformer à cette règle. Il leur est recommandé de préciser, sur leurs stands et dans leurs conditions de vente, que le droit de rétractation s’applique aux achats conclus hors établissement. De leur côté, les collectionneurs doivent vérifier les modalités de rétractation avant de finaliser un achat, afin d’éviter toute surprise après le salon. Cette vigilance contribue à un marché de l’art plus transparent et respectueux des droits des consommateurs.",
+  "mots_cles": [
+    "droit de rétractation",
+    "consommateur",
+    "art",
+    "contrat hors établissement"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-15T05:03:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Schema_DEEE_%C3%A9conomie_circulaire_%28png%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Graineahumus",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Schema_DEEE_%C3%A9conomie_circulaire_(png).png",
+    "legende": "Minimisation des déchets dans la gestion de DEEE type ordinateurs.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Schema DEEE économie circulaire (png).png"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Œuvre d’art repérée sur un salon mais achetée après : le client peut se rétracter",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/15/uvre-d-art-reperee-sur-un-salon-mais-achetee-apres-le-client-peut-se-retracter_6821773_1657007.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

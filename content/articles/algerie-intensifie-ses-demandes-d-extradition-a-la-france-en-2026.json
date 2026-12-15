@@ -1,0 +1,33 @@
+{
+  "slug": "algerie-intensifie-ses-demandes-d-extradition-a-la-france-en-2026",
+  "titre": "Algérie intensifie ses demandes d’extradition à la France en 2026",
+  "chapeau": "Les autorités algériennes ont multiplié leurs requêtes d’extradition adressées à la France, portant le total à 33 dossiers cette année. Parmi les personnes visées figurent des opposants politiques, des influenceurs controversés et d’anciens ministres condamnés pour malversations.",
+  "corps": "## Une hausse marquée des demandes\nEn 2026, le nombre de demandes d’extradition formulées par l’Algérie auprès de la France a fortement augmenté, atteignant trente‑trois dossiers, contre douze au total sur les deux années précédentes. Cette progression reflète une reprise, bien que timide, du dialogue judiciaire entre les deux États, après une période de tensions liées à des affaires sensibles.\n\n## Qui sont les personnes recherchées ?\nLes requêtes concernent un éventail de profils : des opposants au régime algérien, des influenceurs jugés « sulfureux » par les autorités, ainsi que d’anciens ministres qui ont été condamnés pour des faits de malversation. Aucun nom précis n’est fourni dans les informations disponibles, mais les catégories mentionnées indiquent une volonté d’élargir le champ des poursuites au-delà des simples affaires de corruption.\n\n## Contexte juridique bilatéral\nL’extradition entre la France et l’Algérie repose sur des accords bilatéraux qui exigent la conformité aux principes de légalité et de respect des droits de la défense. Chaque demande doit être examinée par les autorités françaises, qui évaluent la conformité du dossier avec les exigences juridiques et les garanties offertes aux personnes concernées. Le processus peut être long, notamment lorsqu’il s’agit de personnalités politiques ou de figures publiques, dont la situation juridique peut être plus complexe.\n\n## Perspectives et implications\nSi le nombre croissant de requêtes indique une volonté algérienne de poursuivre des opposants et des personnes jugées responsables de délits, la réaction française restera conditionnée à l’examen rigoureux de chaque dossier. La reprise du dialogue judiciaire, même timide, pourrait ouvrir la voie à une coopération plus soutenue, mais elle dépendra de la capacité des deux pays à concilier exigences de justice et respect des libertés individuelles.",
+  "mots_cles": [
+    "Algérie",
+    "extradition",
+    "France",
+    "justice",
+    "opposants"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-15T05:03:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dune_de_sable_au_parc_Culturel_De_l%27Ahaggar_crop.jpg/1280px-Dune_de_sable_au_parc_Culturel_De_l%27Ahaggar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Original: Hamza-sia Derivative work including rotation, conversion to sRGB, crop, minor adjustments, removal of hotpixel",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dune_de_sable_au_parc_Culturel_De_l%27Ahaggar_crop.jpg",
+    "legende": "Sand Dune at the Cultural Park of Ahaggar, southern Algeria.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Dune de sable au parc Culturel De l'Ahaggar crop.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’Algérie multiplie les demandes d’extradition à la France alors que le dialogue judiciaire reprend timidement",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/l-algerie-multiplie-les-demandes-d-extradition-a-la-france-alors-que-le-dialogue-judiciaire-reprend-timidement_6821779_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
