@@ -1,0 +1,33 @@
+{
+  "slug": "netflix-publie-son-top-20-des-films-et-series-les-plus-vus-en-2026",
+  "titre": "Netflix publie son top 20 des films et séries les plus vus en 2026",
+  "chapeau": "Le service de streaming a dévoilé, sur sa plateforme officielle Tudum, les vingt programmes qui ont le plus attiré les abonnés cette année. Le classement, publié le 14 décembre, reflète la diversité des genres appréciés par le public.",
+  "corps": "## Un bilan annuel publié sur Tudum\nLe géant du streaming a présenté, via son site d'information dédié, la liste des vingt titres les plus visionnés en 2026. Cette sélection a été rendue publique le lundi 14 décembre, marquant la clôture de l'année avec un récapitulatif des contenus qui ont dominé les écrans des abonnés. Aucun détail supplémentaire sur les classements individuels n’a été communiqué dans le communiqué officiel.\n\n## Une offre variée entre tension et romance\nLe communiqué indique que le top 20 regroupe plusieurs genres, parmi lesquels des thrillers à haute tension, des romances à succès, ainsi que le grand final d’une série très attendue. Cette diversité témoigne de la stratégie de Netflix, qui mise sur un catalogue éclectique afin de répondre aux attentes d’un public large et international.\n\n## Le rôle de Tudum dans la communication de Netflix\nTudum, le média officiel de la plateforme, sert de canal principal pour annoncer les nouveautés, les statistiques et les projets à venir. En diffusant le classement annuel, Netflix renforce la visibilité de ses productions phares et offre aux créateurs et aux partenaires un aperçu des tendances de consommation. Cette pratique s’inscrit dans la continuité des bilans annuels publiés chaque fin d’année.\n\n## Perspectives pour l'année suivante\nBien que les titres exacts du classement ne soient pas détaillés dans le communiqué, la mise en avant de différents genres laisse entrevoir les axes que Netflix pourrait poursuivre en 2027. La mise en avant du « grand final » suggère un investissement continu dans les séries à forte narration, tandis que la présence de thrillers et de romances indique que la plateforme continuera d’équilibrer offres à suspense et à émotion.",
+  "mots_cles": [
+    "Netflix",
+    "streaming",
+    "top 20",
+    "2026",
+    "Tudum"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-15T16:03:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Texas_Tech_College_of_Architecture.jpg/1280px-Texas_Tech_College_of_Architecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bpluke01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Texas_Tech_College_of_Architecture.jpg",
+    "legende": "Texas Tech College of Architecture at Union Station in El Paso, TX",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Texas Tech College of Architecture.jpg"
+  },
+  "sources": [
+    {
+      "media": "Numerama",
+      "titre": "Bilan Netflix 2026 : découvrez les 20 films et séries que tout le monde a regardés cette année",
+      "url": "https://www.numerama.com/pop-culture/2402235-bilan-netflix-2026-decouvrez-les-20-films-et-series-que-tout-le-monde-a-regardes-cette-annee.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
