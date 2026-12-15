@@ -53,5 +53,24 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés"
     ]
+  },
+  {
+    "titre": "Extinction définitive du réseau 2G en France ce mardi",
+    "texte": "Le réseau mobile 2G a été définitivement désactivé mardi en France, après la coupure opérée par Orange en octobre, suivie par Bouygues Telecom et SFR. Cette extinction affecte encore certains ascenseurs dont les systèmes d’alarme utilisent la 2G comme liaison téléphonique avec les services d’assistance.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-15T06:33:33+00:00",
+    "titres_sources": [
+      "Encore utilisé dans certains ascenseurs, le réseau mobile 2G définitivement éteint ce mardi",
+      "Le réseau 2G disparaît définitivement en France, mardi"
+    ]
+  },
+  {
+    "titre": "Consommation en berne dans les centres commerciaux",
+    "texte": "Les centres commerciaux voient leur consommation diminuer sous l’effet du froid, même si le nombre de visiteurs reste stable grâce à un report des achats hors des centres‑villes. Le panier moyen se contracte, les ménages étant limités par des contraintes financières accrues.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-15T06:33:33+00:00",
+    "titres_sources": [
+      "Les centres commerciaux n’échappent pas au coup de froid qui balaie la consommation"
+    ]
   }
 ]
