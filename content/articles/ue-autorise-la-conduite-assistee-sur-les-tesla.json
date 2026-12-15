@@ -1,0 +1,37 @@
+{
+  "slug": "ue-autorise-la-conduite-assistee-sur-les-tesla",
+  "titre": "UE autorise la conduite assistée sur les Tesla",
+  "chapeau": "Les pays membres de l'Union européenne ont donné leur accord pour l'usage du système de conduite assistée de Tesla. Le constructeur attend désormais la décision officielle de la Commission européenne pour activer le logiciel FSD.",
+  "corps": "## Contexte réglementaire\nL'ensemble des États membres a exprimé son soutien à l'activation du dispositif d'aide à la conduite développé par le constructeur américain. Cette autorisation s'inscrit dans le cadre plus large de la réglementation européenne visant à harmoniser les exigences de sécurité et de performance des systèmes automatisés embarqués. Elle ne constitue pas encore une décision finale, qui doit être formalisée par la Commission européenne avant que le logiciel ne puisse être déployé sur le territoire communautaire.\n\n## Engagement de Tesla\nLe groupe a indiqué que le lancement du service serait déclenché dès la publication de l'approbation officielle. Le logiciel, désigné sous le nom de Full Self‑Driving (FSD), reste en phase de test et nécessite l'aval des autorités pour être rendu disponible aux conducteurs européens. Tesla a souligné que la mise en service serait immédiate dès que le cadre juridique serait confirmé.\n\n## Implications pour les usagers\nUne fois l'approbation obtenue, les conducteurs de véhicules Tesla pourront accéder à des fonctions avancées d'assistance, notamment le maintien de trajectoire, le régulateur de vitesse adaptatif et la prise en charge de certaines manœuvres de dépassement. Ces capacités sont destinées à améliorer le confort de conduite et à réduire la charge de travail du conducteur, tout en restant soumises aux exigences de surveillance humaine prévues par la législation.\n\n## Perspectives d'évolution\nL'autorisation actuelle porte uniquement sur le système d'assistance et ne signifie pas l'ouverture immédiate à une conduite totalement autonome. Les autorités européennes continuent d'évaluer les critères de sécurité, de cybersécurité et d'interopérabilité avant d'envisager des dérogations supplémentaires. Le suivi de la mise en œuvre du FSD en Europe dépendra donc de l'évolution des normes et des retours d'expérience des premiers utilisateurs.",
+  "mots_cles": [
+    "Tesla",
+    "Union européenne",
+    "conduite assistée",
+    "FSD"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-15T12:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg/1280px-Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Classic-Days_2022_DSC_0118.jpg",
+    "legende": "Tesla_Model_Y at Classic Days 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tesla Model Y Classic-Days 2022 DSC 0118.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Les pays de l’UE autorisent la conduite assistée sur les véhicules Tesla",
+      "url": "https://www.lefigaro.fr/societes/les-pays-de-l-ue-autorisent-la-conduite-assistee-sur-les-vehicules-tesla-20261215"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’UE autorise le système de conduite assistée de Tesla",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
