@@ -1,0 +1,32 @@
+{
+  "slug": "cour-des-comptes-appel-a-reorganiser-les-sous-prefectures-francaises",
+  "titre": "Cour des comptes : appel à réorganiser les sous-préfectures françaises",
+  "chapeau": "Le rapport de la Cour des comptes souligne que la réduction des missions et des effectifs des 232 sous-préfectures n’a pas entraîné de révision de leur maillage géographique. Il rappelle que la dernière réforme majeure de leurs implantations remonte à 1926.",
+  "corps": "## Constat de la Cour des comptes\nLa haute juridiction financière a publié mardi 15 décembre un rapport dans lequel elle déplore que la diminution des missions et du personnel des sous-préfectures, au nombre de 232, n’ait pas été suivie d’une adaptation du découpage territorial. Selon le document, le réseau administratif reste figé depuis près d’un siècle, sans prise en compte des évolutions démographiques ou économiques.\n\n## Enjeux d’une réorganisation\nUne mise à jour du maillage géographique des sous-préfectures apparaît nécessaire pour garantir une meilleure adéquation entre les besoins des territoires et les moyens alloués. La Cour des comptes indique que la dernière réforme substantielle de l’emplacement de ces structures date de 1926, ce qui suggère un écart important entre la réalité actuelle et le cadre institutionnel. Elle recommande ainsi un « ménage » dans le réseau, afin d’optimiser l’efficacité de l’administration de proximité.\n\n## Contexte institutionnel\nLes sous-préfectures sont des subdivisions de l’État français, placées sous la responsabilité d’un sous-préfet et chargées de missions de service public dans les arrondissements. Leur rôle a évolué au fil du temps, mais le dispositif territorial n’a pas connu de refonte majeure depuis la période inter‑belligériste, comme le souligne le rapport. Toute réforme éventuelle devra donc concilier l’héritage historique du réseau avec les exigences contemporaines de la fonction publique locale.",
+  "mots_cles": [
+    "Cour des comptes",
+    "sous-préfectures",
+    "réforme administrative",
+    "maillage géographique"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-15T19:03:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Reims_Place_Royale_Sous-Pr%C3%A9fecture.jpg/1280px-Reims_Place_Royale_Sous-Pr%C3%A9fecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Palauenc05",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reims_Place_Royale_Sous-Pr%C3%A9fecture.jpg",
+    "legende": "Sous-préfecture of Reims",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Reims Place Royale Sous-Préfecture.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
