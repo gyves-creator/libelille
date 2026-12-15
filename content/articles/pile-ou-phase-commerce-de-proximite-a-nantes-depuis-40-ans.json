@@ -1,0 +1,38 @@
+{
+  "slug": "pile-ou-phase-commerce-de-proximite-a-nantes-depuis-40-ans",
+  "titre": "Pile ou Phase, commerce de proximité à Nantes depuis 40 ans",
+  "chapeau": "Le magasin Pile ou Phase fête quarante ans d’activité dans la ville de Nantes. Cette longévité en fait un repère apprécié des habitants du quartier.",
+  "corps": "## Un commerce ancré dans le tissu local\nLe point de vente nommé Pile ou Phase exerce son activité depuis quatre décennies au sein de la métropole nantaise. Installé dans un quartier résidentiel, il constitue un exemple typique de commerce de proximité, c’est‑à‑dire un établissement destiné à répondre aux besoins quotidiens des riverains, que ce soit en produits de consommation courante ou en services de proximité. Sa présence continue témoigne de la stabilité du commerce de détail dans la ville, malgré les évolutions du marché et les transformations urbaines.\n\n## Un repère pour les habitants\nAu fil des années, le magasin a pu se faire connaître auprès des résidents, qui y trouvent une alternative aux grandes surfaces et aux enseignes nationales. La durée d’existence de Pile ou Phase suggère une relation de confiance avec la clientèle locale, souvent caractérisée par la connaissance des besoins spécifiques du quartier et par une offre adaptée. Cette proximité favorise également les échanges directs entre le commerçant et les usagers, renforçant le lien social au sein du voisinage.\n\n## Perspectives et enjeux pour le quartier\nAucun changement majeur n’a été signalé concernant l’accessibilité ou le fonctionnement du commerce. Les autorités municipales n’ont pas indiqué de travaux, de restrictions de circulation ou d’autres mesures susceptibles d’impacter les clients. Dans le contexte plus large du développement urbain à Nantes, la pérennité de commerces comme Pile ou Phase constitue un enjeu pour la préservation de la diversité commerciale et la vitalité des centres de quartier.\n\n## Informations pratiques\nPour toute question relative aux horaires d’ouverture ou aux services proposés, les habitants sont invités à se rendre directement au magasin ou à consulter les informations disponibles auprès de la mairie de Nantes. En cas de besoin d’assistance ou de renseignements complémentaires, le service d’accueil municipal peut être contacté via le site officiel de la ville.",
+  "mots_cles": [
+    "Nantes",
+    "commerce de proximité",
+    "quartier",
+    "entreprise locale",
+    "longévité"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-15T14:33:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Quai_Fernand-Crouan_-_Nantes_-01.jpg/1280px-Quai_Fernand-Crouan_-_Nantes_-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quai_Fernand-Crouan_-_Nantes_-01.jpg",
+    "legende": "Passerelle sous le pont Anne-de-Bretagne et une pile de l'ancien pont Transbordeur, avec la Loire en crue. (Nantes, Loire-Atlantique, Pays de la Loire, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quai Fernand-Crouan - Nantes -01.jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Pile ou Phase : un commerce de proximité à Nantes depuis quarante ans",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGNNeXBlY0xMUXcybkMwUVVuZjVZT0hTWnBLVENNZkVZYXRfVXlJZ0RHYmVOMzNjQjh0WmdmRm1fQ1B5ZVRtY0tyUkhrUkpDUU5yVkN6Q1cybkpXS2o2Y0dpbTl5MWdoQkRBNmU3N28tVGZwZjYtdlkyYUVRTHZqRlk0U1B5OUYxTjEyTDVIbUZmNEpUc0JNVnZLN3NLZnZVWTZTUmw5OFZlM0hxVFNMVEhZTzJKS2pRdzlvUXA2U0VZaVNWMy1NVQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Pile ou Phase : un commerce de proximité à Nantes depuis quarante ans",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmlCQUN1VksyLUpqRDhXVUZOM0syaHdoTGhSdXhoNThETmFFVm9HXzV5bElvbjNreFN3eEZKbmd4Q1JUVkJmNVN4N080YldJcVMyLU9SdWxDZ2hyMXRfc3FxQkJqdHQwaXFTWTF5U2NUV0J3T1dxa1ZOMnlxZWNoNWViR2VQb0NvZ2dWT1Z5QW1oNzAwaUNZS0szZFBzUTl6SUFoZ3FkZHVNWEVpLUtiT3pUMld6Y2RTemI3OWh5ZXNreC1ub2g0R0hLYWVhTkRIZVA3VGhrVDlOS3hqWjgxUmtNT2Y?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
