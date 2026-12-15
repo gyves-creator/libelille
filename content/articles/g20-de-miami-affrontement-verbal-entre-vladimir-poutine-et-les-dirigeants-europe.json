@@ -1,0 +1,43 @@
+{
+  "slug": "g20-de-miami-affrontement-verbal-entre-vladimir-poutine-et-les-dirigeants-europe",
+  "titre": "G20 de Miami : affrontement verbal entre Vladimir Poutine et les dirigeants européens",
+  "chapeau": "Lors du sommet du G20 à Miami, le président russe Vladimir Poutine a diffusé une allocution vidéo accusant les pays européens d’être responsables de la guerre en Ukraine. Les dirigeants européens ont répliqué tour à tour, ont rejeté ces accusations et le président russe a interrompu la transmission sans répondre.",
+  "corps": "## Une allocution vidéo controversée\nLe sommet du G20, organisé par le président américain Donald Trump à Miami, a débuté sans la présence officielle de l’Ukraine, un fait souligné dès l’ouverture des débats. Au cours de la première journée, le président russe Vladimir Poutine a pris la parole en visioconférence, reprochant à ses voisins européens d’avoir déclenché le conflit qui secoue l’économie mondiale. Le titre de certains médias a mis en avant la phrase « Mettez fin à la guerre que vous avez déclenchée », reflétant le ton de la réponse attendue des pays occidentaux.\n\n## Réaction unie des dirigeants européens\nLes chefs d’État et de gouvernement des puissances européennes ont ensuite pris la parole, chacun à son tour, pour contester les accusations de Moscou. Tous ont souligné le soutien apporté à l’Ukraine et ont dénoncé la responsabilité russe dans le conflit. Après la série de réponses, le président Poutine a éteint son écran, évitant ainsi tout échange direct avec les interlocuteurs européens.\n\n## Tensions exacerbées par l’invitation de Moscou\nLa participation de Vladimir Poutine, invitée par le président Trump, a cristallisé les divergences au sein du G20. Alors que les pays européens formaient un bloc apparent, les propos du dirigeant russe et son retrait de la visioconférence ont accentué les frictions entre Moscou et l’Occident. Cette dynamique a rappelé la difficulté du groupe à concilier les intérêts divergents de ses membres, notamment sur la question ukrainienne.\n\n## Contexte du G20\nLe G20 regroupe les principales économies mondiales et sert de cadre de dialogue sur les enjeux économiques et géopolitiques. Les débats de Miami ont ainsi été marqués par la question ukrainienne, qui continue de peser sur les relations internationales et sur la stabilité économique globale.",
+  "mots_cles": [
+    "G20",
+    "Vladimir Poutine",
+    "Europe",
+    "Ukraine",
+    "Miami"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-15T10:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Vladimir_Putin_in_KGB_uniform.jpg/1280px-Vladimir_Putin_in_KGB_uniform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_KGB_uniform.jpg",
+    "legende": "Vladimir Putin in KGB uniform",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vladimir Putin in KGB uniform.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - International : Actualité internationale en direct",
+      "titre": "«Mettez fin à la guerre que vous avez déclenchée» : au G20 de Miami, les Européens font front face à Vladimir Poutine",
+      "url": "https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Au G20, les images du face-à-face entre Vladimir Poutine et les Européens",
+      "url": "https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "\"Il y a différents points de vue\" : au sommet du G20, l'invitation de Vladimir Poutine par Donald Trump cristallise les tensions avec les Européens",
+      "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
