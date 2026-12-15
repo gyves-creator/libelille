@@ -1,0 +1,43 @@
+{
+  "slug": "greve-d-ovhcloud-s-etend-au-datacenter-du-port-du-rhin-a-strasbourg",
+  "titre": "Grève d'OVHcloud s'étend au datacenter du port du Rhin à Strasbourg",
+  "chapeau": "Une mobilisation syndicale touche désormais le centre de données d'OVHcloud installé à Strasbourg, dans le quartier du port du Rhin. Cette extension suit celle déjà engagée à Roubaix et pourrait impacter les services hébergés sur le site.",
+  "corps": "## Extension de la grève à Strasbourg\nLe mouvement de grève qui concernait le groupe OVHcloud s’est élargi ce mercredi au datacenter du port du Rhin, implanté dans le secteur industriel de Strasbourg. La même journée, les salariés de l’entité de Roubaix ont également rejoint l’action, marquant une diffusion de la contestation au sein de plusieurs sites français du groupe.\n\n## Conséquences pour les usagers\nBien que les détails opérationnels n’aient pas été communiqués, la suspension ou le ralentissement des activités du centre de données est une conséquence habituelle d’une telle mobilisation. Les entreprises qui hébergent leurs serveurs chez OVHcloud à Strasbourg pourraient donc rencontrer des perturbations temporaires de leurs services en ligne. Aucun incident majeur n’a été signalé à ce stade, mais les usagers sont invités à rester vigilants et à suivre les communications officielles du fournisseur.\n\n## Contexte et informations pratiques\nOVHcloud, acteur majeur du cloud computing en Europe, possède plusieurs installations stratégiques en France, dont le site du port du Rhin, reconnu pour sa capacité d’hébergement de données à grande échelle. Les grèves dans le secteur technologique sont généralement liées à des revendications salariales ou à des conditions de travail. Les salariés en grève ont indiqué leur intention de poursuivre les actions tant que leurs demandes ne seront pas satisfaites.\n\nLes clients concernés sont encouragés à consulter le site internet d’OVHcloud ou à contacter le service d’assistance pour obtenir des informations actualisées sur l’état de leurs services. En cas de besoin urgent, il est possible de recourir aux canaux de support dédiés, dont les coordonnées sont disponibles sur la plateforme en ligne du groupe.\n\nEn attendant la résolution du différend, les autorités locales n’ont pas signalé de mesures particulières à mettre en œuvre dans le quartier du port du Rhin. Les usagers du quartier peuvent poursuivre leurs activités habituelles, tout en restant informés des éventuelles consignes de sécurité ou de circulation qui pourraient être émises en fonction de l’évolution de la situation.",
+  "mots_cles": [
+    "grève",
+    "OVHcloud",
+    "Strasbourg",
+    "datacenter",
+    "port du Rhin"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-15T18:33:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Roubaix_OVH_cloud_rue_kellermann.jpg/1280px-Roubaix_OVH_cloud_rue_kellermann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Velvet",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roubaix_OVH_cloud_rue_kellermann.jpg",
+    "legende": "View of OVHcloud company headquarters, Rue Kellermann, in Roubaix.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Roubaix OVH cloud rue kellermann.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. La grève chez OVHcloud s’étend au centre de données de Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVJYcHV6M2hkMmRObk5EajU4UFBMczVxVjBUWTZTMzhaRFpXM3VuQVBYSFRxOGRlUVBCajhoRm9Yc1M2a29KX1ZiZFgtRDU3OWdPamV3Um9sdkhhdDBTTFBwU0J4MjNnZjZkWmVLdGZvZkVEOFU0NDVVa290cHAyeHJMeFY1cEx5TzhjT0dncWJXTlZzNGQ5Mm1mdlZQdGVsR19TNWZJVQ?oc=5"
+    },
+    {
+      "media": "www.prudencia.media",
+      "titre": "La grève d’OVHcloud s’étend à Roubaix et Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGY1LTZkeVlYcDJ2eFkzNDlFdHRXcVR1dE9GUjRwUmhkdUdUSlNsbEl2bGNxU0xNd3l2YjVkMlZSQ3pLbWhYcEZMaWhaSTFxNXZJV3BIckdMOEZCOFU3M1FOcjlyUkViQ0x3SFk5QkRwdTM2RVlYemN4U1FjUUs2alZhbWVXSXJUbGx3bzF3cGVJYUJIenFJUWNZc0tvZw?oc=5"
+    },
+    {
+      "media": "StrasInfo.fr",
+      "titre": "Grève OVHcloud à Strasbourg, le datacenter du port du Rhin débraye à son tour",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZSDNZbVByQXRWOWQzZzVaN0VuRG1KSEctSTRvLVRPcUxwUVdSQUZoTTZuTnRVTWlxcW1HTEtsMEIzcWdfbi1xVzZJSERwQWtTZ3plQ2pmYThaSm5SSEZKcU5adnpmSHJSUS1MMFcyUlZRVlRSNXgzNw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
