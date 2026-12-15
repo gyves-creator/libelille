@@ -1,0 +1,38 @@
+{
+  "slug": "calendrier-de-la-presidentielle-2027-consultation-sur-les-dates",
+  "titre": "Calendrier de la présidentielle 2027 : consultation sur les dates",
+  "chapeau": "Le premier tour de la présidentielle est fixé au 18 avril 2027, le second au 2 mai, lendemain des défilés du 1er mai. Laurent Nuñez a reçu ce mardi les formations politiques pour débattre d’un éventuel avancement d’une semaine du calendrier, une proposition soutenue par plusieurs candidats et le président du Sénat Gérard Larcher.",
+  "corps": "## Calendrier officiel actuel\nLe dispositif électoral prévoit actuellement deux scrutins distincts. Le premier tour doit se tenir le 18 avril 2027 ; si aucun candidat n’obtient la majorité absolue, un second tour est programmé le 2 mai 2027, soit le jour suivant les traditionnels défilés du 1ᵉʳ mai. Cette organisation suit la règle habituelle du double tour, qui permet de désigner un président lorsque le premier tour ne produit pas de majorité claire.\n\n## Consultation engagée par le ministre de l’Intérieur\nDans le cadre d’une réunion tenue ce mardi, le ministre de l’Intérieur, Laurent Nuñez, a accueilli les représentants des partis politiques afin d’examiner la possibilité d’avancer le calendrier d’une semaine. Cette initiative fait suite aux demandes exprimées par plusieurs candidats à la présidence, qui souhaitent que le scrutin se déroule plus tôt dans l’année. Le président du Sénat, Gérard Larcher, a également appelé à un tel avancement, estimant que cela pourrait mieux répondre aux attentes de l’électorat.\n\n## Positions divergentes au sein des formations politiques\nLes réponses des partis restent hétérogènes. Certains acteurs politiques soutiennent la proposition d’avancer les dates, arguant que cela pourrait réduire les tensions liées à la période de campagne et offrir davantage de temps de gouvernance avant l’été. D’autres soulignent les contraintes logistiques et administratives liées à un tel raccourcissement du calendrier, rappelant que l’organisation du vote implique la mise à disposition de bureaux de vote, de matériel électoral et la formation du personnel.\n\n## Informations pratiques pour les électeurs\nPour les citoyens souhaitant s’inscrire sur les listes électorales ou connaître les modalités de vote, il convient de consulter le site officiel du service public à l’adresse service-public.gouv.fr. Ce portail fournit les démarches à suivre, les pièces justificatives requises et les dates limites d’inscription, garantissant ainsi la conformité du processus électoral.\n\nLe débat reste ouvert et la décision finale dépendra des conclusions de la consultation ainsi que des éventuelles adaptations législatives nécessaires.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "dates scrutin",
+    "Laurent Nuñez",
+    "Gérard Larcher",
+    "consultation partis"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-15T06:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Initial-presidentielle-2027-marine-tondelier.jpg/1280px-Initial-presidentielle-2027-marine-tondelier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jahyone",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Initial-presidentielle-2027-marine-tondelier.jpg",
+    "legende": "tondelier",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Initial-presidentielle-2027-marine-tondelier.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+      "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

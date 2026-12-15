@@ -35,5 +35,23 @@
     "titres_sources": [
       "Au procès en appel des effondrements de la rue d’Aubagne, à Marseille, la question du mal-logement reste « une cicatrice ouverte »"
     ]
+  },
+  {
+    "titre": "G20 à Miami : l'IA et sa régulation au programme",
+    "texte": "Des dirigeants du G20 et quinze invités se réuniraient pendant deux jours au golf de Donald Trump en Floride pour débattre de la régulation de l'intelligence artificielle, présence de chefs d'État et de dirigeants de la tech américaine. L'événement serait suivi en direct.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T06:03:40+00:00",
+    "titres_sources": [
+      "EN DIRECT, G20 de Miami : l’IA et sa régulation, le sujet du jour en présence de leaders mondiaux et de patrons de la tech américaine"
+    ]
+  },
+  {
+    "titre": "Bombardements à Zaporijia : neuf blessés, trêves prévues",
+    "texte": "Des frappes ont fait au moins neuf blessés à Zaporijia, selon les autorités ukrainiennes. Les armées russe et ukrainienne observeraient trois trêves – à Noël, pour le Nouvel An et lors du Noël orthodoxe russe – après les annonces de Donald Trump la semaine dernière.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T06:03:40+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés"
+    ]
   }
 ]
