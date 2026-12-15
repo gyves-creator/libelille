@@ -72,5 +72,23 @@
     "titres_sources": [
       "Les centres commerciaux n’échappent pas au coup de froid qui balaie la consommation"
     ]
+  },
+  {
+    "titre": "Solidarité menacée avant la prime de Noël, selon la fédération",
+    "texte": "Le représentant de la Fédération des acteurs de solidarité aurait indiqué que les politiques sont menacées avant la prime de Noël. Il affirme que la pauvreté est au haut niveau depuis trente ans et que plus de deux millions de ménages modestes devraient recevoir l’aide.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-15T06:36:50+00:00",
+    "titres_sources": [
+      "Les politiques de solidarité \"en danger\" selon la Fédération des acteurs de la solidarité avant le versement de la prime de Noël"
+    ]
+  },
+  {
+    "titre": "L'ombre de Poutine plane sur le G20 de Miami malgré son absence",
+    "texte": "Le sommet du G20 à Miami serait marqué par la présence symbolique de Vladimir Poutine, bien qu’il n’y assiste pas physiquement. Selon les organisateurs, l’absence de l’Ukraine n’empêcherait pas l’évocation dès l’ouverture du conflit qui perturbe l’économie mondiale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T06:36:50+00:00",
+    "titres_sources": [
+      "Au G20 de Miami, l’ombre de Vladimir Poutine plane sur le sommet malgré son absence"
+    ]
   }
 ]
