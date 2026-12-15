@@ -127,5 +127,25 @@
     "titres_sources": [
       "Olivier Sisti, «l’immortel» corse affilié au grand banditisme, ciblé par une septième tentative d’assassinat en 16 ans"
     ]
+  },
+  {
+    "titre": "Polémique au sein de l'arbitrage du football français",
+    "texte": "L'arbitrage français traverse une crise après la diffusion d'un enregistrement non consenti de Benoît Bastien et Philippe Jeanne. Les deux responsables y tenaient des propos virulents visant leurs confrères Clément Turpin et Brice Parinet.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-15T13:07:40+00:00",
+    "titres_sources": [
+      "Benoît Bastien dans la tourmente, Clément Turpin jugé \"très politique\"... On vous explique la polémique qui secoue l'arbitrage français",
+      "«C’est comme ça qu’il achète certains»: Tout comprendre du scandale qui secoue l’arbitrage français"
+    ]
+  },
+  {
+    "titre": "L'Ined présente le bilan démographique de la France",
+    "texte": "Selon l'Institut national d'études démographiques, le recul de la natalité ralentit désormais en France, où les décès dépassent les naissances. La hausse de la population nationale repose dorénavant uniquement sur les flux migratoires.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-15T13:07:40+00:00",
+    "titres_sources": [
+      "Plus de morts que de naissances, moins de divorces, une natalité qui ne baisse plus aussi vite... L'Ined dresse le bilan démographique de la France en 2025",
+      "La baisse de la natalité commence à ralentir en France"
+    ]
   }
 ]
