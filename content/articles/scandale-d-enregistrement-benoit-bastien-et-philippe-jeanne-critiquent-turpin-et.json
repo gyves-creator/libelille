@@ -1,0 +1,38 @@
+{
+  "slug": "scandale-d-enregistrement-benoit-bastien-et-philippe-jeanne-critiquent-turpin-et",
+  "titre": "Scandale d'enregistrement : Benoît Bastien et Philippe Jeanne critiquent Turpin et Parinet",
+  "chapeau": "Une vidéo divulguée montre Benoît Bastien et Philippe Jeanne, hauts responsables de l'arbitrage français, tenir des propos virulents à l'encontre du juge‑arbitre Clément Turpin et de Brice Parinet. L'enregistrement, qui n'était pas destiné à être diffusé, alimente une polémique au sein du football national.",
+  "corps": "## Une vidéo révélée\nUne séquence filmée a fuité, mettant en scène Benoît Bastien et Philippe Jeanne lors d'un échange privé. Les deux responsables de l'arbitrage y tiennent des remarques très critiques à l'égard de Clément Turpin, arbitre de premier plan, et de Brice Parinet, également membre du corps arbitral. L'enregistrement n'était pas censé être public, ce qui explique le choc suscité par sa diffusion.\n\n## Réactions et enjeux\nLe contenu de la vidéo a immédiatement déclenché un débat sur la manière dont les instances arbitrales gèrent leurs relations internes. Les propos tenus, qualifiés de « très politiques » par certains observateurs, sont perçus comme une remise en cause de l'indépendance des arbitres. Aucun chiffre ou sanction n'a encore été communiqué, la situation restant en cours d'évaluation.\n\n## Contexte de l'arbitrage français\nBenoît Bastien occupe la fonction de directeur du groupe arbitrage au sein de la Fédération française de football, tandis que Philippe Jeanne est également chargé de la supervision des arbitres. Clément Turpin, reconnu pour ses interventions lors de compétitions nationales et internationales, représente l'une des figures les plus visibles du système. Brice Parinet, moins médiatisé, fait partie du même corps professionnel. Le système d'arbitrage français repose sur une structure hiérarchique visant à garantir l'impartialité et la qualité des décisions prises sur le terrain.\n\n## Perspectives\nLes autorités compétentes n'ont pas encore précisé les suites à donner à cette affaire. La diffusion de l'enregistrement pourrait entraîner des mesures disciplinaires ou une révision des protocoles de confidentialité au sein du groupe arbitrage. En attendant, le débat public se concentre sur la nécessité de préserver la neutralité des arbitres et d'éviter toute ingérence politique ou personnelle dans leurs fonctions.",
+  "mots_cles": [
+    "arbitrage football",
+    "Benoît Bastien",
+    "Clément Turpin",
+    "scandale",
+    "football français"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-15T15:33:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Benoit_Bastien_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Антон Зайцев",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benoit_Bastien_2020_(cropped).jpg",
+    "legende": "Возмущение Суареса, пенальти Миранчука и Евсеев с бокалом. «Локомотив» сыграл вничью с «Атлетико»",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Benoit Bastien 2020 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Benoît Bastien dans la tourmente, Clément Turpin jugé \"très politique\"... On vous explique la polémique qui secoue l'arbitrage français",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/benoit-bastien-dans-la-tourmente-clement-turpin-juge-tres-politique-on-vous-explique-la-polemique-qui-secoue-l-arbitrage-francais_8330010.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«C’est comme ça qu’il achète certains»: Tout comprendre du scandale qui secoue l’arbitrage français",
+      "url": "https://www.lefigaro.fr/sports/football/c-est-comme-ca-qu-il-achete-certains-tout-comprendre-du-scandale-qui-secoue-l-arbitrage-francais-20261215"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

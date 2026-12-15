@@ -1,0 +1,38 @@
+{
+  "slug": "la-natalite-francaise-montre-des-signes-de-stabilisation-selon-l-ined",
+  "titre": "La natalité française montre des signes de stabilisation selon l'INED",
+  "chapeau": "Un nouveau rapport de l'Institut national d'études démographiques indique que la chute des naissances en France s'atténue en 2026. La croissance de la population résulterait désormais principalement des flux migratoires.",
+  "corps": "## Un ralentissement de la dénatalité\nLe dernier rapport de l'Institut national d'études démographiques (INED) souligne que, après avoir atteint l'année précédente le niveau le plus bas de naissances depuis plusieurs décennies, la France observe en 2026 une pause dans la baisse de la natalité. Cette évolution, qualifiée de « pause », suggère que le nombre d'enfants nés chaque année ne diminue plus aussi rapidement qu'au cours des dernières années.\n\n## La population en hausse grâce à l'immigration\nParallèlement à ce phénomène, le même bilan démographique indique que la population française continue de croître, mais que cette augmentation est désormais alimentée essentiellement par les migrations. Les naissances ne suffisent plus à compenser le solde naturel négatif, c'est‑à‑dire la différence entre naissances et décès, qui reste déficitaire.\n\n## Contexte démographique français\nDepuis le début du XXIᵉ siècle, la France a connu une tendance à la baisse du nombre d'enfants nés chaque année, reflétant des changements sociétaux tels que le report de l'âge du premier enfant, la hausse du nombre de femmes actives et les incitations à la réduction de la taille des familles. Le phénomène de dénatalité a conduit les autorités à mettre en place diverses mesures de soutien à la parentalité, notamment des aides financières et des aménagements de congés parentaux. Le récent signal d'une stabilisation, même partielle, constitue une donnée importante pour les politiques publiques, qui devront désormais prendre en compte le poids croissant des flux migratoires dans le calcul de la dynamique démographique.\n\n## Perspectives et enjeux\nSi la natalité montre des signes de ralentissement, l'INED rappelle que la situation reste fragile et que les facteurs économiques, sociaux et sanitaires continuent d'influencer les décisions des couples en matière de procréation. La dépendance accrue à l'immigration pour la croissance démographique soulève également des questions relatives à l'intégration, à la cohésion sociale et à la planification des services publics. Les prochains rapports de l'INED permettront de suivre l'évolution de ces tendances et d'ajuster les politiques en conséquence.",
+  "mots_cles": [
+    "natalité",
+    "démographie",
+    "INED",
+    "immigration",
+    "France"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-15T15:33:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Age_survivants_en_France_INED.jpg/1280px-Age_survivants_en_France_INED.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lsandre",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Age_survivants_en_France_INED.jpg",
+    "legende": "Évolution du pourcentage de survivance en France de 1806 à 2017 (Source: INED) Légende: Pourcentage du nombre de survivants d'une année en fonction de l'âge. Blanc = 100% de la population à survécu ju",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Age survivants en France INED.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - France : Toute l'actualité en France",
+      "titre": "La baisse de la natalité commence à ralentir en France",
+      "url": "https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "Plus de morts que de naissances, moins de divorces, une natalité qui ne baisse plus aussi vite... L'Ined dresse le bilan démographique de la France en 2025",
+      "url": "https://www.franceinfo.fr/societe/plus-de-morts-que-de-naissances-moins-de-divorces-une-baisse-demographique-stagnante-l-ined-dresse-le-bilan-de-l-annee-2025_8330232.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
