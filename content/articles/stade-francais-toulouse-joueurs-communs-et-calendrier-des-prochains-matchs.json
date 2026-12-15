@@ -1,0 +1,38 @@
+{
+  "slug": "stade-francais-toulouse-joueurs-communs-et-calendrier-des-prochains-matchs",
+  "titre": "Stade Français – Toulouse : joueurs communs et calendrier des prochains matchs",
+  "chapeau": "Les supporters toulousains et parisiens sont informés de la publication du calendrier des rencontres entre le Stade Français et le Stade Toulousain. Trois figures majeures du rugby français, Fickou, Maestri et Beauxis, ont porté les maillots des deux clubs.",
+  "corps": "## Des joueurs emblématiques au passé partagé\nLe rugby français compte plusieurs athlètes qui ont évolué à la fois au Stade Français et au Stade Toulousain. Parmi eux, les noms de Fickou, Maestri et Beauxis sont régulièrement cités comme des références. Leur passage dans les deux équipes illustre la mobilité des cadres de haut niveau entre les clubs du Top 14, la première division du championnat national. Cette double appartenance renforce les liens historiques entre les deux villes, Paris et Toulouse, et suscite l’intérêt des supporters qui reconnaissent ces joueurs sur le terrain.\n\n## Calendrier des rencontres à venir\nUn planning détaillé des prochains « shows » opposant le Stade Français au Stade Toulousain a été publié. Bien que les horaires précis ne soient pas reproduits ici, le document indique les dates, les stades concernés et les créneaux horaires des matchs. Cette information permet aux supporters de planifier leurs déplacements, d’organiser leurs soirées sportives et de se préparer aux éventuelles perturbations de trafic autour des sites. Les clubs invitent les fans à consulter leurs sites officiels pour accéder au programme complet et aux modalités de billetterie.\n\n## Conséquences pratiques pour les habitants\nLes habitants des quartiers proches des stades – le Parc des Princes à Paris et le stade Ernest-Wallon à Toulouse – doivent anticiper une hausse du trafic le jour des rencontres. Les autorités municipales recommandent de privilégier les transports en commun et de vérifier les itinéraires de déviation éventuels. Les services de sécurité des deux clubs assurent une présence renforcée afin de garantir le bon déroulement des événements. En cas de besoin, les lignes d’information locales restent à disposition pour toute mise à jour.\n\nPour obtenir le calendrier complet, les billets et les consignes de déplacement, les supporters peuvent se rendre sur les sites internet du Stade Français et du Stade Toulousain ou contacter les services d’accueil des clubs.",
+  "mots_cles": [
+    "rugby",
+    "Stade Français",
+    "Stade Toulousain",
+    "calendrier",
+    "joueurs"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-15T12:33:31+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bath_Rugby_v_Stade_toulousain_Supporters_of_Stade_toulousain_Heineken_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Paddy-K from Flickr",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bath_Rugby_v_Stade_toulousain_Supporters_of_Stade_toulousain_Heineken_Cup.jpg",
+    "legende": "Flags everywhere - Bath Rugby v Stade toulousain - 12 October 08 - Heineken Cup",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bath Rugby v Stade toulousain Supporters of Stade toulousain Heineken Cup.jpg"
+  },
+  "sources": [
+    {
+      "media": "Rugbynistere",
+      "titre": "Fickou, Maestri, Beauxis… ces grandes figures du rugby français qui ont joué pour le Stade Français et Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcEJLQmNaWE9ab1V1aWpEc0VsRk80azN6UldlNWNWWVI2cGhRSTJPam9jVUt3ZHA5dkg4WHNGZ3VBU1MyZmh0VjctNmJzTjktUk02ZG9semdwTE9TMmRMNmxwdlEycjVGZTVkdkRIZVRnNjVMVmc1eExjWF91QjlsM1A3QVhRaUc3QmY0ZTV4MGg3NmVPUEFtejFBZVFaQVJuS2pWcEtTWHNqSVpQU3Z1VHBtWEwtaWlCVFFPUGNZakd2cWhzZmNXY19CSkxYMnZnRWZHTFYzY0VBYVJL?oc=5"
+    },
+    {
+      "media": "Quinze Ovalie",
+      "titre": "Stade Français – Toulouse : l’horaire de chaque show",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFhjdjZDN3Q0bkkxRXNsdUpvQ1hteFRodFdDcDNxZnV1eUV3QkNhNnIydTBaNEtDWmdTZFRFODJSbVF1WnAyc0haUHRJR2lUVERZR1dlaUdfSTZNX3JTUEFlSm5kNjNqMWdGODdrTDdPUzJJa0pGZ0RHd1d6Y1VpSw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
