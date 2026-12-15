@@ -16,5 +16,24 @@
     "titres_sources": [
       "Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi ?"
     ]
+  },
+  {
+    "titre": "Meta AI dévoile un décodeur cérébral capable de générer vidéos",
+    "texte": "Le laboratoire parisien de Meta AI, avec des partenaires académiques français, aurait présenté un dispositif interprétant des signaux cérébraux de sources diverses et les retranscrivant en texte et images animées. Le chercheur CNRS Jean‑Rémi King estime que ce modèle pourrait offrir base unificatrice aux neurosciences.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-15T05:33:30+00:00",
+    "titres_sources": [
+      "Lire dans le cerveau ce que nous voyons et le retranscrire en vidéo, l’avancée fulgurante de Meta vers un modèle d’IA « universel » en neurosciences",
+      "Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie pour unifier les neurosciences »"
+    ]
+  },
+  {
+    "titre": "Le procès en appel des effondrements d’Aubagne se poursuit jusqu’au 18 décembre",
+    "texte": "Le procès en appel des effondrements de la rue d’Aubagne à Marseille se tiendrait jusqu’au 18 décembre, alors que la ville lutte contre le mal‑logement persistant depuis le 5 novembre 2018. De nouveaux écroulements ont ravivé les blessures, rappelant l’ampleur du problème d’habitat indigne.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-15T05:33:30+00:00",
+    "titres_sources": [
+      "Au procès en appel des effondrements de la rue d’Aubagne, à Marseille, la question du mal-logement reste « une cicatrice ouverte »"
+    ]
   }
 ]
