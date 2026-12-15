@@ -187,5 +187,23 @@
       "Luis Enrique garde ses joueurs sous pression pour la Coupe intercontinentale",
       "«Être joueur du PSG, c’est spécial» : Luis Enrique garde ses joueurs sous pression pour la Coupe intercontinentale"
     ]
+  },
+  {
+    "titre": "Le Royaume-Uni réactive la planification militaire de la guerre froide",
+    "texte": "Selon des autorités britanniques, le pays se préparerait à un conflit avec la Russie en réactivant des plans hérités de la guerre froide. Ces mesures viseraient à défendre le territoire et à soutenir les alliés de l’OTAN.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T17:35:38+00:00",
+    "titres_sources": [
+      "Message de la BBC, bunker, intervention militaire… Le Royaume-Uni se prépare à la guerre avec la Russie"
+    ]
+  },
+  {
+    "titre": "OpenAI, Anthropic et Meta dévoilent une opération russe de désinformation",
+    "texte": "Des responsables d’OpenAI, d’Anthropic et de Meta affirment que leurs équipes ont identifié une campagne de recrutement à l’étranger orchestrée par l’armée russe. Cette opération, fondée sur la désinformation et l’usage intensif de l’intelligence artificielle, aurait été mise au jour conjointement par les trois sociétés.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-15T17:35:38+00:00",
+    "titres_sources": [
+      "Désinformation : OpenAI, Anthropic et Meta s'unissent pour contrer une opération russe"
+    ]
   }
 ]
