@@ -109,5 +109,23 @@
     "titres_sources": [
       "Un homme se suicide après une tentative de féminicide à Paris"
     ]
+  },
+  {
+    "titre": "La Corée du Nord veut accélérer son programme nucléaire",
+    "texte": "Pyongyang a annoncé son intention d'accélérer le développement de son arsenal nucléaire, invoquant des menaces militaires croissantes des États-Unis, de la Corée du Sud et du Japon. Cette décision pourrait renforcer les tensions dans la région.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T07:15:05+00:00",
+    "titres_sources": [
+      "La Corée du Nord veut \"accélérer\" son programme d'armement nucléaire"
+    ]
+  },
+  {
+    "titre": "Olivier Sisti, figure du banditisme corse, visé par une 7e tentative",
+    "texte": "Le chef corse du grand banditisme, Olivier Sisti, 52 ans, a été la cible de tirs de chevrotines lundi, marquant sa septième tentative d'assassinat en seize ans. Il se décrit toujours comme victime.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-15T07:15:05+00:00",
+    "titres_sources": [
+      "Olivier Sisti, «l’immortel» corse affilié au grand banditisme, ciblé par une septième tentative d’assassinat en 16 ans"
+    ]
   }
 ]
