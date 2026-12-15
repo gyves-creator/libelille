@@ -1,0 +1,38 @@
+{
+  "slug": "hommage-national-a-ginette-kolinka-le-rn-conteste-par-la-famille",
+  "titre": "Hommage national à Ginette Kolinka : le RN contesté par la famille",
+  "chapeau": "Une cérémonie nationale a été organisée pour rendre hommage à Ginette Kolinka, survivante d'Auschwitz‑Birkenau décédée à 101 ans. La famille s'oppose à la présence du Rassemblement National, tandis que Marine Le Pen affirme que la cérémonie ne peut se tenir en excluant son parti.",
+  "corps": "## Contexte de l'hommage\nGinette Kolinka, l'une des dernières survivantes du camp de concentration d'Auschwitz‑Birkenau, est décédée à l'âge de 101 ans. En reconnaissance de son parcours et de la mémoire des victimes de la Shoah, les autorités ont organisé un hommage national, cérémonie officielle qui réunit généralement des représentants de l'État, des survivants et des familles.\n\n## Position de la famille\nLa famille de la défunte a exprimé son souhait que le Rassemblement National, parti d'extrême droite, ne participe pas à la cérémonie. Elle a indiqué qu'elle pourrait refuser d'assister à l'hommage si elle percevait la présence du parti comme un « inconvénient ». Cette position repose sur le désir de ne pas associer le souvenir de la Shoah à une formation politique controversée.\n\n## Réaction de Marine Le Pen\nMarine Le Pen, candidate à l'élection présidentielle et porte‑parole du Rassemblement National, a déclaré que la cérémonie ne pouvait pas se dérouler en excluant son parti. Elle a ainsi rappelé que la participation du RN était légitime dans le cadre d'un hommage national, sans préciser d'autres conditions.\n\n## Enjeux politiques\nLe désaccord met en lumière les tensions récurrentes entre la mémoire de la Shoah et les débats sur la place du Rassemblement National dans les institutions publiques. Alors que la famille envisage de ne pas se présenter, les autorités n'ont pas indiqué de modification du programme de la cérémonie. Le débat illustre la sensibilité autour de la représentation des partis politiques lors d'événements commémoratifs nationaux.",
+  "mots_cles": [
+    "Ginette Kolinka",
+    "hommage national",
+    "Rassemblement National",
+    "Auschwitz",
+    "Marine Le Pen"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-15T11:33:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/22-paysage-politique-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "François Derivery",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:22-paysage-politique-1.jpg",
+    "legende": "Political landscape",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:22-paysage-politique-1.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+      "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
