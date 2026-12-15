@@ -1,0 +1,38 @@
+{
+  "slug": "perturbations-sur-l-a8-entre-antibes-et-nice-ce-mardi-matin",
+  "titre": "Perturbations sur l'A8 entre Antibes et Nice ce mardi matin",
+  "chapeau": "Des accidents multiples et un véhicule en panne ont ralenti la circulation sur l'A8 aux abords de Nice ce matin. Les automobilistes voient leurs temps de trajet allongés et sont invités à suivre les informations de trafic en temps réel.",
+  "corps": "## Accidents et panne à l'origine des ralentissements\nDes incidents successifs, dont plusieurs accidents, ainsi qu'un véhicule immobilisé, ont affecté le trafic sur l'Autoroute A8, tronçon reliant Antibes à Nice, dès les premières heures du mardi 15 décembre. Les autorités n'ont pas précisé le nombre exact d'engins impliqués ni les causes précises, mais la combinaison de ces événements a entraîné une congestion notable.\n\n## Conséquences pour les usagers\nEn raison de ces perturbations, le temps de parcours habituel sur ce tronçon a été sensiblement augmenté. Les conducteurs signalent des files de véhicules s'étendant sur plusieurs kilomètres, ce qui impacte les déplacements domicile‑travail, les trajets touristiques et les livraisons. Aucun bouchon complet n'a été indiqué, mais la fluidité du trafic reste compromise.\n\n## Recommandations et informations pratiques\nLes services de la voirie recommandent aux automobilistes de consulter les bulletins d'information routière avant tout déplacement et d'envisager des itinéraires alternatifs, notamment les routes départementales parallèles ou les axes urbains de Nice. Les applications de navigation en temps réel, les panneaux d'information autoroutiers et les sites officiels de la préfecture sont les sources à privilégier pour connaître les éventuelles déviations mises en place. En cas d'urgence, le numéro d'assistance routière reste disponible.\n\n## Contexte général de l'A8\nL'Autoroute A8, souvent qualifiée de « Méditerranée », constitue l'artère principale de la Côte d'Azur, reliant plusieurs villes majeures, dont Antibes et Nice. Son importance stratégique en fait un axe très fréquenté, surtout pendant la période hivernale où les conditions météorologiques peuvent accentuer les ralentissements. Les autorités locales surveillent en permanence la circulation afin d'assurer la sécurité et la réactivité face aux incidents.\n\nLes usagers sont donc invités à rester vigilants, à adapter leurs horaires de déplacement et à suivre les consignes diffusées par les services de la voirie pour limiter les désagréments liés à ces perturbations temporaires.",
+  "mots_cles": [
+    "A8",
+    "Nice",
+    "trafic",
+    "accident",
+    "panne"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-15T13:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Projet_de_Chaise_bleue_pour_la_promenade_des_Anglais_de_Nice_2024.jpg/1280px-Projet_de_Chaise_bleue_pour_la_promenade_des_Anglais_de_Nice_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chaisebleue",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Projet_de_Chaise_bleue_pour_la_promenade_des_Anglais_de_Nice_2024.jpg",
+    "legende": "Project Blue chair for the Promenade des anglais in Nice 2024 Conception Stephane Belgrand Rousson Design Minh-lôc Truong",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Projet de Chaise bleue pour la promenade des Anglais de Nice 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "Nice Premium",
+      "titre": "A8 : plusieurs accidents ont perturbé la circulation entre Antibes et Nice ce mardi matin",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVlyLUtxZldLaGJGa3AwNnRNUHFSZWxqa1VtZG55OVlDendaNjJ5TUFNbUJnUE9EdkxmaHAtNml0dE1wWUQyNktkUjRnTXdrdTNmcGxOZ3FVVVYyTHB3Ym5FcEt3YWJFeDNUdU84SFQ5M09YdmRXRUpTaUFWZkVIOURjUFAzMGYxdXNsY3VkaWVSVzRoMzljNmlENE03T2QtcUI0YWpadDhCVTFBMEFBZHZhV3ctZjJlMXJUZ1RMZk5QVlZX?oc=5"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Un véhicule en panne perturbe la circulation sur l’A8 autour de Nice, le temps de parcours rallongé ce mardi matin",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTldfd09RSWswWjN2R190VHVJem5ZUlQtU1A0NllaV0JSeGEzTGdDWTdvN0dtUTZSamtwbER5RGlxSnlzMlBycC0ycm1lYnVnblFOTk0wZzd6ZDktQkdPbjJmSHRxbWhCSVhyMWV5emNNSnV5YmdvS0xaSFJIdDhpeWtVR0lIWnRTSU9PQ3lnY3dGZFNiTGppSFFpcDdTY0RZTHRHNFRMdlZWelpxaXdnNDJ6dC1VM2VfLWFZMXJONVBsVjFLLVRSWHBrbk1lS2k1bVFHTnpJZ3lsc3BsdXJMdU93bGVRNzduTU83cmNjM1R5UQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
