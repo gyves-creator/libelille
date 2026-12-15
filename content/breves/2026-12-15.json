@@ -245,5 +245,23 @@
     "titres_sources": [
       "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\" : Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne, se confie à France 2"
     ]
+  },
+  {
+    "titre": "Le ministre russe qualifie l'Ukraine de régime nazi au G20 de Miami",
+    "texte": "Lors du sommet du G20 à Miami, le ministre russe des Affaires étrangères a accusé le gouvernement ukrainien d’être un « régime nazi ». Il a déclaré vouloir dévoiler la situation réelle en Ukraine sous la direction du président Zelensky.",
+    "rubrique": "international",
+    "publie_le": "2026-12-15T20:03:32+00:00",
+    "titres_sources": [
+      "DIRECT. Sommet du G20 à Miami : la Russie qualifie le gouvernement ukrainien de \"régime nazi\" devant les dirigeants des principales puissances mondiales"
+    ]
+  },
+  {
+    "titre": "Premier budget de la mandature Grégoire voté, taxe foncière en suspens",
+    "texte": "Le conseil municipal de Paris aurait adopté le premier budget de la mandature d’Emmanuel Grégoire, prévoyant une hausse de 160 millions d’euros pour le logement. Le débat porterait sur une possible augmentation de la taxe foncière, rejetée par l’opposition.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-15T20:03:32+00:00",
+    "titres_sources": [
+      "A Paris, le premier budget de la mandature d’Emmanuel Grégoire voté, le sort de la taxe foncière en suspens"
+    ]
   }
 ]
