@@ -1,0 +1,33 @@
+{
+  "slug": "appel-du-proces-sur-les-effondrements-de-la-rue-d-aubagne-a-marseille-le-mal-log",
+  "titre": "Appel du procès sur les effondrements de la rue d'Aubagne à Marseille, le mal‑logement pointé du doigt",
+  "chapeau": "L’audience d’appel concernant les effondrements survenus rue d'Aubagne à Marseille se tient actuellement. La question du mal‑logement est rappelée comme une « cicatrice ouverte » dans le débat judiciaire.",
+  "corps": "## Un procès en appel au cœur d’un drame urbain\nL’audience d’appel qui se déroule à Marseille porte sur les effondrements survenus dans la rue d’Aubagne. Les parties prenantes sont à nouveau réunies devant la juridiction d’appel afin d’examiner les responsabilités et les circonstances ayant conduit à ces incidents. Aucun détail supplémentaire n’a été communiqué sur le déroulement de la séance ou sur les décisions attendues.\n\n## Le mal‑logement comme enjeu récurrent\nLors des débats, le problème du mal‑logement a été évoqué, qualifié de « cicatrice ouverte ». Cette expression souligne que, malgré les investigations judiciaires, la question du logement insalubre ou précaire demeure un sujet sensible pour les habitants de la ville. Le constat rejoint les constats nationaux selon lesquels la précarité du logement reste un défi majeur dans les grandes agglomérations françaises, où la demande de logements décents dépasse souvent l’offre disponible.\n\n## Cadre juridique et suites possibles\nL’appel permet aux parties de contester les décisions prises en première instance et de solliciter une révision des conclusions. Le tribunal d’appel pourra confirmer, modifier ou annuler les jugements antérieurs, en fonction des éléments présentés. Aucun verdict n’a encore été rendu, et la procédure se poursuivra selon les délais légaux.\n\n## Informations pratiques pour les riverains\nLes habitants du quartier sont invités à rester informés via les canaux officiels de la mairie de Marseille et du tribunal d’appel. Pour toute question relative au logement ou aux démarches administratives, le service public de la ville reste accessible sur le site internet municipal. Les résidents peuvent également consulter les avis de passage et les éventuelles dérogations de circulation sur le site du service de la voirie, afin de se préparer à d’éventuels changements temporaires liés aux procédures judiciaires.",
+  "mots_cles": [
+    "Marseille",
+    "rue d'Aubagne",
+    "mal-logement",
+    "procès en appel",
+    "logement précaire"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-15T07:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rue_de_Thiepval_%28Marseille%29.jpg/1280px-Rue_de_Thiepval_%28Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_de_Thiepval_(Marseille).jpg",
+    "legende": "Rue de Thiepval (Marseille)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue de Thiepval (Marseille).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Monde.fr",
+      "titre": "Au procès en appel des effondrements de la rue d’Aubagne, à Marseille, la question du mal-logement reste « une cicatrice ouverte »",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObElsMUh2aDBmMEZzXzc1S1k5N2dORjctbndWT3FiWDFLUVllRU9pbkhnZGZmVUp4R0ZJUUZKY1B0czBIODB0aHpkeDlyaHlianJjZ1NnczYzeEZ3dWROeFVfMHg0LXdBd2NKOTQ2SGNSU0hoZ0RXaWFFM1Y5SWtXSDhmblU2cEZhMF80V3NTN1huVEl6SUJEOXlYZHU4VURDRkNVODJJckFROFhBblRkWlc0eVY1VkIwaUlDbGFJU1JGZGF1Y1FadlhKVTNVYWdON0w0WVU3UDgtZXJSNHJYUGFUM2c0SE5qb2ZwZWh2U0VseVFYSktEQnEtMDFNeF95akVydnJPd3l4bUxyQ1lRdUVBSnBScW5lSENNSw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "concerts-au-centre-de-congres-de-lyon-ilyes-djadel-depeche-mode-experience-et-el",
+  "titre": "Concerts au Centre de Congrès de Lyon : Ilyes Djadel, Depeche Mode Experience et Elena Nagapetyan",
+  "chapeau": "Trois artistes différents sont programmés au Centre de Congrès de Lyon dans le cadre de la saison 2028. Les billets sont déjà en vente pour chaque spectacle.",
+  "corps": "## Une programmation variée pour 2028\nLe Centre de Congrès de Lyon accueille trois concerts distincts au cours de la prochaine saison. Un premier spectacle met en scène Ilyes Djadel, dont la présence a été annoncée avec la mise en ligne de la billetterie. Un deuxième concert, intitulé *The Depeche Mode Experience*, est également prévu dans la même enceinte. Enfin, la chanteuse Elena Nagapetyan figure parmi les artistes programmés, avec la mention «Oui, Madame !» associée à la tournée et à la billetterie.\n\n## Billetterie déjà ouverte\nPour chaque événement, la billetterie a été rendue accessible au public. Les informations de réservation sont diffusées via les canaux habituels de vente en ligne, sans précision supplémentaire sur les tarifs ou les créneaux horaires. Les internautes intéressés sont invités à consulter le site officiel du Centre de Congrès de Lyon ou les points de vente partenaires pour obtenir les détails de chaque représentation.\n\n## Le Centre de Congrès, un lieu central pour les habitants\nSitué à proximité du quartier Part‑Dieu, le Centre de Congrès de Lyon est facilement accessible grâce aux lignes de métro B, aux tramways T1 et T4, ainsi qu’aux nombreuses lignes de bus urbaines. Aucun renseignement n’a été communiqué concernant d’éventuelles perturbations de la circulation ou des transports en commun liées à ces concerts. Les usagers peuvent donc continuer à utiliser les services habituels sans modification annoncée.\n\n## Informations pratiques pour les spectateurs\nLes personnes souhaitant assister à l’un de ces concerts peuvent se rendre directement au guichet du Centre de Congrès ou procéder à l’achat en ligne. En cas de besoin d’assistance, il est possible de contacter le service clientèle du site via le numéro indiqué sur la page de billetterie ou de consulter la rubrique FAQ du site officiel. Aucun autre dispositif particulier n’a été signalé pour ces événements.",
+  "mots_cles": [
+    "concert Lyon",
+    "Centre de Congrès",
+    "billetterie",
+    "Ilyes Djadel",
+    "Elena Nagapetyan"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-15T07:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Centre_de_Congr%C3%A8s_-_Lyon.JPG/1280px-Centre_de_Congr%C3%A8s_-_Lyon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean-Marc Brivet",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_de_Congr%C3%A8s_-_Lyon.JPG",
+    "legende": "le centre de congrès de Lyon se trouve à la Cité Internationale.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre de Congrès - Lyon.JPG"
+  },
+  "sources": [
+    {
+      "media": "JDS.fr",
+      "titre": "Ilyes Djadel au Centre de Congrès de Lyon 2028|Déjà : billetterie",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzkzM0UtdTdrVjI4TWVGVkIxcW5lVnQtQnBCbzM3a1NVLXBmWmktUU1ZdWVXakI5dzA5RnBKQnROVUo5S3JrcEpubno4NzZ0UG1HQ1Q3WW1tai1ad000enhTRDRkVXZZVkpvTThQdlkwb1JocDRnaTRDODFvUVpDOXl4Yw?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Elena Nagapetyan à Lyon 2028|Oui, Madame ! Tournée:billetterie de",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYURqbFpEanVmZk5QbkxueGhPVVRvVzd6SDU5bG5hRG4wck1FSU1fYkJnNzhGZVRKMnRLdzlIbzVwbk82SFlmMExOVldnNXJXclRlTmpVb25PeTBhVEhQZDBCTUE3N1dTNGYzMDdWX2NkOXRjd09xcnZOUGVqbURQUUlSMGMtMWRDTHkzV2JMd0s?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

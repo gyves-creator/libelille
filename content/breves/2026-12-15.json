@@ -90,5 +90,24 @@
     "titres_sources": [
       "Au G20 de Miami, l’ombre de Vladimir Poutine plane sur le sommet malgré son absence"
     ]
+  },
+  {
+    "titre": "Stellantis vers une indemnisation des propriétaires d'Airbags Takata",
+    "texte": "Stellantis will compensate owners of vehicles equipped with Takata airbags after agreement with consumer association Que Choisir. Around one million cars are eligible, with monthly payments ranging from 120 to 580 euros.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-15T07:05:12+00:00",
+    "titres_sources": [
+      "Airbags Takata : Stellantis indemnisera les clients impactés dans le cadre d’un accord avec Que Choisir",
+      "Airbags Takata : les automobilistes lésés seront indemnisés après un accord historique entre Que Choisir Ensemble et Stellantis"
+    ]
+  },
+  {
+    "titre": "Suicide d'un homme après tentative de féminicide à Paris",
+    "texte": "Un homme se serait suicidé après avoir tenté de tuer sa compagne avec un fusil de chasse dans le 10e arrondissement de Paris, le 14 décembre vers 22 h. Sa compagne a échappé en sautant du premier étage, et un policier a été blessé.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-15T07:05:12+00:00",
+    "titres_sources": [
+      "Un homme se suicide après une tentative de féminicide à Paris"
+    ]
   }
 ]

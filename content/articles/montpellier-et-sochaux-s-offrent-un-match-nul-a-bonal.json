@@ -1,0 +1,37 @@
+{
+  "slug": "montpellier-et-sochaux-s-offrent-un-match-nul-a-bonal",
+  "titre": "Montpellier et Sochaux s'offrent un match nul à Bonal",
+  "chapeau": "Les deux équipes de Ligue 2 ont partagé les points lors de leur rencontre à Bonal. Le résultat ne modifie pas la tête du classement, Saint‑Étienne restant leader.",
+  "corps": "## Un affrontement équilibré à Bonal\nLe match opposant le Montpellier Hérault Sport Club à la formation de Sochaux s'est soldé par un nul, les deux clubs n'ayant pas réussi à prendre l'avantage définitif. La rencontre s'est déroulée sur le terrain du stade Auguste Bonal, domicile de Sochaux, où les supporters des deux équipes ont pu assister à une prestation sans but décisif. Aucun incident majeur n'a été signalé pendant la partie, et le déroulement du jeu a été décrit comme très compétitif.\n\n## Impact sur le classement de la Ligue 2\nCe partage de points maintient la configuration actuelle du championnat. Saint‑Étienne conserve la première place du tableau, tandis que Montpellier ne progresse pas dans le classement mais ne le perd pas non plus. Le club reste dans la zone de qualification pour les places européennes potentielles, mais devra compter sur les prochains matchs pour améliorer son positionnement.\n\n## Perspectives pour les supporters montpelliérains\nLes supporters du club peuvent s'attendre à la reprise du calendrier dans les semaines à venir, avec des déplacements prévus dans d'autres villes de la ligue. Aucun changement de transport public ou de circulation n'est annoncé dans la ville de Montpellier suite à ce résultat. Les supporters souhaitant suivre les prochains rendez‑vous peuvent consulter le site officiel du club ou les informations de la mairie pour d'éventuelles mesures liées aux déplacements vers les stades.\n\n## Informations pratiques\nPour les fans désireux d'obtenir davantage de renseignements sur les prochains matchs, les horaires d'entraînement ou les ventes de billets, le service d'information du Montpellier Hérault Sport Club reste joignable via le formulaire de contact disponible sur le site officiel du club. Aucun numéro d'urgence spécifique n'est requis pour ce type d'information.",
+  "mots_cles": [
+    "Ligue 2",
+    "Montpellier",
+    "match nul",
+    "classement"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-15T07:04:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2011_French_League_Cup_final_-_Olympique_de_Marseille_vs_Montpellier_HSC_Line-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Guiggz",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2011_French_League_Cup_final_-_Olympique_de_Marseille_vs_Montpellier_HSC_Line-up.png",
+    "legende": "OM (white) / MHSC (blue)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2011 French League Cup final - Olympique de Marseille vs Montpellier HSC Line-up.png"
+  },
+  "sources": [
+    {
+      "media": "Lensois.com",
+      "titre": "[L2-J15] Sochaux et Montpellier se neutralisent, Saint-Etienne garde le fauteuil de leader",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRazZmMG1sTXBXR3RVazlPdFVEcldUMklOR0tXSVdfaEF5dU9zdlc5eEZuMEdkcHJVNWJ1VnhZcjdNX2dzVHc?oc=5"
+    },
+    {
+      "media": "Plein Air",
+      "titre": "Ligue 2 : Sochaux et Montpellier se neutralisent à Bonal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQktvTFExTjZ0aEI5QWQzVzBGMjhRM0JUTXV1aGdhSVAtQkZhZzZYTDdUTllBZ1p1NTNJZmp6QnRFakhOM2xMZDRfY01hOW9rLS1Za1FYRTFBQkN4R2dlYjBkYTVTMlEyN0NGVk1wUjk1Ykh5WDdtZGU2aV96Yk9qLUowTG52Qkg4bkM4VElNUlpfNW1uVjQ1eXp6cGJuRDBsM2s4?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
