@@ -1,0 +1,38 @@
+{
+  "slug": "le-film-dune-3-projete-en-imax-70-mm-au-pathe-de-montpellier",
+  "titre": "Le film Dune 3 projeté en IMAX 70 mm au Pathé de Montpellier",
+  "chapeau": "Le troisième volet de la saga Dune est présenté en format IMAX 70 mm au cinéma Pathé de Montpellier. Ce cinéma est le seul en France à proposer cette technologie de projection.",
+  "corps": "## Un événement cinématographique rare pour les Montpelliérains\nLe film *Dune 3* a été programmé en version IMAX 70 mm au sein du cinéma Pathé de Montpellier. Cette projection utilise un format de pellicule de 70 mm, réputé pour sa résolution exceptionnelle et rarement exploité aujourd’hui. Le Pathé de Montpellier se distingue comme le seul établissement français à offrir cette expérience, ce qui attire des spectateurs venus de toute la région, voire de l’étranger.\n\n## Impact sur la vie locale\nAucun changement d’infrastructure ou de circulation n’a été signalé en lien avec cet événement. Les habitants n’ont donc pas à prévoir de déviation ou de perturbation des transports en commun. Le programme de la séance s’inscrit dans l’offre habituelle du cinéma, sans modification des horaires habituels des autres films. Les cinéphiles de la ville peuvent simplement se rendre au cinéma pour profiter de la projection, en réservant leurs places comme d’habitude.\n\n## Contexte du format IMIMAX 70 mm\nLe format IMAX 70 mm, introduit dans les années 1970, reste l’une des plus hautes qualités d’image disponibles pour le grand écran. Sa rareté provient du coût élevé de la pellicule et des équipements nécessaires à sa diffusion. En France, seuls quelques cinémas disposent de la technologie requise, le Pathé de Montpellier étant le seul à la proposer en continu. Cette spécificité confère à la ville un attrait supplémentaire pour les amateurs de cinéma technique.\n\n## Informations pratiques\nPour connaître les séances, les tarifs et les modalités de réservation, il est recommandé de consulter le site officiel du cinéma Pathé de Montpellier ou de le contacter directement. Les habitants souhaitant assister à la projection peuvent ainsi s’informer sur les créneaux disponibles et planifier leur venue sans difficulté.",
+  "mots_cles": [
+    "Dune 3",
+    "IMAX 70 mm",
+    "cinéma Pathé",
+    "Montpellier",
+    "projection"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-16T18:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Obligation_cinemas_Pathe_mod.jpg/1280px-Obligation_cinemas_Pathe_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JYB Devot",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obligation_cinemas_Pathe_mod.jpg",
+    "legende": "Obligation de Mille Francs 5% au Porteur n° 000,430 admise au passif de la faillite de la Société de Gérance des Cinémas Pathé et de la Société Pathé Cinéma.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Obligation cinemas Pathe mod.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Ce fan de \"Dune\" a fait le trajet depuis Paris pour voir le film en Imax 70 mm à Montpellier, seul cinéma de France à proposer ce format",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdXhkQnU4Tm9QWG44ZmZ5TWxkVzBXQ3RvZ2Q0LTVaeHVNM19ybU1fU0JvVGt0NlhvX0taSUZOV2xINGxyczlnZzdtc240MmV4WGVSZFZtdWd1QnNYWDVjQVhXNE1DLUtrX2RRN1NiXy1vTlNhMS05amVldzVNUE9XWVhUZ1BDZWV3Mng3QjlJX0xWQmk0TFE2UnprazdoRTJoTUVjMUo5ZUliU0dSb2lLWUZIT2ExVUExNmRhM2RfS3dFeFNpOER0VjlGSXJENktqeldKTm4zRzN6dHp3QzBVb0N5bjBEdzFXRGQ3VG9TcnE5TGJNdVNzTV94RVRsVHNYMkZsVGFtNWpoVXlLMi1B?oc=5"
+    },
+    {
+      "media": "Claap",
+      "titre": "Dune 3 débarque en IMAX 70 mm au Pathé Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XTFBMSU96ZjdPWEN3T0hYMEtTMjh1bVUtVFB5WmowUVhBVDlkQXZsdV9WLVhheG1oV2tMQjVFZzgyazhSa1NBbkRVOGpLQzk4SGVKY1V6UVhUVlhlZlNiWjAwakxFSUxuT1Z2bThTcjUyLWIzb2FB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
