@@ -1,0 +1,38 @@
+{
+  "slug": "budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure",
+  "titre": "Budget 2027 : Sébastien Lecornu face à quatre motions de censure",
+  "chapeau": "Le Premier ministre Sébastien Lecornu doit répondre ce mercredi à quatre motions de censure déposées contre le budget 2027. Ces propositions, présentées à la suite de l'usage de l'article 49.3 sur la partie dépenses du texte, ne devraient pas recueillir le soutien du Rassemblement national.",
+  "corps": "## Quatre motions de censure présentées\n\nCe mercredi, le gouvernement se prépare à débattre de quatre motions de censure visant le projet de loi de finances pour 2027. Les textes ont été introduits par des parlementaires opposés aux dernières dispositions budgétaires, notamment celles relatives aux dépenses publiques. Les analystes politiques soulignent que, sans l'appui du Rassemblement national, parti qui détient une fraction significative des sièges, les motions ont peu de chances d'aboutir à un vote de censure. La dynamique parlementaire laisse donc envisager une issue favorable au gouvernement.\n\n## Le recours à l'article 49.3 et ses conséquences\n\nLe déclenchement de l'article 49.3 de la Constitution, intervenu lundi, a permis au Premier ministre d'imposer la dernière partie du texte budgétaire sans vote préalable. Cette procédure, réservée aux situations où le gouvernement estime que le texte ne peut être adopté autrement, a suscité la réaction immédière de l'opposition, qui a déposé les motions de censure en réponse directe. Le recours à ce mécanisme législatif est souvent perçu comme un raccourci parlementaire, mais il ne constitue pas une sanction juridique ; il déclenche simplement le droit de l'Assemblée nationale de mettre en cause la responsabilité du gouvernement.\n\n## Contexte politique et perspectives\n\nLe gouvernement de Sébastien Lecornu, récemment nommé Premier ministre, se trouve ainsi confronté à une première série de contestations depuis son entrée en fonction. Le budget 2027, qui comprend des mesures d'investissement et de réduction de la dette, reste un point central du programme économique du pouvoir exécutif. L'absence de soutien du Rassemblement national, parti d'extrême droite, indique que les motions de censure reposent essentiellement sur des groupes minoritaires de l'Assemblée. En pratique, la procédure de censure nécessite la majorité absolue des députés, condition qui ne semble pas remplie dans le présent contexte.\n\nSi les motions ne sont pas adoptées, le texte budgétaire devrait être promulgué conformément à l'article 49.3, consolidant ainsi le cadre financier prévu pour 2027. Le débat parlementaire qui s'ensuit restera toutefois un moment d'observation pour les acteurs politiques, qui mesureront l'impact de ces contestations sur la stabilité du gouvernement et sur la perception publique des décisions budgétaires.",
+  "mots_cles": [
+    "budget 2027",
+    "motions de censure",
+    "Sébastien Lecornu",
+    "article 49.3",
+    "Rassemblement national"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-16T10:33:37+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Polish presidency of the Council of the EU 2025",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
+    "legende": "Photos: The Chancellery of the Prime Minister / PAP S.A",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sébastien Lecornu, April 2025.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "DIRECT. Budget 2027 : le Premier ministre Sébastien Lecornu fait face à quatre nouvelles motions de censure mercredi",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre nouvelles motions de censure ce mercredi",
+      "url": "https://www.lefigaro.fr/politique/budget-2027-sebastien-lecornu-doit-affronter-quatre-nouvelles-motions-de-censure-ce-mercredi-20261216"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
