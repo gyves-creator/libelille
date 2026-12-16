@@ -93,5 +93,26 @@
       "MotoGP : Ducati jette son dévolu sur Raul Fernandez pour remplacer Marc Marquez",
       "Ducati jette son dévolu sur Raul Fernandez pour remplacer Marc Marquez en MotoGP"
     ]
+  },
+  {
+    "titre": "Lancement du bouclier démocratique pour les citoyens européens",
+    "texte": "Le bouclier démocratique vise à contrer les influences extérieures et à garantir l'accès à une information véridique en Europe. Ce dispositif entend aussi soutenir la représentation des femmes et préserver le fonctionnement des institutions.",
+    "rubrique": "international",
+    "publie_le": "2026-12-16T12:11:58+00:00",
+    "titres_sources": [
+      "\"Le bouclier démocratique est très important pour les femmes, qui sont sous-représentées\"",
+      "\"Un bouclier démocratique pour faire de la contre-influence\"",
+      "\"Le bouclier démocratique est là pour que les citoyens européens aient accès à la vérité\"",
+      "\"Le bouclier démocratique, c'est préserver une société vivante et des institutions qui fonctionnent\""
+    ]
+  },
+  {
+    "titre": "Cybersécurité : l'Estonie fait figure de modèle européen",
+    "texte": "Face à la hausse des menaces informatiques sur le continent, l'Estonie mise sur la sensibilisation générale et la sauvegarde extérieure de ses données publiques. Cette préparation permet aux citoyens et aux entreprises d'aborder ces risques avec sérénité.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-16T12:11:58+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité"
+    ]
   }
 ]
