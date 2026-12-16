@@ -1,0 +1,33 @@
+{
+  "slug": "declin-des-centres-commerciaux-aux-etats-unis-et-mutation-du-modele-de-consommat",
+  "titre": "Déclin des centres commerciaux aux États-Unis et mutation du modèle de consommation",
+  "chapeau": "Les centres commerciaux, symboles historiques de la société de consommation américaine, ferment aujourd'hui par dizaines. Une minorité d'établissements survit en se réinventant autour d'activités de loisir et d'expériences haut de gamme.",
+  "corps": "## Un phénomène de fermeture généralisée\nDepuis plusieurs années, les centres commerciaux américains connaissent une vague de fermetures. Des dizaines d'établissements sont aujourd'hui abandonnés, rasés ou reconvertis en d'autres usages. Cette évolution reflète une transformation profonde des habitudes d'achat, où le commerce en ligne et la diversification des formes de loisirs réduisent la fréquentation des espaces dédiés à la vente au détail.\n\n## Des reconversions en cours\nFace à la désaffection du public, certains centres tentent de se réinventer. Une petite frange d'établissements mise sur une offre de loisirs et d'expériences onéreuses, proposant notamment des espaces de divertissement, des restaurants haut de gamme ou des activités immersives. Cette stratégie vise à attirer une clientèle prête à payer davantage pour des moments de consommation différenciés, au-delà du simple achat de biens.\n\n## Conséquences urbaines et économiques\nLa disparition progressive des malls entraîne des impacts variés sur les territoires concernés. D'une part, la perte d'emplois liés à la gestion et à la vente dans ces espaces se fait sentir. D'autre part, la reconversion de certains sites peut dynamiser l'économie locale en créant de nouvelles activités. Les villes et les acteurs immobiliers évaluent les meilleures options entre démolition, réaménagement ou maintien d'une offre de loisirs.\n\n## Perspectives d'avenir\nLe modèle traditionnel du centre commercial semble en phase de déclin, tandis que les projets intégrant des services expérientiels gagnent en visibilité. Cette mutation pourrait redéfinir le paysage commercial américain, en privilégiant des espaces hybrides où le divertissement, la restauration et le commerce se mêlent. Le processus reste toutefois inégal, certaines zones continuant à voir leurs malls se désintégrer sans perspective de reconversion immédiate.",
+  "mots_cles": [
+    "centres commerciaux",
+    "États-Unis",
+    "consommation",
+    "reconversion",
+    "loisirs"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-16T05:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Entrance_in_Torp_shopping_mall%2C_Uddevalla.jpg/1280px-Entrance_in_Torp_shopping_mall%2C_Uddevalla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "W.carter",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_in_Torp_shopping_mall,_Uddevalla.jpg",
+    "legende": "People using the revolving doors of the entrance to Torp shopping mall, Uddevalla Municipality, Sweden.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Entrance in Torp shopping mall, Uddevalla.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Aux Etats-Unis, le crépuscule des « malls », ou la fin d’un modèle de consommation",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/aux-etats-unis-le-crepuscule-des-malls-ou-la-fin-d-un-modele-de-consommation_6822143_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

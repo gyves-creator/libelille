@@ -1,0 +1,33 @@
+{
+  "slug": "presidentielle-2027-tensions-autour-du-calendrier-et-des-heritiers-de-macron",
+  "titre": "Présidentielle 2027 : tensions autour du calendrier et des héritiers de Macron",
+  "chapeau": "Les deux anciens premiers‑ministres, Edouard Philippe et Gabriel Attal, peinent à se démarquer de l’héritage d’Emmanuel Macron et risquent d’être écartés dès le premier tour. Parallèlement, le président fait face à une pression croissante pour avancer la date du scrutin, décision qui incombe désormais à l’exécutif.",
+  "corps": "## Des candidatures en difficulté\n\nEdouard Philippe et Gabriel Attal, tous deux anciens premiers‑ministres, sont présentés comme les principaux héritiers politiques d’Emmanuel Macron pour l’élection présidentielle de 2027. Malgré cette proximité, ils n’ont pas réussi à définir une posture claire vis‑à‑vis du bilan du chef de l’État, ni à susciter un enthousiasme notable parmi les électeurs. Cette ambiguïté les expose à un risque de disqualification dès le premier tour, avant même que le vote ne commence.\n\n## Le calendrier électoral sous tension\n\nLe 15 décembre, les forces politiques se sont réunies au ministère de l’Intérieur pour débattre du calendrier de l’élection. Aucun consensus n’a pu être trouvé sur la date précise du scrutin, un sujet considéré comme très sensible. La majorité parlementaire a toutefois exprimé le souhait d’avancer le vote d’une semaine, argumentant que cela permettrait de raccourcir la période de campagne et de répondre aux attentes d’une partie de l’électorat.\n\n## La décision qui incombe à l’exécutif\n\nFace à l’impasse parlementaire, la responsabilité de trancher revient désormais à l’exécutif, c’est‑à‑dire au président de la République. Emmanuel Macron se trouve ainsi sous une pression accrue pour statuer sur le report du calendrier électoral, tout en gérant les attentes de son parti et les exigences des autres formations politiques. Cette situation accentue les débats internes au sein de la majorité et pourrait influencer la dynamique de la campagne à venir.\n\n## Enjeux pour la suite de la campagne\n\nLa combinaison d’une candidature perçue comme trop liée à l’actuel président et d’un calendrier électoral incertain crée un contexte de forte incertitude pour la présidentielle 2027. Les deux anciens premiers‑ministres devront clarifier leur position vis‑à‑vis du mandat de Macron afin de regagner la confiance des électeurs, tandis que le président devra définir rapidement la date du vote pour éviter un vide décisionnel prolongé. Ces développements seront déterminants pour la configuration du champ électoral à l’approche du premier tour.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "Edouard Philippe",
+    "Gabriel Attal",
+    "calendrier électoral",
+    "Emmanuel Macron"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-16T05:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Emmanuel_Macron_-_May_2024.jpg/1280px-Emmanuel_Macron_-_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_-_May_2024.jpg",
+    "legende": "On May 6, 2024, Ursula von der Leyen , President of the European Commission, travelled to Paris, France, where she met with Emmanuel Macron , President of the French Republic, and Xi Jinping , Preside",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron - May 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-edouard-philippe-et-gabriel-attal-lestes-par-leur-statut-d-heritiers-d-emmanuel-macron_6822128_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
