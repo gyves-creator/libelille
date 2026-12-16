@@ -73,5 +73,25 @@
     "titres_sources": [
       "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA"
     ]
+  },
+  {
+    "titre": "Imane Khelif réussit ses débuts en boxe professionnelle",
+    "texte": "La championne olympique algérienne Imane Khelif a remporté mardi à Paris son premier combat chez les professionnelles par arrêt de l'arbitre. Il s'agissait de sa première apparition sur un ring depuis son titre obtenu aux Jeux de 2024.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-16T11:36:25+00:00",
+    "titres_sources": [
+      "Deux ans après son titre olympique et la polémique sur son genre, la boxeuse Imane Khelif s'impose pour ses débuts professionnels",
+      "La boxeuse Imane Khelif signe un retour victorieux à Paris pour ses débuts professionnels, deux ans après son titre olympique"
+    ]
+  },
+  {
+    "titre": "MotoGP : Raul Fernandez pressenti pour succéder à Marc Marquez",
+    "texte": "Ducati aurait trouvé un accord pour engager Raul Fernandez durant les deux prochaines saisons afin de pallier le départ inattendu de Marc Marquez. L'écurie verserait une compensation financière à Trackhouse Racing pour libérer le pilote espagnol.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-16T11:36:25+00:00",
+    "titres_sources": [
+      "MotoGP : Ducati jette son dévolu sur Raul Fernandez pour remplacer Marc Marquez",
+      "Ducati jette son dévolu sur Raul Fernandez pour remplacer Marc Marquez en MotoGP"
+    ]
   }
 ]
