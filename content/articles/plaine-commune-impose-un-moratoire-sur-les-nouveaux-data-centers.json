@@ -1,0 +1,38 @@
+{
+  "slug": "plaine-commune-impose-un-moratoire-sur-les-nouveaux-data-centers",
+  "titre": "Plaine Commune impose un moratoire sur les nouveaux data centers",
+  "chapeau": "L’intercommunalité de la Plaine Commune, présidée par Bally Bagayoko, a décidé de suspendre tout projet d’installation de nouveaux centres de données. Cette mesure intervient alors que le territoire, déjà doté de 17 sites, était considéré comme un eldorado pour les opérateurs du secteur.",
+  "corps": "## Un arrêt temporaire du développement\nLa collectivité territoriale Plaine Commune, qui regroupe huit communes de la Seine‑Saint‑Denis, a voté un moratoire concernant l’implantation de nouveaux data centers. La décision, prise sous la présidence de Bally Bagayoko, vise à mettre un frein à l’expansion rapide de ces infrastructures dans la région.\n\n## Un territoire déjà fortement équipé\nActuellement, le territoire accueille dix‑sept centres de données, ce qui en fait l’un des espaces les plus densément pourvus de ce type d’infrastructure en Île‑de‑France. La Seine‑Saint‑Denis a longtemps été perçue comme un eldorado pour les opérateurs, attirés par la proximité de la capitale et les coûts relativement attractifs.\n\n## Les raisons invoquées par l’établissement public\nL’établissement public territorial a qualifié le développement continu de ces installations « anarchique », soulignant l’absence de planification cohérente et les risques potentiels liés à une concentration excessive. Le moratoire constitue ainsi une réponse institutionnelle visant à réévaluer les enjeux environnementaux, énergétiques et urbains associés aux data centers.\n\n## Perspectives et suites possibles\nLe moratoire ne constitue pas une interdiction définitive, mais une suspension temporaire qui permettra aux autorités locales d’élaborer un cadre réglementaire plus structuré. Les opérateurs devront attendre la levée du moratoire ou l’obtention d’autorisations spécifiques avant de pouvoir lancer de nouveaux projets sur le territoire.\n\nCette décision s’inscrit dans un contexte plus large où les collectivités françaises cherchent à concilier le développement du numérique avec les exigences de durabilité et de maîtrise de l’urbanisation. Le débat reste ouvert quant à l’impact économique du moratoire, notamment en termes d’investissements et d’emplois liés au secteur des data centers.",
+  "mots_cles": [
+    "Plaine Commune",
+    "data centers",
+    "moratoire",
+    "Seine-Saint-Denis",
+    "Bally Bagayoko"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-16T15:03:46+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ca_Plaine_Commune_2005.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "The original uploader was Revas at French Wikipedia .",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ca_Plaine_Commune_2005.png",
+    "legende": "Communauté d'agglomération Plaine-Commune",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ca Plaine Commune 2005.png"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "L’intercommunalité présidée par Bally Bagayoko vote un moratoire sur l’installation de nouveaux data centers",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/l-intercommunalite-presidee-par-bally-bagayoko-vote-un-moratoire-sur-l-installation-de-nouveaux-data-centers-20261216"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
