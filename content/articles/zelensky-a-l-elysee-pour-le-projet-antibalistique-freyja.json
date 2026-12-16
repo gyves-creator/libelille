@@ -1,0 +1,38 @@
+{
+  "slug": "zelensky-a-l-elysee-pour-le-projet-antibalistique-freyja",
+  "titre": "Zelensky à l'Élysée pour le projet antibalistique « Freyja »",
+  "chapeau": "Le président ukrainien Volodymyr Zelensky se rend à l'Élysée pour une rencontre avec le président français Emmanuel Macron autour du projet « Freyja ». Cette initiative, lancée par Kiev, vise à concevoir un système de défense antibalistique européen alternatif au Patriot américain.",
+  "corps": "## Un projet européen de défense antibalistique\nLe programme « Freyja » a été initié par les autorités ukrainiennes dans le cadre d’une coalition antibalistique. Son objectif est de développer une capacité de tir de missiles balistiques qui ne dépend pas du système Patriot, largement fourni par les États‑Unis. Le projet s’inscrit dans une dynamique de coopération européenne visant à renforcer l’autonomie stratégique en matière de défense aérienne.\n\n## Rencontre à l'Élysée\nLe président Zelensky doit assister, mercredi à 10 h, à une réunion à l'Élysée avec le président Macron. Au programme, les modalités de coopération, le partage de technologies et les éventuelles contributions financières des deux pays. Aucun détail supplémentaire n’a été communiqué sur le contenu précis des discussions.\n\n## Contexte de la guerre en Ukraine\nDepuis le début du conflit, l’Ukraine a cherché à diversifier ses capacités de défense contre les missiles balistiques. Le recours à des systèmes non américains s’inscrit dans une volonté de réduire la dépendance vis‑à‑vis d’un seul fournisseur et d’accélérer le déploiement de solutions adaptées aux besoins du théâtre d’opérations. Le projet « Freyja » représente ainsi une réponse collective envisagée par plusieurs États européens.\n\n## Perspectives\nSi les négociations aboutissent, le système « Freyja » pourrait devenir un élément clé de la défense régionale, offrant une alternative technologique au Patriot. Les prochaines étapes dépendront des accords conclus lors de la réunion et des engagements de financement qui en découleront.",
+  "mots_cles": [
+    "Ukraine",
+    "Freyja",
+    "défense antibalistique",
+    "Élysée",
+    "coalition"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-16T11:03:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29_%28cropped%29.jpg/1280px-Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Department of State from United States",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg",
+    "legende": "Secretary of State Michael R. Pompeo arrives to meet with French Foreign Minister Jean-Yves Le Drian in Paris, France, on November 16, 2020. [State Department photo by Ron Przysucha/ Public Domain]",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky arrive à l'Elysée pour évoquer le projet de défense antibalistique",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, guerre en Ukraine : « Freyja », le projet de système anti-missile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky",
+      "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
