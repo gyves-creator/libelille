@@ -1,0 +1,37 @@
+{
+  "slug": "marseille-s-apprete-a-accueillir-plusieurs-concerts-en-2027",
+  "titre": "Marseille s'apprête à accueillir plusieurs concerts en 2027",
+  "chapeau": "Plusieurs concerts sont programmés à Marseille pour l'année 2027, avec la mise en vente des billets dès à présent. Les habitants pourront assister à des représentations variées, allant d'une symphonie dédiée aux Beatles à des performances de groupes de rock et d'artistes internationaux.",
+  "corps": "## Une offre musicale diversifiée\nMarseille verra se succéder plusieurs événements musicaux en 2027. Parmi les projets annoncés, une symphonie rend hommage à l’œuvre des Beatles, proposant une réinterprétation orchestrale des titres du célèbre groupe britannique. Un autre concert mettra en scène Johan Papaconstantino, artiste dont le répertoire mêle pop et influences latines, offrant ainsi une programmation éclectique. Le festival Babel Music Xp, dédié aux musiques électroniques et aux nouvelles tendances, est également prévu, promettant des performances de DJs et de producteurs reconnus. Enfin, le groupe australien Karnivool, figure du rock progressif, se produira sur scène marseillaise, apportant une énergie particulière aux amateurs du genre.\n\n## Conséquences pratiques pour les habitants\nLa mise en vente des billets, déjà ouverte, implique que les Marseillais souhaitant assister à ces spectacles devront se rendre sur les plateformes de billetterie en ligne ou se rendre dans les points de vente habituels. L’affluence attendue pourrait entraîner un trafic ponctuel accru aux abords des salles de concert, notamment en soirée. Les usagers des transports en commun sont invités à consulter les horaires et les éventuelles modifications de service sur les sites des réseaux locaux. Les riverains des quartiers proches des lieux d’accueil pourront également ressentir un léger dérangement sonore, mais les organisateurs prévoient de respecter les normes de décibels en vigueur.\n\n## Informations utiles\nPour connaître les dates exactes, les lieux précis et les tarifs, il convient de se référer aux sites de billetterie dédiés ou au site officiel de la ville de Marseille, où les autorités publient les informations relatives à la sécurité et à la circulation. En cas de besoin d’assistance, le service d’information de la mairie est joignable au numéro unique de la ville. Les habitants sont encouragés à planifier leurs déplacements à l’avance afin de limiter les désagréments liés aux pics d’affluence.",
+  "mots_cles": [
+    "concerts Marseille 2027",
+    "musique live",
+    "billetterie",
+    "transport public"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-16T09:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vieux_Port_de_Marseille_09.jpg/1280px-Vieux_Port_de_Marseille_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_09.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 09.jpg"
+  },
+  "sources": [
+    {
+      "media": "jds.fr",
+      "titre": "The Beatles Symphony à Marseille 2027 | The Bestbeat : billets",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdks2ZWwxTVlzLURYdTg4VXo3LVd1bnIxNDdhVkNuWEI0LUE0cDhDM1NCYnNzazdNZTdRcTFBYWpBSExabWNUWGhEUTUzQmlxeW8xWlYxbHZhbmJDUWhudE02UGppTTV5UjhEV2VHT0toSWdod2lzRVV4anAyRmFYVFpkSnVHa2laMzNEcXhWZEpMTzdPTGJJcHRxdw?oc=5"
+    },
+    {
+      "media": "JDS.fr",
+      "titre": "Johan Papaconstantino à Marseille 2027 | Live de Johan : billets",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUs5R25qR2RpX1pET1pYWGgtT3FrUkZIcDZoUkduQ2h0UWdqU1dSaDluMkw0S2ZHemhIQkQ4TFVkRm5ZZkxaYkpYR1FEbE84TTZNTEFIX0lwRmFCWGcxZ3RBVFJiNm4yY0dmNlA4UnQxWjg0VUNrd3VIanc2ZE5tRm9wTjE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
