@@ -1,0 +1,43 @@
+{
+  "slug": "marseille-organise-un-camion-mediateur-et-des-animations-pour-noel-2026",
+  "titre": "Marseille organise un camion médiateur et des animations pour Noël 2026",
+  "chapeau": "Un camion médiateur parcourra les quartiers nord de la cité phocéenne pendant la période de Noël. La municipalité prépare également un programme de fêtes de fin d’année et mobilise la ville pour la 40e édition du Téléthon.",
+  "corps": "## Un camion médiateur dans les quartiers nord\nUn véhicule dédié à la médiation se déplacera dans les quartiers situés au nord de Marseille à l’approche des fêtes de Noël. Cette initiative vise à renforcer le lien social et à offrir un point de contact direct aux habitants pendant la période festive. Aucun détail supplémentaire n’a été communiqué quant aux itinéraires précis ou aux horaires de passage.\n\n## Programme de Noël dans les quartiers\nParallèlement, plusieurs actions sont annoncées sous le thème du \"Noël des quartiers\" à Marseille pour l’année 2026. Les organisateurs prévoient la mise à disposition d’informations relatives aux dates, aux horaires, aux programmes et aux tarifs, sans toutefois préciser ces éléments dans les annonces disponibles. Ces manifestations s’inscrivent dans la tradition locale de célébrations de fin d’année, qui incluent souvent des marchés, des animations culturelles et des activités familiales dans les différents arrondissements de la ville.\n\n## Mobilisation pour le Téléthon 2026\nLa ville de Marseille se joint également à la 40e édition du Téléthon, un événement national de collecte de fonds au profit de la recherche médicale. Des conférences sont prévues dans le cadre de cette mobilisation, avec des informations à venir sur les dates, les horaires et les modalités de participation. Cette action s’ajoute aux nombreuses initiatives locales visant à sensibiliser le public et à encourager les dons.\n\n## Informations pratiques pour les habitants\nLes résidents sont invités à rester attentifs aux communications officielles qui préciseront les détails logistiques de chaque dispositif. En cas de besoin d’informations complémentaires, il est recommandé de consulter le site internet de la mairie de Marseille ou de contacter le service d’information municipal. Les numéros de téléphone habituels du service public restent disponibles pour toute question relative aux perturbations éventuelles ou aux modalités d’accès aux activités proposées.",
+  "mots_cles": [
+    "Marseille",
+    "Noël",
+    "camion médiateur",
+    "quartiers nord",
+    "Téléthon"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-16T08:33:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vieux_Port_de_Marseille_02.jpg/1280px-Vieux_Port_de_Marseille_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Houss 2020",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux_Port_de_Marseille_02.jpg",
+    "legende": "Photos of the Old Port of Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux Port de Marseille 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Marseille : pour Noël, il sillonne les quartiers nord avec un camion médiateur",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOEFVcXU3QTlFTjk0V1VKdEM2T2pqLVozNEhleHhuM2h6dllEYWtYdzlIQ085OFh6dGJXcTd4VVEtemVrNXhmdG1NWTNxd0hPdkhLQ1RNaFFpNGZRSmxOUFg5Ym1Ha1BHSkx4MkdRQk16c0FDeWhqaFdHc0VPSzZBZTZXM2dld0otcTNTcFVyVnhuM3VIM0JxXzc3Q3lVVmZnRmE1c193dTh6ZTA1NjhzbG5GdDhrbFNkQTB0WlRkTlJVZmNsMHNfRFEtQW5TeE5pdGJFTExnalVJZDJTSnEzV05CaEFqcjJabW5kazhlNnFOV2xpSzM3aDVRRmE2dw?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Le noël des quartiers Marseille 2026 : date, horaires, programme, tarifs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHVjZUxHZndxcVVJS3M5czEzZC1hZ3NGWHk2RnRsNFVNTDBfT2JXY0lpV3VvVS14U1NrZ0hOdk9TMGRRNXNEVE9OSFlLaGNuUFhLSnFYbzdDX21SU0pmRkV6VEtDTUUta1Y2Rks3VHhUVGcyOWZuc3h0YUVDTDNWYw?oc=5"
+    },
+    {
+      "media": "JDS.fr",
+      "titre": "Si tu tends l'oreille Marseille 2026 : date, horaires, programme, tarifs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFdwT2ttSXhWdlgtYVpwaUhmM3N5NU54RENUcEgyTjM5U1NPRTI3ZmNxR24wdUM0NHVBTEV3X3ZlOVNIeXpEbnlBNzRqRjZlVTJqU2kxSWtUSWkxcl9EZG90NU5uWmctSkpaS3ZnNHZGX1ZfcHZUdmF6eGJjc0ptRw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
