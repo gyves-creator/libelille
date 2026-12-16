@@ -1,0 +1,38 @@
+{
+  "slug": "inauguration-du-premier-troncon-de-l-aqueduc-saint-clement-a-la-source-du-lez",
+  "titre": "Inauguration du premier tronçon de l’aqueduc Saint-Clément à la source du Lez",
+  "chapeau": "Un premier segment de l’aqueduc Saint-Clément a été ouvert au public à Montpellier, marquant le lancement d’une promenade des Arceaux le long de la source du Lez. Cette réalisation vise à aménager le site pour les habitants et les visiteurs tout en préparant la suite du projet.",
+  "corps": "## Un aménagement inaugural à la source du Lez\nLa municipalité de Montpellier a procédé à l’inauguration du premier tronçon de l’aqueduc Saint-Clément, situé à proximité de la source du Lez. Cette première étape fait partie d’un projet plus large visant à créer une promenade des Arceaux le long de ce cours d’eau. L’ouverture officielle a permis aux riverains de découvrir les nouvelles installations, dont des sentiers piétonniers et des espaces de détente aménagés autour de l’ancienne infrastructure d’alimentation en eau.\n\n## Objectifs du projet de promenade des Arceaux\nLe chantier s’inscrit dans une volonté d’offrir un accès sécurisé et agréable à la zone naturelle de la source du Lez. Le projet prévoit, à terme, la création d’un parcours continu qui reliera différents points d’intérêt du quartier, tout en conservant le caractère historique de l’aqueduc. Les travaux envisagent également la mise en place de signalétique, d’éclairages et de points d’observation pour favoriser la découverte du paysage fluvial et de la biodiversité locale.\n\n## Impacts pour les habitants et les usagers\nL’inauguration du tronçon inaugural ne modifie pas la circulation routière dans le secteur, mais les autorités recommandent aux usagers de rester vigilants aux éventuelles déviations temporaires liées aux travaux de finition. Aucun service public n’est interrompu, et les accès aux voies piétonnes sont maintenus ouverts. Les habitants peuvent dès à présent profiter de l’espace pour des balades, des activités sportives légères ou simplement pour se détendre au bord du Lez.\n\n## Perspectives et informations pratiques\nLe projet de promenade des Arceaux se poursuit, avec d’autres sections prévues dans les mois à venir. Les résidents intéressés peuvent suivre l’avancement des travaux via le site officiel de la mairie de Montpellier ou en contactant le service urbanisme. En cas de besoin d’informations complémentaires, le numéro d’accueil de la mairie reste disponible pour répondre aux questions relatives aux accès et aux éventuelles consignes de sécurité.",
+  "mots_cles": [
+    "Montpellier",
+    "Lez",
+    "aqueduc Saint-Clément",
+    "promenade des Arceaux",
+    "aménagement urbain"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-16T21:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Espace_Michel_So%C3%BBlas%2C_Montpellier.jpg/1280px-Espace_Michel_So%C3%BBlas%2C_Montpellier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "TCY",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Espace_Michel_So%C3%BBlas,_Montpellier.jpg",
+    "legende": "Espace Michel-Soulas à Montpellier",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Espace Michel Soûlas, Montpellier.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "\"Il ira un jour jusqu’à la source du Lez\" : un premier tronçon de l’aqueduc Saint-Clément aménagé à Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLWF0eVN4LUdyN1dWcFFscFhFVmRwU0tpVTVFRld2TVNyNzg4ZGN3WFBCREpFdXZvVzZ2ME1GSGxFRWVkeHRkaDdMNzhkNUdSaE5JMExhWWhpRk9yTjhVeHJfVjBGRFpPVXBxMnhHTXoyMzgwRWxMSkcxbFg4eEJMVUdYSWFSYWRRb1BSZ2x3a2lQNjJXRWNjcC00dnBjX0R4NGFHcVBsaWxpWnBNQkh4Z0JnSGlsNVVFX1NjbEZhejJiNlNtT2tKTlBRcjA0Z1ZuR0lwNTRUdjBzUnotbVR1eWY3Q1k3MnlWU1E?oc=5"
+    },
+    {
+      "media": "Echo des Tribunes",
+      "titre": "Montpellier : une future promenade des Arceaux à la source du Lez, un premier tronçon inauguré",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNXlzaVhDTUJ3R05ZQ2NYWU1xZ3VjVVdya2MxcDBHRW56MFAtQXhCUlJwSTJSa0hyNWF5MjZBTkpwLVZUdmIxTjZoQ1NzdEVBZjM2Mm1hRHltMUl0U2NxTXFYVjNwbW9WQzFWTjdQbl9PWlpmTWhSZThQRFpnSDlBbjBEakl1MVFkRFNzeUE2a0MtUl9Tc2xzRE81aDl1VW1rLUlPeXlja29KSXBoS05xNjZYYmc4dmZXWGxuZEV2OVlRQzBuOHRBYXo5bzU2N2pacTZTWlRUTEFCR2JtQzhN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
