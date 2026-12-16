@@ -55,5 +55,23 @@
     "titres_sources": [
       "En tournée diplomatique, le premier ministre indien, Narendra Modi, tente de redorer son image"
     ]
+  },
+  {
+    "titre": "Climat : la production fruitière et légumière menacée",
+    "texte": "Le réchauffement climatique pourrait réduire les rendements de fruits et légumes, obligeant les maraîchers à lutter pour assurer l'approvisionnement. Cette situation risquerait de restreindre la disponibilité de ces produits pour les consommateurs.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-16T06:33:32+00:00",
+    "titres_sources": [
+      "Le réchauffement climatique risque-t-il de nous faire manquer de fruits et légumes ? OnVousRépond Climat"
+    ]
+  },
+  {
+    "titre": "Donald Trump refuse toute régulation mondiale de l'IA au G20",
+    "texte": "Donald Trump a déclaré au sommet du G20 qu'il rejetait toute forme de régulation mondiale de l'intelligence artificielle. Il a toutefois indiqué être disposé à soutenir des garde-fous si la Chine adoptait des mesures similaires.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-16T06:33:32+00:00",
+    "titres_sources": [
+      "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA"
+    ]
   }
 ]
