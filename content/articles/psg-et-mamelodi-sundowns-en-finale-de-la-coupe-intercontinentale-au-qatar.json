@@ -1,0 +1,38 @@
+{
+  "slug": "psg-et-mamelodi-sundowns-en-finale-de-la-coupe-intercontinentale-au-qatar",
+  "titre": "PSG et Mamelodi Sundowns en finale de la Coupe intercontinentale au Qatar",
+  "chapeau": "Le Paris Saint‑Germain affrontera les Sud‑Africains du Mamelodi Sundowns lors de la finale de la Coupe intercontinentale, prévue ce mercredi à 17 h au Qatar. Le prize‑money de la compétition reste fixé à 13,5 millions de dollars, comme l’an passé.",
+  "corps": "## Une finale qui réunit les champions continentaux\nLa Coupe intercontinentale rassemble les vainqueurs des principaux tournois des six confédérations (Europe, Amérique du Sud, Afrique, Asie, Amérique du Nord et Océanie). Cette édition voit s’opposer le champion d’Europe, le Paris Saint‑Germain, à l’équipe sud‑africaine du Mamelodi Sundowns, champion du continent africain. Le match se déroulera au Qatar, à 17 h, comme indiqué dans le programme officiel.\n\n## Un prize‑money stable à 13,5 millions de dollars\nLe montant total attribué aux vainqueurs de la Coupe intercontinentale n’a pas évolué depuis l’édition précédente. Le « prize money » s’élève à 13,5 millions de dollars, une somme qui reste identique à celle annoncée l’an dernier. Aucun changement n’a été signalé concernant la répartition ou le montant du gain pour le club victorieux.\n\n## Le Mamelodi Sundowns, un club en pleine ascension\nPropriété du milliardaire Patrice Motsepe, le Mamelodi Sundowns a connu une progression notable ces dernières saisons. Le club a choisi des maillots inspirés de la sélection brésilienne, un clin d’œil à l’esthétique sud‑américaine. Son parcours continental a abouti à la victoire du trophée l’an passé, lui permettant de représenter l’Afrique dans ce duel mondial.\n\n## Le PSG, représentant du football européen\nLe Paris Saint‑Germain, champion d’Europe, arrive en finale après avoir remporté la Ligue des champions. Cette rencontre constitue une occasion rare de mesurer la puissance du football européen face à un club africain en pleine expansion, dans le cadre d’une compétition qui met en scène les meilleurs clubs des différentes confédérations.\n\nLa finale, qui se jouera au Qatar, promet d’offrir un spectacle de haut niveau, tout en maintenant le même enjeu financier que les éditions antérieures, à savoir un prize‑money de 13,5 millions de dollars pour le vainqueur.",
+  "mots_cles": [
+    "PSG",
+    "Mamelodi Sundowns",
+    "Coupe intercontinentale",
+    "prize money",
+    "football"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-16T10:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/StadeFranceNationsLeague2018.jpg/1280px-StadeFranceNationsLeague2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Darthvadrouw",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StadeFranceNationsLeague2018.jpg",
+    "legende": "France vs Netherlands, Stade de France Nations League",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:StadeFranceNationsLeague2018.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "PSG-Mamelodi Sundowns : quel montant promis au vainqueur de la Coupe intercontinentale",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-mamelodi-sundowns-quel-montant-promis-au-vainqueur-de-la-coupe-intercontinentale-20261216"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Propriété du milliardaire Patrice Motsepe, maillots inspirés de la sélection brésilienne.. Qui sont les Mamelodi Sundowns, adversaires du PSG en finale de la Coupe intercontinentale ?",
+      "url": "https://www.franceinfo.fr/sports/foot/propriete-du-milliardaire-patrice-motsepe-maillots-inspires-de-la-selection-bresilienne-qui-sont-les-mamelodi-sundowns-adversaires-du-psg-en-finale-de-la-coupe-intercontinentale_8328804.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
