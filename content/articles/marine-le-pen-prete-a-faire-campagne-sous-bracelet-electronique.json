@@ -1,0 +1,32 @@
+{
+  "slug": "marine-le-pen-prete-a-faire-campagne-sous-bracelet-electronique",
+  "titre": "Marine Le Pen prête à faire campagne sous bracelet électronique",
+  "chapeau": "Marine Le Pen, candidate du Rassemblement national à l’élection présidentielle de 2027, indique qu’elle pourrait mener sa campagne malgré le port d’un bracelet électronique. La Cour de cassation doit examiner son pourvoi le 4 mars, quelques semaines avant le premier tour.",
+  "corps": "## Contexte juridique\nLa candidate du Rassemblement national a été condamnée à une peine d’un an assortie d’un suivi électronique. Sa demande de saisine du Conseil constitutionnel a été rejetée par la Cour de cassation, qui a ainsi refusé d’intervenir sur la question de l’éligibilité. Le pourvoi formé par Marine Le Pen sera examiné le 4 mars, à quelques semaines du premier tour de la présidentielle. Elle pourrait toutefois choisir de retirer cette procédure.\n\n## Position de la candidate\nMarine Le Pen a déclaré être prête à « mener sa campagne avec un boulet au pied », faisant référence au bracelet électronique qui lui est imposé. Elle a justifié cette volonté en affirmant vouloir « sauver la France » et a indiqué que les Français seraient « scandalisés » si la peine venait à être exécutée. La candidate n’a pas exclu la possibilité de se présenter, même si le dispositif de surveillance reste en place.\n\n## Réactions et enjeux électoraux\nL’idée d’une campagne menée sous contrainte de suivi électronique divise les électeurs. Certains y voient une preuve de détermination, d’autres y perçoivent un obstacle à la légitimité de la candidature. Aucun chiffre ou sondage n’a été fourni pour mesurer l’impact de cette situation sur les intentions de vote. Les institutions chargées de l’organisation du scrutin rappellent que les modalités d’inscription et de vote sont détaillées sur le site officiel du service public.\n\n## Perspectives pour le premier tour\nLe calendrier fixé par la Cour de cassation place l’examen du pourvoi à quelques semaines du scrutin, laissant peu de temps aux éventuelles décisions judiciaires avant le vote. Si le pourvoi était rejeté ou si la candidate décidait de se retirer, cela modifierait le paysage électoral à l’approche du premier tour. Dans l’attente de la décision judiciaire, la campagne continue de se structurer autour des thèmes habituels de la présidentielle, avec une attention particulière portée sur la question de l’éligibilité et du respect des peines prononcées.",
+  "mots_cles": [
+    "Marine Le Pen",
+    "bracelet électronique",
+    "élection présidentielle 2027",
+    "Cour de cassation"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-16T20:33:29+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marine_Le_Pen_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "VOX España",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2022.jpg",
+    "legende": "Santiago Abascal y Marine Le Pen en la «Cumbre de Madrid» organizada por VOX",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marine Le Pen in 2022.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
