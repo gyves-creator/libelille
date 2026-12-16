@@ -114,5 +114,27 @@
     "titres_sources": [
       "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité"
     ]
+  },
+  {
+    "titre": "Cyclisme : Paul Seixas confirme sa présence au Tour de France 2027",
+    "texte": "Quatrième de l'épreuve en 2026, le coureur français de Decathlon-CMA CGM a officialisé sa participation à la Grande Boucle 2027, qui s'élancera d'Édimbourg. Il vise un podium avant de disputer les championnats du monde en Haute-Savoie.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-16T17:37:16+00:00",
+    "titres_sources": [
+      "Paul Seixas repart pour un Tour de France en 2027, avant « le point d’orgue » des Mondiaux à la maison",
+      "«Je veux monter sur le podium» : Paul Seixas annonce sa participation au Tour de France en 2027",
+      "«J’ai de grandes ambitions pour cette nouvelle saison» : Paul Seixas participera au Tour de France 2027",
+      "Fin du suspense, Paul Seixas participera bien au Tour de France 2027"
+    ]
+  },
+  {
+    "titre": "Record mondial de sapins de Noël décorés chez un couple allemand",
+    "texte": "Dans le nord-ouest de l'Allemagne, Thomas et Susanne Jeromin ont établi un nouveau record du monde en installant 650 arbres illuminés dans leur domicile. Leur maison accueille ainsi des dizaines de milliers de décorations et de guirlandes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-16T17:37:16+00:00",
+    "titres_sources": [
+      "Record du monde en Allemagne : un homme installe 650 sapins décorés à son domicile",
+      "En Allemagne, un couple bat son propre record du monde en installant 650 sapins de Noël dans sa maison"
+    ]
   }
 ]
