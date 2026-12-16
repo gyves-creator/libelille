@@ -1,0 +1,37 @@
+{
+  "slug": "car-scolaire-dans-le-fosse-au-sud-de-nantes-deux-personnes-hospitalisees",
+  "titre": "Car scolaire dans le fossé au sud de Nantes : deux personnes hospitalisées",
+  "chapeau": "Un car scolaire transportant 28 collégiens a quitté la chaussée pour tomber dans un fossé au sud de Nantes. La conductrice et une élève de 12 ans ont été prises en charge à l’hôpital pour des blessures légères.",
+  "corps": "## Accident et prise en charge médicale\nDans l’après‑midi du 16 décembre, un véhicule scolaire circulant au sud de la ville de Nantes a quitté la route et s’est retrouvé dans un fossé. Le car transportait vingt‑huit collégiens au moment de l’incident. Les services de secours sont rapidement intervenus sur les lieux, ont évacué les occupants et ont conduit la conductrice ainsi qu’une élève de douze ans à l’hôpital. Les deux personnes concernées ont présenté des blessures jugées légères par le personnel médical.\n\n## Enquête et suites de l’incident\nUne enquête a été ouverte afin de déterminer les circonstances exactes du renversement. Les autorités compétentes, dont la police et la gendarmerie, sont chargées de recueillir les témoignages et d’analyser les éventuels dysfonctionnements techniques du véhicule. Aucun autre blessé n’a été signalé parmi les élèves à bord, qui ont pu être pris en charge par leurs établissements scolaires après l’incident.\n\n## Conséquences pour les riverains\nBien que les informations disponibles ne précisent pas d’éventuelles perturbations du trafic, il est recommandé aux usagers de la zone de rester vigilants et de suivre les consignes éventuelles affichées sur place. En cas de besoin, le numéro d’urgence national (112) demeure le point de contact principal pour signaler toute difficulté ou obtenir des renseignements complémentaires. Les parents d’élèves sont invités à se rapprocher de l’établissement scolaire concerné pour connaître les modalités de reprise des cours et les éventuelles mesures de soutien mises en place.",
+  "mots_cles": [
+    "car scolaire",
+    "Nantes",
+    "accident",
+    "hospitalisation"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-16T14:33:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Butte_Sainte-Anne_-_Nantes_-_01.jpg/1280px-Butte_Sainte-Anne_-_Nantes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butte_Sainte-Anne_-_Nantes_-_01.jpg",
+    "legende": "Butte Sainte-Anne : statue sainte Anne, l'escalier, le musée Jules Verne et l'église sainte Anne. (Nantes, Loire-Atlantique, Pays de la Loire, France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Butte Sainte-Anne - Nantes - 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "Car scolaire au fossé au sud de Nantes : une collégienne de 12 ans et la conductrice transportées à l’hôpital pour des blessures légères",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQZ1cwT1pxV0diRzFuXzVETzNMYkF5bzltekVUSnBUS0h6LWM2S2dLeXg5RzRPOG5aR2otTTdPcU9lRlBZcnNQOGQ4SzVzYjV6STY4T0ZTampYbUI3UldMQm5fNThGSGlVVmhrWFVVaE1sLU1qSldzZHgxTVFOT19GZ0xkcWZUSElzUnFfYmROYzFGWDBLOTkteHFnNlNWUzVKTW9GLWNFWUpXc0xXamhSc3VMZFdERm82ekVPamU2S3VFR2JfeFJ3TS1paHJYcXNmOUxxaUFlYjVGdzhSb1pUUzJBajlGYWNTUlRjZVBGNlFDa0JXcDhNQ1YzdDRRQlc5aGVfQ2dONElWQU1kZFlHbmYxTEtoWmdUaFFvQ3FZRldHbHZZSXVULTl4QksxSkxhcGRidlQ0WGFmOGk5WXJkUw?oc=5"
+    },
+    {
+      "media": "maville.com",
+      "titre": "Un car scolaire transportant 28 collégiens au fossé au sud de Nantes : la conductrice et une jeune fille de 12 ans transportées à l’hôpital",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUHpoWFJueUJQdlJoam4wSzdfSzFRdkdJZ19WdWFYOUxfaEdtWElUUnQxWDEwNDUtM2d0NERxc2NScGQ5TC1YcWdXelBmR2g1T3JzOGJiX3FOdk51R1RLMllYOXZYTUhiRGlkWmJfNW1rNF84dzFFTGJtbl9vY1BvU0hpMlhReTkzd1dJT1Z6Z3VjZDR3MVNIazFyd0gwY2NYZ2tPYnFMOHo3LVMxWUg4RFlWbmV3bEh1R1U5VXlsYWtjRUM3c2hjX1dqM2d0THlTUVZidVdKenZfaHM1VVk1OFBYY3RONHUtX24xeTJ5a0xONmtoNzB5MjUzY2JYMGlhT3lOQ1JaT2pIdDN1c09FZC1XVzM3NXJSMjgyRVd5V1pCWllrMlE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
