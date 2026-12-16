@@ -1,0 +1,38 @@
+{
+  "slug": "reconstitution-d-un-noel-de-1944-dans-un-village-pres-de-nice-le-19-decembre",
+  "titre": "Reconstitution d'un Noël de 1944 dans un village près de Nice le 19 décembre",
+  "chapeau": "Le samedi 19 décembre, les habitants d’un village proche de Nice revivront la rencontre fraternelle de Noël 1944 avec des soldats américains d’origine japonaise. L’événement, ouvert aux écoliers et collégiens, vise à rappeler le lien durable né à l’époque de la libération.",
+  "corps": "## Une commémoration à l’échelle locale\nDans un petit village situé à proximité de Nice, une reconstitution sera organisée le 19 décembre. Les résidents, ainsi que les élèves des écoles primaires et secondaires du secteur, sont invités à jouer le rôle des villageois qui, en 1944, partagèrent un Noël inattendu avec des soldats américains d’origine japonaise. Cette mise en scène a pour objectif de faire revivre le moment historique et de souligner la solidarité qui s’est instaurée entre les deux groupes à la fin de la Seconde Guerre mondiale.\n\n## Le contexte historique de la rencontre de 1944\nÀ la fin de l’année 1944, alors que les forces alliées progressaient sur le territoire français, des unités composées de soldats nés aux États-Unis de parents japonais, souvent appelés « Nisei », furent déployées dans la région. Leur passage dans le village fut marqué par un échange de cadeaux et de repas de Noël, un geste qui marqua les habitants et créa un souvenir collectif de fraternité. Cette anecdote est régulièrement citée comme un exemple de la capacité des populations locales à accueillir les libérateurs, même dans des circonstances de guerre.\n\n## Le déroulement de la reconstitution\nLe programme prévoit que les participants, vêtus de tenues d’époque, recréent les scènes d’échange de nourriture, de chants et de partage qui avaient eu lieu en 1944. Les écoles locales ont intégré des activités pédagogiques autour de cet épisode afin de sensibiliser les jeunes générations à l’histoire locale et à la notion de mémoire collective. Aucun détail n’a été communiqué quant à d’éventuelles restrictions de circulation ou à des mesures de sécurité particulières, la manifestation semblant se dérouler dans l’espace public du village.\n\n## Informations pratiques\nL’événement est prévu pour le samedi 19 décembre et s’adresse à l’ensemble de la population du village et des communes avoisinantes. Pour connaître les horaires précis ou obtenir d’éventuelles indications complémentaires, il est recommandé de consulter le site internet de la mairie du village ou de contacter le service d’information municipale. Aucun frais d’inscription n’a été mentionné, la participation étant libre.\n\nCette reconstitution offre ainsi aux habitants une occasion de se remémorer un épisode marquant de leur histoire locale, tout en renforçant les liens intergénérationnels autour d’une célébration partagée.",
+  "mots_cles": [
+    "Noël",
+    "village",
+    "Nice",
+    "soldats américains",
+    "commémoration"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-16T13:33:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nice_cote_azur.jpg/1280px-Nice_cote_azur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kevinbeets1995",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_cote_azur.jpg",
+    "legende": "nice cote azur beach from the hill",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice cote azur.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Dans ce village près de Nice, comment des soldats américains d’origine japonaise ont offert un Noël inoubliable aux habitants en 1944",
+      "url": "https://www.nicematin.com/societe/belle-histoire/dans-ce-village-pres-de-nice-comment-des-soldats-americains-d-origine-japonaise-ont-offert-un-noel-inoubliable-aux-habitants-en-1944-10776590"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Dans ce village près de Nice, comment des soldats américains d’origine japonaise ont offert un Noël inoubliable aux habitants en 1944",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORFdGby1jY2VtcHJQUU5RN05xUXhtS3hXN2NtcFg5MnhRZjlwa2YzZkstVDBYZERqMllGcGt5TC1ESVNMT2pBT3dSTE1uaUZqYmxsVXJsVS1IaDhjMFlQdFZYTTl3SWRzUmVkM0tsaEYwZGhRbDZPaEg1OWhnMVFZRTFHNWJPdFhwZEV2bUM1bDFwdmktbkdkQjhWSkMwQlNyMXhyV0lIYWFxQUpWVnBzNGdYeUhkV2JjQkRNWDh4TmRHdlBlUUU1ODFWSjhQQy0yQloyMjBQSXNzaFhxMjNCTHNuTEFyd3hLUGNtdVRWRnprZGFtd252b25PcXhpQVdvTmRBWW5ZV01GVm9PXzJ1eGZXaFlSdjFYUHc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
