@@ -1,0 +1,38 @@
+{
+  "slug": "paris-programme-des-sorties-du-week-end-18-20-decembre",
+  "titre": "Paris : programme des sorties du week-end 18‑20 décembre",
+  "chapeau": "Du vendredi 18 au dimanche 20 décembre, la ville de Paris propose une série d’animations gratuites et payantes, dont des marchés de Noël et un baptême en voiture de cascadeur. Au total, douze bons plans sont mis en avant pour les habitants et les visiteurs.",
+  "corps": "## Des animations pour tous les goûts\nLe week-end du 18 au 20 décembre, le programme parisien s’articule autour de douze activités sélectionnées comme incontournables. Parmi elles, plusieurs marchés de Noël sont annoncés, offrant l’ambiance féerique habituelle avec stands d’artisanat, décorations lumineuses et spécialités culinaires de saison. Ces espaces temporaires sont implantés dans différents quartiers, permettant aux Parisiens de profiter d’un cadre convivial sans se déplacer loin de leur lieu de résidence.\n\n## Un baptême hors du commun\nParmi les propositions originales figure un baptême réalisé dans une voiture de cascadeur. Cette mise en scène inhabituelle, prévue au cours du week-end, constitue une attraction destinée à un public curieux de découvrir une expérience à la fois ludique et spectaculaire. Aucun détail supplémentaire n’est fourni quant au lieu exact ou aux modalités de participation.\n\n## Informations pratiques\nLes organisateurs invitent les habitants à consulter les canaux officiels de la ville pour connaître les horaires précis, les lieux d’implantation et les éventuelles conditions d’accès. Il est recommandé de vérifier les informations de transport en commun, notamment les lignes de métro et de bus susceptibles d’être sollicitées par l’affluence. Pour toute question ou besoin d’assistance, le site internet de la mairie de Paris reste la référence principale.\n\n## Un week‑end à la portée de tous\nCe programme diversifié vise à offrir aux Parisiens et aux visiteurs une palette d’activités variées, allant des traditions de Noël aux spectacles insolites. En rassemblant douze bons plans, la ville cherche à encourager la sortie et le partage tout en respectant les contraintes logistiques habituelles du centre urbain. Les résidents sont ainsi invités à profiter de ces moments festifs, en restant attentifs aux informations officielles pour garantir une expérience agréable et sécurisée.",
+  "mots_cles": [
+    "Paris",
+    "sorties",
+    "week‑end",
+    "marchés de Noël",
+    "événements"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-17T07:33:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Gustave_Caillebotte_-_Jour_de_pluie_%C3%A0_Paris.jpg/1280px-Gustave_Caillebotte_-_Jour_de_pluie_%C3%A0_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gustave Caillebotte",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Jour_de_pluie_%C3%A0_Paris.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gustave Caillebotte - Jour de pluie à Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sortir à Paris",
+      "titre": "Week-end du 18 au 20 décembre à Paris : le programme des sorties à ne pas manquer",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX2g1Z0JXR0RpZWtPVW9zWl9GV3VOa01NRlBpRTF4UVNaLWhVT0lZTmptbmJaU3BabVR0LXcxaUFVN2ptVG5CS3JwOThpaWgxalRNOS1XZEJyQ1ZqQ2hBWEJWb0lxSDdDTjZfdnpvMzR3djh1UDFnazQ5Yk5XS1BLa3hpNW83NnZYZ1NvQk5jV3lTWFhWRjQ2RFpobzd0TDFNSFRHZ08zN253dXFtUUtfc2ZLMzVodzFZejZpOVNlbFQyazAxcWtCQkJtM09XZTRyWUZMdEJfOA?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Sorties à Paris ce week-end du 18 au 20 décembre : voici 12 bons plans à ne pas manquer, des marchés de Noël féeriques au baptême en voiture de cascadeur",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3RuMlpZbWRFbldGR2xkaktUNkFLUWxKUy1xV2lBaEpHUlRva3ljX3dKY0luNkxQUHdJcFV4ckJwNHpQcmpZZGZMUUV0anNJcl9ERkdGT0M1aFBkdWJkbHN2bUtISm11WnNrOU9sRGkyclFfMFM0eUlNX2E0Q2g5aTh3QUVfMlZ6eEV3N3FDU0VmMnh3T2QtQ2xGMEhrRGpyQkVvNDR4NW5RT0hEVHFFd3M2WWllRE9OSmNBRDg5ZTlpb2c5dmFB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
