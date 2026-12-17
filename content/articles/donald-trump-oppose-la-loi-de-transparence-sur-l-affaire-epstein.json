@@ -1,0 +1,38 @@
+{
+  "slug": "donald-trump-oppose-la-loi-de-transparence-sur-l-affaire-epstein",
+  "titre": "Donald Trump oppose la loi de transparence sur l'affaire Epstein",
+  "chapeau": "Le président américain a opposé son veto le 16 décembre à un texte destiné à contraindre le ministère de la Justice à publier davantage de documents relatifs à l’enquête Epstein. La Chambre des représentants, où le projet avait été adopté à une large majorité, envisage de voter pour tenter de passer outre ce veto.",
+  "corps": "## Le veto présidentiel\nLe 16 décembre, le président des États‑Unis a envoyé, par courrier aux membres de la Chambre des représentants, son opposition formelle à une loi visant à renforcer la transparence du dossier Epstein. Cette démarche a eu lieu quelques minutes avant que le texte ne devienne automatiquement en vigueur, conformément à la procédure législative américaine. En invoquant son pouvoir de veto, le chef de l’État a ainsi empêché le ministère de la Justice d’être contraint à publier un nombre plus important de pièces du dossier d’enquête.\n\n## Réaction du Congrès\nLe texte en question avait été adopté à la quasi‑unanimité par le Congrès, reflétant un large consensus législatif en faveur d’une plus grande ouverture des archives liées à Jeffrey Epstein, le financier décédé en prison en 2019 et dont les liens avec des personnalités publiques ont suscité de nombreuses interrogations. Face au veto, les membres de la Chambre des représentants ont annoncé qu’ils organiseraient un vote destiné à renverser la décision présidentielle. Un tel vote d’override requiert une majorité qualifiée des deux tiers des législateurs, condition qui rend la réussite du dépassement du veto incertaine.\n\n## Contexte et implications\nLe recours au veto est un outil constitutionnel qui permet au président de bloquer l’adoption d’une loi, même si celle‑ci a été largement approuvée par le législatif. Dans le cadre de l’affaire Epstein, la demande de transparence s’inscrit dans une dynamique de pression publique et judiciaire visant à éclaircir les réseaux de relations et les éventuelles complicités. Le refus du président de laisser le ministère de la Justice publier davantage de documents maintient le statut actuel du dossier, limité aux informations déjà rendues publiques par les autorités judiciaires.\n\n## Perspectives\nSi la Chambre parvient à obtenir l’écrasante majorité requise, le veto pourrait être annulé et la loi entrerait en vigueur, obligeant le ministère de la Justice à divulguer les documents demandés. Dans le cas contraire, la décision présidentielle resterait en place, laissant le niveau de transparence inchangé. Le débat autour de ce veto souligne la tension entre les exigences de transparence du public et les prérogatives exécutives dans le processus législatif américain.",
+  "mots_cles": [
+    "Donald Trump",
+    "veto",
+    "affaire Epstein",
+    "transparence",
+    "Congrès"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-17T10:33:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/President_Trump_Visits_St._John%27s_Episcopal_Church_%2849963649028%29.jpg/1280px-President_Trump_Visits_St._John%27s_Episcopal_Church_%2849963649028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The White House from Washington, DC",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Visits_St._John%27s_Episcopal_Church_(49963649028).jpg",
+    "legende": "President Donald J. Trump walks from the White House Monday evening, June 1, 2020, to St. John’s Episcopal Church, known as the church of Presidents’s, that was damaged by fire during demonstrations i",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:President Trump Visits St. John's Episcopal Church (49963649028).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Donald Trump bloque une loi sur la transparence du dossier Epstein",
+      "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-bloque-une-loi-sur-la-transparence-du-dossier-epstein_8333358.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
