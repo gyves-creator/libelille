@@ -150,5 +150,24 @@
       "Le journaliste et documentariste Serge Moati est mort à l’âge de 80 ans",
       "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans"
     ]
+  },
+  {
+    "titre": "DNCG maintient le plafond salarial de l'OL et retire un point à l'OM",
+    "texte": "DNCG a décidé de garder le plafond salarial pour l'Olympique Lyonnais cette saison, tout en retirant un point à l'Olympique de Marseille mais en levant la restriction salariale du club.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-17T19:33:32+00:00",
+    "titres_sources": [
+      "Ligue 1 : l’encadrement de la masse salariale de l’Olympique Lyonnais maintenu par la DNCG",
+      "Ligue 1 : la DNCG retire un point à l’Olympique de Marseille mais lève l’encadrement de sa masse salariale"
+    ]
+  },
+  {
+    "titre": "Olivier Becht et Alexis Corbière invités au Duel d'Avant le 20 Heures",
+    "texte": "Olivier Becht, candidat à la présidentielle, et le député écologiste Alexis Corbière participeront au programme \"Duel\" diffusé dans \"Avant le 20 Heures\" le jeudi 17 décembre, où ils aborderont notamment la présence du RN.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-17T19:33:32+00:00",
+    "titres_sources": [
+      "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\""
+    ]
   }
 ]
