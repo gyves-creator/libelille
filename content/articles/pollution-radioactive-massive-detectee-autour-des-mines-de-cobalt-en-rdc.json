@@ -1,0 +1,33 @@
+{
+  "slug": "pollution-radioactive-massive-detectee-autour-des-mines-de-cobalt-en-rdc",
+  "titre": "Pollution radioactive massive détectée autour des mines de cobalt en RDC",
+  "chapeau": "Des documents confidentiels révèlent une contamination radioactive importante liée à l'exploitation du cobalt en République démocratique du Congo. Dans un site, les niveaux mesurés seraient comparables à ceux observés autour de la centrale de Tchernobyl aujourd'hui.",
+  "corps": "## Une contamination révélée par des audits internes\nDes rapports confidentiels, obtenus par un groupe de journalistes et provenant de cabinets d’audit congolais, indiquent que l’activité minière de cobalt en République démocratique du Congo engendre une pollution radioactive majeure. Les documents, issus d’enquêtes internes, font état de concentrations de substances radioactives qui, dans un point précis, atteindraient des niveaux similaires à ceux relevés autour de la centrale de Tchernobyl à l’heure actuelle.\n\n## Le cobalt, un minerai stratégique sous haute tension\nLe cobalt extrait en RDC alimente une grande partie de la chaîne d’approvisionnement mondiale des batteries lithium‑ion, essentielles aux véhicules électriques et aux appareils électroniques. Cette importance économique a conduit à une expansion rapide de l’exploitation minière, souvent dans des zones où les contrôles environnementaux sont faibles. Les révélations récentes s’inscrivent dans un contexte où les organisations internationales et les entreprises du secteur sont sous pression pour garantir une traçabilité et une conformité environnementale accrues.\n\n## Conséquences potentielles et réponses attendues\nLa présence de niveaux radioactifs comparables à ceux de Tchernobyl soulève des questions de santé publique pour les travailleurs et les communautés locales, ainsi que des enjeux de responsabilité environnementale. Aucun chiffre précis n’est fourni dans les documents, mais l’indication d’une contamination « majeure » suggère un risque significatif. Les autorités congolaises n’ont pas encore commenté publiquement les résultats de ces audits, et aucune mesure corrective n’a été annoncée à ce jour.\n\n## Perspectives d’enquête et suivi\nLes informations proviennent de dossiers confidentiels obtenus par des journalistes en partenariat avec des organisations de vérification. Elles seront probablement sujettes à des vérifications supplémentaires par des instances indépendantes. Dans l’attente de réponses officielles, les acteurs du secteur minier, les ONG et les instances de régulation devront examiner l’ampleur du problème et envisager des actions de dépollution ou de renforcement des contrôles.\n\nCes révélations viennent enrichir le débat sur la durabilité de l’extraction du cobalt et la nécessité d’une meilleure gouvernance environnementale dans les pays producteurs.",
+  "mots_cles": [
+    "cobalt",
+    "pollution radioactive",
+    "RDC",
+    "mines",
+    "environnement"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-17T05:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg/1280px-Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JLPC",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg",
+    "legende": "Facade of Palais Brongniart, French stock-exchange, columns and flag. Paris (2nd arr.), France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Palais Brongniart détail 2012.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
