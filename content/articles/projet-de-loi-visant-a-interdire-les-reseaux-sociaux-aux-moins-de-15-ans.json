@@ -1,0 +1,33 @@
+{
+  "slug": "projet-de-loi-visant-a-interdire-les-reseaux-sociaux-aux-moins-de-15-ans",
+  "titre": "Projet de loi visant à interdire les réseaux sociaux aux moins de 15 ans",
+  "chapeau": "Un texte présenté au Conseil des ministres propose de restreindre l’accès aux réseaux sociaux pour les mineurs de moins de quinze ans. Le gouvernement prévoit une mise en application possible dès le 1er avril 2027, sous réserve d’un vote parlementaire.",
+  "corps": "## Un texte gouvernemental en discussion\nLe Conseil des ministres a présenté un nouveau projet de loi dont l’objectif est de limiter l’usage des plateformes sociales aux jeunes de moins de quinze ans. Selon les informations communiquées, le dispositif pourrait entrer en vigueur à partir du 1er avril 2027, sous condition d’une adoption définitive par le Parlement. Le texte prévoit la mise en place de mécanismes de contrôle destinés à protéger les mineurs contre les contenus jugés nocifs, sans toutefois détailler les modalités exactes de ces garde‑fous.\n\n## Le calendrier législatif\nLe projet de loi doit être examiné à l’Assemblée nationale à la mi‑janvier, où il sera débattu avant d’être soumis à un vote. Si la procédure suit son cours, la mesure pourrait être appliquée dès le mois d’avril suivant, conformément aux prévisions annoncées. Aucun chiffre précis n’a été fourni concernant le nombre d’utilisateurs concernés ou les sanctions envisagées en cas de non‑respect.\n\n## La parole d’une députée\nLaure Miller, députée de la Marne, a relayé l’information lors d’une interview sur la chaîne locale ICI Champagne‑Ardenne. Elle a indiqué que le texte constitue une mise à jour de la législation actuelle, visant à « cibler les réseaux sociaux nocifs » pour les jeunes. La députée n’a pas précisé si des exceptions seraient prévues, par exemple pour des usages éducatifs ou familiaux.\n\n## Contexte et enjeux\nEn France, les usages numériques des adolescents sont largement répandus, avec une majorité d’enfants accédant aux réseaux sociaux avant l’âge de quinze ans. Les autorités publiques évoquent depuis plusieurs années la nécessité de protéger les plus jeunes des risques liés à l’exposition précoce à des contenus inappropriés, à la désinformation et à la dépendance. Le présent projet s’inscrit dans cette dynamique de régulation, mais les modalités exactes restent à définir et seront probablement l’objet de vifs débats lors de la séance parlementaire.\n\nLe texte, s’il est adopté, marquerait une première tentative législative d’interdiction totale d’accès aux réseaux sociaux pour une tranche d’âge précise. Les discussions à venir permettront d’évaluer la faisabilité technique, les impacts sur les droits des familles et les éventuelles alternatives moins restrictives.",
+  "mots_cles": [
+    "projet de loi",
+    "réseaux sociaux",
+    "moins de 15 ans",
+    "Assemblée nationale",
+    "Laure Miller"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-17T15:33:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Laure_Miller_d%C3%A9claration_candidature_23_d%C3%A9cembre_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "JFavre51",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laure_Miller_d%C3%A9claration_candidature_23_d%C3%A9cembre_2022.jpg",
+    "legende": "Laure Miller déclaration candidature 23 décembre 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Laure Miller déclaration candidature 23 décembre 2022.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Un nouveau projet de loi souhaite restreindre les usages des réseaux sociaux pour les moins de 15 ans",
+      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/un-nouveau-projet-de-loi-souhaite-restreindre-les-usages-des-reseaux-sociaux-pour-les-moins-de-15-ans_8333661.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
