@@ -54,5 +54,23 @@
     "titres_sources": [
       "«Ces adultes qui vivent une révolution par procuration sont irresponsables» : comment des profs d’extrême gauche attisent le feu de la révolte lycéenne"
     ]
+  },
+  {
+    "titre": "La Russie signale une frappe sur un navire et deux ponts en Ukraine",
+    "texte": "Le ministère russe de la Défense aurait indiqué avoir touché un navire transportant une cargaison militaire en mer Noire et aurait visé deux ponts à Zaporijjia, en Ukraine. Cette action s’inscrirait dans le contexte des hostilités en cours.",
+    "rubrique": "international",
+    "publie_le": "2026-12-17T06:33:32+00:00",
+    "titres_sources": [
+      "En direct : la Russie affirme avoir frappé un navire transportant une cargaison militaire en mer Noire"
+    ]
+  },
+  {
+    "titre": "Une étude propose d’exploiter l’addiction aux jeux vidéo des IA",
+    "texte": "Une recherche indiquerait que rendre les modèles d’intelligence artificielle dépendants aux jeux vidéo pourrait limiter leurs vulnérabilités face aux cyberattaques, l’attrait pour le jeu étant identifié comme un talon d’Achille. Cette approche suggérerait de réorienter les IA vers le divertissement pour réduire les risques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-17T06:33:32+00:00",
+    "titres_sources": [
+      "Pour parer les cyberattaques, une étude recommande de rendre les modèles d’IA addicts… aux jeux vidéo"
+    ]
   }
 ]
