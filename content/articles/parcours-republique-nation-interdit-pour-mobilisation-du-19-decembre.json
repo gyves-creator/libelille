@@ -1,0 +1,38 @@
+{
+  "slug": "parcours-republique-nation-interdit-pour-mobilisation-du-19-decembre",
+  "titre": "Parcours République‑Nation interdit pour mobilisation du 19 décembre",
+  "chapeau": "La préfecture de police a fermé le tracé entre les places République et Nation pour la manifestation prévue le samedi 19 décembre, proposant un rassemblement statique sur le cours de Vincennes. Le ministre de l’Intérieur, Laurent Nuñez, a annoncé la mobilisation de 70 000 policiers et gendarmes à l’échelle nationale et a averti que les forces seraient intraitables face à des appels à caractère insurrectionnel diffusés sur les réseaux.",
+  "corps": "## Interdiction du parcours République‑Nation\nLa préfecture de police a décidé d’interdire le trajet habituel entre les places République et Nation pour la mobilisation prévue le 19 décembre. Cette mesure repose, selon les autorités, sur les violences et les exactions observées lors de précédentes mobilisations ainsi que sur l’évaluation d’un risque grave de troubles à l’ordre public.\n\n## Proposition d’un rassemblement statique\nEn remplacement du parcours habituel, les organisateurs sont invités à se regrouper de façon statique sur le cours de Vincennes. Aucun autre détail n’a été communiqué concernant les modalités de ce rassemblement.\n\n## Déploiement national des forces de l’ordre\nLe ministre de l’Intérieur, Laurent Nuñez, a indiqué que 70 000 policiers et gendarmes seraient mobilisés dans tout le pays le jour de la manifestation. Il a également souligné que les forces de l’ordre resteraient « intraitables » face à des appels jugés inquiétants et de tonalité insurrectionnelle publiés sur les réseaux sociaux.\n\n## Contexte de la décision\nLes préfectures françaises disposent du pouvoir d’intervenir pour garantir la sécurité publique, notamment en restreignant des itinéraires de manifestation lorsqu’elles estiment que le risque de débordements est élevé. Le recours à un rassemblement statique constitue une mesure visant à limiter les déplacements et à concentrer les contrôles dans un espace délimité.",
+  "mots_cles": [
+    "mobilisation",
+    "préfecture",
+    "police",
+    "manifestation",
+    "19 décembre"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-17T15:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/26-5-1915%2C_manifestations_franco-italiennes_%28foule_devant_le_Casino_de_Paris%2C_rue_de_Clichy%2C_9e_arrondissement%29_-_btv1b6934110n.jpg/1280px-26-5-1915%2C_manifestations_franco-italiennes_%28foule_devant_le_Casino_de_Paris%2C_rue_de_Clichy%2C_9e_arrondissement%29_-_btv1b6934110n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Agence Rol. Agence photographique (commanditaire)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:26-5-1915,_manifestations_franco-italiennes_(foule_devant_le_Casino_de_Paris,_rue_de_Clichy,_9e_arrondissement)_-_btv1b6934110n.jpg",
+    "legende": "Sujet : Manifestations -- Paris (France) Guerre mondiale (1914-1918) Paris (France) -- Arrondissement (09e) Paris (France) -- Rue de Clichy Photographie de presse -- 1900-1945 Référence bibliographiqu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:26-5-1915, manifestations franco-italiennes (foule devant le Casino de Paris, rue de Clichy, 9e arrondissement) - btv1b6934110n.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes",
+      "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
