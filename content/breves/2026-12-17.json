@@ -188,5 +188,23 @@
     "titres_sources": [
       "Budget 2027 : le gouvernement veut taxer les indemnités de licenciement au-delà de 48 060 euros"
     ]
+  },
+  {
+    "titre": "Stationnement à Paris : 100 € à 225 € les 4 h, vote le 18 décembre",
+    "texte": "Le Conseil de Paris devrait voter vendredi 18 décembre une mesure visant à fixer le stationnement à 100 euros les quatre heures en centre‑ville, voire 225 euros pour les SUV. Si adoptée, la redevance transformerait la capitale en zone de stationnement payant à prix élevé.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-17T21:03:59+00:00",
+    "titres_sources": [
+      "\"Paris ne peut plus être un parking à ciel ouvert\" : le stationnement dans la capitale pourrait coûter jusqu'à 225 euros les quatre heures"
+    ]
+  },
+  {
+    "titre": "TGV : réservations de Noël +5 %, offre portée à plus de 6 M de places",
+    "texte": "Les réservations de TGV pour les vacances de Noël ont progressé de 5 % malgré la baisse du pouvoir d’achat. Pour répondre à la demande, la SNCF a ajouté 250 000 sièges, portant l’offre à plus de six millions entre le 18 décembre et le 3 janvier.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-17T21:03:59+00:00",
+    "titres_sources": [
+      "Vacances de Noël : les réservations de TGV en hausse de 5 % malgré la baisse du pouvoir d'achat"
+    ]
   }
 ]
