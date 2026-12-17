@@ -110,5 +110,25 @@
       "Les Spurs s'imposent face à Toronto avec un grand Wembanyama",
       "NBA : Victor Wembanyama brille (encore) avec les Spurs face à Toronto"
     ]
+  },
+  {
+    "titre": "Perquisition du siège de Vox à Madrid dans le cadre d’une enquête UE",
+    "texte": "Le parquet européen a perquisitionné le siège du parti Vox à Madrid, alors que le parti négocie la formation d’un gouvernement. L’enquête porte sur d’éventuels détournements de fonds de l’UE, de fraude budgétaire et de faux documents.",
+    "rubrique": "international",
+    "publie_le": "2026-12-17T12:08:31+00:00",
+    "titres_sources": [
+      "Le parquet européen perquisitionne le siège du parti d'extrême droite Vox, en pleines négociations pour former un gouvernement en Espagne",
+      "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE"
+    ]
+  },
+  {
+    "titre": "Le Tour de France Femmes 2028 démarre dans les Hauts-de-France",
+    "texte": "Le Tour de France Femmes 2028 débutera dans les Hauts-de-France avec les deux premières étapes sur la Côte d’Opale et des pavés. Marion Rousse, directrice de la course, a présenté le tracé jeudi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-17T12:08:31+00:00",
+    "titres_sources": [
+      "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France",
+      "Tour de France femmes 2028 : Boulogne et le souvenir de Mathieu Van der Poel, des pavés… Marion Rousse dévoile le menu copieux des premières étapes"
+    ]
   }
 ]

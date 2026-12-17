@@ -1,0 +1,48 @@
+{
+  "slug": "hommage-national-a-ginette-kolinka-sous-tension-politique",
+  "titre": "Hommage national à Ginette Kolinka sous tension politique",
+  "chapeau": "La République a rendu hommage à Ginette Kolinka, rescapée de la Shoah, lors d'une cérémonie présidée par Emmanuel Macron. Cet événement solennel a toutefois été marqué par de vives dissensions autour de la participation du Rassemblement national.",
+  "corps": "La cérémonie organisée en mémoire de Ginette Kolinka, survivante des camps de la mort, a rassemblé de nombreuses figures de la classe politique aux côtés des proches de la défunte. Lors de sa prise de parole, Emmanuel Macron a notamment fustigé l'« offense insupportable » constituée par les propos historiques de Jean-Marie Le Pen qualifiant les chambres à gaz de « point de détail ». La commémoration s'est toutefois déroulée dans un climat alourdi par de vives réticences quant à la venue de certains responsables.\n\n## Une présence contestée par les proches\n\nMalgré le souhait explicite formulé par la famille de ne pas voir le Rassemblement national participer à cet hommage républicain, deux élus du parti ont fait le déplacement. Cette situation a conduit l'un des petits-fils de la disparue, Roman, à boycotter l'événement, ce dernier ayant déploré le sentiment que l'on venait lui confisquer ce moment de recueillement. Dans la nuit précédant la cérémonie, l'Union des étudiants juifs de France a également manifesté son opposition en apposant des affiches dénonçant cette venue sur les murs du siège de la formation politique.\n\n## Débats sur le protocole et réactions politiques\n\nLa controverse a remis au centre des discussions les règles protocolaires de ces cérémonies d'État. Dans le cadre traditionnel de ces hommages dédiés à la nation, le chef de l'État n'opère pas de sélection parmi les représentants élus, bien que le rôle et la sensibilité des familles soient généralement pris en compte dans l'organisation.\n\nFace à ces tensions, d'autres acteurs politiques ont pris position. L'ancien ministre Jean-François Copé a rappelé que si le protocole républicain justifie d'inviter toutes les forces politiques, il appartient néanmoins aux partis d'entendre les volontés exprimées par les familles. Le maire de Meaux a par ailleurs étendu la réflexion à La France insoumise, mettant en doute sa légitimité à participer au regard de prises de parole qu'il qualifie d'antisémites et d'antisionistes.",
+  "mots_cles": [
+    "Ginette Kolinka",
+    "hommage national",
+    "Rassemblement national",
+    "Emmanuel Macron",
+    "Shoah"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-17T12:04:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Journ%C3%A9e_du_Livre_Politique_%284553705815%29.jpg/1280px-Journ%C3%A9e_du_Livre_Politique_%284553705815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fondapol - Fondation pour l'innovation politique",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_du_Livre_Politique_(4553705815).jpg",
+    "legende": "IMG_2719",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Journée du Livre Politique (4553705815).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Hommage national à Ginette Kolinka : les personnalités présentes à la cérémonie",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/17/hommage-national-a-ginette-kolinka-les-personnalites-presentes-a-la-ceremonie_6822539_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Hommage national à Ginette Kolinka : Emmanuel Macron dénonce l'\"offense insupportable\" de Jean-Marie Le Pen sur \"le point de détail\"",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
+      "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Hommage à Ginette Kolinka : l'un des petits-fils ne participera pas à la cérémonie",
+      "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn"
+    }
+  ],
+  "modele": "gemini/gemini-3.8-flash"
+}
