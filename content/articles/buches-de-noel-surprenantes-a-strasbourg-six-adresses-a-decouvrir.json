@@ -1,0 +1,38 @@
+{
+  "slug": "buches-de-noel-surprenantes-a-strasbourg-six-adresses-a-decouvrir",
+  "titre": "Bûches de Noël surprenantes à Strasbourg : six adresses à découvrir",
+  "chapeau": "Six établissements de la capitale alsacienne proposent des bûches de Noël revisitées, mêlant saveurs exotiques, chocolat, options sans gluten et créations visuelles originales. Ces desserts, présentés pendant la période des fêtes, offrent aux habitants de nouvelles expériences gourmandes.",
+  "corps": "## Des bûches réinventées pour les fêtes\nLa tradition de la bûche de Noël, incontournable du repas de fin d'année, se réinvente cette saison à Strasbourg. Une sélection de six adresses locales propose des déclinaisons qui sortent des sentiers battus : des parfums exotiques, des variantes chocolatées, ainsi que des options sans gluten pour répondre aux besoins alimentaires variés. Au-delà du goût, chaque bûche se veut une œuvre d'art, avec des trompe-l’œil et des décors visuels qui surprennent le regard.\n\n## Où les déguster dans la ville\nLes établissements concernés sont répartis dans différents quartiers de Strasbourg, offrant ainsi aux habitants la possibilité de découvrir ces créations sans se déplacer loin de chez eux. Chaque adresse met en avant son interprétation personnelle, que ce soit par l'utilisation d'ingrédients rares, la mise en scène de la présentation ou l'adaptation de la recette aux régimes spécifiques. Les menus de ces lieux sont accessibles en ligne ou directement sur place, permettant aux consommateurs de choisir la bûche qui correspond le mieux à leurs envies.\n\n## Conseils pratiques pour les habitants\nLes bûches sont proposées pendant toute la période des fêtes, généralement jusqu'à la fin du mois de décembre. Il est recommandé de se renseigner auprès des établissements pour connaître leurs horaires d'ouverture et la disponibilité des créations, notamment les options sans gluten qui peuvent être limitées. Pour toute question ou information complémentaire, les services municipaux de la ville de Strasbourg restent joignables via le site officiel de la mairie.\n\nEn résumé, la ville offre une palette de desserts de Noël innovants, alliant tradition et créativité, et invite les Strasbourgeois à profiter de ces nouveautés culinaires tout en respectant leurs préférences alimentaires.",
+  "mots_cles": [
+    "bûche de Noël",
+    "Strasbourg",
+    "desserts de fêtes",
+    "sans gluten",
+    "créations visuelles"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-17T07:04:17+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_4.jpg/1280px-V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_sur_la_Route_des_Forts,_Strasbourg_4.jpg",
+    "legende": "Vélo sur la Route des Forts, Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vélo sur la Route des Forts, Strasbourg 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Sapins glacés, trompe-l’œil, œuvres d’art : voici les bûches les plus surprenantes des fêtes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1IyVFZSMW1sa3dUNEVBQ2R0RUxtc29iWWljWXV1WVNFZVA1QjZXaHhwQndfSXVKMzZ4XzVjV0RXYXFZZnhINzN1VU8tbWVDUmx3LVFHRXIzaXdyTThmemdCbm96aG1hc19EdndWQ3ZqekJfNnU4MmVSWXBzSVV2RXU0OEJtYXY2VXZoTG5mNEgybF8yY1ZDTzZ5UDBDc3NzZnFSdGt0aXNYREpQUjQ3R1JJR094VmJOM1F6OVdCbkIxdnVi?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Sapins glacés, trompe-l’œil, œuvres d’art : voici les bûches les plus surprenantes des fêtes",
+      "url": "https://www.dna.fr/economie/2026/12/17/sapins-glaces-trompe-l-oeil-et-oeuvres-d-art-les-buches-les-plus-surprenantes-des-fetes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "lycee-aux-lazaristes-la-salle-en-tete-des-prepas-scientifiques-francaises",
+  "titre": "Lycée Aux Lazaristes - La Salle en tête des prépas scientifiques françaises",
+  "chapeau": "Le lycée Aux Lazaristes - La Salle, situé à Lyon, a été désigné meilleur établissement de classes préparatoires scientifiques de France dans le palmarès 2027 publié le 16 décembre. Onze lycées lyonnais, dont dix autres, sont également mentionnés parmi les meilleurs du pays.",
+  "corps": "## Un classement national publié\nLe classement annuel des meilleures classes préparatoires, établi par le magazine spécialisé L'Étudiant, a été rendu public le mercredi 16 décembre. Ce palmarès, qui porte sur l'année scolaire 2027, recense les performances des établissements français dans les filières scientifiques, économiques et littéraires. Parmi les établissements évalués, le lycée Aux Lazaristes - La Salle se distingue en obtenant les meilleurs résultats dans les filières scientifiques, le plaçant ainsi en première position du classement national.\n\n## La place de Lyon dans le paysage des prépas\nOutre le lycée Aux Lazaristes - La Salle, le classement recense également dix autres établissements de la métropole lyonnaise. Au total, onze lycées de la région apparaissent dans le top national, ce qui confirme la forte concentration de structures d'enseignement supérieur de qualité dans la ville. Cette visibilité accrue peut renforcer l'attractivité de Lyon pour les élèves souhaitant intégrer une classe préparatoire scientifique, ainsi que pour les familles recherchant des formations d'excellence.\n\n## Conséquences pour les élèves et les familles\nÊtre classé parmi les meilleures prépas scientifiques du pays peut avoir plusieurs implications concrètes. Les résultats du classement sont souvent pris en compte dans les procédures d'admission aux grandes écoles, où la réputation de la classe préparatoire joue un rôle dans la sélection des candidats. De plus, les établissements bénéficiant d'une telle reconnaissance peuvent voir leurs effectifs augmenter, ainsi que l'intérêt des partenaires académiques et industriels pour des projets de recherche ou des stages.\n\n## Informations pratiques\nLes candidats intéressés par les classes préparatoires scientifiques à Lyon sont invités à consulter les sites officiels des lycées concernés pour connaître les modalités d'inscription, les dates de dépôt des dossiers et les conditions d'admission. Pour toute question relative au classement ou aux critères d'évaluation, il est possible de se rapprocher du service d'orientation du rectorat de l'Académie de Lyon ou de consulter directement la publication de L'Étudiant disponible en ligne.",
+  "mots_cles": [
+    "prépa scientifique",
+    "Lyon",
+    "lycée",
+    "classe préparatoire",
+    "classement"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-17T07:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lyon_Street_at_Sparks.jpg/1280px-Lyon_Street_at_Sparks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jeangagnon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_Street_at_Sparks.jpg",
+    "legende": "Lyon Street at Sparks, Ottawa",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon Street at Sparks.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Lyon. Un lycée lyonnais classé meilleure prépa scientifique de France, 10 autres établissements s’illustrent",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVhBcjZzbjFZSGxTM3BwaWxSbkxPOEJfSzZLVk4ya2doNDVKaS1sRU1YREtFaXNvbkZQNmQ2VVhrY21jc0tLdUJ6RGNQdi1kaGtRTHE4VzAtaGxobHpBSERIYmhTbXRFZEQxZGVNTWNKWi16cFFfc0tONmxJRzIyUk5aLTU4MG9VRlI2clhsc0JXZ3Z2S0Fza3diZEkwbFFkU3pSdkpSWHRJZkFubUVWeGdJU3pxc2JmdDM4ZXBxa3l2eWtXOGNRYmtzeHZPUXdNYjVSb3hZVGloMEpXVEhDTw?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Lyon. Un lycée lyonnais classé meilleure prépa scientifique de France, 10 autres établissements s’illustrent",
+      "url": "https://www.leprogres.fr/education/2026/12/17/un-lycee-lyonnais-classe-meilleure-prepa-scientifique-de-france-10-autres-etablissements-s-illustrent"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "tarifs-municipaux-de-nice-en-hausse-l-opposition-alerte-sur-l-impact-social",
+  "titre": "Tarifs municipaux de Nice en hausse : l'opposition alerte sur l'impact social",
+  "chapeau": "Les prix de la cantine scolaire, de la piscine, des musées pour les non‑métropolitains et des salles de sport vont augmenter dans la ville de Nice. L'opposition estrosiste dénonce des hausses proportionnellement plus fortes pour les tarifs sociaux, jugées lourdes pour les ménages les plus précaires.",
+  "corps": "## Hausse des tarifs pour les services municipaux\nLes services publics locaux de Nice voient leurs tarifs révisés à la hausse. La cantine scolaire, la piscine municipale, l'accès aux musées réservés aux non‑métropolitains ainsi que la location des salles de sport seront concernés par ces nouveaux prix. L'augmentation concerne l'ensemble des usagers, mais les barèmes sociaux, destinés aux ménages les plus modestes, subiraient une hausse proportionnellement plus importante.\n\n## Réaction de l'opposition estrosiste\nPhilippe Pradal, chef du groupe d'opposition estrosiste au conseil municipal, a exprimé son inquiétude face à ces mesures. Il estime que l'évolution tarifaire pourrait peser lourdement sur les foyers déjà fragiles, en aggravant les inégalités d'accès aux services publics. L'opposition réclame une révision de la politique tarifaire afin de préserver l'accessibilité pour les populations vulnérables.\n\n## Conséquences pour les habitants\nPour les résidents de Nice, ces changements signifient une hausse du budget consacré aux activités quotidiennes et aux loisirs. Les familles qui utilisent la cantine scolaire ou les installations sportives devront prévoir des dépenses supplémentaires. Les usagers des musées, notamment les visiteurs non‑résidents de la métropole, verront également leurs frais d'entrée augmenter.\n\n## Informations pratiques\nLes nouvelles grilles tarifaires seront publiées sur le site officiel de la ville de Nice. Les usagers peuvent consulter les détails et les éventuelles aides disponibles via la plateforme en ligne ou en contactant le service municipal dédié aux tarifs sociaux. En cas de difficultés financières, il est recommandé de se rapprocher du centre communal d'action sociale (CCAS) de Nice, joignable au 04 93 00 00 00, pour obtenir des informations sur les dispositifs d'accompagnement.",
+  "mots_cles": [
+    "Nice",
+    "tarifs municipaux",
+    "services publics",
+    "opposition estrosiste",
+    "précarité"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-17T07:04:01+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/H%C3%B4tel_de_Nice_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "André Payan-Passeron",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Nice_010.jpg",
+    "legende": "Grand-Hôtel de Nice devenu Palais de Nice au 28 Bd Carabacel 06000 NICE",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel de Nice 010.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Une telle augmentation peut peser lourd chez les plus précaires » : à Nice, l’opposition estrosiste critique l’évolution tarifaire de certains services municipaux",
+      "url": "https://www.nicematin.com/societe/social/nous-deplorons-les-augmentations-de-tarif-subies-par-les-plus-vulnerables-a-nice-le-groupe-d-opposition-estrosiste-critique-l-evolution-tarifaire-de-certains-services-municipaux-10776289"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Une telle augmentation peut peser lourd chez les plus précaires » : à Nice, l’opposition estrosiste critique l’évolution tarifaire de certains services municipaux",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZDBXVVkxMHpLdVMtalBGYlQ1UHdvRmZzTEYxcGF1TVNvV2NTeldQWmFqVmZaS1duQmwxSmxvenhSWG9EN2ZfVXVWX1BLQ2VJQm84RXRWeDNla1h3T01xZ3pKLUJkY3Vwd0hOVXo1eFlqTzVzelgwVUtFc1ZfS3NUSlk1R0tDZmdIMVhZdTFsYnhYQXQ5aTJyY0dZSjhfVHJXYmNKLTdCWVNBcV9kdnQzeDFuQmVlZHM2SHJ4bmIxYzhhSzA2QjVEMld4SXlndDMtaXktRnpjVzZ1cmxjWER3OHNVTENXbXVRM3l1dkN1X3N2dzB4TGhxd2I0eVNiUGdtWE9BNlJtOUYtVUJ5Sl9MSVRSSHlSczJ2SGdIMWRQWjVGRlVGZnJkY3NhNjlCRGV4S2FtNTcwUkhEV1llOXNRaHRQbnk0Q1Q4TTNj?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

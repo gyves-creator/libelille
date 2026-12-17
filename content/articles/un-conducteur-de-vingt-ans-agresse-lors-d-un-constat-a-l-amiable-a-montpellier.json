@@ -1,0 +1,38 @@
+{
+  "slug": "un-conducteur-de-vingt-ans-agresse-lors-d-un-constat-a-l-amiable-a-montpellier",
+  "titre": "Un conducteur de vingt ans agressé lors d’un constat à l’amiable à Montpellier",
+  "chapeau": "Un jeune automobiliste rédigait un constat à l’amiable après un léger accrochage dans une rue de Montpellier lorsqu’il a été pris à partie. Quatre individus, non liés à l’incident, l’ont violemment frappé, déclenchant une enquête.",
+  "corps": "## Un fait divers qui interpelle les riverains\nDans le cadre d’un simple échange de constats à l’amiable, un conducteur d’une vingtaine d’années a été interrompu de façon brutale. Alors qu’il consignait les détails d’un petit accrochage survenu dans une rue de la ville, quatre personnes, qui n’étaient pas impliquées dans la collision, l’ont attaqué. Les faits se sont déroulés en plein jour et ont été signalés aux autorités locales.\n\n## Une enquête en cours\nLes circonstances de l’agression restent à éclaircir. Les forces de l’ordre ont été alertées et, selon les informations disponibles, une enquête a été ouverte pour identifier les auteurs et déterminer leurs motivations. Aucun détail supplémentaire n’a été fourni concernant l’état de santé du conducteur ou les suites judiciaires éventuelles.\n\n## Conséquences pour les usagers\nAucun renseignement n’a été communiqué sur d’éventuelles perturbations de la circulation ou sur des mesures de sécurité prises dans le quartier concerné. Les habitants sont toutefois invités à rester vigilants et à signaler tout comportement suspect aux services de police. En cas d’urgence, le numéro national d’appel d’urgence (112) demeure le canal de contact privilégié.\n\n## Recommandations pratiques\nEn l’absence d’informations précises sur d’éventuelles fermetures de voies ou déviations, il est recommandé aux automobilistes de suivre les indications affichées sur place et de consulter les sites officiels de la mairie ou de la préfecture pour toute mise à jour. Les victimes d’agressions sont invitées à porter plainte rapidement afin de faciliter le travail des enquêteurs.",
+  "mots_cles": [
+    "agression",
+    "Montpellier",
+    "constat amiable",
+    "enquête",
+    "sécurité"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-17T07:04:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Montpellier_-_Op%C3%A9ra_Com%C3%A9die.jpg/1280px-Montpellier_-_Op%C3%A9ra_Com%C3%A9die.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christophe.Finot",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Op%C3%A9ra_Com%C3%A9die.jpg",
+    "legende": "Montpellier, Hérault, FRANCE",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - Opéra Comédie.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"Ils voulaient en découdre\" : en plein constat à l’amiable, il est pris à partie et roué de coups par quatre individus qui n’ont rien à voir avec l’accident",
+      "url": "https://www.midilibre.fr/2026/12/17/ils-voulaient-en-decoudre-en-plein-constat-a-lamiable-il-est-pris-a-partie-et-roue-de-coups-par-quatre-individus-qui-nont-rien-a-voir-avec-laccident-13706658.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "\"Ils voulaient en découdre\" : à Montpellier, en plein constat à l’amiable, il est roué de coups par quatre individus qui n’ont rien à voir avec l’accident",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNMDR1dmVPZjlnOC1WeXFmTmRneldHdC0zLUJybjlKQTVYWmdwdExhQ25Xc0lwRlJZUXFhcG1VYjZ4WndoQ2FRSExESjMtVzdvYlR1anpPMlFUMnQ3OV9QSHZqR1d2UFVZRjdkNFo3cEtCSEtSdVN3bXprcURLaGpCbi0taGJZYWJJdkdIYlV0aTUxQXpFN3o5QU9ueVRYMXVRNjdWaE5GcjBCTDlyUU9kQXpubFB2RXladlV2dlVjdEN3eFF3Qk04YV9ualJRazdiX3ZQYUJydXpvQUp6ZEpzd2haa1BBZkdZRHYwQ05wQWpuMXpkckFJMUJzRnhfSEhva0Z1dkhqbWt6Wm8wTU1kZ3VORVYwTDgzLUZ2MDBzTHFESE0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

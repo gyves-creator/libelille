@@ -72,5 +72,23 @@
     "titres_sources": [
       "Pour parer les cyberattaques, une étude recommande de rendre les modèles d’IA addicts… aux jeux vidéo"
     ]
+  },
+  {
+    "titre": "Infiltration de groupes de manifestants : appels au pillage",
+    "texte": "Selon les équipes du journal 20h, des membres de plusieurs groupes de discussion en ligne ont appelé ouvertement à piller des magasins et à s’en prendre aux forces de l’ordre. Ces révélations soulignent une escalade du discours violent parmi certains manifestants.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-17T07:04:25+00:00",
+    "titres_sources": [
+      "Au cœur des réseaux qui appellent aux pillages"
+    ]
+  },
+  {
+    "titre": "Florian Charlot publie un récit de défense syndicale aux prud’hommes",
+    "texte": "Dans son ouvrage, le juriste Florian Charlot indique avoir accompagné pendant plusieurs années des salariés devant les prud’hommes en tant que défenseur syndical. Il y lance un appel aux organisations syndicales pour renforcer leur engagement auprès des travailleurs en difficulté.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-17T07:04:25+00:00",
+    "titres_sources": [
+      "« Le Travail de l’ombre, et l’ombre du travail » : dans les coulisses de la mécanique prud’homale"
+    ]
   }
 ]

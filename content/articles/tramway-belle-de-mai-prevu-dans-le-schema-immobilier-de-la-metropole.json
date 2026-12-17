@@ -1,0 +1,38 @@
+{
+  "slug": "tramway-belle-de-mai-prevu-dans-le-schema-immobilier-de-la-metropole",
+  "titre": "Tramway Belle de Mai prévu dans le schéma immobilier de la Métropole",
+  "chapeau": "Le conseil de la Métropole Aix‑Marseille‑Provence a inscrit le projet de tramway desservant le quartier Belle de Mai à son ordre du jour. Cette initiative s’inscrit dans la mise en œuvre du nouveau schéma immobilier de la Métropole, sans précision supplémentaire pour le moment.",
+  "corps": "## Tramway Belle de Mai à l'ordre du jour\nLe conseil métropolitain a déclaré que le prolongement du réseau de tramway vers le quartier Belle de Mai fait désormais partie des priorités de son programme. Aucun détail sur le tracé, le calendrier ou le financement n’a été communiqué, la décision restant à l’étude. Cette annonce indique que les autorités locales envisagent d’améliorer la desserte publique du secteur, qui bénéficie déjà d’un accès partiel aux transports en commun.\n\n## Intégration au schéma immobilier\nParallèlement, la Métropole prépare la mise en œuvre de son schéma immobilier, document de planification qui définit les grandes orientations du développement urbain, de la rénovation et de la construction de nouveaux logements. Le tramway Belle de Mai est présenté comme un élément de ce plan, censé soutenir la mobilité et la cohérence des futurs projets immobiliers. Aucun autre projet spécifique n’a été mentionné dans le cadre de ce schéma.\n\n## Implications pour les habitants\nPour les résidents du quartier, l’annonce signifie que des études seront menées afin d’évaluer les impacts éventuels sur la circulation, les accès aux services et la qualité de vie. En l’absence d’informations détaillées, il est difficile de préciser quelles perturbations temporaires pourraient survenir pendant les phases de conception ou de travaux. Les autorités ont indiqué que le suivi du projet sera intégré aux procédures habituelles de concertation publique.\n\n## Où obtenir des informations complémentaires\nLes habitants intéressés peuvent suivre l’évolution du dossier sur le site officiel de la Métropole Aix‑Marseille‑Provence, où seront publiées les décisions du conseil, les études d’impact et les consultations publiques prévues. Aucun numéro de téléphone ou adresse spécifique n’a été communiqué dans les annonces disponibles.",
+  "mots_cles": [
+    "tramway",
+    "Belle de Mai",
+    "Métropole Aix-Marseille Provence",
+    "schéma immobilier",
+    "transport public"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-17T07:03:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Marseille_-_panoramio_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ainars Brūvelis",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_panoramio_(34).jpg",
+    "legende": "Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille - panoramio (34).jpg"
+  },
+  "sources": [
+    {
+      "media": "Gomet",
+      "titre": "Conseil de la Métropole Aix-Marseille Provence : le tramway Belle de Mai au programme",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYVFJpcERQRlN5bFkxZ1FERzExV2NHZUlFY3B2X2RqUjVGNzdYam56LVM5a25vOW52ckRFX1V0VjJYSGwwbkFZVF9INHRmbHRCOUNhMk9yZzViZGhrTHZvUDlJX0p6b1RsckRrSWlCOA?oc=5"
+    },
+    {
+      "media": "mesinfos",
+      "titre": "La Métropole Aix-Marseille Provence prépare la mise en œuvre de son schéma immobilier",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDVJSnZVREZhZ0ZVUWJzQ205ODd2OVFXVlhtNFFKRHJvZW9ia0dxdVVobFNCT3o5eGY0MHpRbWd0Z1pvcW13VDgwYzRTREZFdWZTbV9lTEp3clZyNFFQT2VUemVGNW94RUhGZ1lLQldBN1M5SUVHRGlaT01ZY2pKeHdWSzdGZ3Y2Tm1lVEdPWG42Tk9aWnNKM0l0NTlvTVczNlZXamNBODFDbEgyN3dBV291Qzg2ZzFVS1pTTk1CMWVHbXlhaUJNZzFZZXg5ZTZVa1N1VWtFVnFWbTl5U0E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
