@@ -16,5 +16,24 @@
     "titres_sources": [
       "Service PJ : Crans-Montana, un an après, vivre avec"
     ]
+  },
+  {
+    "titre": "Le Sénat américain interroge le ministre du Commerce sur Nvidia",
+    "texte": "Le sénateur américain a demandé à Howard Lutnick, secrétaire au Commerce, de s’expliquer sur ses liens avec Jensen Huang, PDG de Nvidia, et sur un éventuel contournement des restrictions d’exportation de puces avancées. Il doit comparaître devant une commission le 17 décembre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-17T05:33:36+00:00",
+    "titres_sources": [
+      "Le Sénat américain s’interroge sur le rôle du ministre du Commerce Howard Lutnick dans l’affaire Nvidia",
+      "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia"
+    ]
+  },
+  {
+    "titre": "La France mise sur la souveraineté économique face à ses dépendances",
+    "texte": "Le gouvernement français place la souveraineté économique au cœur de sa stratégie pour compenser le recul du multilatéralisme, en ciblant les médicaments, les semi‑conducteurs, l’intelligence artificielle et l’automobile. Malgré ces ambitions, la France reste largement dépendante, notamment vis‑à‑vis des États‑Unis.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-17T05:33:36+00:00",
+    "titres_sources": [
+      "La souveraineté économique, nouvel impératif de la France pour contrer le recul du multilatéralisme"
+    ]
   }
 ]
