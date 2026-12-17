@@ -1,0 +1,38 @@
+{
+  "slug": "strasbourg-ath-prepare-son-match-experimental-a-mulhouse-ce-vendredi",
+  "titre": "Strasbourg ATH prépare son match expérimental à Mulhouse ce vendredi",
+  "chapeau": "Le club de handball de Strasbourg s’apprête à affronter Besançon à Mulhouse lors d’une rencontre de préparation. L’effectif, remanié en raison d’absences d’internationales et de joueuses en phase de reprise, sera testé en mode « expérimental ».",
+  "corps": "## Un match de préparation à Mulhouse\nLe Strasbourg ATH se déplacera ce vendredi à Mulhouse pour disputer une rencontre amicale contre le club de Besançon. Cette partie, qualifiée de match de préparation, intervient dans le calendrier du club avant le redémarrage de la saison officielle. L’objectif affiché est de permettre aux entraîneurs d’évaluer les nouvelles combinaisons d’équipe et de donner du temps de jeu aux joueuses disponibles.\n\n## Un effectif remodelé\nEn raison de l’indisponibilité de plusieurs internationales, ainsi que de la période de récupération de certaines joueuses, le groupe qui prendra le terrain sera différent de celui habituellement aligné. Le club a indiqué que cette situation imposera un « mode expérimental », offrant l’opportunité d’intégrer des joueuses en reprise et de tester des schémas tactiques alternatifs. Aucun détail supplémentaire n’a été communiqué sur la composition précise du onze ni sur les éventuelles absences de joueurs clés.\n\n## Conséquences pour les supporters strasbourgeois\nLes supporters souhaitant suivre la rencontre devront se rendre à Mulhouse, ville située à environ 150 km de Strasbourg. Aucun changement de trafic ou de service de transport public n’a été signalé à ce jour. Les informations pratiques concernant les billets, les horaires exacts et les modalités d’accès au site sont disponibles sur le site officiel du club. En cas de besoin, les supporters peuvent contacter le service billetterie du Strasbourg ATH.\n\n## Perspectives pour la suite de la saison\nCe test en conditions réelles doit aider le staff technique à finaliser la composition de l’équipe avant le lancement des compétitions nationales. La direction du club a souligné l’importance de cette phase de préparation pour affiner le jeu collectif et assurer une continuité de performance malgré les absences temporaires.\n\nPour toute question relative à la rencontre ou aux déplacements, les supporters peuvent consulter le site internet du Strasbourg ATH ou appeler le numéro d’information du club disponible sur la page contact.",
+  "mots_cles": [
+    "handball",
+    "Strasbourg ATH",
+    "match préparation",
+    "Mulhouse",
+    "effectif remodelé"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-17T18:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2007%2C_Petite_France_%C3%A0_Strasbourg_5.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_5.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 5.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Handball. Des internationales absentes, des joueuses en phase de reprise... Le Strasbourg ATH sera en mode « expérimental » ce vendredi à Mulhouse",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUVdxUjJnU3QzQ25DNGJSUVBYQ3JGMGdoV3BQZkpXSkthcjZSY3VpRXVVUkQ0cUV6Z2lLbDllUGFSRTU1SUdOdkxaY0FXelEydVJXR2tnRVJpNWJsY3RsaTdtYWgtTDJraE4xQ05sU2JDNmlxc2taTDlRZmg1OS15Z2dXV0NmZjNudUhERWFLQ2FBRFQwQzd6aE0wZ2o0a0JZempIWWpBZ2haTzduNnNfUWc0ekNNQTlaWHpDSGd4aFdmUGpOQklKOG9CTUVIN1o4cmpqMWNFajZYYWtJYUlHamZISUxRNVJPRWtkQXNVaXNHMm12ek9V?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Handball. Des internationales absentes, des joueuses en phase de reprise... Le Strasbourg ATH sera en mode « expérimental » ce vendredi à Mulhouse",
+      "url": "https://www.dna.fr/sport/2026/12/17/des-internationales-absentes-des-joueuses-en-phase-de-reprise-le-strasbourg-ath-sera-en-mode-experimental-ce-vendredi-a-mulhouse"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
