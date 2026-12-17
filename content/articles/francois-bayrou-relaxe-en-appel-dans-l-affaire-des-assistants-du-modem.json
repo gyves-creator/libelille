@@ -1,0 +1,38 @@
+{
+  "slug": "francois-bayrou-relaxe-en-appel-dans-l-affaire-des-assistants-du-modem",
+  "titre": "François Bayrou relaxé en appel dans l'affaire des assistants du MoDem",
+  "chapeau": "François Bayrou, âgé de 75 ans, a de nouveau été relaxé par la Cour d'appel de Paris dans le dossier des assistants parlementaires d'eurodéputés du MoDem. Le parquet avait pourtant requis une peine de deux ans d'emprisonnement avec sursis.",
+  "corps": "## Un nouveau revirement judiciaire\nLa Cour d'appel de Paris a confirmé, jeudi, la décision de première instance qui avait acquitté l'ancien Premier ministre. Le jugement porte sur les accusations selon lesquelles Bayrou aurait employé des assistants parlementaires, rémunérés par le Parlement européen, pour des missions au bénéfice du parti centriste du Mouvement démocrate (MoDem). Le parquet, qui avait demandé une peine de deux ans d'emprisonnement avec sursis, voit sa requête rejetée.\n\n## Le contexte de l'affaire\nL'enquête, ouverte plusieurs années auparavant, visait à déterminer si les assistants d'eurodéputés du MoDem étaient détournés de leurs fonctions parlementaires pour travailler sur des projets internes au parti. Les faits reprochés concernaient l'utilisation de salariés du Parlement européen, dont le salaire était pris en charge par les institutions européennes, pour des activités partisanes. François Bayrou, alors chef du MoDem et ancien Premier ministre, était mis en cause en tant que responsable politique du groupe.\n\n## Parcours judiciaire de l'ancien Premier ministre\nAprès une première mise en examen, le tribunal de première instance avait déjà prononcé la relaxe de Bayrou, estimant que les éléments présentés ne permettaient pas d'établir sa responsabilité pénale. L'appel, introduit par le parquet, a conduit à une nouvelle audience devant la Cour d'appel de Paris. La décision d'aujourd'hui confirme la position du tribunal de première instance, soulignant l'absence de preuves suffisantes pour retenir une culpabilité.\n\n## Conséquences et suites possibles\nCette nouvelle relaxe clôture, pour l'instant, la procédure pénale à l'encontre de François Bayrou dans ce dossier. Aucun autre membre du MoDem n'a été visé par une décision judiciaire similaire à ce jour. Le parquet pourrait envisager d'autres voies de recours, mais aucune indication officielle n'a été donnée quant à la poursuite éventuelle de l'enquête.",
+  "mots_cles": [
+    "François Bayrou",
+    "MoDem",
+    "assistants parlementaires",
+    "Cour d'appel de Paris",
+    "affaire judiciaire"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-17T13:03:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fran%C3%A7ois_Bayrou_%28L%C3%A9gislatives_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ugo Bronszewski",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Bayrou_(L%C3%A9gislatives_2024).jpg",
+    "legende": "François Bayrou le 2 juillet 2024, pendant l'entre-deux-tours des élections législatives françaises de 2024.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:François Bayrou (Législatives 2024).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+      "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Affaire des assistants d'eurodéputés MoDem : François Bayrou à nouveau relaxé en appel",
+      "url": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
