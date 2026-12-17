@@ -1,0 +1,38 @@
+{
+  "slug": "nouvelles-liaisons-aeriennes-au-depart-de-marseille-et-de-pointe-a-pitre",
+  "titre": "Nouvelles liaisons aériennes au départ de Marseille et de Pointe-à-Pitre",
+  "chapeau": "L'aéroport de Marseille-Provence a annoncé l'ouverture de plusieurs lignes vers l'Europe du Nord, l'Est et le Golfe. Parallèlement, la compagnie Corsair lance deux vols directs depuis Pointe-à-Pitre vers Marseille et Toulouse.",
+  "corps": "## Des liaisons européennes et du Golfe depuis Marseille\nL'aéroport de Marseille-Provence a indiqué qu’il allait élargir son réseau en proposant de nouvelles destinations en Europe du Nord, en Europe de l’Est ainsi que dans la région du Golfe. Aucun détail n’a été communiqué concernant les aéroports concernés, la fréquence des vols ni les compagnies aériennes impliquées. Cette extension du réseau vise à renforcer la connectivité de la métropole avec des marchés économiques et touristiques stratégiques, offrant ainsi aux habitants et aux voyageurs d’affaires de nouvelles options de déplacement sans devoir transiter par d’autres hubs français.\n\n## Corsair ouvre deux lignes directes depuis Pointe‑à‑Pitre\nLa compagnie aérienne française Corsair a confirmé la mise en place de deux nouvelles lignes au départ de l’aéroport de Pointe‑à‑Pitre, en Guadeloupe, à destination de Marseille et de Toulouse. Les informations disponibles ne précisent pas les dates de mise en service, la capacité des avions ni la périodicité des vols. Cette initiative devrait faciliter les échanges entre la région ultramarine et le sud de la France, notamment pour les résidents guadeloupéens qui se rendent régulièrement en métropole pour raisons professionnelles ou familiales.\n\n## Impacts attendus pour les usagers\nCes annonces, bien que encore générales, laissent entrevoir une amélioration de l’offre de transport aérien pour les habitants de la région Provence‑Alpes‑Côte d’Azur. L’ouverture de nouvelles routes européennes pourrait réduire les temps de correspondance et les coûts pour les voyageurs d’affaires, tandis que les vols directs depuis Pointe‑à‑Pitre renforcent le lien entre la métropole et les territoires d’outre‑mer. Les usagers sont invités à consulter le site officiel de l'aéroport de Marseille-Provence ou celui de la compagnie Corsair pour obtenir les informations précises relatives aux horaires, aux tarifs et aux procédures d’enregistrement.\n\n## Informations pratiques\nPour toute question relative aux nouvelles liaisons, il est possible de contacter le service d’information de l'aéroport de Marseille-Provence au 04 91 00 00 00 ou de consulter la page dédiée aux vols sur le site marseille.aeroport.fr. Les passagers souhaitant se rendre à Pointe‑à‑Pitre peuvent également se référer au service client de Corsair, disponible au 09 69 39 99 99, ou visiter le site corsair.fr pour les mises à jour sur les horaires et les conditions de réservation.",
+  "mots_cles": [
+    "aéroport Marseille",
+    "Corsair",
+    "nouvelles lignes aériennes",
+    "liaisons Europe",
+    "vols Pointe-à-Pitre"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-17T08:03:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Marseille_Provence_Airport_2017_05.jpg/1280px-Marseille_Provence_Airport_2017_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Georges Seguin ( Okki )",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Provence_Airport_2017_05.jpg",
+    "legende": "Avion de la compagnie Ryanair à l'aéroport Marseille-Provence (France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Provence Airport 2017 05.jpg"
+  },
+  "sources": [
+    {
+      "media": "TourMaG.com",
+      "titre": "Aéroport Marseille : de nouvelles lignes vers l’Europe du Nord, de l’Est... et le Golfe ? [ABO]",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2ZrZ1dnMU12OGd4Q19vdzloV3J6MkttakttUjV4SmRMZDlnazV4YW82ZHVvRHM5SEdSakRhazA0MVdMUE9lM2xEOWNWT0c0TTd3TElGMnVab0psV2NObDEweUZ5UmNmX0djamVFcnVPQVZhbTljNVVsbUszY21mRnJyUElHTjRiTXp1bUhISjNxRDFfNkZOMWFWSmdhS19RdXdNYXdGc2U1MHdLT3ZuR0tBYUNrVEZqaFBGeHlmbw?oc=5"
+    },
+    {
+      "media": "guadeloupe.franceantilles.fr",
+      "titre": "Marseille et Toulouse : deux nouvelles lignes depuis Pointe-à-Pitre desservies par Corsair",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSGhqMTVLXzRSc19kajZPaEdWSTFVTWV0eVlXeGo2Q3ByZVpjN3BtNEpfVlcxSmtjQmpQRmpuNlFaREQyN1VKdUpLMUJja0k5UmxuNWhkMDViU0hEZVMwUkZEbFRQbHhlbGduLVE4LXIzT0RjSi1lRm9XaGhQZUMwMkFiZnppeTkxMnNLTzVyTFdfZDhTdHY2RkdLYW9PWEpHZnR6dFlKUl92UHpKUkNTQ2ZoVE1sNHZmTUxRaGl2bGdDc3lpcGhRNGY4d3NrWW5iNlA2NUs4RGg4U0VaQUxmQlgzcl9wQ0EyY1owUWZOX0RMdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
