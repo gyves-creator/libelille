@@ -1,0 +1,38 @@
+{
+  "slug": "salomon-fournit-plus-de-300-000-pieces-aux-jeux-d-hiver-2030-dans-les-alpes-fran",
+  "titre": "Salomon fournit plus de 300 000 pièces aux Jeux d’hiver 2030 dans les Alpes françaises",
+  "chapeau": "L’entreprise savoyarde Salomon a été désignée comme équipementier officiel de deuxième rang pour les Jeux Olympiques d’hiver 2030. Elle devra fournir plus de trois cent mille articles aux volontaires, aux membres du comité d’organisation et aux porteurs de la flamme.",
+  "corps": "## Un rôle de sponsor de deuxième rang\nSalomon, marque originaire de Haute‑Savoie, a été intégrée au groupe des partenaires officiels des Jeux d’hiver prévus en 2030 dans les Alpes françaises. Ce statut de sponsor de second niveau implique la mise à disposition d’équipements destinés aux acteurs logistiques et symboliques de l’événement, sans pour autant figurer parmi les principaux financeurs du projet.\n\n## Une production massive et durable\nLe contrat prévoit la fabrication de plus de 300 000 pièces, destinées aux volontaires, aux membres du comité d’organisation et aux porteurs de la torche olympique et paralympique. Parmi les exigences environnementales, 60 % des matériaux employés doivent provenir de filières de recyclage, reflétant la volonté affichée par les organisateurs de réduire l’empreinte carbone du spectacle. Aucun chiffre supplémentaire n’a été communiqué sur la composition exacte des articles ni sur les fournisseurs de matières premières.\n\n## Contexte des Jeux d’hiver 2030\nLes Jeux Olympiques d’hiver de 2030 seront organisés dans plusieurs stations alpines françaises, un choix qui s’inscrit dans une stratégie de diversification géographique des éditions récentes. Le comité d’organisation a mis en avant la durabilité comme axe majeur, encourageant les partenaires à proposer des solutions éco‑responsables. Dans ce cadre, la participation de Salomon, reconnue pour son expertise dans les équipements de montagne, s’inscrit dans une logique de cohérence entre le lieu de compétition et les produits fournis.\n\n## Perspectives pour les parties prenantes\nLes volontaires, essentiels au bon déroulement de la manifestation, recevront des tenues et accessoires adaptés aux conditions hivernales, tandis que les porteurs de la flamme bénéficieront d’équipements spécialement conçus pour la traversée des sites alpins. La mise à disposition de ces articles par Salomon devrait contribuer à uniformiser l’apparence des équipes et à renforcer la visibilité de la marque pendant la période précédant les Jeux. Aucun détail supplémentaire n’a été fourni quant aux dates de livraison ou aux modalités de distribution.",
+  "mots_cles": [
+    "Salomon",
+    "Jeux Olympiques 2030",
+    "Alpes françaises",
+    "recyclage",
+    "équipement sportif"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-17T19:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Trail_running_shoe.jpg/1280px-Trail_running_shoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean-Yves Couput",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trail_running_shoe.jpg",
+    "legende": "a \"low profile\" sole provides a greater stability",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Trail running shoe.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "JO 2030 : Salomon habillera les organisateurs, les volontaires et les porteurs de la flamme des Jeux d’hiver dans les Alpes françaises",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/17/jo-2030-salomon-habillera-les-organisateurs-les-volontaires-et-les-porteurs-de-la-flamme-des-jeux-d-hiver-dans-les-alpes-francaises_6822593_3242.html"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Alpes 2030 : Salomon devient le premier équipementier des Jeux d’hiver dans les Alpes françaises",
+      "url": "https://www.lefigaro.fr/sports/jeux-olympiques/alpes-2030-salomon-devient-le-premier-equipementier-des-jeux-d-hiver-dans-les-alpes-francaises-20261217"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
