@@ -206,5 +206,23 @@
     "titres_sources": [
       "Vacances de Noël : les réservations de TGV en hausse de 5 % malgré la baisse du pouvoir d'achat"
     ]
+  },
+  {
+    "titre": "Yann Bride, fugitif recherché, arrêté dans les Pyrénées-Orientales",
+    "texte": "Yann Bride, condamné à 15 ans de réclusion pour double viol sur mineure, était en fuite depuis 14 ans. Un simple signalement a permis aux autorités de le localiser dans un petit village des Pyrénées-Orientales.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-17T21:33:39+00:00",
+    "titres_sources": [
+      "En cavale depuis 14 ans, un homme condamné pour un double viol a été retrouvé dans un petit village des Pyrénées-Orientales"
+    ]
+  },
+  {
+    "titre": "Natacha Polony affirme disposer de 320 parrainages pour la présidentielle",
+    "texte": "Dans une interview, Natacha Polony aurait présenté son « projet gaulliste » et prôné l’indépendance de la nation par la production. Elle aurait indiqué avoir recueilli 320 parrainages, sur les 500 requis pour se présenter à l’élection présidentielle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-17T21:33:39+00:00",
+    "titres_sources": [
+      "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo"
+    ]
   }
 ]
