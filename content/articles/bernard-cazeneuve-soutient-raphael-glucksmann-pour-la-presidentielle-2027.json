@@ -1,0 +1,37 @@
+{
+  "slug": "bernard-cazeneuve-soutient-raphael-glucksmann-pour-la-presidentielle-2027",
+  "titre": "Bernard Cazeneuve soutient Raphaël Glucksmann pour la présidentielle 2027",
+  "chapeau": "Bernard Cazeneuve, ancien Premier ministre, a officiellement annoncé son appui à Raphaël Glucksmann, candidat issu de la primaire socialiste, pour l'élection présidentielle de 2027. Il a appelé à un large rassemblement incluant la gauche et des personnalités centristes.",
+  "corps": "## Annonce du soutien\nLe vendredi 18 décembre, Bernard Cazeneuve a déclaré lors d’une conférence de presse commune son intention d’appuyer le candidat Raphaël Glucksmann. L’ancien Premier ministre a affirmé : \"J’ai dit que j’aiderai et je suis là pour vous aider\". Cette prise de parole intervient alors que la primaire socialiste a désigné Glucksmann comme l’un de ses représentants pour la course à la présidence prévue en 2027.\n\n## Appel à un large rassemblement\nCazeneuve a souligné la nécessité d’un \"large rassemblement\" en précisant que l’objectif était de rassembler le plus largement possible la gauche et des personnalités centristes. Il a ajouté que \"c’est l’enjeu des semaines et des mois qui viennent\". De son côté, Raphaël Glucksmann a salué ce soutien en évoquant un \"modèle d’intégrité et de solidité démocratique\" attribué à son interlocuteur.\n\n## Contexte politique\nL’élection présidentielle de 2027 s’annonce comme un moment clé pour la recomposition de l’échiquier politique français. La gauche, fragmentée depuis plusieurs années, cherche à unir ses forces pour proposer une alternative crédible aux partis traditionnels de droite et du centre. L’appel de Cazeneuve à inclure des figures centristes reflète une stratégie visant à élargir la base électorale au-delà des cadres historiques du Parti socialiste.\n\n## Perspectives pour la campagne\nLe soutien d’une figure de l’exécutif comme Cazeneuve pourrait renforcer la visibilité de Glucksmann auprès des électeurs indécis. Cependant, la mise en œuvre d’un rassemblement élargi dépendra de la capacité des différents courants à trouver un terrain d’entente sur les programmes et les priorités. Les semaines à venir seront déterminantes pour mesurer l’impact de cette alliance annoncée et pour observer si d’autres acteurs de la gauche ou du centre rejoindront le mouvement.\n\nEn résumé, la déclaration de soutien de Bernard Cazeneuve à Raphaël Glucksmann marque une étape importante dans la construction d’une coalition de gauche et de centre en vue de la présidentielle de 2027, tout en laissant ouverte la question de la concrétisation de ce large rassemblement dans les mois à venir.",
+  "mots_cles": [
+    "Bernard Cazeneuve",
+    "Raphaël Glucksmann",
+    "présidentielle 2027",
+    "soutien politique"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-18T13:33:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg/1280px-Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jérémy Barande",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg",
+    "legende": "Conference of Bernard Cazeneuve , former Prime Minister of France, at the École Polytechnique",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bernard Cazeneuve, (42399145362) (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
