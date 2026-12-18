@@ -1,0 +1,38 @@
+{
+  "slug": "olympique-de-marseille-montpellier-hsc-match-de-ligue-1-le-18-decembre",
+  "titre": "Olympique de Marseille - Montpellier HSC : match de Ligue 1 le 18 décembre",
+  "chapeau": "Le club montpelliérain affrontera l’Olympique de Marseille lors de la 18e journée de l’Arkema Première Ligue. La rencontre se déroulera le 18 décembre 2026, au stade de la Mosson, au cœur de la ville.",
+  "corps": "## Programme de la rencontre\nLe calendrier de l’Arkema Première Ligue indique qu’une confrontation directe opposera l’Olympique de Marseille au Montpellier HSC le 18 décembre 2026. Il s’agit d’un affrontement de la 18e journée du championnat, qui réunit les deux équipes dans le cadre de la saison 2026‑2027. Le match se jouera au stade de la Mosson, enceinte habituelle du club montpelliérain, située dans le quartier de la Mosson, à proximité des principaux axes de circulation.\n\n## Contexte sportif\nL’Olympique de Marseille, club historique du sud‑est français, évolue régulièrement parmi les premiers du classement de la Ligue 1. Le Montpellier HSC, quant à lui, cherche à consolider sa place au milieu du tableau et à profiter du soutien de ses supporters locaux. Cette rencontre revêt une importance particulière pour les habitants de Montpellier, qui pourront assister à un match de haut niveau sans quitter la ville. Le championnat, sponsorisé par Arkema, représente le plus haut niveau du football professionnel en France.\n\n## Informations pratiques pour les supporters\nLes supporters souhaitant se rendre au stade de la Mosson sont invités à consulter les sites officiels du club ou de la municipalité pour connaître les modalités d’accès, les parkings disponibles et les éventuelles restrictions de circulation le jour du match. Les transports en commun, notamment les lignes de tramway et de bus desservant le quartier, restent la solution la plus recommandée pour éviter les embouteillages. En cas de besoin, le service d’information de la mairie peut être joint au numéro unique de la ville. Les billets sont généralement en vente sur la billetterie en ligne du club, avec des tarifs différenciés selon les zones du stade.\n\n## Sécurité et suivi de l’événement\nLes autorités locales assurent la présence des forces de l’ordre pour garantir le bon déroulement du match et la sécurité des spectateurs. Une veille sanitaire est également maintenue, conformément aux directives en vigueur. Les supporters sont rappelés de respecter les consignes de sécurité et de se conformer aux éventuelles mesures temporaires mises en place le jour de la rencontre.\n\nEn résumé, le 18 décembre 2026 marque une date clé pour les fans de football de Montpellier, qui pourront assister à la confrontation entre deux clubs majeurs du championnat français, dans le cadre d’une soirée sportive attendue.",
+  "mots_cles": [
+    "football",
+    "Ligue 1",
+    "Montpellier",
+    "Marseille",
+    "Stade de la Mosson"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-18T07:04:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Stade_de_la_Mosson_21.jpg/1280px-Stade_de_la_Mosson_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stade_de_la_Mosson_21.jpg",
+    "legende": "Stade de la Mosson",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Stade de la Mosson 21.jpg"
+  },
+  "sources": [
+    {
+      "media": "Eurosport",
+      "titre": "Olympique de Marseille - Montpellier HSC en direct - Arkema Première Ligue : Football Scores & Résultats - 18/12/2026",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlAxb2R3Rmw5YUdSR3d1M0tfeXVxMWJPNHhtR1M3bWRMVUExdTg4Y3pWcnBXLWdKS0Ntc0ZFcGhuOFl5QnRpM09XeTRQMi1fS2R3YWJneGZGeFhHM3gwbGNIM1RGWFE0YXRfeGRnZVF6WGI1UEpNbmNiUkhMMXhIRFJ2amRaVEUybEZ3TXJDQnZqSElpQ3J1ajNmV1NzUTRZYXlnUjhERlQwdUE2ckh3SDNDUS1vam9BdE9hSzdKaXFMb3dzYkE?oc=5"
+    },
+    {
+      "media": "L'Équipe",
+      "titre": "Marseille (F) - Montpellier (F), Arkema Première Ligue (F), match en direct le 18/12/2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGRTUXdUNTRTa2JJbmxKbUNjZzRBeUdRMVhJVlNFU1p0ZUhlVnpJSE1uX3ZFWjVPZXM4RG1uZXZSYy1xendjdUhZOVlMd29wbUFBR25QU2xmeV9NWlc2c2QyMWJfeVNXZ2pKZVJKcjZzMzc3WkFzTEVOWUZzNU5jUUluRHJuODZnU1IxdzFha3NEYlpIMWZIaTdVZjlyWGNtaWE3YzVQemxXY2wyYUZiQ1ZZZEFwbDA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

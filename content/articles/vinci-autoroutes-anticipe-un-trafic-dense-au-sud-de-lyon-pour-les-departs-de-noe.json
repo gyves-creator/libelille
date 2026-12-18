@@ -1,0 +1,38 @@
+{
+  "slug": "vinci-autoroutes-anticipe-un-trafic-dense-au-sud-de-lyon-pour-les-departs-de-noe",
+  "titre": "Vinci Autoroutes anticipe un trafic dense au sud de Lyon pour les départs de Noël",
+  "chapeau": "Les départs en vacances de Noël, prévus dès le vendredi 18 décembre, pourraient être ralentis par un trafic important au sud de Lyon. L’opérateur autoroutier invite les usagers à anticiper leurs déplacements et à consulter les informations en temps réel.",
+  "corps": "## Un afflux de voyageurs prévu dès le vendredi 18 décembre\nLes vacances scolaires de Noël débutent ce vendredi 18 décembre, ce qui entraîne chaque année un pic de circulation sur les axes autoroutiers du sud de la métropole lyonnaise. L’opérateur Vinci Autoroutes a diffusé une alerte indiquant que le volume de véhicules devrait être particulièrement élevé sur les tronçons traversant le département du Rhône.\n\n## Les zones concernées et les recommandations\nL’avertissement porte surtout sur les autoroutes A7 et A6, principales artères reliant Lyon aux destinations du sud et du sud‑est de la France. Aucun bouchon n’est encore signalé, mais la prévision d’une densité de trafic accrue incite les conducteurs à prendre des mesures préventives : planifier leur itinéraire, vérifier l’état du trafic avant le départ, et, si possible, privilégier des horaires en dehors des créneaux habituels de pointe. Vinci Autoroutes suggère également d’utiliser les services d’information en ligne ou les applications mobiles dédiées pour suivre l’évolution du flux automobile en temps réel.\n\n## Impact sur les usagers et alternatives possibles\nEn cas de ralentissement, les temps de trajet pourraient s’allonger de façon notable, notamment sur les tronçons situés à proximité de la périphérie sud de Lyon. Les usagers des transports en commun sont encouragés à consulter les horaires et les éventuelles modifications de service, tandis que les automobilistes peuvent envisager des itinéraires alternatifs, comme les routes départementales ou les axes moins fréquentés du réseau autoroutier. Les services d’assistance routière restent mobilisés pour intervenir rapidement en cas d’incident.\n\n## Informations pratiques\nPour toute question ou mise à jour, les conducteurs peuvent contacter le service d’information de Vinci Autoroutes au numéro indiqué sur le site officiel, ou consulter la plateforme en ligne dédiée au trafic autoroutier. Il est recommandé de vérifier les conditions de circulation dès le matin du départ afin d’ajuster son planning en conséquence.",
+  "mots_cles": [
+    "trafic",
+    "Lyon",
+    "vacances de Noël",
+    "Vinci Autoroutes",
+    "autoroute A7"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-18T07:03:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_%28FR69%29_-_2026-03-07_-_2.jpg/1280px-Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_%28FR69%29_-_2026-03-07_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bus_TCL_Ligne_C13_Arr%C3%AAt_Bus_Terrasses_Presqu%27%C3%AEle_Rue_Grenette_-_Lyon_II_(FR69)_-_2026-03-07_-_2.jpg",
+    "legende": "Bus TCL de la ligne C13 à l'arrêt de bus Terrasses Presqu'île, rue Grenette, Lyon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bus TCL Ligne C13 Arrêt Bus Terrasses Presqu'île Rue Grenette - Lyon II (FR69) - 2026-03-07 - 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Rhône. Ça risque de coincer autour de Lyon pour les départs en vacances de Noël",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObzhPTHBoYjZPUFhVTnVUM1Qtck9GRWV0S19pYzFrQXNuSEc5NEJoTlU2RUFwLXp2RERZYmxlcG9sVjVqemk5UzYycTVEbVllbEZBOUo0dUNJRVJRcTI3YVpqdlBBTkphQWZSamxDa2FVNE5qSlFMZTVtZzRJQ2NHQlpkYUxYUC1KQm55WHNDbXJKLVh4MVJsT05VYjFCQUVVTUk2cnhJS1IweW0tRGtiUGFXOHlMWWtmRVE?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Rhône. Ça risque de coincer autour de Lyon pour les départs en vacances de Noël",
+      "url": "https://www.leprogres.fr/transport/2026/12/18/ca-risque-de-coincer-autour-de-lyon-pour-les-departs-en-vacances-de-noel"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

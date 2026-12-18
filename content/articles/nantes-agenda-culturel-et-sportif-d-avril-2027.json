@@ -1,0 +1,38 @@
+{
+  "slug": "nantes-agenda-culturel-et-sportif-d-avril-2027",
+  "titre": "Nantes : agenda culturel et sportif d’avril 2027",
+  "chapeau": "Une série d’événements se profile à Nantes et dans ses environs au mois d’avril 2027, parmi lesquels des concerts, un marathon et un gala. Les organisateurs ont ouvert la billetterie et les habitants sont invités à se renseigner sur les transports et les modalités d’accès.",
+  "corps": "## Concerts et spectacles\nNantes accueille plusieurs artistes en concert au cours du premier tiers d’avril 2027. Le groupe **LOWEY** se produira le 11 avril au **Ferrailleur**, une salle réputée pour ses programmations variées. Deux soirées sont prévues au **Zénith Nantes Métropole**, situé à Saint‑Herblain : **SIMPLE MINDS** le 13 avril et **TAYC** le 15 avril. Les billets pour ces concerts sont déjà en vente, sans précision supplémentaire sur les tarifs ou les conditions d’accès.\n\n## Événement sportif et gala\nLe marathon de Nantes, annoncé sous le titre « 42.195, le Marathon d’une vie », est programmé pour 2027, sans indication de date précise dans les informations communiquées. Cette course de 42,195 km attire chaque année de nombreux coureurs amateurs et professionnels, et s’inscrit dans la tradition des grands marathons français. Par ailleurs, le **Micro Arena 360** organise son gala des cinq ans, dont la billetterie est également ouverte. Aucun détail n’est fourni concernant le lieu exact ni le programme de la soirée.\n\n## Conseils pratiques aux habitants\nLes habitants de Nantes et des communes limitrophes sont invités à consulter les sites internet des salles de spectacle et de l’organisation du marathon pour connaître les modalités d’achat des billets, les horaires d’ouverture et les éventuelles consignes de sécurité. En période d’affluence, il est recommandé de vérifier les horaires des transports en commun, notamment les lignes de métro et de bus desservant le **Zénith Nantes Métropole** et le **Ferrailleur**, afin d’anticiper d’éventuels ajustements ou surcharges. Les services de la mairie et les plateformes de mobilité urbaine mettent généralement à disposition des informations actualisées sur les itinéraires et les parkings disponibles.\n\n## Perspectives pour le printemps nantais\nCes manifestations s’inscrivent dans la dynamique culturelle et sportive de la métropole nantaise, qui vise à offrir une offre diversifiée aux résidents comme aux visiteurs. La programmation d’avril 2027, bien que encore partiellement détaillée, promet de mobiliser les différents publics, du public musical au public sportif, et de contribuer à l’animation du territoire pendant la saison printanière.",
+  "mots_cles": [
+    "Nantes",
+    "événements",
+    "avril 2027",
+    "concerts",
+    "marathon"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-18T07:04:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Quai_Fernand-Crouan_-_Nantes_-02.jpg/1280px-Quai_Fernand-Crouan_-_Nantes_-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quai_Fernand-Crouan_-_Nantes_-02.jpg",
+    "legende": "Quai Fernand-Crouan avec la Loire en crue. (Nantes, Loire-Atlantique, Pays de la Loire, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quai Fernand-Crouan - Nantes -02.jpg"
+  },
+  "sources": [
+    {
+      "media": "jds.fr",
+      "titre": "Micro Arena 360 à Nantes 2027 | Le Gala des 5 ans : billets",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2hIMTIwdVdPVTcyVzB2RDl4SzJlN0hUY2VuNm1od2t5UklHcnhCQjRuNEVXWk1ZdE9YeTZacFgtaUJVbG93S3pYNUZkaGV0QUlTY2I0b1lvY3dTU2xvbzQtTHhlZ1hEZFlZdkQwZjZrcHRyRVNHRFhEZFVGZmpvM1ZlRC0wT2NmZHRQRQ?oc=5"
+    },
+    {
+      "media": "Unidivers",
+      "titre": "LOWEY, Le Ferrailleur, Nantes – 11 avril 2027",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSmREVzNnSXZ5cGhGcHpIYnd6alJxTE95TTlvYTl6SHhiMzRjLThGR29GOVdCMEY0RFYxTEdmTFl0MG4wZ2ZlaTJfLVVsRU1EQjRraDFhVURlcVI2NG1JSzlvLUZzRG5CNHFCeUFETGNRd1RpbE9UVWxZcHBPeDA0dXQ3dw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "le-conseil-municipal-de-nice-adopte-son-premier-budget-et-examine-tramway-peages",
+  "titre": "Le conseil municipal de Nice adopte son premier budget et examine tramway, péages A8 et crèches",
+  "chapeau": "Le conseil municipal de Nice s’est réuni pour débattre du tramway, des péages de l’A8 et des crèches, avant d’adopter le premier budget de l’« ère Ciotti ». Ces décisions concernent directement les usagers des transports, les familles et les finances de la ville.",
+  "corps": "## Débats sur les grands projets locaux\n\nLors de la séance du conseil municipal, les élus ont consacré une partie de l’ordre du jour au réseau de tramway de la ville, aux modalités de péage de l’autoroute A8 qui traverse la Côte d’Azur, ainsi qu’à la politique de création et de gestion des crèches. Chaque point a été présenté par les services municipaux, qui ont rappelé l’importance du tramway comme moyen de déplacement quotidien pour les Niçois, le rôle du péage dans le financement des infrastructures routières, et la nécessité d’assurer des places en crèche pour les jeunes familles.\n\n## Adoption du premier budget de l’« ère Ciotti »\n\nLe conseil a ensuite voté le premier budget de l’administration qualifiée d’« ère Ciotti ». Ce document, qui fixe les grandes orientations financières de la municipalité pour l’exercice à venir, a été adopté à la majorité. Il comprend les prévisions de dépenses et de recettes liées aux projets évoqués, ainsi que les ressources allouées aux services publics locaux.\n\n## Implications pour les habitants\n\nLes décisions prises lors de cette réunion auront des répercussions concrètes sur le quotidien des habitants de Nice. Les évolutions du tramway pourront influencer la fréquence ou la couverture du service, les ajustements éventuels du péage de l’A8 toucheront les usagers de la route, et les mesures relatives aux crèches impacteront l’accès à la garde d’enfants. Le budget adopté fixe le cadre financier qui permettra de mettre en œuvre ces actions dans les mois à venir.\n\n## Informations pratiques\n\nPour suivre l’avancement de ces dossiers ou obtenir des précisions, les administrés sont invités à consulter le site internet de la mairie de Nice ou à contacter le service d’information de la collectivité. Les informations relatives aux éventuelles modifications d’itinéraires ou aux nouvelles places en crèche seront communiquées dès que les décisions seront finalisées.",
+  "mots_cles": [
+    "Nice",
+    "conseil municipal",
+    "tramway",
+    "péage A8",
+    "budget"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-18T07:04:15+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nice_-_Avenue_d%27Alsace_-_ICE_Fisheye_View_NNW.jpg/1280px-Nice_-_Avenue_d%27Alsace_-_ICE_Fisheye_View_NNW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Txllxt TxllxT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_-_Avenue_d%27Alsace_-_ICE_Fisheye_View_NNW.jpg",
+    "legende": "Nice - Avenue d'Alsace - ICE Fisheye View NNW",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice - Avenue d'Alsace - ICE Fisheye View NNW.jpg"
+  },
+  "sources": [
+    {
+      "media": "Nice Premium",
+      "titre": "Tramway, péages de l’A8, crèches : ce qu’il faut retenir du conseil municipal de Nice",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWN5V3hTUDEySnAyTzFRbm1WcUlGcmVBVG5DSURwVVVMLS1lZ3A4Wno2TU9uS19SX2J5ZkZPYmdmd01uWnFDeHdsUXhNbVYxb3J0Tl9JbE55MlVoZFBKbjNjSVk0QUk5Y2YtM09jQzV0VkNWcHJhTUhkeEpoTmhkb0VZZjhjVnZORmNXU21BZWVISGh2a2NIamhiY3FHMFJ4Nkw1b1Rkaw?oc=5"
+    },
+    {
+      "media": "ici.fr",
+      "titre": "Le conseil municipal de Nice adopte le premier budget de \"l'ère Ciotti\"",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3dBTFhVZmNvZTFNWWtFZHMxRFlqVkhxOVRBa2xEWXNnRjZZdG56RDBPVjJNaEpMMU1pd051QXdRdTg4ZFo2LTQ2QU95RnBBT3hiSFRPemtrYzJUVnNxRXBaQjRxdk1fc2I0OGY4N0YyWnJ2UEl0QVJDaFlrZ2tLSHFjSHBtQjBIMXRPSWxPZzR3QWRQQW9zLXpZTnJsQ0RmNFBHa2RFYUFDRnpUVzMyazBkRlRhemxZODRCaG1R?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
