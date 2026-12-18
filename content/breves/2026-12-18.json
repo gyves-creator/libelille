@@ -111,5 +111,24 @@
       "Italie : au moins 15 personnes morts dans le naufrage d'une embarcation",
       "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye"
     ]
+  },
+  {
+    "titre": "Le BHV, 170 ans d’histoire, vers une liquidation judiciaire",
+    "texte": "Le tribunal des activités économiques de Paris a rejeté les offres de reprise du BHV, placé en redressement judiciaire depuis début novembre, et a prononcé sa liquidation en janvier. Environ 660 salariés seront licenciés, l’avocat des salariés indique une annonce officielle le 11 janvier 2027.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-18T21:18:52+00:00",
+    "titres_sources": [
+      "«Un immense gâchis» : le BHV s’achemine vers une liquidation judiciaire, après 170 ans d’existence",
+      "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés"
+    ]
+  },
+  {
+    "titre": "Euro de handball : la Norvège mène la prolongation contre la France",
+    "texte": "En prolongation, la Norvège devance la France lors de la demi-finale du championnat d’Europe de handball. Les Bleues devront renverser la situation avant le coup d’envoi de 20 h 30 ce vendredi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-18T21:18:52+00:00",
+    "titres_sources": [
+      "EN DIRECT - Norvège-France : les Bleues mènent dans la prolongation, demi-finale de l’Euro de hand bouillante"
+    ]
   }
 ]
