@@ -91,5 +91,25 @@
       "Hamza la Douane à l'Elysée ?",
       "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage"
     ]
+  },
+  {
+    "titre": "Le PSG reporte la décision sur le site de son futur stade",
+    "texte": "Le Paris Saint‑Germain a repoussé la décision sur le site de son futur stade, initialement prévue pour décembre, afin de poursuivre son analyse. Les trois options restent Massy, Poissy et l’agrandissement du Parc des Princes.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-18T17:34:35+00:00",
+    "titres_sources": [
+      "Le PSG reporte sa décision concernant la désignation d'un site préférentiel pour son futur stade",
+      "«Le PSG se donne plus de temps» : la décision pour le projet de stade reportée"
+    ]
+  },
+  {
+    "titre": "Quinze morts, dont huit femmes et sept enfants, à Lampedusa",
+    "texte": "Au moins quinze migrants, dont huit femmes et sept enfants, sont morts après que leur canot pneumatique a percuté des rochers près de l’île de Lampedusa. Le bateau, parti de Libye le 16 décembre, transportait 49 personnes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-18T17:34:35+00:00",
+    "titres_sources": [
+      "Italie : au moins 15 personnes morts dans le naufrage d'une embarcation",
+      "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye"
+    ]
   }
 ]
