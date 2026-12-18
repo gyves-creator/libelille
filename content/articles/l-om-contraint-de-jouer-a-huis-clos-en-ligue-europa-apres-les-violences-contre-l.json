@@ -1,0 +1,38 @@
+{
+  "slug": "l-om-contraint-de-jouer-a-huis-clos-en-ligue-europa-apres-les-violences-contre-l",
+  "titre": "L'OM contraint de jouer à huis clos en Ligue Europa après les violences contre Levski Sofia",
+  "chapeau": "L'UEFA a infligé à l'Olympique de Marseille la fermeture de ses tribunes pour l'ensemble des matchs à domicile en Ligue Europa cette saison. Le club a annoncé son intention de saisir le Tribunal arbitral du sport pour contester la sanction.",
+  "corps": "## Sanction de l'UEFA\nL'UEFA a communiqué ce vendredi que l'Olympique de Marseille devra disputer tous ses matchs à domicile en Ligue Europa à huis clos, c’est‑à‑dire sans public présent dans le stade. Cette décision fait suite aux violents affrontements qui ont éclaté dans les tribunes lors du match opposant les Phocéens au Levski Sofia à la fin du mois de novembre, incidents qualifiés de graves par les autorités du football européen.\n\n## Réaction du club marseillais\nL'Olympique de Marseille a déclaré son intention de contester la mesure devant le Tribunal arbitral du sport (TAS). Le club a exprimé son désaccord avec la sanction, tout en rappelant que les faits se sont produits en marge du jeu et qu’il travaille à renforcer la sécurité dans le stade du Vélodrome.\n\n## Contexte de la décision\nLa Ligue Europa, deuxième compétition européenne de clubs, est organisée chaque saison par l'UEFA. Les sanctions de huis clos sont généralement appliquées lorsqu’il est estimé que la sécurité des spectateurs ou l’intégrité du spectacle a été compromise. Dans le cas présent, la décision s’applique à l’ensemble des rencontres à domicile de l'OM pour la saison en cours, quelle que soit la phase du tournoi.\n\n## Perspectives d'appel\nLe recours devant le TAS constitue la voie juridique habituelle pour les clubs souhaitant remettre en cause une décision disciplinaire de l'UEFA. La procédure pourra aboutir à un maintien, une modification ou un allègement de la sanction, selon les arguments présentés et les éléments de preuve apportés par le club.\n\nEn attendant le jugement du tribunal, l'Olympique de Marseille devra donc organiser ses prochains matchs européens sans la présence de ses supporters, une contrainte qui aura des répercussions tant sur l’ambiance du Vélodrome que sur les recettes liées à la billetterie.",
+  "mots_cles": [
+    "OM",
+    "UEFA",
+    "Ligue Europa",
+    "huis clos",
+    "TAS"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-18T17:05:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Station_V%C3%A9lib_Gare_Plaine_Stade_France_St_Denis_Seine_St_Denis_2.jpg/1280px-Station_V%C3%A9lib_Gare_Plaine_Stade_France_St_Denis_Seine_St_Denis_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Station_V%C3%A9lib_Gare_Plaine_Stade_France_St_Denis_Seine_St_Denis_2.jpg",
+    "legende": "Station Vélib' près de la gare de La Plaine - Stade de France, Saint-Denis, Seine-Saint-Denis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Station Vélib Gare Plaine Stade France St Denis Seine St Denis 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "L'OM condamné à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violents affrontements en tribunes contre le Levski Sofia",
+      "url": "https://www.franceinfo.fr/sports/foot/om/l-om-condamne-a-jouer-a-huis-clos-tous-ses-matchs-a-domicile-de-ligue-europa-cette-saison-apres-les-violents-affrontements-contre-le-levski-sofia_8335179.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Ligue Europa : contraint de jouer tous ses matchs au Vélodrome à huis clos, l’OM dépose un recours devant le TAS",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-europa/ligue-europa-l-om-jouera-tous-ses-matches-au-velodrome-a-huis-clos-20261218"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
