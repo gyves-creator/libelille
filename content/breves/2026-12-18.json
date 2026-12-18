@@ -16,5 +16,23 @@
     "titres_sources": [
       "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?"
     ]
+  },
+  {
+    "titre": "France dépend majoritairement des importations d'engrais",
+    "texte": "La France importe plus de 70 % de ses engrais, un taux qui a augmenté avec la hausse des prix liée aux conflits en Ukraine et au Moyen‑Orient. Cette dépendance affecte aussi l’alimentation animale, notamment pour les poulets, secteur que le gouvernement veut relancer.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-18T05:33:58+00:00",
+    "titres_sources": [
+      "Engrais et soja : les angles morts de la « souveraineté » agricole française"
+    ]
+  },
+  {
+    "titre": "Déploiement de 70 000 policiers pour le 19 décembre",
+    "texte": "Le ministre de l’Intérieur, Laurent Nuñez, a annoncé 70 000 policiers et l’interdiction de manifester dans les centres‑villes le 19 décembre, considéré à haut risque. Les syndicats, dont les CRS, dénoncent une fatigue croissante après des semaines de sollicitations depuis le début du mouvement lycéen.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-18T05:33:58+00:00",
+    "titres_sources": [
+      "Mobilisation du 19 décembre : Laurent Nuñez déploie un dispositif policier massif pour un samedi à « haut risque »"
+    ]
   }
 ]
