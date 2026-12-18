@@ -1,0 +1,33 @@
+{
+  "slug": "nexity-supprime-un-quart-de-ses-effectifs-face-a-la-crise-du-logement-neuf",
+  "titre": "Nexity supprime un quart de ses effectifs face à la crise du logement neuf",
+  "chapeau": "Le premier promoteur français annonce une réduction de 25 % de ses effectifs, conséquence d’une chute de la demande dans le neuf. Le segment de l’ancien continue de ralentir, mais le nombre de transactions reste stable par rapport à l’an dernier.",
+  "corps": "## Une réduction de personnel sans précédent\nLe groupe Nexity, leader du secteur de la promotion immobilière en France, a communiqué la mise à pied de près d’un quart de ses salariés. Cette décision s’inscrit dans le cadre d’une crise prolongée qui pèse sur le marché du logement neuf, où la hausse des taux d’intérêt a fortement limité les capacités d’emprunt des ménages. La suppression d’un nombre aussi important de postes reflète la nécessité pour l’entreprise d’ajuster sa structure de coûts afin de préserver sa viabilité financière.\n\n## Un marché du neuf sous pression\nL’augmentation des taux d’intérêt, décidée par la Banque centrale européenne, a entraîné une hausse du coût du crédit immobilier. Cette évolution a découragé de nombreux acquéreurs potentiels, surtout dans le segment du logement neuf, où les prix restent souvent supérieurs à ceux de l’ancien. Le ralentissement observé depuis l’automne se traduit par une baisse de la demande de programmes neufs, obligeant les promoteurs à revoir leurs projets et à réduire leurs effectifs en conséquence.\n\n## L’ancien immobilier résiste partiellement\nParallèlement, le secteur de l’immobilier ancien a connu un ralentissement, mais le volume des transactions demeure comparable à celui enregistré en 2025. Cette stabilité relative indique que, malgré la contraction du financement, les acheteurs continuent de se tourner vers le parc immobilier existant, qui offre souvent des prix plus accessibles et des conditions de financement plus souples. Le maintien du niveau d’activité dans l’ancien atténue quelque peu l’impact global de la crise sur le secteur immobilier.\n\n## Perspectives pour le secteur\nLes analystes soulignent que la situation pourrait persister tant que les taux d’intérêt resteront élevés. Les promoteurs, dont Nexity, devront probablement poursuivre leurs efforts d’ajustement, que ce soit par la réorientation de leurs projets, la recherche de nouveaux modèles de financement ou la diversification de leurs activités. Le marché de l’ancien, quant à lui, pourrait continuer à absorber une partie de la demande refoulée, mais aucune garantie n’est donnée quant à une reprise rapide du neuf.\n\nEn résumé, la suppression d’un quart des effectifs chez Nexity illustre la gravité de la crise du logement neuf, tandis que le segment de l’ancien montre une certaine résilience, même si le contexte économique reste incertain.",
+  "mots_cles": [
+    "Nexity",
+    "immobilier neuf",
+    "taux d'intérêt",
+    "marché immobilier",
+    "réduction d'effectifs"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-18T05:03:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Bourse_de_Paris%2C_Les_architectes_%C3%A9l%C3%A8ves_de_l%E2%80%99Ecole_des_beaux-arts%2C_1793-1907%2C_page_197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Alexandre-Théodore Brongniart ; Julien Guadet",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourse_de_Paris,_Les_architectes_%C3%A9l%C3%A8ves_de_l%E2%80%99Ecole_des_beaux-arts,_1793-1907,_page_197.jpg",
+    "legende": "Plan du Palais Brongniart à Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bourse de Paris, Les architectes élèves de l’Ecole des beaux-arts, 1793-1907, page 197.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En France, l’Immobilier neuf mis à terre par la hausse des taux d’intérêt, l’ancien résiste",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

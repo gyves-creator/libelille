@@ -1,0 +1,33 @@
+{
+  "slug": "barometre-2026-du-rn-a-quatre-mois-de-l-election-presidentielle-2027",
+  "titre": "Baromètre 2026 du RN à quatre mois de l’élection présidentielle 2027",
+  "chapeau": "À l'approche du second tour de la présidentielle 2027, un nouveau baromètre dresse le portrait de l’image du Rassemblement national dans l’opinion française. L’enquête, réalisée chaque année depuis quarante ans, a été publiée en collaboration avec Le Monde et le cabinet Verian.",
+  "corps": "## Un suivi annuel de l’opinion sur le Rassemblement national\nLe baromètre présenté ce mois-ci s’inscrit dans la continuité d’une série d’études qui, depuis quatre décennies, mesure la perception du Rassemblement national (RN) auprès des électeurs. Conçue conjointement par le quotidien national et le cabinet d’études Verian, l’enquête s’appuie sur un questionnaire standardisé afin de garantir la comparabilité des résultats d’une année à l’autre.\n\n## Méthodologie et champ d’application\nL’étude a été réalisée à quatre mois du premier tour de la présidentielle 2027, période où les intentions de vote et les avis sur les partis sont particulièrement scrutés. Bien que les chiffres précis ne soient pas détaillés dans les dépêches, il est indiqué que le baromètre se renouvelle chaque année, ce qui implique le recours à un échantillon représentatif de la population adulte française, conformément aux pratiques habituelles des sondages d’opinion.\n\n## Le contexte de la campagne présidentielle 2027\nL’élection présidentielle de 2027 se déroule dans un paysage politique marqué par la présence du RN parmi les principaux acteurs. Le parti, classé à l’extrême droite, figure régulièrement parmi les candidats ou soutiens de candidats au second tour. L’image du RN, telle que mesurée par ce baromètre, constitue un indicateur clé pour les analystes, les partis et les observateurs afin d’évaluer les dynamiques électorales à l’approche du scrutin.\n\n## Importance des baromètres récurrents\nLes baromètres annuels, comme celui publié aujourd’hui, offrent une perspective historique sur l’évolution de la popularité et de la perception des formations politiques. En suivant les variations d’une année sur l’autre, ils permettent d’identifier les tendances à long terme, les impacts d’événements récents et les changements d’attitude du public. Cette continuité méthodologique renforce la crédibilité des analyses qui s’appuient sur ces données.\n\n## Vers la suite du scrutin\nLes électeurs disposant encore de plusieurs mois avant le premier tour pourront suivre l’évolution de l’opinion grâce à d’autres études et sondages publiés à l’approche du vote. Pour les modalités d’inscription sur les listes électorales et les conditions de vote, les citoyens sont invités à consulter le site officiel du service public.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "Rassemblement national",
+    "baromètre opinion",
+    "sondage",
+    "élection"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-18T05:03:26+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/G%C3%A9n%C3%A9ration_Nation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Patriote libre",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ration_Nation.jpg",
+    "legende": "Les membres de Génération Nation à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Génération Nation.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
