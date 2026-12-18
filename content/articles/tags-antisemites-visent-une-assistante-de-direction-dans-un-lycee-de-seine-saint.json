@@ -1,0 +1,33 @@
+{
+  "slug": "tags-antisemites-visent-une-assistante-de-direction-dans-un-lycee-de-seine-saint",
+  "titre": "Tags antisémites visent une assistante de direction dans un lycée de Seine‑Saint‑Denis",
+  "chapeau": "Une femme de 60 ans, assistante de direction, a été la cible de graffitis antisémites dans son établissement scolaire situé en Seine‑Saint‑Denis. L’affaire relance le débat sur la présence de symboles de haine dans les établissements d’enseignement français.",
+  "corps": "## Un acte de vandalisme ciblé\nDans un lycée de la périphérie parisienne, une assistante de direction de 60 ans a découvert des tags à caractère antisémite apposés à l’intérieur de l’établissement. L’incident a été signalé aux autorités compétentes, qui ont ouvert une enquête afin d’identifier les auteurs et de déterminer les circonstances exactes du vandalisme.\n\n## Le phénomène des graffitis antisémites dans les écoles\nLes actes de vandalisme à connotation antisémite ne sont pas isolés dans le contexte scolaire français. Des études et des rapports officiels ont montré que les établissements d’enseignement peuvent parfois devenir le théâtre de provocations liées à la haine religieuse ou ethnique. Ces manifestations, souvent réalisées sous forme de tags ou de slogans, visent à intimider des individus ou à diffuser des messages discriminatoires. Elles sont généralement condamnées par les autorités éducatives et les associations de lutte contre l’antisémitisme.\n\n## Cadre juridique et réponses institutionnelles\nEn France, la diffusion de propos antisémites ou la manifestation de symboles de haine sont punies par la loi, notamment par les dispositions relatives à l’incitation à la haine raciale et à la provocation à la discrimination. Les établissements scolaires sont tenus de garantir la sécurité de leurs élèves et du personnel, et doivent mettre en œuvre des mesures de prévention et de sensibilisation. Lorsqu’un tel incident est signalé, la police ou la gendarmerie intervient pour mener les investigations, tandis que la direction de l’établissement doit assurer le rétablissement d’un climat serein.\n\n## Conséquences pour le personnel et la communauté éducative\nL’apparition de tags antisémites dans un lycée peut avoir un impact psychologique sur les personnes ciblées ainsi que sur l’ensemble de la communauté éducative. Les victimes peuvent ressentir un sentiment d’insécurité, tandis que les élèves peuvent être exposés à des messages de haine qui perturbent le climat d’apprentissage. Les autorités éducatives encouragent alors la mise en place de programmes de sensibilisation et de dialogue afin de renforcer la cohésion et de prévenir de nouveaux actes similaires.\n\nCet épisode rappelle la nécessité pour les établissements d’enseignement de rester vigilants face aux formes de discrimination et de réagir rapidement afin de protéger l’ensemble des membres de la communauté scolaire.",
+  "mots_cles": [
+    "tags antisémites",
+    "lycée",
+    "Seine‑Saint‑Denis",
+    "haine",
+    "éducation"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-18T19:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Un_batiment_au_lyc%C3%A9e_Fulbert_%C3%A0_Chartres.jpg/1280px-Un_batiment_au_lyc%C3%A9e_Fulbert_%C3%A0_Chartres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Touam (Hervé Agnoux)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Un_batiment_au_lyc%C3%A9e_Fulbert_%C3%A0_Chartres.jpg",
+    "legende": "A building at the Fulbert High School in Chartres, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Un batiment au lycée Fulbert à Chartres.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Des tags antisémites au lycée",
+      "url": "https://www.franceinfo.fr/societe/antisemitisme/des-tags-antisemites-au-lycee_8335083.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
