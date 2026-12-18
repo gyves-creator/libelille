@@ -1,0 +1,38 @@
+{
+  "slug": "hamza-la-douane-pressenti-pour-un-stage-a-l-elysee-juge-en-janvier-pour-violence",
+  "titre": "Hamza \"La Douane\" pressenti pour un stage à l’Élysée, jugé en janvier pour violences aggravées",
+  "chapeau": "L’adolescent surnommé \"La Douane\" serait en passe d’obtenir un stage aux cuisines de l’Élysée, alors même qu’il doit comparaître devant le tribunal le 7 janvier. Cette perspective suscite des critiques de plusieurs responsables politiques.",
+  "corps": "## Un stage à l’Élysée envisagé pour un adolescent en instance de jugement\n\nHamza F., connu sous le pseudonyme \"La Douane\", aurait été contacté par la présidence pour un stage d’immersion dans les cuisines du palais de l’Élysée. Cette démarche intervient alors que le jeune, âgé de quinze ans, doit être jugé le 7 janvier prochain pour des faits de violences aggravées, reprochés pour deux circonstances distinctes survenues dans son collège. Il a été déféré en octobre dernier, avant d’être placé sous le coup de la justice.\n\n## Un passé médiatisé pendant la canicule\n\nL’adolescent s’est fait connaître durant l’été 2026 en arrosant des passants dans les rues de Paris, alors que la ville était soumise à des températures très élevées. Cette attitude, perçue comme une forme de protestation ou de simple plaisanterie selon les témoignages, a largement circulé dans les médias et les réseaux sociaux, lui attribuant le surnom de \"La Douane\".\n\n## Réactions politiques à la perspective d’un stage présidentiel\n\nSuite à la révélation du contact entre l’Élysée et Hamza, trois personnalités politiques – David Lisnard, Jordan Bardella et Eric Ciotti – ont exprimé publiquement leur désapprobation à l’égard du président Emmanuel Macron. Ils ont critiqué la décision d’envisager un stage pour un jeune dont le dossier judiciaire est en cours, estimant que cela pouvait envoyer un message contradictoire aux victimes et à la société.\n\n## Contexte des stages à l’Élysée\n\nLe palais de l’Élysée propose régulièrement des programmes d’immersion et de stage aux jeunes, notamment dans ses services de restauration, afin de leur faire découvrir le fonctionnement de l’institution. Ces opportunités sont généralement ouvertes à des candidats présentant un profil sans antécédents judiciaires, ce qui rend la situation de Hamza particulière et explique les débats suscités.\n\nEn l’absence de confirmation officielle quant à la finalisation du stage, le dossier judiciaire de l’adolescent reste le principal élément à suivre. Le jugement du 7 janvier déterminera les suites légales de l’affaire, tandis que les discussions autour de la politique de stage de l’Élysée se poursuivent dans le débat public.",
+  "mots_cles": [
+    "Hamza La Douane",
+    "stage Élysée",
+    "violences aggravées",
+    "jugement",
+    "politique"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-18T16:33:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Avenue_des_Champs-Elys%C3%A9es%2C_Paris_12_December_2020.jpg/1280px-Avenue_des_Champs-Elys%C3%A9es%2C_Paris_12_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pierre Blaché from Paris, France",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenue_des_Champs-Elys%C3%A9es,_Paris_12_December_2020.jpg",
+    "legende": "Avenue des Champs-Elysées , Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Avenue des Champs-Elysées, Paris 12 December 2020.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "Hamza F., dit «La Douane» : pressenti pour un stage à l’Élysée, l’adolescent sera jugé le 7 janvier pour des «violences aggravées»",
+      "url": "https://www.lefigaro.fr/faits-divers/hamza-f-dit-la-douane-pressenti-pour-un-stage-a-l-elysee-l-adolescent-sera-juge-le-7-janvier-pour-des-violences-aggravees-20261218"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Hamza la Douane à l'Elysée ?",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/hamza-la-douane-a-l-elysee_8335191.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
