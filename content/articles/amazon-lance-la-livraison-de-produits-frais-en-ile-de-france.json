@@ -1,0 +1,38 @@
+{
+  "slug": "amazon-lance-la-livraison-de-produits-frais-en-ile-de-france",
+  "titre": "Amazon lance la livraison de produits frais en Île-de-France",
+  "chapeau": "Le groupe américain Amazon annonce le démarrage d’un service de livraison de produits frais dans la capitale. Cette offre s’accompagne de la rupture de son partenariat avec le distributeur Monoprix.",
+  "corps": "## Un nouveau service pour les consommateurs franciliens\nAmazon, déjà présent en France dans le secteur de la grande distribution en ligne, a confirmé son intention de proposer la livraison à domicile de fruits, légumes, viandes, œufs et produits surgelés sur le territoire d'Île-de-France. Le lancement s’inscrit dans la continuité de l’activité déjà développée aux États‑Unis et au Royaume‑Uni, où le géant assure la distribution de produits frais depuis plusieurs années.\n\n## Fin du partenariat avec Monoprix\nDans le cadre de ce déploiement, Amazon met fin à son accord commercial avec la chaîne de supermarchés Monoprix. Le terme du partenariat n’a pas été détaillé, mais la rupture coïncide avec la mise en place du nouveau service, qui devrait permettre aux clients d’accéder directement à une offre de produits frais gérée par Amazon.\n\n## Perspectives d’extension nationale\nLe groupe prévoit d’étendre ce modèle de livraison à d’autres grandes agglomérations françaises dès l’an 2027. Aucun calendrier précis n’a été communiqué pour les villes concernées, mais l’objectif affiché est de couvrir les principales zones urbaines du pays dans les mois qui suivront le lancement francilien. Cette stratégie s’inscrit dans la volonté d’Amazon de renforcer sa présence sur le marché de l’alimentation, secteur en pleine mutation en Europe.\n\n## Contexte du marché de l’alimentation en ligne\nLe secteur de la distribution de produits frais en ligne connaît une croissance soutenue, portée par l’augmentation de la demande des consommateurs pour des solutions de livraison à domicile. Les acteurs traditionnels comme les supermarchés et les chaînes spécialisées ont développé leurs propres plateformes, tandis que les pure‑players du e‑commerce intensifient leurs offres logistiques. Le lancement d’Amazon en Île-de-France représente ainsi un nouveau jalon dans la concurrence entre les différents modèles de distribution, avec des implications possibles pour les prix, les délais de livraison et la variété des produits proposés.\n\nEn résumé, le projet d’Amazon vise à offrir aux habitants de la capitale un accès direct à une large gamme de produits frais, tout en préparant une expansion progressive vers d’autres métropoles françaises. La fin du partenariat avec Monoprix marque une étape clé dans la redéfinition de la chaîne d’approvisionnement du géant du commerce en ligne sur le territoire national.",
+  "mots_cles": [
+    "Amazon",
+    "livraison produits frais",
+    "Île-de-France",
+    "Monoprix",
+    "e‑commerce"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-18T06:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/16_Place_de_la_Bourse%2C_Paris.jpg/1280px-16_Place_de_la_Bourse%2C_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Neoclassicism Enthusiast",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:16_Place_de_la_Bourse,_Paris.jpg",
+    "legende": "16 Place de la Bourse, Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:16 Place de la Bourse, Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+      "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
