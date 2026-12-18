@@ -1,0 +1,38 @@
+{
+  "slug": "le-ministere-de-l-education-ouvre-une-enquete-sur-des-voyages-scolaires-en-bases",
+  "titre": "Le ministère de l'Éducation ouvre une enquête sur des voyages scolaires en bases israéliennes",
+  "chapeau": "Le site d'investigation Disclose affirme que des lycées privés juifs sous contrat envoient leurs élèves sur des bases de l'armée israélienne lors de séjours scolaires. Le ministre de l'Éducation nationale, Édouard Geffray, a annoncé le lancement d’une enquête de l’inspection générale et la possibilité de sanctions.",
+  "corps": "## Allégations de voyages sur des bases militaires\nLe média d'investigation Disclose a publié des informations indiquant que plusieurs établissements privés juifs, placés sous contrat avec l'État français, organiseraient des déplacements scolaires incluant des visites de bases de l'armée israélienne. Selon ces révélations, environ cent cinquante élèves auraient participé à ce type d’activité, présentée comme une « journée de volontariat » sur le terrain. Les faits rapportés concernent des voyages dits scolaires, mais la nature exacte des activités menées sur les sites militaires n’est pas détaillée dans les dépêches.\n\n## Réaction du ministère de l'Éducation nationale\nFace à ces accusations, le ministre de l'Éducation nationale, Édouard Geffray, a déclaré que le gouvernement allait procéder à une enquête menée par l’inspection générale de l’Éducation. Le ministre a précisé que les inspecteurs auront pour mission de « discerner le vrai du faux » et que des sanctions pourraient être appliquées si les faits s’avèrent avérés. Aucun détail supplémentaire n’a été fourni quant aux modalités de l’enquête ni aux éventuelles mesures disciplinaires envisagées.\n\n## Contexte et suite possible de l’instruction\nEn France, les établissements privés sous contrat sont tenus de respecter le cadre réglementaire de l’Éducation nationale, notamment en matière de programmes et de sécurité des élèves lors de déplacements. L’implication d’établissements scolaires dans des activités se déroulant sur des installations militaires étrangères soulève des questions de conformité aux règles éducatives et de diplomatie. L’enquête de l’inspection générale devra donc vérifier le respect des procédures d’autorisation, la nature pédagogique invoquée et la conformité aux obligations légales.\n\nLes conclusions de cette investigation détermineront si des mesures correctives seront prises à l’encontre des établissements concernés. Dans l’attente de ces résultats, aucune sanction n’a encore été annoncée, et les autorités restent en phase d’instruction des faits.",
+  "mots_cles": [
+    "éducation",
+    "Israël",
+    "armée",
+    "enquête",
+    "lycéens"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-18T13:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Poubelle_Lyc%C3%A9e_H%C3%A9l%C3%A8ne-Boucher.jpg/1280px-Poubelle_Lyc%C3%A9e_H%C3%A9l%C3%A8ne-Boucher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FreCha",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poubelle_Lyc%C3%A9e_H%C3%A9l%C3%A8ne-Boucher.jpg",
+    "legende": "Poubelle utilisée par les élèves du lycée Hélène-Boucher à Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Poubelle Lycée Hélène-Boucher.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Des voyages scolaires pour “aider l’armée israélienne” ? Le ministre de l’Éducation nationale ouvre une enquête",
+      "url": "https://www.franceinfo.fr/monde/israel/des-voyages-scolaires-pour-aider-l-armee-israelienne-le-ministre-de-l-education-nationale-ouvre-une-enquete_8335104.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
