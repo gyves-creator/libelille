@@ -130,5 +130,23 @@
     "titres_sources": [
       "EN DIRECT - Norvège-France : les Bleues mènent dans la prolongation, demi-finale de l’Euro de hand bouillante"
     ]
+  },
+  {
+    "titre": "Début des 32e de finale de la Coupe de France ce vendredi",
+    "texte": "Les 32e de finale de la Coupe de France débuteront vendredi avec plusieurs rencontres. Parmi le programme figurent Nice contre Toulouse, Clermont face au Red Star, le Stade Bordelais contre Lorient et Pontarlier contre Saint‑Étienne.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-18T21:33:40+00:00",
+    "titres_sources": [
+      "EN DIRECT – Coupe de France : Strasbourg et Lorient sans pitié, Nantes et Dupé en plein cauchemar, Angers dans l’embarras… Suivez le début des 32es de finale"
+    ]
+  },
+  {
+    "titre": "Procès de Luigi Mangione, accusé du meurtre d’un dirigeant d’assurance santé",
+    "texte": "Aux États‑Unis, Luigi Mangione, 28 ans, serait poursuivi pour le meurtre du dirigeant d’une société d’assurance santé. Le procès, prévu deux ans après les faits, mettrait en lumière ses déclarations hostiles envers un système qu’il jugeait favorable aux profits plutôt qu’aux patients.",
+    "rubrique": "international",
+    "publie_le": "2026-12-18T21:33:40+00:00",
+    "titres_sources": [
+      "Accusé du meurtre d’un patron d’assurance santé, Luigi Mangione divise l’Amérique"
+    ]
   }
 ]
