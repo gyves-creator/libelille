@@ -70,5 +70,26 @@
     "titres_sources": [
       "Emmanuel Macron convoque un conseil de défense ce vendredi à 10 heures, en amont de la mobilisation de samedi"
     ]
+  },
+  {
+    "titre": "OM contraint à jouer ses matchs de Ligue Europa à huis clos",
+    "texte": "L’UEFA a décrété que l’Olympique de Marseille jouera tous ses matchs à domicile en Ligue Europa derrière les grilles du Vélodrome cette saison. Cette sanction fait suite aux violents affrontements survenus lors du match contre le Levski Sofia fin novembre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-18T14:34:48+00:00",
+    "titres_sources": [
+      "Ligue Europa : l'OM jouera tous ses matchs au Vélodrome à huis clos",
+      "Violences en marge d'OM-Levski Sofia: le club marseillais contraint de jouer tous ses matchs au Vélodrome à huis clos",
+      "L'OM condamné à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violents affrontements contre le Levski Sofia"
+    ]
+  },
+  {
+    "titre": "Hamza « La Douane » viserait un stage à l’Élysée, suscitant des critiques",
+    "texte": "Hamza « La Douane », connu pour avoir arrosé des piétons pendant les canicules, aurait obtenu un rendez‑vous à l’Élysée pour un stage dans les cuisines. David Lisnard, Jordan Bardella et Eric Ciotti ont critiqué le président Macron après que l’Élysée aurait été contacté par le jeune.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-18T14:34:48+00:00",
+    "titres_sources": [
+      "Hamza la Douane à l'Elysée ?",
+      "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage"
+    ]
   }
 ]
