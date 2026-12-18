@@ -1,0 +1,38 @@
+{
+  "slug": "paris-panorama-des-expositions-et-pieces-de-theatre-en-vogue",
+  "titre": "Paris : panorama des expositions et pièces de théâtre en vogue",
+  "chapeau": "Des publications récentes ont dressé un aperçu des expositions et spectacles théâtraux les plus recommandés à Paris. Ces sélections offrent aux habitants comme aux visiteurs un guide pour profiter de l’offre culturelle actuelle.",
+  "corps": "## Un aperçu des expositions en cours\nDes listes récentes ont mis en avant les expositions qui attirent le plus d’attention à Paris. Bien que les titres des œuvres ou les lieux précis ne soient pas détaillés, il apparaît que plusieurs institutions de la capitale proposent des manifestations artistiques jugées parmi les meilleures du moment. Les visiteurs sont ainsi invités à se rendre dans les espaces d’exposition habituels de la ville pour découvrir les collections temporaires qui suscitent le plus d’intérêt.\n\n## Le théâtre à l'honneur\nParallèlement, des classements ont identifié les pièces de théâtre actuellement à l’affiche comme étant les plus remarquables. Sans précision sur les pièces ou les compagnies, l’information indique que la scène parisienne propose une offre variée, couvrant différents genres et publics. Les spectateurs peuvent consulter les programmes des théâtres classiques et contemporains pour choisir les représentations qui correspondent à leurs attentes.\n\n## Conseils pratiques pour profiter de l’offre culturelle\nAfin de planifier leurs sorties, les habitants sont encouragés à vérifier les horaires d’ouverture, les éventuelles restrictions d’accès et les conditions de billetterie directement auprès des établissements concernés. Les sites officiels des musées, des centres d’art et des théâtres, ainsi que la plateforme de la ville de Paris, constituent des sources fiables pour obtenir les informations les plus à jour. En cas de besoin d’assistance, le service d’information culturelle de la mairie reste joignable.\n\n## Vers une fréquentation soutenue\nLes classements publiés suggèrent une fréquentation élevée des expositions et des spectacles, reflétant l’engouement du public parisien pour les activités culturelles. Cette dynamique participe à la vitalité du secteur et justifie le maintien d’une offre diversifiée tout au long de l’année.",
+  "mots_cles": [
+    "expositions",
+    "théâtre",
+    "Paris",
+    "culture",
+    "événements"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-18T07:33:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Paris_Notre-Dame_Southeast_View_01.JPG/1280px-Paris_Notre-Dame_Southeast_View_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Uoaei1",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Notre-Dame_Southeast_View_01.JPG",
+    "legende": "Southeast view of cathedral Notre-Dame de Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Notre-Dame Southeast View 01.JPG"
+  },
+  "sources": [
+    {
+      "media": "Telerama",
+      "titre": "Les meilleures expositions à voir en ce moment à Paris",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlg4dW5pd2JsRFlYT2J6ZVV4cU4yZ0hGMEU2Z2ZPamszRklpeDlDaDNabzRkSmQ3NTVRWWxkdHM2am00YkdZTFZpS0JpYk95bWluMVRLTGVTb1R4QnBxRFFkeEQzUm1pdHZqYk1KRjNvbDZOU0JYQmx2RWtZdGdwUlA0YVllTHItN2lKV1NlN2ZlY0g1RjdSM3FNVDFueEpSZ1dqS3MzUUp6d2duU2NITEdvZ1MxeVU?oc=5"
+    },
+    {
+      "media": "mesinfos",
+      "titre": "Les 10 expositions qui ont attiré le plus de visiteurs à Paris en 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3ZwcWhPcjRMV0pEZFEySzlkQjBtUGtnVXdVRGpIS0pPcTR6UndKS0ZYZ0xqTmRhekF3UnRwQlA2Wm55V1R6Tk0yZThPMDc0c2JrSVVVbGp2eDZVTzItbW53NmZHb29XbVdJQ0thUGRJOHJEdHZnUzBxTGJWVVNXQ3o2OFNYbWsyN05IeG5qUFVsX24wV05BR1hYb1JzREoxX1BLU0Z6OU9kRXpFbG9FdEptR1E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
