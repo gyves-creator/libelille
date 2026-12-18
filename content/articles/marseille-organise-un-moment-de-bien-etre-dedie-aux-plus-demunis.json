@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-organise-un-moment-de-bien-etre-dedie-aux-plus-demunis",
+  "titre": "Marseille organise un moment de bien‑être dédié aux plus démunis",
+  "chapeau": "Un événement visant à offrir un moment de détente aux personnes en situation de précarité sera organisé à Marseille. Les dates, horaires et tarifs restent à préciser.",
+  "corps": "## Un dispositif d’accompagnement social\nUn nouveau dispositif a été annoncé pour la ville de Marseille, destiné à proposer un temps de bien‑être aux habitants les plus démunis. Il s’inscrit dans la continuité des actions locales visant à lutter contre l’exclusion sociale en offrant des activités de détente, de soins ou d’accompagnement psychologique. Aucun détail sur le lieu exact n’a été communiqué, mais l’initiative s’adresse aux publics en difficulté économique ou sociale.\n\n## Dates, horaires et modalités de participation\nLes informations concernant la date, les horaires d’ouverture et les éventuels tarifs restent à confirmer. Les organisateurs indiquent que ces éléments seront précisés « si tout se passe bien », laissant entendre que la mise en œuvre dépendra de conditions logistiques ou de financement. En attendant, les habitants sont invités à se tenir informés via les canaux habituels de la mairie ou des associations partenaires.\n\n## Consignes pratiques pour les habitants\nDans l’attente de précisions, les résidents souhaitant profiter de ce moment de bien‑être sont encouragés à se rapprocher des services sociaux de la ville. Le numéro d’information de la mairie, disponible sur le site officiel, pourra fournir les dernières mises à jour et indiquer les éventuelles démarches à suivre pour s’inscrire. En cas de perturbation éventuelle des transports ou de la circulation autour du lieu de l’événement, les autorités locales publieront les déviations nécessaires.\n\n## Contexte local et perspectives\nMarseille a régulièrement mis en place des actions similaires, notamment des journées de distribution de repas, des ateliers de santé et des espaces de repos temporaires dans les quartiers prioritaires. Cette nouvelle initiative s’inscrit dans une dynamique de renforcement du tissu social, en cherchant à réduire le sentiment d’isolement des personnes les plus vulnérables. Les partenaires publics et associatifs restent vigilants quant à la pérennité de l’action, qui pourrait être reconduite si les retours sont positifs.\n\nEn résumé, un moment de bien‑être destiné aux plus démunis est prévu à Marseille, avec des détails à venir sur la date, les horaires et les tarifs. Les habitants sont invités à suivre les annonces officielles et à contacter la mairie pour toute question pratique.",
+  "mots_cles": [
+    "Marseille",
+    "bien‑être",
+    "précarité",
+    "action sociale",
+    "événement"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-18T09:03:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Marseille_Port.jpg/1280px-Marseille_Port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Emir GEÇİR",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Port.jpg",
+    "legende": "A sidewalk in Marseille, near the port. A walking on the left, group of people walking far away in the middle, person riding a scooter on the right. The sidewalk has trees and street lamps.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Port.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Marseille : un moment de bien-être pour les plus démunis",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1luTjBZTGtBV2c1cWduT29CQWlsMjltVnFWSm8yNzZhdldSMlpROUpKMWF2dTA4bkxXVFZXWmhMUFlLQjYtdFA2bDNNeDVSVFBiNHItN05rVnpNWS12ZUoxRFp6SWtVTk5jcWJScUxScS1VLUhHYjVqdmxkSFZmb19pMlZXbVM4a2tUUDY3SkEydGJxMHlzdDJWeThBOFZNNml3ak05cG9KR1FDWUMyWnpsa2pKQkZHa2dOTmxzMGt0ZlRqZ0ZmekVyWkU2elpQZjhZOGlFajRrLTVkUUpSZ3N3?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Oui ! ( si tout se passe bien...) Marseille : date, horaires, tarifs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmNWcEZ4VjlwMWhjbGZkNmJwY2pJZC1SQVNvS3pKR1BqUXMtNTAyVlFCSEZFZmpfU3UxMUZGUk1NUkxfUU96ZzN2X0EwZ3p5Ykxjb1lUMnFhZGRFdnNLWHlGSE5uRnhwZTBWU3VaZTZ4ajhZdTRiWWk2NDF1eUxXZQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
