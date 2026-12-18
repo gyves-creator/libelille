@@ -1,0 +1,38 @@
+{
+  "slug": "deraillement-d-un-train-d-essai-sur-la-ligne-paris-toulouse-200-km-de-voies-endo",
+  "titre": "Déraillement d'un train d'essai sur la ligne Paris‑Toulouse : 200 km de voies endommagés",
+  "chapeau": "Un train d'essai a déraillé sur la ligne Paris‑Toulouse, entraînant la détérioration d'environ deux cents kilomètres de voies. La SNCF a présenté ses excuses et a annoncé le lancement des travaux de remise en état.",
+  "corps": "## Un incident majeur sur la ligne Paris‑Toulouse\nUn train d'essai a quitté les rails sur la ligne reliant Paris à Toulouse, occasionnant des dommages estimés à deux cents kilomètres de voie ferrée. L'événement, survenu le 18 décembre 2026, a immédiatement mobilisé les équipes de la SNCF, qui ont confirmé l'ampleur des réparations nécessaires.\n\n## Réactions de la SNCF et mesures prises\nLa compagnie ferroviaire a publié des excuses publiques, précisant que la sécurité des usagers demeure sa priorité. Elle a indiqué que des travaux de remise en état seraient entrepris sans délai afin de rétablir la circulation normale. Aucun détail supplémentaire n’a été communiqué sur les causes techniques du déraillement ni sur le nombre de personnes impliquées.\n\n## Conséquences pour les usagers et recommandations pratiques\nBien que l'ampleur des dégâts suggère une interruption prolongée du trafic sur la portion concernée, aucune information officielle n’a encore été diffusée concernant les horaires ou les itinéraires alternatifs. Les voyageurs sont donc invités à consulter les sites et applications de la SNCF pour vérifier l’état des services avant tout déplacement. En cas de besoin, le service d’information téléphonique de la SNCF reste disponible pour répondre aux questions relatives aux perturbations éventuelles.\n\n## Contexte de la ligne Paris‑Toulouse\nLa ligne Paris‑Toulouse constitue un axe stratégique du réseau ferroviaire français, assurant des liaisons rapides entre la capitale et le sud-ouest du pays. Elle est utilisée tant par des services de trains à grande vitesse que par des trains régionaux et de fret. Un incident de cette envergure affecte donc potentiellement un large éventail d’usagers, d’où l’importance d’une remise en service rapide.\n\nLes autorités ferroviaires poursuivent leurs investigations pour déterminer les circonstances exactes du déraillement. En attendant les conclusions, la SNCF continue de travailler à la réhabilitation des voies afin de limiter les désagréments pour les voyageurs.",
+  "mots_cles": [
+    "déraillement",
+    "SNCF",
+    "ligne Paris‑Toulouse",
+    "voies ferrées",
+    "réparations"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-18T08:33:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/SNCF_B81500_Gap_-_Veynes-Devoluy.jpg/1280px-SNCF_B81500_Gap_-_Veynes-Devoluy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kabelleger / David Gubler",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SNCF_B81500_Gap_-_Veynes-Devoluy.jpg",
+    "legende": "Three SNCF B81500/Bombardier AGC (Autorail à Grande Capacité) are on their way probably from Briançon to Grenoble. Pictured between Gap (background on the right) and Veynes-Devoluy in the French Alps.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:SNCF B81500 Gap - Veynes-Devoluy.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le HuffPost",
+      "titre": "Des dégâts sur 200 kilomètres : les excuses de la SNCF après un déraillement sur le Paris-Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLVpCUXp4Tm83R2laSUNEdWgtdXN3ZVczTlAybjhaWnB2NnJ3VWVrdDFGSHlBcWc1Q3FQZ0ZzZzFrN18tV0w5OEFXWGhyZnVTNWxQdkRTUi1yMGZ1MnFhcFNvNVhMS3k5a045M1NUQTZLb0FoSEVMaF95M05TOGNINW1hZEYybWhENGNiLXlJRUlhRjF1eVg5Ym13QXFUTGdHb0RLNV84QnNmLVNERWxGa012ckV6NE95dnBFbXNfSXk4UkVvME43X21aT3l1NnpFNVNVTFA0UU1hcTJhWUdLaXAweU9EYjZS?oc=5"
+    },
+    {
+      "media": "TF1 Info",
+      "titre": "Ligne Paris-Toulouse : le déraillement d'un train d'essai a endommagé 200 km de voies",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0pWcVlJSS13TGxJeFQxYVhGVnhVM3YwbHlEZ2tpNU12dFFxNTJDcGpDcUpPOUREU29tU19xWURqazZabG16WmRwWlVwOEVvWWFIM3BtUmhaOHR1Rm9UcjBLSW9NcE0tc3pzSUp0X2xBSDFTVjlsNzVpUmlwNFh1VExzN0YwdW01MnQyWFZfeU1CdEhOS01MTGtIT093Y09kRjZrc3NXZlBENlBKQ3RxUk9zMTNuRTNiM3I5ZzhZNHhjX3NRWGNxRVJn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
