@@ -1,0 +1,38 @@
+{
+  "slug": "cinq-interpellations-a-montpellier-lors-d-une-mobilisation-du-19-decembre",
+  "titre": "Cinq interpellations à Montpellier lors d’une mobilisation du 19 décembre",
+  "chapeau": "Ce samedi 19 décembre, la police a interpellé cinq personnes près de la préfecture de Montpellier, alors qu’elle patrouillait le centre‑ville. Les autorités ont renforcé la surveillance pour empêcher tout rassemblement dans la zone.",
+  "corps": "## Interpellations et dispositif de police\n\nAux alentours de la préfecture, au cœur du centre‑ville de Montpellier, cinq individus ont été placés en garde à vue samedi matin. L’opération s’inscrit dans un dispositif de surveillance renforcée, la police ayant déployé des unités de terrain pour dissuader tout rassemblement spontané. Les faits se sont déroulés dans le contexte d’un appel diffusé sur Instagram incitant les participants à se retrouver sur la place voisine, appel qui a été rapidement suivi d’une intervention policière.\n\n## Contexte de la mobilisation\n\nCette action s’inscrit dans une série de mobilisations prévues pour la fin d’année, souvent organisées via les réseaux sociaux. Les forces de l’ordre, conscientes du risque de débordement, ont choisi de quadriller le centre‑ville afin de garantir le maintien de l’ordre public. Aucun incident majeur n’a été signalé au moment des faits, et les autorités n’ont pas indiqué de danger immédiat pour les riverains. Elles rappellent toutefois que toute manifestation non déclarée peut entraîner des mesures de prévention, y compris des interpellations.\n\n## Consignes aux habitants et informations pratiques\n\nLes services de police recommandent aux riverains de rester vigilants et d’éviter les zones proches de la préfecture jusqu’à nouvel ordre. En cas de besoin, le numéro d’urgence 17 reste disponible pour signaler tout incident. Les habitants peuvent également consulter le site internet de la mairie de Montpellier ou le service de police municipale pour obtenir les dernières consignes de circulation et les éventuelles déviations routières. Aucun détail supplémentaire n’a été fourni quant aux motifs des interpellations, qui font l’objet d’une enquête en cours.\n\nLes autorités soulignent que la sécurité du public demeure la priorité et invitent les citoyens à coopérer avec les forces de l’ordre en respectant les consignes de déplacement et en signalant toute activité suspecte.",
+  "mots_cles": [
+    "Montpellier",
+    "interpellations",
+    "police",
+    "mobilisation",
+    "préfecture"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-19T13:33:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%28MONTPELLIER%2CFR84%29_%2814916419846%29.jpg/1280px-%28MONTPELLIER%2CFR84%29_%2814916419846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "jean-louis Zimmermann from Orange, FRANCE",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(MONTPELLIER,FR84)_(14916419846).jpg",
+    "legende": "(MONTPELLIER,FR84)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:(MONTPELLIER,FR84) (14916419846).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Mobilisation du 19 décembre à Montpellier : déjà cinq interpellations alors que la police quadrille un centre-ville sous haute surveillance",
+      "url": "https://www.midilibre.fr/2026/12/19/mobilisation-du-19-decembre-a-montpellier-deja-cinq-interpellations-alors-que-la-police-quadrille-un-centre-ville-sous-haute-surveillance-13711750.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Mobilisation du 19 décembre à Montpellier : déjà cinq interpellations alors que la police quadrille un centre-ville sous haute surveillance",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQczhEWkdhaXdEamtFVlQxZHR4emZKTHVNekZNUC1nNFl0dUtGVl9CNmo1WXFWcUdEZC1qclRWMGN4M0k5bGd0QnNvbWtGcmVzQ1ZBbFFoMUkxSGxNcE5SQ201X2xKb0JDbW5xVkZIcEZZbGRoYko3aGpkNmg1NlFLY1FZYW9oeldzZGs1d3YxTjBEWnBZMjNERk9OVWY2d0RpXzZqSExlLVdhZi16YlNNdDRBUXdudWFFUXlvYVFXQWV1NlJ6RzJpTkJJVnl6WGkxU2NXbzZjTjA1cFNwUlpNTDB4R19OTkFFVFREWEk4OGJfNWVUa2V1UHVyb2M2WVhTQ1pzX3hvak9zckxFYmtuNExBYlU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
