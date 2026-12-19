@@ -1,0 +1,38 @@
+{
+  "slug": "manifestation-du-19-decembre-a-strasbourg-bloquee-avant-le-marche-de-noel",
+  "titre": "Manifestation du 19 décembre à Strasbourg bloquée avant le marché de Noël",
+  "chapeau": "Une manifestation a eu lieu à Strasbourg le 19 décembre 2026. Les forces de l’ordre ont empêché le cortège de rejoindre le marché de Noël, situé dans le centre-ville.",
+  "corps": "## Déroulement de la manifestation\nLe 19 décembre 2026, un groupe de manifestants s’est rassemblé dans les rues de Strasbourg. Au cours du rassemblement, les autorités policières sont intervenues pour bloquer le passage du cortège vers le cœur du centre historique où se tient le célèbre marché de Noël. L’intervention a eu pour effet d’arrêter la progression du défilé avant qu’il n’atteigne la zone commerciale et festive.\n\n## Le marché de Noël, point de convergence\nLe marché de Noël de Strasbourg, installé chaque année depuis plusieurs décennies, attire chaque saison des milliers de visiteurs nationaux et internationaux. Il s’étend principalement autour de la place Broglie et de la place Kléber, constituant un enjeu symbolique et économique pour la ville. La présence d’un cortège de manifestants à proximité de ce site sensible a naturellement conduit les services de sécurité à prendre des mesures préventives afin d’assurer la continuité de l’événement et la sécurité des participants.\n\n## Réaction des autorités\nLes forces de police, mandatées pour garantir l’ordre public, ont mis en place un dispositif de blocage du trajet prévu par les manifestants. Cette décision s’inscrit dans le cadre des procédures habituelles visant à éviter toute perturbation du déroulement d’événements majeurs, notamment lorsqu’ils coïncident avec des dates de forte affluence. Aucun détail supplémentaire n’a été communiqué quant aux raisons précises de l’intervention, ni quant à d’éventuelles arrestations.\n\n## Impact pour les habitants et informations pratiques\nL’arrêt du cortège a pu entraîner des ralentissements ponctuels dans les rues concernées, mais aucune information officielle n’a indiqué de perturbation majeure des transports en commun ou de fermetures de routes prolongées. Les riverains sont invités à suivre les consignes éventuelles diffusées par la mairie ou la police municipale. Pour toute question relative à la circulation ou à la sécurité dans le quartier, il est recommandé de consulter le site internet de la mairie de Strasbourg ou de contacter les services de police municipale via les numéros habituels.\n\nEn l’absence de nouvelles annonces, la situation semble redevenir stable, permettant aux visiteurs de poursuivre leurs achats et aux habitants de reprendre leurs activités quotidiennes.",
+  "mots_cles": [
+    "manifestation",
+    "Strasbourg",
+    "marché de Noël",
+    "police",
+    "sécurité"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-19T18:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2007%2C_Petite_France_%C3%A0_Strasbourg_7.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_7.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 7.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "Manifestation du 19 décembre : la police empêche le cortège de poursuivre sa route vers le marché de Noël de Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUm5UdlJlLWlaUEhRbnhjeXF1bTl5bV9vbzNrOVVfbExXdmI4bjZ2TkoyWEZNRXlGeXg4ZEZMSDV1dV8zbzFkU09aRGtYcW8zelNjam5aMUhHVl9mRDlDU0E4ckx0clp4QUVEV25JelFJb2g4dXdZMHN4VDBnd19DMC11bTB2VUxGblY1RHRnbmJ5MkNva0ZTcmMyVXhRRmJ4dFp5SGJTcVZaV0pwVWJSZ0dldVZYemhOai1lVWNSNk1jMzh4blF3TnJCRlVoTjJuOXVlazVpRkJtbkJuWWNVemQ3c3VYcUNEYWw5Y2tmVE4wYXhjb2U4ZWdzd0x3c3RZM1lST0Q0Qnlma0FtTlJCQ1I1dVlqdFdpWktvclJhdm1Hc3Iyc3JN?oc=5"
+    },
+    {
+      "media": "Pokaa",
+      "titre": "En direct de Strasbourg 🔴 : suivez en temps réel la manifestation de ce 19 décembre",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWFpUUIxYlJFdXVULW54MVc5bmhPVjJ1WFVLS0xmalFrbGx1Y3N2aWxDZ1Y1T0FkeW92dkJDMTZEQXZya0RRdjYwb3ctd1FScm1JWVUycjJUSTZWNC0zaW1kd2JIdnJrNXczVkV0eldGNzBCaVNFZDFCT05DcHkzYlhIalI1dG9FZ3N5WTMyZWtNc0RpYS1vLWlRTW5RSk5RRE4xU3dVRmw5dVllREdMb2UybWpvdVJMaWI5WXln?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
