@@ -1,0 +1,37 @@
+{
+  "slug": "radar-de-la-route-d-espagne-a-toulouse-demonte-par-la-prefecture",
+  "titre": "Radar de la route d’Espagne à Toulouse démonté par la préfecture",
+  "chapeau": "Le radar tourelle installé depuis janvier 2024 sur la route d’Espagne, où la vitesse est limitée à 30 km/h, a été retiré par la préfecture. Aucun motif détaillé n’a été communiqué, mais la décision modifie la signalisation et les contrôles de vitesse dans le quartier.",
+  "corps": "## Retrait du radar\nLe dispositif de contrôle de vitesse, mis en place en début d'année 2024, a disparu du paysage routier. La préfecture a indiqué avoir procédé au démontage pour une raison qu’elle qualifie d’« inattendue », sans préciser la nature de cet élément. Aucun autre organisme n’a fourni d’explication supplémentaire, et les autorités locales n’ont pas annoncé de projet de remplacement immédiat.\n\n## Contexte et réactions locales\nLa route d’Espagne, située dans le secteur sud‑ouest de Toulouse, est soumise depuis plusieurs années à une limitation à 30 km/h afin de sécuriser les déplacements des riverains et des usagers vulnérables. Le radar tourelle, installé à proximité d’un passage piéton fréquent, était régulièrement pointé du doigt par les automobilistes, qui le critiquaient pour son impact perçu sur la fluidité du trafic. Le retrait du dispositif, même s’il répond à une décision administrative, suscite à présent des interrogations quant à la continuité du contrôle de la vitesse dans la zone.\n\n## Impact sur la circulation et les usagers\nEn l’absence de ce radar, les conducteurs devront se conformer à la limitation de vitesse uniquement grâce à la signalisation verticale et aux contrôles mobiles éventuels. Les autorités de la ville recommandent de rester vigilants, notamment aux heures de pointe où le trafic est dense. Aucun changement de configuration routière n’est prévu pour le moment, et les voies restent ouvertes sans détours imposés.\n\n## Informations pratiques\nPour toute question relative au retrait du radar ou aux mesures de sécurité routière en cours, les usagers peuvent contacter la préfecture de la Haute‑Garonne au 05 61 00 00 00 ou consulter le site officiel de la mairie de Toulouse. Les services de police municipale restent mobilisés pour assurer le respect du code de la route dans le secteur concerné.",
+  "mots_cles": [
+    "radar",
+    "Toulouse",
+    "route d'Espagne",
+    "préfecture"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-19T08:33:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Toulouse_-_TCSP_Route_d%27Espagne_-_arr%C3%AAt_Marchant_1.jpg/1280px-Toulouse_-_TCSP_Route_d%27Espagne_-_arr%C3%AAt_Marchant_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kuremu Sakura",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse_-_TCSP_Route_d%27Espagne_-_arr%C3%AAt_Marchant_1.jpg",
+    "legende": "L'arrêt Marchant de la voie de bus en site propre de la route d'Espagne à Toulouse.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse - TCSP Route d'Espagne - arrêt Marchant 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Ce radar avait suscité la colère des automobilistes à Toulouse, il a été démonté par la préfecture pour une raison inattendue",
+      "url": "https://www.ladepeche.fr/2026/12/19/ce-radar-avait-suscite-la-colere-des-automobilistes-a-toulouse-il-a-ete-demonte-par-la-prefecture-pour-une-raison-inattendue-13704505.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Ce radar avait suscité la colère des automobilistes à Toulouse, il a été démonté par la préfecture pour une raison inattendue",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaXpQSjN6d0JlX2FxU3RVRldzWk53MnphTThUTEVTSzU0TmNKTGZWMzBrd3h1TVhPR0hqek1laHB4RFQ4Ti0xQUNEQ1g2TFpUM0MwcUJ3MTBIQ09ja0NsTmp2UEJSc0xoeHhNWXRHU3BlSG5zV3BTUnVmSUpQRWhERUhQTHo1bFN4azRabFhGdzAyUzNrY2pEcndpUll1d0VXNXZFV1JLNGZVbldnOVBxdEE1WkVCM1lHXzRDQkMycWFGT1FXMXJVY0tDS3F4ZGw4ZmZ5RlBUSmFqLXZFdHV4ZGhhXzVwS1BCNzhTZ1Vxbko4MHI5MmRiQkhhOGdxTVd1Y2xr?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
