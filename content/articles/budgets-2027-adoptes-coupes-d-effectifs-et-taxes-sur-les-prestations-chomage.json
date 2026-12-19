@@ -1,0 +1,38 @@
+{
+  "slug": "budgets-2027-adoptes-coupes-d-effectifs-et-taxes-sur-les-prestations-chomage",
+  "titre": "Budgets 2027 adoptés : coupes d'effectifs et taxes sur les prestations chômage",
+  "chapeau": "Les projets de loi de finances pour 2027 ont été définitivement adoptés le 18 décembre. Ils prévoient notamment une réduction des effectifs au ministère du Travail et à France Travail, ainsi qu'une hausse de la fiscalité appliquée aux allocations chômage et aux indemnités de rupture.",
+  "corps": "## Adoption des budgets 2027\nLes budgets de l’État et de la Sécurité sociale pour l’exercice 2027 ont été validés le vendredi 18 décembre, après le vote final au Parlement. Cette adoption met un terme au « marathon budgétaire » qui avait mobilisé les différents acteurs institutionnels depuis plusieurs mois. Le texte a été adopté dans un contexte de débats intenses, ponctués de motions de censure déposées par la gauche, qui ont toutefois été rejetées avant le vote final.\n\n## Réduction des effectifs dans les services de l’emploi\nParmi les mesures phares du texte, on retrouve une réduction significative des effectifs au sein du ministère du Travail ainsi qu’au sein de France Travail, l’organisme public chargé de la mise en œuvre des politiques de l’emploi. Cette décision s’inscrit dans une logique de rationalisation des dépenses publiques, visant à alléger le poids budgétaire de ces structures tout en maintenant leurs missions essentielles.\n\n## Fiscalité renforcée sur les prestations liées à l’emploi\nLe nouveau cadre budgétaire introduit également une hausse de la taxation appliquée aux allocations chômage, aux indemnités de rupture conventionnelle, aux indemnités de licenciement et aux indemnités journalières versées en cas d’arrêt de travail. L’objectif déclaré est de contribuer à la consolidation des finances de la Sécurité sociale, tout en incitant à un retour plus rapide sur le marché du travail. Aucun détail quant au taux exact ou aux modalités de mise en œuvre n’a été communiqué dans les textes adoptés.\n\n## Perspectives et suivi\nCes mesures, combinant réduction de personnel et renforcement fiscal, seront mises en œuvre dès le début de l’exercice 2027. Le suivi de leur impact sur le taux de chômage, sur la dynamique de l’emploi et sur les finances publiques sera assuré par les autorités compétentes, qui publieront des rapports d’évaluation au fur et à mesure de l’avancement de l’année budgétaire.",
+  "mots_cles": [
+    "budget 2027",
+    "emploi",
+    "taxation",
+    "France Travail",
+    "ministère du travail"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-19T11:33:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/France_Travail_Nantes_Malakoff.jpg/1280px-France_Travail_Nantes_Malakoff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kalepom",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:France_Travail_Nantes_Malakoff.jpg",
+    "legende": "France Travail Nantes Malakoff",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:France Travail Nantes Malakoff.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés",
+      "url": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
