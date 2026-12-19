@@ -1,0 +1,33 @@
+{
+  "slug": "justice-ordonne-le-blocage-du-site-de-piratage-bookys",
+  "titre": "Justice ordonne le blocage du site de piratage Bookys",
+  "chapeau": "Un tribunal a décrété la mise hors ligne du site Bookys, accusé de diffuser massivement des contenus protégés. La décision vise à stopper le téléchargement gratuit d'œuvres de la presse et de la littérature, jugé illégal par les acteurs du secteur.",
+  "corps": "## Contexte juridique\nLe blocage de Bookys s’inscrit dans le cadre de la législation française sur le droit d’auteur, qui protège les œuvres littéraires, journalistiques et artistiques contre toute diffusion non autorisée. Les juridictions peuvent ordonner la suspension d’un site internet lorsqu’il est établi que celui‑ci facilite la mise à disposition illégale d’œuvres protégées. Cette mesure vise à empêcher la reproduction et la diffusion non consenties, conformément aux dispositions du Code de la propriété intellectuelle.\n\n## Fonctionnement du site et réactions du secteur\nBookys proposait des liens de téléchargement gratuits vers des articles de presse et des livres, permettant ainsi à tout internaute d’accéder à des contenus sans passer par les canaux légitimes. Les professionnels du secteur de l’édition et de la presse ont qualifié cette activité de « piratage massif d’œuvres protégées », soulignant l’impact économique négatif pour les créateurs et les éditeurs. Aucun représentant n’a été cité directement dans les informations disponibles, mais le consensus des acteurs du marché indique une opposition forte à ce type de diffusion.\n\n## Implications de la décision\nLa mise en demeure de la justice entraîne la désactivation du nom de domaine et l’interruption de l’accès aux services proposés par Bookys. Cette action constitue un signal fort aux plateformes similaires, rappelant les obligations légales en matière de respect du droit d’auteur. Elle pourrait également encourager d’autres titulaires de droits à recourir à des procédures judiciaires pour protéger leurs œuvres. Toutefois, l’efficacité du blocage dépendra de la capacité des autorités à empêcher la réapparition du site sous d’autres adresses ou via des réseaux de contournement.\n\n## Perspectives futures\nLe phénomène de piratage en ligne reste un défi récurrent pour les législateurs et les acteurs culturels. Les décisions de justice comme celle-ci illustrent la volonté d’appliquer les cadres juridiques existants, mais elles s’inscrivent également dans un débat plus large sur la régulation d’Internet et la protection des contenus numériques. Le suivi de l’évolution de Bookys et de sites analogues permettra d’évaluer l’impact réel de ces mesures sur la réduction du piratage et sur les pratiques de consommation des œuvres culturelles.",
+  "mots_cles": [
+    "piratage",
+    "droit d'auteur",
+    "site Bookys",
+    "justice",
+    "presse"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-19T17:33:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20221127_-_C%C3%A9ret_-_Tech_3.jpg/1280px-20221127_-_C%C3%A9ret_-_Tech_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fabricio Cardenas",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20221127_-_C%C3%A9ret_-_Tech_3.jpg",
+    "legende": "Le Tech à Céret fin novembre.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:20221127 - Céret - Tech 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "La justice ordonne le blocage du site de piratage de presse et de livres Bookys",
+      "url": "https://www.franceinfo.fr/culture/la-justice-ordonne-le-blocage-du-site-de-piratage-de-presse-et-de-livres-bookys_8336718.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
