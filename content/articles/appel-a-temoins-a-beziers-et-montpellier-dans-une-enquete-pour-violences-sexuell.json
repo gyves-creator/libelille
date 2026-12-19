@@ -1,0 +1,38 @@
+{
+  "slug": "appel-a-temoins-a-beziers-et-montpellier-dans-une-enquete-pour-violences-sexuell",
+  "titre": "Appel à témoins à Béziers et Montpellier dans une enquête pour violences sexuelles présumées",
+  "chapeau": "Le parquet de Béziers a lancé un appel à témoins concernant des faits de violences sexuelles présumées sur des mineurs commis à Béziers entre 2014 et 2022 et à Montpellier entre 1993 et 1998. Le prêtre identifié sous le prénom Xavier a été suspendu de tout ministère en attendant les suites de l’enquête.",
+  "corps": "## Un appel à témoins étendu à deux villes\nLe parquet de Béziers a officiellement ouvert une enquête sur des faits de violences sexuelles présumées impliquant des mineurs, avec des faits remontant à deux périodes distinctes : à Béziers entre 2014 et 2022, et à Montpellier entre 1993 et 1998. Les autorités judiciaires sollicitent toute personne susceptible d’avoir été témoin, d’avoir entendu des propos ou de détenir des éléments pouvant éclairer les faits. L’appel à témoins est diffusé dans les deux agglomérations, afin de recueillir le maximum d’informations utiles à l’instruction.\n\n## Suspension du prêtre et déroulement de l’enquête\nL’enquête porte notamment sur un membre du clergé, désigné sous le prénom Xavier, qui a été suspendu de tout ministère. Cette suspension a été prononcée immédiatement, conformément aux procédures internes de l’institution religieuse, afin de garantir la neutralité de l’enquête. Aucun jugement n’a encore été rendu, la présomption d’innocence restant applicable. Le parquet de Béziers assure que les investigations se poursuivent tant sur le territoire de Béziers que sur celui de Montpellier, avec la coopération des services de police locaux.\n\n## Consignes pour les habitants\nLes résidents de Béziers et de Montpellier sont invités à signaler toute information pertinente au parquet. Aucun changement immédiat dans la vie quotidienne (routes, transports, services publics) n’est annoncé, mais il est recommandé de rester attentif aux éventuelles sollicitations des forces de l’ordre. Les personnes souhaitant collaborer peuvent contacter le parquet de Béziers, qui précisera les modalités de dépôt de témoignage, notamment par téléphone ou via le site officiel du ministère de la Justice.\n\n## Perspectives et suivi\nL’enquête reste en cours et les autorités ne précisent pas de calendrier pour d’éventuelles suites judiciaires. Le parquet de Béziers continuera à informer le public des évolutions majeures, dans le respect du secret de l’instruction. En attendant, les autorités rappellent l’importance de la coopération citoyenne pour faire avancer les investigations et garantir la protection des mineurs.\n\nPour toute information ou signalement, les habitants peuvent se rapprocher du parquet de Béziers ou consulter le site du ministère de la Justice.",
+  "mots_cles": [
+    "violences sexuelles",
+    "enquête",
+    "Béziers",
+    "Montpellier",
+    "appel à témoins"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-19T14:03:37+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Montpellier%2C_rue_Foch_%2828407241156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "grego1402",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier,_rue_Foch_(28407241156).jpg",
+    "legende": "Rue Foch dans centre historique de Montpellier.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier, rue Foch (28407241156).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Violences sexuelles sur mineur : un appel à témoins lancé à Béziers et Montpellier, un prêtre suspendu de tout ministère",
+      "url": "https://www.midilibre.fr/2026/12/19/violences-sexuelles-sur-mineur-un-appel-a-temoins-lance-a-beziers-et-montpellier-un-pretre-suspendu-de-tout-ministere-13711731.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Violences sexuelles sur mineur : un appel à témoins lancé à Béziers et Montpellier, un prêtre suspendu de tout ministère",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWk5GLUtIcDdCazNHaFcyTk9MNUd3U0R6dERlVmRCdDlvNFU1ZGJJMjZWZ3lPV1dxZWREU3k5eVRaajJVNHF1LTB6c1Y5Y1prbVJwemkyOXFQVlpkWEdybENRVV9Nd3Vtam9SNmJHOFlHX3pZU05jME05VXBYTE5UcHFiVkRVanhzR0g3ZzBWQ3puRzQxTnB5dk9TOUh6SkFjZEV6anR2VFVhRXhqc29YT1BtTnVsWW1qbHEtNXpWOWZHMEVrRTVvR2w2SUNfQzA1TlprR3BjSHB0ZFdEc1BfdnRPbnNwalI0a0c1OHAweHJzVVhzU0lLTmVn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
