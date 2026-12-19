@@ -1,0 +1,38 @@
+{
+  "slug": "greve-des-agents-de-ratp-dev-lyon-la-mobilisation-dans-les-metros-se-poursuit",
+  "titre": "Grève des agents de RATP Dev Lyon : la mobilisation dans les métros se poursuit",
+  "chapeau": "Les conducteurs et personnels du réseau métropolitain de Lyon restent en grève pour revendiquer une revalorisation salariale. Une réunion entre la direction, les syndicats et Sytral n’a pas permis de lever l’impasse, ce qui laisse les usagers dans l’attente d’éventuelles perturbations.",
+  "corps": "## Un mouvement qui perdure\nLes agents de RATP Dev Lyon, responsables de l’exploitation du métro de la métropole, ont prolongé leur arrêt de travail au motif d’une revendication salariale. La grève, déjà en cours depuis plusieurs jours, se poursuit malgré l’organisation d’une rencontre entre la direction du groupe, les représentants syndicaux et l’autorité organisatrice des mobilités, Sytral. À l’issue de cet échange, aucune solution n’a été annoncée, la situation restant bloquée.\n\n## Conséquences pour les habitants\nEn l’absence d’accord, les usagers du réseau métropolitain de transport peuvent s’attendre à des modifications de service, notamment des horaires réduits ou des fréquences allongées. Les autorités de transport conseillent de vérifier régulièrement les informations diffusées par le service clientèle de la TCL (Transports en Commun Lyonnais) et d’envisager des alternatives, comme le bus ou le covoiturage, pour les déplacements essentiels. Aucun détail quant à la portée exacte des perturbations n’a été communiqué, la situation restant évolutive.\n\n## Les démarches entreprises\nLa direction de RATP Dev Lyon a indiqué avoir engagé un dialogue avec les organisations syndicales afin de trouver un compromis. Parallèlement, Sytral, qui assure la coordination des différents modes de transport dans la région, suit de près l’évolution du conflit et reste disponible pour toute mesure d’urgence visant à limiter l’impact sur la mobilité quotidienne. Aucun calendrier précis n’a été donné quant à la reprise normale du service.\n\n## Informations pratiques\nLes usagers sont invités à consulter le site officiel de la TCL ou à appeler le numéro d’information dédié aux perturbations de service pour obtenir les dernières mises à jour. En cas de besoin, le service d’assistance téléphonique de la métropole de Lyon peut également fournir des renseignements complémentaires. Les autorités recommandent de planifier les déplacements à l’avance et de rester attentifs aux annonces officielles.",
+  "mots_cles": [
+    "grève",
+    "métro Lyon",
+    "RATP Dev",
+    "Sytral",
+    "mobilité"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-19T08:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/MPL85_-_Rame_346_-_Gorge_de_Loup.jpg/1280px-MPL85_-_Rame_346_-_Gorge_de_Loup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Florian Fèvre",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MPL85_-_Rame_346_-_Gorge_de_Loup.jpg",
+    "legende": "Rame 346 à la station Gorge du Loup sur la ligne D du métro de Lyon, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MPL85 - Rame 346 - Gorge de Loup.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. TCL : pourquoi la grève se poursuit dans les métros, et pourquoi ça risque de durer",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDVDMXNUQzdkeWdITWxQckxSbXBRMlFCRVBOWERUNHlieElDTkVxTDZEWXJKak1Sb2otZS0yWF9ETGhjWGs2STlVSllPT0tZcmdmd2F2eURjSjJjLTU4Y0ZGMlBxaldNdlBuQ2xqYXlmMlF6dmRSb3ZXSS1CV2s4Q1VLSi1LYmVsLWZFYzlSeGpiWmpadWRyUTNkS0NlQ0tHUjIxOTlMQS0xemFoeWU3YmFDODFfcVFpWVlleUZVY2NfbGxt?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Métropole de Lyon. TCL : pourquoi la grève se poursuit dans les métros, et pourquoi ça risque de durer",
+      "url": "https://www.leprogres.fr/transport/2026/12/20/tcl-pourquoi-la-greve-se-poursuit-dans-les-metros-et-pourquoi-ca-risque-de-durer"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
