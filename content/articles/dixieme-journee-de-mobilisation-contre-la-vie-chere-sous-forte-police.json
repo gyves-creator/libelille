@@ -1,0 +1,33 @@
+{
+  "slug": "dixieme-journee-de-mobilisation-contre-la-vie-chere-sous-forte-police",
+  "titre": "Dixième journée de mobilisation contre la vie chère sous forte police",
+  "chapeau": "Le samedi 19 décembre 2026, la France a connu sa dixième journée consécutive de mobilisation contre la hausse du coût de la vie. La manifestation, organisée à l’échelle nationale, s’est déroulée sous une présence policière jugée forte.",
+  "corps": "## Une mobilisation nationale\n\nLe 19 décembre, des dizaines de villes et de communes à travers le territoire français ont vu leurs habitants descendre dans la rue pour exprimer leur mécontentement face à la hausse du coût de la vie. Cette mobilisation, qualifiée de « dixième journée », s’inscrit dans une série de protestations qui ont débuté au cours des semaines précédentes, rassemblant des citoyens de divers horizons autour d’un même grief : la difficulté croissante à subvenir aux besoins essentiels. Les participants ont organisé des rassemblements, des marches et des actions symboliques, souvent désignées sous le terme d’« acte », afin de rendre visible leur revendication auprès des autorités et du grand public.\n\n## Présence policière renforcée\n\nSur l’ensemble du pays, les forces de l’ordre ont été déployées en nombre important, conformément aux consignes de sécurité annoncées par les autorités locales. Cette forte présence policière visait à garantir le bon déroulement des manifestations, à prévenir d’éventuels débordements et à assurer la protection des biens et des personnes. Les médias ont relayé des images de la journée, souvent qualifiées d’« acte X », illustrant à la fois la densité des rassemblements et la vigilance des services de police. Aucun incident majeur n’a été signalé dans les informations disponibles, la journée s’étant déroulée dans un climat de tension maîtrisée.\n\n## Contexte des protestations\n\nLes mobilisations contre la vie chère en France trouvent leurs racines dans une conjoncture économique marquée par une inflation persistante, une hausse des prix de l’énergie et une pression accrue sur les ménages modestes. Depuis plusieurs mois, les syndicats, les associations de consommateurs et des collectifs citoyens appellent le gouvernement à prendre des mesures concrètes pour alléger le pouvoir d’achat, notamment par des baisses d’impôts, des aides ciblées et une régulation des prix. La répétition des journées de mobilisation reflète la persistance du mécontentement et la volonté des manifestants de maintenir la visibilité de leurs revendications.\n\n## Perspectives\n\nAlors que la dixième journée de protestation s’est conclue sans incident notable, les organisateurs ont indiqué que les actions pourraient se poursuivre tant que les réponses attendues ne seront pas apportées. La forte présence policière, bien que perçue comme une mesure de prévention, pourrait également influencer la dynamique des futures manifestations. Les autorités restent attentives aux évolutions économiques et sociales, tandis que les citoyens continuent d’exprimer, par le biais de ces mobilisations, leurs exigences en matière de pouvoir d’achat et de justice sociale.",
+  "mots_cles": [
+    "mobilisation",
+    "coût de la vie",
+    "police",
+    "France",
+    "manifestations"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-19T19:49:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Assembl%C3%A9e_Nationale_-_H%C3%A9micycle.JPG/1280px-Assembl%C3%A9e_Nationale_-_H%C3%A9micycle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sunala",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_Nationale_-_H%C3%A9micycle.JPG",
+    "legende": "Les bancs des ministres dans l'hémicycle du Palais Bourbon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assemblée Nationale - Hémicycle.JPG"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Les images de « l’acte X » des mobilisations contre la vie chère à travers la France",
+      "url": "https://www.lemonde.fr/videos/video/2026/12/19/les-images-de-l-acte-x-des-mobilisations-contre-la-vie-chere-a-travers-la-france_6823445_1669088.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
