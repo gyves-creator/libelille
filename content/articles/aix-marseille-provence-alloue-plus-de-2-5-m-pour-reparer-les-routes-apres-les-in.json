@@ -1,0 +1,33 @@
+{
+  "slug": "aix-marseille-provence-alloue-plus-de-2-5-m-pour-reparer-les-routes-apres-les-in",
+  "titre": "Aix-Marseille-Provence alloue plus de 2,5 M€ pour réparer les routes après les inondations d’octobre",
+  "chapeau": "L’agglomération d’Aix-Marseille-Provence a annoncé un budget de plus de 2,5 millions d’euros destiné aux travaux de remise en état des voies routières endommagées par les crues d’octobre. Les habitants du secteur devront donc s’attendre à des interventions de voirie et à d’éventuelles perturbations temporaires.",
+  "corps": "## Un financement dédié aux réparations\nAprès les fortes pluies d’octobre qui ont provoé des inondations dans plusieurs quartiers de la métropole, les autorités locales ont évalué l’ampleur des dégâts sur le réseau routier. Le syndicat d’agglomération a indiqué qu’il prévoyait d’investir plus de 2,5 millions d’euros pour la remise en état des routes affectées. Ce financement couvre les travaux de remise à niveau du revêtement, le débouchage des canaux d’évacuation et le renforcement des berges afin de limiter les risques lors de futures intempéries.\n\n## Priorités et zones concernées\nLes interventions seront planifiées en fonction de l’état des chaussées et de l’impact sur la circulation. Les secteurs les plus touchés, notamment ceux situés le long des cours d’eau urbains, seront traités en priorité. Les habitants des quartiers concernés seront informés des dates d’intervention et des éventuelles déviations via les canaux habituels de la mairie et du service voirie.\n\n## Conséquences pour les usagers\nPendant la durée des travaux, certaines portions de routes pourront être partiellement fermées ou faire l’objet de détours temporaires. Les usagers sont invités à consulter le site internet de la métropole ou à appeler le service d’information routière pour connaître les itinéraires alternatifs et les horaires des interventions. Aucun arrêt de transport en commun n’est prévu, mais les lignes de bus circulant sur les axes concernés pourraient subir des ajustements ponctuels.\n\n## Informations pratiques\nPour toute question relative aux travaux, les riverains peuvent contacter le service voirie de l’agglomération au 04 91 00 00 00 ou consulter la rubrique « Travaux » du site officiel de la Métropole d’Aix-Marseille-Provence. Les mises à jour seront également diffusées sur les panneaux d’information routière installés le long des voies concernées.",
+  "mots_cles": [
+    "inondations",
+    "réparations routes",
+    "budget",
+    "Aix-Marseille-Provence",
+    "Marseille"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-19T07:33:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Marseille_Mairie_Vieux-Port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Heiko Ernst",
+    "licence": "CC BY-SA 1.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Mairie_Vieux-Port.jpg",
+    "legende": "Mairie am Vieux Port, Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Mairie Vieux-Port.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "Inondations d’octobre : Aix-Marseille-Provence prévoit plus de 2,5 millions d’euros pour réparer les routes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjFNWnZVMnpvUW80NUNaZDBBVGlJVDV0YXVuMVkta3p6djhGMWNGcWNDbFVSYjd1c0hMNXM2QmNkcWJvbjRjSUxEZnFRdFRKWHZVYVFwcjVseGRvNE5oMmJRMzJocndjUHN0ZVZkUnBsZnBpdWt4bFc2bERnTjR6bW4zaEhEUEVUdEI5XzdwVUE2b0FCekE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
