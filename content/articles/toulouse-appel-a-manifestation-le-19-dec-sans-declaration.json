@@ -1,0 +1,38 @@
+{
+  "slug": "toulouse-appel-a-manifestation-le-19-dec-sans-declaration",
+  "titre": "Toulouse : appel à manifestation le 19 déc. sans déclaration",
+  "chapeau": "Des appels à se rassembler circulent dans la ville de Toulouse pour le samedi 19 décembre, dans le cadre du mouvement contre la hausse du coût de la vie. La préfecture n’a enregistré aucune manifestation officielle et a annoncé des mesures de prévention.",
+  "corps": "## Contexte de l’appel à manifester\nDes messages incitant les habitants de Toulouse à se réunir le samedi 19 décembre ont été largement diffusés sur les réseaux et dans certains groupes locaux. Ces mobilisations s’inscrivent dans le cadre plus large du mouvement social qui proteste contre la vie chère. Aucun regroupement n’a toutefois été déclaré auprès de la préfecture, qui n’a reçu aucune demande d’autorisation pour un rassemblement public à cette date.\n\n## Mesures de prévention annoncées\nFace à l’absence de déclaration officielle, les autorités préfectorales ont indiqué qu’elles mettraient en place un périmètre de sécurité afin de prévenir tout débordement. Le dispositif prévoit l’interdiction de l’usage de fumigènes, de pétards, de tout carburant destiné à alimenter des feux, ainsi que le port de cagoules ou de masques pouvant masquer l’identité des participants. Ces restrictions visent à garantir la sécurité publique et à faciliter l’intervention des forces de l’ordre en cas de trouble.\n\n## Conséquences pour les habitants\nLe périmètre de sécurité, dont les limites exactes seront communiquées le jour même, pourrait entraîner des perturbations temporaires de la circulation dans les rues concernées. Les automobilistes sont invités à suivre les éventuelles déviations signalées par la police municipale et à éviter les zones indiquées comme sensibles. Les transports en commun pourraient également être affectés, les usagers étant priés de consulter les sites des compagnies de transport ou les applications mobiles pour connaître les éventuels retards ou modifications d’itinéraires.\n\n## Informations pratiques\nEn cas de besoin, les riverains peuvent contacter le service de police au numéro d’urgence 17 ou se rendre sur le site internet de la préfecture de la Haute‑Garonne pour obtenir les dernières consignes et la cartographie du périmètre de sécurité. Les autorités recommandent de rester vigilants, de ne pas se déplacer inutilement dans les zones concernées et de signaler tout comportement suspect aux forces de l’ordre.\n\nL’ensemble de ces mesures s’inscrit dans la volonté de prévenir tout incident lors d’un rassemblement non autorisé, tout en respectant le droit de manifester dans le cadre légal prévu par la législation française.",
+  "mots_cles": [
+    "Toulouse",
+    "manifestation",
+    "préfecture",
+    "restrictions",
+    "sécurité"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-19T09:03:37+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Toulouse%2C_1928.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Revista argentina Plus Ultra. Agosto de 1928.",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse,_1928.png",
+    "legende": "Toulouse, 1928",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse, 1928.png"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Manifestation du 19 décembre à Toulouse : périmètre, fumigènes, pétards, carburant et cagoules... tout ce qui est interdit ce samedi",
+      "url": "https://www.ladepeche.fr/2026/12/19/manifestation-du-19-decembre-a-toulouse-perimetre-fumigenes-petards-carburant-et-cagoules-tout-ce-qui-est-interdit-ce-samedi-13710926.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Manifestation du 19 décembre à Toulouse : périmètre, fumigènes, pétards, carburant et cagoules... tout ce qui est interdit ce samedi",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVUdSY1JNdnBUeVY0MkxGOTZxTE5ldFBqZnAzRlhacXNONU5kU1hJVmZPT25FNi1GVWU3NFNZb3duUTN1Q2FaUl9naU5aX3NYSHdyZFN4UEl6eXlpclI1akktTExnVFBIS0dDV1NGU1ZLSFh4STJvR2FObFBqMXhrM3d3Ym5IN3RUcS1ZdXBFYzhGel9Cb2M3Q0pINEVnQ1FTX0QzRFh4M0ZSbUc4SWhnUWo4RWZwZGUyaEMzNEltd3NpeUJDRldoOFIwa093RXVfTTdHaVhIcXFneExZdzBITkpYdDZKMnRrdHBDSkFvRGRoZ1lsdy1YTjZXd2c4WnNyOWRz?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
