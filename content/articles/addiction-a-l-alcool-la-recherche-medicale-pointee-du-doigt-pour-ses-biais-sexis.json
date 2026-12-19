@@ -1,0 +1,33 @@
+{
+  "slug": "addiction-a-l-alcool-la-recherche-medicale-pointee-du-doigt-pour-ses-biais-sexis",
+  "titre": "Addiction à l'alcool : la recherche médicale pointée du doigt pour ses biais sexistes",
+  "chapeau": "Un addictologue dénonce que les études sur l'alcool chez les femmes sont considérées comme des anomalies par les revues scientifiques. Il souligne l'absence de traitements adaptés aux femmes, révélant un déséquilibre persistant dans la recherche médicale.",
+  "corps": "## Un constat alarmant dans la recherche sur l'alcool\nDans une tribune publiée récemment, l'addictologue Mickael Naassila met en lumière un problème structurel : les travaux scientifiques portant sur l'addiction à l'alcool chez les femmes sont souvent traités comme des exceptions. Il affirme que « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies », soulignant ainsi la marginalisation de la problématique féminine dans les publications spécialisées.\n\n## Conséquences d'un manque de données spécifiques\nL'absence de recherches ciblées se traduit, selon Naassila, par une pénurie de traitements adaptés aux besoins des femmes. Les protocoles thérapeutiques, développés majoritairement à partir d'études masculines, ne tiennent pas toujours compte des différences physiologiques, hormonales ou sociales qui peuvent influencer la dépendance à l'alcool chez les femmes. Ce déficit de données complique le diagnostic précoce et la prise en charge efficace, augmentant le risque de complications sanitaires.\n\n## Un appel à rééquilibrer la recherche médicale\nL'addictologue invite les institutions de recherche, les comités de lecture et les éditeurs de revues scientifiques à réviser leurs critères d'évaluation afin d'intégrer davantage d'études centrées sur les femmes. Il rappelle que la prise en compte du genre dans la recherche médicale n'est pas une simple question d'équité, mais une nécessité pour développer des traitements réellement efficaces pour l'ensemble de la population.\n\n## Contexte plus large des biais de genre\nLe phénomène signalé s'inscrit dans un débat plus vaste sur les biais de genre dans la recherche biomédicale. Depuis plusieurs décennies, les femmes ont été sous-représentées dans les essais cliniques, ce qui a conduit à des lacunes dans la compréhension des maladies et des réponses aux traitements. Les récentes initiatives internationales visent à corriger ces déséquilibres, mais les observations de Naassila montrent que, dans le domaine de l'addiction à l'alcool, le problème persiste.\n\nEn soulignant ces carences, l'addictologue espère stimuler une prise de conscience et encourager la mise en place de protocoles de recherche plus inclusifs, afin que les futures générations bénéficient de traitements adaptés à leurs spécificités physiologiques et sociales.",
+  "mots_cles": [
+    "addiction alcool",
+    "biais sexistes",
+    "recherche médicale",
+    "traitement femmes",
+    "Mickael Naassila"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-19T17:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Carte_d%27admission_de_Hentsch_%26_Cie_%C3%A0_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale%2C_1864.jpg/1280px-Carte_d%27admission_de_Hentsch_%26_Cie_%C3%A0_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale%2C_1864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LODHcie",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Carte_d%27admission_de_Hentsch_%26_Cie_%C3%A0_la_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale,_1864.jpg",
+    "legende": "Hentsch &amp; Cie is admitted to the Société Générale's first shareholders General Assembly, 1864",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Carte d'admission de Hentsch & Cie à la Société Générale, 1864.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
