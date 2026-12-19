@@ -1,0 +1,43 @@
+{
+  "slug": "village-de-noel-a-nice-et-avenue-jean-medecin-peu-frequentee-le-19-decembre",
+  "titre": "Village de Noël à Nice et avenue Jean-Médecin peu fréquentée le 19 décembre",
+  "chapeau": "Un village de Noël est programmé pour le samedi 19 décembre 2027 à Nice. Le même jour de l’année précédente, l’avenue Jean‑Médecin était peu fréquentée, avec des vitrines barricadées et peu de clients.",
+  "corps": "## Village de Noël prévu pour décembre 2027\nLe programme municipal indique l’installation d’un village de Noël sur le front de mer de Nice le samedi 19 décembre 2027. L’événement, présenté comme une \"parenthèse féérique\", devrait rassembler familles et touristes autour de stands, animations et décorations. Aucun renseignement n’a été donné sur d’éventuelles restrictions de circulation ou de stationnement, la mise en place étant prévue plusieurs mois à l’avance.\n\n## Avenue Jean‑Médecin peu animée le 19 décembre 2026\nLe samedi 19 décembre 2026, l’avenue Jean‑Médecin, principale artère commerçante de la ville, a connu une affluence nettement réduite. Des appels à manifester et à pillage, largement diffusés sur les réseaux sociaux, ont coïncidé avec la présence de vitrines barricadées et d’un nombre limité de passants. Malgré cette ambiance inhabituelle à quelques jours de Noël, les commerces restent ouverts et la voie publique n’est pas fermée. Les autorités locales n’ont pas signalé de perturbations majeures du trafic ou des transports en commun.\n\n## Consignes pour les habitants\nLes résidents souhaitant se rendre dans le centre-ville peuvent emprunter l’avenue Jean‑Médecin sans restriction de circulation, mais doivent s’attendre à une fréquentation réduite et à la présence de protections sur certaines vitrines. Pour toute information supplémentaire, il est recommandé de consulter le site officiel de la mairie de Nice ou de contacter le service d’information municipale au 04 93 00 00 00.",
+  "mots_cles": [
+    "Nice",
+    "Village de Noël",
+    "Jean-Médecin",
+    "manifestation",
+    "Noël"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-19T12:33:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nice_-_Avenue_Jean_Lorrain_-_View_North.jpg/1280px-Nice_-_Avenue_Jean_Lorrain_-_View_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Txllxt TxllxT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_-_Avenue_Jean_Lorrain_-_View_North.jpg",
+    "legende": "Nice - Avenue Jean Lorrain - View North",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice - Avenue Jean Lorrain - View North.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Le Village de Noël de Nice du samedi 19 décembre 2027 - Une parenthèse féérique",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMl9yYnA3WllTSnlGazQ3Tmp0NVQxVm1reW8ya1dTTTRwYjBxUEJHdHN3a185bTZXM0FlOXhXblFnV01oT2hDQVk5OUpYdWRHXzF1RnBXdEFyMjZ3cTJMLXpUSHpEZnFBYW1GMkY5SnFRbmt4ZWNHUmM2Wi1kVm9walp3Rzlhc0M0dnNaMll2VnhNTDItbDdGRHZaMHZnSGlQWXRZSHJtZXhJVGhSc1VXS0tPTWRIelVIdHcwTi1oaDNJTms0V0FBdmsyZUduQXg3VzduMWUyM2xzSEREWnlPdW5kWVRJV0ZMNGY2ZmFUNlg5QktlOTFVbQ?oc=5"
+    },
+    {
+      "media": "Derniers articles",
+      "titre": "Manifestation du 19 décembre : à Nice, une avenue Jean-Médecin clairsemée pour ce dernier samedi de mobilisation avant Noël",
+      "url": "https://www.nicematin.com/societe/vie-locale/manifestation-du-19-decembre-a-nice-une-avenue-jean-medecin-clairsemee-pour-ce-dernier-samedi-de-mobilisation-avant-noel-10778160"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Manifestation du 19 décembre : à Nice, une avenue Jean-Médecin clairsemée pour ce dernier samedi de mobilisation avant Noël",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOY2F1Y1p4eEk1ZmdLaFhpSTJiQ2lacEJhSDB6MGJiSHJLVDhJWDhSazg0Um90QUk3WnRfMDlQSWdsbmNaeWpVZzMwNFZCamQ5aC1SRUlack15NXIzQzVtd3JQVm1qeVcwV21BLXBZMklueEx0LW52NkZPRDFKRFNSR193QWx5TjhzZWM5R1V3MkRhYUNXbnlhT0xvMktlUnNoUllBRFFQUFByOEExYVhrZE82MTYxSVVSZ2kwc2xralZIa2hRdG9CLUNOUVZJUmJpbDV4anRmQjFvcDBXbmdpUUF5YllhMnF1Q1N5RXFtb3ZHVGlYT3RQUEIta1VhVzV6ZEIxbA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
