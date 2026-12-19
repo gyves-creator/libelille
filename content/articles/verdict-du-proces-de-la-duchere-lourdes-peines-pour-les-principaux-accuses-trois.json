@@ -1,0 +1,38 @@
+{
+  "slug": "verdict-du-proces-de-la-duchere-lourdes-peines-pour-les-principaux-accuses-trois",
+  "titre": "Verdict du procès de la Duchère : lourdes peines pour les principaux accusés, trois acquittés",
+  "chapeau": "La cour d’assises du Rhône a rendu son verdict après un mois d’audience, condamnant dix personnes dont deux à de longues peines de prison. Trois des prévenus ont été acquittés des faits qui leur étaient reprochés.",
+  "corps": "## Un verdict qui marque la fin d’un long procès\nAprès une série d’audiences s’étalant sur plusieurs semaines, la cour d’assises du Rhône a prononcé ses décisions dans le procès qui a secoué le quartier de la Duchère, à Lyon. Les dix personnes mises en cause ont toutes été jugées, mais les décisions diffèrent selon les accusés. Les deux principaux prévenus, identifiés comme Romain Guiddoum et Lucien Cart, ont écopé de peines de réclusion très lourdes : trente ans de prison pour le premier et dix‑huit ans pour le second. Les autres prévenus ont reçu des peines variables, tandis que trois d’entre eux ont été déclarés non coupables et ont été acquittés.\n\n## Conséquences pour les habitants de la Duchère\nPour les résidents du quartier, le verdict met un terme à plusieurs mois d’incertitude et d’inquiétude. Aucun changement immédiat dans la vie quotidienne n’est annoncé : les voies publiques restent ouvertes, les transports en commun continuent de circuler normalement et aucune consigne de sécurité particulière n’a été émise par les autorités locales. Le jugement, toutefois, rappelle la gravité des faits reprochés et la volonté de la justice de sanctionner les auteurs de crimes graves.\n\n## Le déroulement du procès\nLe dossier a été examiné devant la cour d’assises du Rhône, juridiction compétente pour les affaires les plus graves. Les audiences, qui se sont déroulées pendant un mois, ont permis aux parties de présenter leurs arguments, aux experts d’intervenir et aux victimes de témoigner. Le verdict, rendu le 19 décembre 2026, a été prononcé en présence des avocats, du parquet et des juges. La décision de condamner les deux principaux accusés à des peines de plusieurs décennies reflète l’appréciation de la gravité des infractions constatées.\n\n## Informations pratiques\nLes personnes souhaitant suivre l’évolution de l’affaire ou obtenir davantage de renseignements peuvent consulter le site internet de la cour d’assises du Rhône ou contacter le service d’information judiciaire au numéro indiqué sur le site officiel de la justice. Aucun dispositif de déviation ou de mesure de sécurité particulière n’est en vigueur à ce jour dans le quartier de la Duchère.",
+  "mots_cles": [
+    "La Duchère",
+    "cour d’assises",
+    "condamnations",
+    "Lyon",
+    "verdict"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-19T07:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/La_Duch%C3%A8re_%28Lyon%29_-_MJC_de_la_Duch%C3%A8re_%28ao%C3%BBt_2022%29.jpg/1280px-La_Duch%C3%A8re_%28Lyon%29_-_MJC_de_la_Duch%C3%A8re_%28ao%C3%BBt_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sebleouf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Duch%C3%A8re_(Lyon)_-_MJC_de_la_Duch%C3%A8re_(ao%C3%BBt_2022).jpg",
+    "legende": "MJC de la Duchère, rue des Érables, dans le quartier de La Duchère, à Lyon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Duchère (Lyon) - MJC de la Duchère (août 2022).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUctTWFzNzZCYlBPUzZDS000M1AzOTg0V0RRVzFXTlFkbDgtc1BELXJITWQxYktINVd1QUxkcGk3SzJrTmU4TWpWem13VFZzMEgxa1VmcC1EZjFzdU1QSG5pOHZNV2VtTFJ6RlpKa0hVVTljWDNabGhTZ0pDNUhaeExjVF83YWRab1g1NjkyLUJJNjNNaU41MHRlaGw1X0VCNkVHTThZS3p4ZmQ1eTNCUXd2WHBvY3dGc0xPZ1JFRzJPQkRla1piNkFxTnh4anhoQ280eGhaTktuNjF4dVlYTlRFM3kxdw?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/19/proces-de-la-duchere-des-peines-lourdes-pour-les-principaux-accuses-trois-personnes-acquittees"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
