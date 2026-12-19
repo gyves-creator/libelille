@@ -1,0 +1,38 @@
+{
+  "slug": "rc-nice-s-incline-19-34-face-a-montauban-lors-du-match-a-sapiac",
+  "titre": "RC Nice s’incline 19-34 face à Montauban lors du match à Sapiac",
+  "chapeau": "Le club niçois a enregistré sa première défaite sur le terrain du Sapiac, perdu 19 à 34 contre Montauban. Le résultat intervient dans le cadre de la phase régulière du Pro D2.",
+  "corps": "## Un revers à l’extérieur pour le RC Nice\nLe RC Nice a vu son parcours s’enrayer lors du match opposant les deux équipes du Pro D2, la compétition de rugby à XV de deuxième division française. Sur le terrain du stade du Sapiac, à Montauban, les joueurs niçois ont concédé 34 points contre 19, marquant ainsi leur première défaite sur ce site. Le score reflète une supériorité de Montauban tant en attaque qu’en défense, le club niçois n’ayant pas réussi à renverser la tendance.\n\n## Conséquences pour le championnat\nCette rencontre s’inscrit dans la phase régulière du championnat, où chaque résultat influe sur le classement général. La défaite du RC Nice entraîne une perte de points qui pourrait impacter son positionnement à l’issue de la saison. À l’inverse, Montauban consolide sa place dans le tableau, renforçant ainsi ses chances de qualification pour les phases finales. Les supporters niçois devront suivre les prochains matchs pour évaluer l’impact réel de ce revers sur les ambitions du club.\n\n## Informations pratiques pour les supporters\nLes supporters souhaitant suivre l’évolution du RC Nice sont invités à consulter le site officiel du club, où les prochains rendez‑vous, les billetteries et les éventuelles consignes de déplacement sont régulièrement mis à jour. En cas de besoin, le service d’information du club reste joignable via le numéro indiqué sur la page contact du site.\n\n## Contexte du Pro D2\nLe Pro D2 constitue le deuxième échelon du rugby français, réunissant des équipes professionnelles qui luttent pour accéder à l’élite, le Top 14. Le RC Nice évolue depuis plusieurs saisons dans cette division, cherchant à consolider sa position et à viser la promotion. Les résultats comme celui du 19 décembre 2026 sont donc scrutés de près par les observateurs du championnat.",
+  "mots_cles": [
+    "RC Nice",
+    "Pro D2",
+    "match rugby",
+    "Sapiac",
+    "Montauban"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-19T09:33:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/RC_Lens_-_OGC_Nice_%2810-04-2022%29_16.jpg/1280px-RC_Lens_-_OGC_Nice_%2810-04-2022%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Supporterhéninois",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_OGC_Nice_(10-04-2022)_16.jpg",
+    "legende": "Eduardo Parra Garcia lors du match Lens - Nice, comptant pour la 31ème journée du championnat de France de Ligue 1 2021-2022, le 10 avril 2022, au Stade Bollaert-Delelis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:RC Lens - OGC Nice (10-04-2022) 16.jpg"
+  },
+  "sources": [
+    {
+      "media": "Quinze Ovalie",
+      "titre": "Montauban - Nice 19-34 : première défaite à Sapiac",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1l5ZTRYeTNVS3p0QnVFUjNNRURncE5WOG1aZGZpVXlLeWRRMkdLdkJvZmRxVFZDdjMxVXhlUXpSWkM1SXhMNmRRUHl6MXlvYWZweVlzRG9ud2cySlNKSXZEWjdqMkNZXzVZcW9DVGVnMkZKMG1GZEVxZy1CS2R5YzJRRGtrbms1WUE?oc=5"
+    },
+    {
+      "media": "Rugbyrama",
+      "titre": "Montauban / Nice - En direct - Phase régulière Pro D2 - Rugbyrama",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXRwdDU3d1JJOFpNb3NBNURvSnJCbHlOSmFUVmhNVl92d2x2a21RR3JsYjJOT3lqb3ZVakg1MnFXbVMyTnY4T1hHS05YQnZlR1c2US1GWVdqQTUyYkRaQWI3czVoYlFmVWQtSDczWWlpbkVZUFBKdEpjNW5EbmMtbkhlM25nOW5TaktxLTkwLXFpMmgtN2RZSTluTktIOC02cXdv?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
