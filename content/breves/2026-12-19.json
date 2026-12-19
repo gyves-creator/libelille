@@ -70,5 +70,25 @@
     "titres_sources": [
       "Top 14 : fils d’un ancien Bleu, nouveau Charles Ollivon, sécateur… 5 choses à savoir sur Roméo Bonnard-Martin, le jeune Toulousain qui monte"
     ]
+  },
+  {
+    "titre": "Justice chilienne suspend les activités de la mine Los Bronces",
+    "texte": "Un tribunal chilien a ordonné l’arrêt de la mine Los Bronces, l’une des plus importantes exploitations de cuivre du pays, après un déversement polluant. L’incident a entraîné la fermeture de six usines d’eau potable à cause d’un excès de manganèse, freinant la production locale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-19T20:04:05+00:00",
+    "titres_sources": [
+      "Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde après un déversement polluant",
+      "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant"
+    ]
+  },
+  {
+    "titre": "Mobilisation du 19 décembre impacte le commerce à Paris",
+    "texte": "Le 19 décembre, une mobilisation nationale contre la hausse du coût de la vie a rassemblé des manifestants à Paris et dans plusieurs régions. Les autorités ont déployé 70 000 policiers et gendarmes, tandis que les commerçants parisiens dénoncent une journée totalement gâchée pour le commerce.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-19T20:04:05+00:00",
+    "titres_sources": [
+      "Mobilisation du 19 décembre : \"C'est une journée de commerce complètement gâchée à Paris\", déplore l'Umih",
+      "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre"
+    ]
   }
 ]
