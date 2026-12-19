@@ -1,0 +1,37 @@
+{
+  "slug": "incendie-sur-le-site-seveso-de-safran-en-alsace-cinq-blesses",
+  "titre": "Incendie sur le site Seveso de Safran en Alsace, cinq blessés",
+  "chapeau": "Un incendie s’est déclaré sur le site industriel de Safran, classé Seveso, dans le Bas‑Rhin. L’incendie a été maîtrisé, cinq personnes ont été légèrement blessées et aucune toxicité n’a été détectée dans les fumées.",
+  "corps": "## Déroulement de l’incident\nLe 19 décembre 2026, un feu s’est déclaré dans l’enceinte d’un site industriel de Safran situé en Alsace, dans le département du Bas‑Rhin. Le site bénéficie du classement Seveso, qui désigne les installations présentant des risques majeurs pour la santé et l’environnement. Selon les informations communiquées, l’incendie a rapidement été pris en charge par les services de secours, permettant de le maîtriser dans les heures qui ont suivi. Cinq personnes ont été légèrement blessées lors de l’événement ; elles ont reçu les premiers soins sur place et leurs états ont été jugés non critiques.\n\n## Réaction des autorités\nLors d’une conférence de presse, le directeur de cabinet du préfet du Bas‑Rhin, Cyril Roule, a indiqué que les analyses réalisées à proximité du site n’ont pas mis en évidence de toxicité dans les fumées émises. La préfecture a précisé que les émissions ne présentaient « pas de risque de toxicité ». Ces constats ont été confirmés par les services de santé publique qui ont suivi les victimes et surveillé la qualité de l’air autour du périmètre du site.\n\n## Conséquences environnementales et sanitaires\nLes mesures de confinement et de ventilation mises en œuvre ont limité la propagation des polluants éventuels. Les contrôles effectués immédiatement après l’incendie n’ont relevé aucune concentration anormale de substances dangereuses. Les autorités sanitaires ont donc jugé que l’incident ne présentait pas de danger pour la population avoisinante, ni pour les travailleurs du site, au-delà des blessures légères déjà traitées.\n\n## Contexte du site Seveso et de l’entreprise\nLe classement Seveso, instauré après la catastrophe de Seveso en Italie en 1976, impose des exigences strictes en matière de prévention des accidents majeurs et de gestion des risques. Les sites classés « seuil haut » comme celui de Safran doivent disposer de plans d’urgence détaillés et de systèmes de surveillance renforcés. Safran, groupe industriel spécialisé dans l’aéronautique, la défense et la sécurité, possède plusieurs installations en France, dont celle concernée par l’incident. Le respect des normes Seveso vise à réduire les impacts potentiels sur la santé publique et l’environnement, même si des accidents ponctuels peuvent survenir comme celui-ci.",
+  "mots_cles": [
+    "Safran",
+    "incendie",
+    "Seveso",
+    "Bas-Rhin"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-19T15:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Site_groupe_aeronautique_SAFRAN_Casablanca_route_Nouaceur-Photo_Bertrand_SOUBEYRAND.jpg/1280px-Site_groupe_aeronautique_SAFRAN_Casablanca_route_Nouaceur-Photo_Bertrand_SOUBEYRAND.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bertrand SOUBEYRAND",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Site_groupe_aeronautique_SAFRAN_Casablanca_route_Nouaceur-Photo_Bertrand_SOUBEYRAND.jpg",
+    "legende": "Viewpoint on the entrance to the Safran aerospace group site on Route de Nouaceur in Sidi Maârouf , Casablanca , which hosts engineering activities of the group, on 25/08/2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Site groupe aeronautique SAFRAN Casablanca route Nouaceur-Photo Bertrand SOUBEYRAND.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Un incendie sur un site industriel de Safran en Alsace, classé Seveso, a fait cinq blessés",
+      "url": "https://www.lefigaro.fr/societes/un-incendie-en-cours-sur-un-site-industriel-de-safran-en-alsace-classe-seveso-20261219"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
