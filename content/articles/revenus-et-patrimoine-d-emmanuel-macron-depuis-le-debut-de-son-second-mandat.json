@@ -1,0 +1,38 @@
+{
+  "slug": "revenus-et-patrimoine-d-emmanuel-macron-depuis-le-debut-de-son-second-mandat",
+  "titre": "Revenus et patrimoine d'Emmanuel Macron depuis le début de son second mandat",
+  "chapeau": "Le président de la République a déclaré avoir perçu près de 975 000 € depuis mai 2022, principalement au titre de ses indemnités. Sa situation patrimoniale comprend également deux contrats d’assurance‑vie et la détention d’un bien immobilier via une société civile immobilière.",
+  "corps": "## Revenus déclarés depuis le second mandat\nDepuis le mois de mai 2022, Emmanuel Macron a indiqué que le total de ses revenus s’élevait à environ 975 000 €, la majeure partie provenant des indemnités liées à la fonction présidentielle. Ces indemnités comprennent le traitement de base, les frais de représentation et d’autres avantages liés à l’exercice du mandat.\n\n## Composantes du patrimoine déclaré\nDans la même déclaration de situation patrimoniale, le chef de l’État a précisé la détention de deux contrats d’assurance‑vie. Le montant estimé du rachat de ces contrats s’élève à environ 470 000 €, ce qui constitue une part significative de son actif financier.\n\nPar ailleurs, le président possède un bien immobilier d’une surface de 420 m². Cette propriété est détenue par le biais d’une société civile immobilière (SCI), structure juridique fréquemment utilisée pour la gestion et la transmission de biens immobiliers. Aucun détail supplémentaire n’a été fourni concernant la localisation ou la valeur de ce bien.\n\n## Contexte et cadre légal\nLes déclarations de patrimoine et de situation financière des membres du gouvernement sont obligatoires en France et sont rendues publiques afin d’assurer la transparence. Les revenus d’un président comprennent les indemnités prévues par la loi, qui sont régulièrement révisées. Les contrats d’assurance‑vie et les biens immobiliers détenus via des SCI sont également soumis à déclaration, même si leur valeur exacte n’est pas toujours détaillée dans les communiqués officiels.\n\nCes informations permettent de dresser un tableau global de la situation financière du chef de l’État depuis le début de son second mandat, sans toutefois fournir d’autres précisions sur d’éventuels investissements ou sources de revenus complémentaires.",
+  "mots_cles": [
+    "Emmanuel Macron",
+    "revenus présidentiels",
+    "patrimoine",
+    "assurance-vie",
+    "SCI"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-19T10:33:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Plaque_banc_h%C3%A9micycle_Assembl%C3%A9e_nationale_Marie-Claude_Vaillant-Couturier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Chris93",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_banc_h%C3%A9micycle_Assembl%C3%A9e_nationale_Marie-Claude_Vaillant-Couturier.jpg",
+    "legende": "Plaque commémorative apposée sur le banc autrefois occupé par Marie-Claude Vaillant-Couturier dans l'hémicycle de l'Assemblée nationale.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Plaque banc hémicycle Assemblée nationale Marie-Claude Vaillant-Couturier.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
