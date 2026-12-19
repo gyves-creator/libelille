@@ -1,0 +1,43 @@
+{
+  "slug": "les-bleues-eliminent-la-norvege-et-accedent-a-la-finale-de-l-euro-feminin",
+  "titre": "Les Bleues éliminent la Norvège et accèdent à la finale de l'Euro féminin",
+  "chapeau": "Les Bleues ont remporté une demi-finale époustouflante de l'Euro de handball féminin en battant la Norvège 33-32 après prolongation. Cette victoire leur ouvre l'accès à la finale contre l'Allemagne.",
+  "corps": "## Un affrontement au sommet\nVendredi soir, en Pologne, l'équipe de France de handball féminin a affronté les Norvégiennes, triple championnes d'Europe en titre et détentrices des titres olympique et mondial. Le match s'est soldé par un score de 33-32 en faveur des Françaises, après une période de prolongation. Le suspense a été présent à chaque minute, les deux équipes se livrant un combat intense et sans répit.\n\n## Une performance décisive\nLes joueuses françaises, souvent surnommées les Bleues, ont fait preuve d'une résilience remarquable. Elles ont su maintenir la pression jusqu'au bout, exploitant chaque opportunité pour marquer. La victoire, obtenue à l'issue d'une prolongation (33-32 a.p.), a été qualifiée d'exploit, les Bleues ayant renversé les favorites établies.\n\n## Vers la finale\nEn éliminant la Norvège, les Bleues rejoignent l'Allemagne en finale de l'Euro féminin. Cette rencontre opposera donc la France à l'Allemagne, qui a également franchi la demi-finale. La qualification ouvre la porte à une possible première médaille d'or pour la France dans cette compétition, après plusieurs participations réussies.\n\n## Contexte de la compétition\nL'Euro de handball féminin regroupe les meilleures nations du continent, avec des équipes comme la Norvège, qui détenait les titres européens, olympiques et mondiaux, et la France, qui s'était imposée comme l'une des principales prétendantes ces dernières années. La demi-finale a ainsi confirmé le niveau élevé du tournoi, avec des matchs serrés et des retournements de situation marquants.",
+  "mots_cles": [
+    "handball féminin",
+    "Euro 2026",
+    "France",
+    "Norvège",
+    "finale"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-19T05:03:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/France_women%27s_national_handball_team.JPG/1280px-France_women%27s_national_handball_team.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Delusion23",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:France_women%27s_national_handball_team.JPG",
+    "legende": "France women's national handball team at the Copper Box before a game against Sweden at the 2012 Summer Olympics.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:France women's national handball team.JPG"
+  },
+  "sources": [
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Euro de handball : les Bleues réalisent l'exploit en éliminant la Norvège (33-32), meilleure nation mondiale, et se qualifient pour la finale",
+      "url": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Euro de handball : l’exploit des Bleues, qui font chuter les Norvégiennes en demi-finale",
+      "url": "https://www.lefigaro.fr/sports/handball/euro-de-handball-l-exploit-des-bleues-qui-font-chuter-les-norvegiennes-en-demi-finale-20261218"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "david-lisnard-candidat-a-la-presidentielle-2027-prone-la-concurrence",
+  "titre": "David Lisnard, candidat à la présidentielle 2027, prône la concurrence",
+  "chapeau": "David Lisnard, président de Nouvelle Energie, apparaît comme le principal candidat de droite crédible pour le second tour de la présidentielle 2027. Il défend la concurrence dans les secteurs de l’éducation et de la Sécurité sociale tout en appelant à « reprendre le contrôle » de l’État, position qui, selon la dépêche, pourrait soulever des questions quant au respect de l’État de droit.",
+  "corps": "La présidentielle de 2027 se prépare dans le cadre habituel de la Ve République : un premier tour ouvert à tous les candidats inscrits, suivi, le cas échéant, d’un second tour entre les deux premiers. La campagne s’étend sur plusieurs mois et les électeurs sont invités à se renseigner sur les modalités d’inscription et de vote sur service-public.gouv.fr.\n\n## Position sur la concurrence\n\nDavid Lisnard, à la tête du groupe Nouvelle Energie, a mis en avant la promotion de la concurrence comme principe directeur de son programme. Il propose d’appliquer ce principe aux établissements scolaires ainsi qu’à la Sécurité sociale, estimant que la mise en concurrence améliorerait l’efficacité et la qualité des services publics.\n\n## Ambitions de contrôle de l’État\n\nDans le même temps, le candidat a déclaré vouloir « reprendre le contrôle » de l’État, en s’opposant à ce qu’il qualifie d’« État bureaucratique ». Cette ambition, présentée comme une volonté de renforcer l’ordre, est perçue comme potentiellement conflictuelle avec les garanties de l’État de droit, selon la description de la dépêche.\n\n## Positionnement politique\n\nLes propos tenus par Lisnard le décrivent comme un « populiste intermittent », un « défenseur de l’ordre » et un « pourfendeur des normes ». Cette combinaison de termes indique une posture qui mêle revendications libérales sur le plan économique et appel à un renforcement de l’autorité étatique, sans que le texte ne précise d’autres positions politiques ou programmes détaillés.\n\nLe paysage électoral reste ouvert, chaque candidat devant encore valider son inscription et présenter son programme complet. Les électeurs disposeront d’un large éventail d’informations pour comparer les propositions avant le premier tour prévu en 2027.",
+  "mots_cles": [
+    "David Lisnard",
+    "présidentielle 2027",
+    "concurrence",
+    "État de droit"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-19T05:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg/1280px-Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gaulliste12224456I9",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
+    "legende": "Remise du Prix de l'Enracinement-Simone Weil à David Lisnard par Ferréol Delmas au Sénat",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Remise du Prix de l'Enracinement-Simone Weil à David Lisnard par Ferréol Delmas au Sénat.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
