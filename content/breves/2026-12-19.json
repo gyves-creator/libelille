@@ -126,5 +126,23 @@
     "titres_sources": [
       "Serie A : «On progresse, mais on ne parle pas du titre», assure Mike Maignan"
     ]
+  },
+  {
+    "titre": "Record d'affluence à Chaban-Delmas pour le retour des Girondins",
+    "texte": "Le club a enregistré un nouveau record d'affluence pour une rencontre de Régional 1 lors de son retour à Chaban-Delmas. Ce pic de spectateurs devrait améliorer la visibilité du club et ses recettes.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-19T21:33:35+00:00",
+    "titres_sources": [
+      "Foot : nouveau record d'affluence pour les Girondins de Bordeaux lors de leur retour à Chaban-Delmas"
+    ]
+  },
+  {
+    "titre": "19 décembre : 662 interpellations lors des manifestations contre la vie chère",
+    "texte": "Des cortèges ont défilé dans plusieurs villes de France le 19 décembre, sous très haute surveillance en raison d'appels à caractère insurrectionnel sur les réseaux sociaux. Les forces de l'ordre ont interpellé 662 manifestants à l'échelle nationale.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-19T21:33:35+00:00",
+    "titres_sources": [
+      "Manifestations du 19 décembre : des cortèges sous haute surveillance, 662 personnes interpellées en France"
+    ]
   }
 ]
