@@ -60,10 +60,6 @@ ia:
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
       modele: "openai/gpt-oss-20b"
-    - nom: github-models   # 5e secours : gratuit avec le compte GitHub (jeton intégré aux workflows)
-      url: "https://models.github.ai/inference/chat/completions"
-      cle_env: MODELS_TOKEN
-      modele: "openai/gpt-4.1-mini"
 
 # Rubriques d'actualité alimentées chaque jour par le robot.
 # « filtre » : ne garder que les dépêches dont le titre ou le résumé correspond (expression régulière).
