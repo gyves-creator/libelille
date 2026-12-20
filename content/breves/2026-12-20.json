@@ -236,5 +236,23 @@
     "titres_sources": [
       "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?"
     ]
+  },
+  {
+    "titre": "Attaque houthie contre un site gazier à Djeddah",
+    "texte": "La coalition dirigée par l'Arabie saoudite aurait signalé qu’un site gazier de Djeddah a été visé par une attaque des Houthis. Elle a indiqué préparer une réponse immédiate à l’incident.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T15:41:11+00:00",
+    "titres_sources": [
+      "Un site gazier à Djeddah visé par une attaque houthie, annonce la coalition dirigée par l'Arabie saoudite"
+    ]
+  },
+  {
+    "titre": "Deux anciens joueurs de rugby entendus dans une affaire de cocaïne",
+    "texte": "Deux anciens joueurs du Stade Toulousain et de Castres seraient entendus comme clients présumés d’un trafiquant de cocaïne à Toulouse, selon les enquêteurs. Les auditions devraient se poursuivre dès lundi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-20T15:41:11+00:00",
+    "titres_sources": [
+      "Rugby : deux anciens joueurs du Stade Toulousain et de Castres bientôt entendus dans une affaire de trafic de cocaïne"
+    ]
   }
 ]
