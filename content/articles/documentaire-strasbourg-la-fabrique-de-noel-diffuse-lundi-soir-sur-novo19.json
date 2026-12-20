@@ -1,0 +1,38 @@
+{
+  "slug": "documentaire-strasbourg-la-fabrique-de-noel-diffuse-lundi-soir-sur-novo19",
+  "titre": "Documentaire « Strasbourg, la fabrique de Noël » diffusé lundi soir sur NOVO19",
+  "chapeau": "Ce lundi 21 décembre, la chaîne NOVO19 proposera à 21 h 10 le documentaire « Strasbourg, la fabrique de Noël ». Réalisé par le Strasbourgeois Michaël Krsovsky, il lève le voile sur les coulisses de l’événement qui transforme la ville chaque année.",
+  "corps": "## Un aperçu inédit du marché de Noël\nLe documentaire, intitulé « Strasbourg, la fabrique de Noël », sera diffusé en première sur la chaîne locale NOVO19 à 21 h 10 ce lundi 21 décembre. Conçu par le réalisateur originaire de la ville, Michaël Krsovsky, le film propose une immersion dans les préparatifs, les anecdotes et les chiffres qui sous-tendent le marché de Noël, surnommé « capitale de Noël ». Les habitants pourront ainsi découvrir, depuis leur salon, les étapes de mise en place des chalets, la logistique des illuminations et le rôle des artisans locaux.\n\n## Un événement qui mobilise la ville\nChaque année, le marché de Noël de Strasbourg attire des millions de visiteurs et mobilise de nombreux acteurs : commerçants, artisans, associations et services municipaux. Le documentaire met en lumière ces différents maillons, en soulignant l’importance économique et culturelle de l’événement pour la métropole. Parmi les thèmes abordés, on retrouve les chiffres de fréquentation, les retombées touristiques et les défis organisationnels liés à la gestion d’un site de plusieurs hectares en plein cœur du centre historique.\n\n## Pourquoi ce documentaire intéresse les Strasbourgeois\nEn plus d’offrir un divertissement télévisuel, le film constitue une source d’information pour les résidents qui souhaitent mieux comprendre les enjeux liés au marché de Noël. Il rappelle notamment les mesures prises chaque année pour garantir la sécurité des visiteurs, la préservation du patrimoine et le respect de l’environnement. Aucun changement d’horaires de transport ou de circulation n’est annoncé en lien avec la diffusion du programme.\n\n## Informations pratiques\nLa diffusion aura lieu à 21 h 10 sur la chaîne NOVO19, accessible via le bouquet local du câble, du satellite et du numérique terrestre. Pour toute question relative au marché de Noël ou aux services municipaux, les habitants peuvent contacter le standard de la mairie au 03 88 45 00 00 ou consulter le site officiel de la ville.",
+  "mots_cles": [
+    "Strasbourg",
+    "marché de Noël",
+    "documentaire",
+    "NOVO19",
+    "Michaël Krsovsky"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-20T12:33:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+    "legende": "Strasbourg Cathedral in Alsace, France, as viewed from the west from Rue Mercière.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg Cathedral Exterior - Diliff.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Ce lundi à la TV : un documentaire qui explore les coulisses de la \"capitale de Noël\"",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmFETTV0NEpjdG9aYVRvSUxUWWswR2hJN2ZwMlNpM2JvM0RxVmpmdC16NTRKVlFHSHBfNDJ0WkF6OGU1T1lXaExTVjJxVXlfelhIWXRIeGNtb0laaEJnSGp0ZFJuX0dZRFFkcjl6S2V2bDB6RFV3eUtKenkwNjVVZExoRWVIU3lKTDdUOENxNm9hTm5MdERTYXh3UWtSeDNmV002amtROGRsNkJCVkxRZTFwNW1yMmVRSXIxVTNaNA?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Ce lundi à la TV : un documentaire qui explore les coulisses de la \"capitale de Noël\"",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/19/ce-lundi-a-la-tv-un-documentaire-qui-explore-les-coulisses-du-marche-de-noel"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
