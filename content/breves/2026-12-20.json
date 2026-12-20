@@ -125,5 +125,23 @@
     "titres_sources": [
       "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille"
     ]
+  },
+  {
+    "titre": "Inozemtsev alerte sur le risque d'un précédent territorial",
+    "texte": "L'économiste Vladislav Inozemtsev estime que des concessions territoriales ukrainiennes à la Russie détruiraient les fondements de l'ordre international. Il souligne que cela validerait la modification des frontières par la seule force.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T13:03:32+00:00",
+    "titres_sources": [
+      "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »"
+    ]
+  },
+  {
+    "titre": "Notin publie un livre sur le renseignement français",
+    "texte": "L'historien Jean-Christophe Notin présente un recueil d'entretiens avec les chefs des services de renseignement français. L'ouvrage constitue également un bilan des deux quinquennats d'Emmanuel Macron en la matière.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-20T13:03:32+00:00",
+    "titres_sources": [
+      "Avec « Dans le secret des services », Jean-Christophe Notin plonge dans les entrailles de l’architecture du renseignement hexagonal"
+    ]
   }
 ]
