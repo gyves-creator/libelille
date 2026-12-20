@@ -88,5 +88,24 @@
     "titres_sources": [
       "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise"
     ]
+  },
+  {
+    "titre": "Plus de 120 migrants secourus sur une île thaïlandaise",
+    "texte": "La police thaïlandaise a ouvert une enquête pour traite d'êtres humains après la découverte de plus de 120 migrants bangladais et birman sur une île inhabitée. Les autorités assurent le groupe de soins et d'auditions pour déterminer l'ampleur des faits.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T12:05:09+00:00",
+    "titres_sources": [
+      "Plus de 120 migrants découverts sur une île inhabitée de Thaïlande, une enquête ouverte pour traite d'êtres humains",
+      "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte"
+    ]
+  },
+  {
+    "titre": "Chute des ventes après les manifestations contre la vie chère",
+    "texte": "Les commerçants rapportent une baisse de 40 % de leurs ventes suite aux manifestations de samedi. Ces rassemblements contre la vie chère ont mobilisé 73 000 personnes en France, dont 5 500 à Paris.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-20T12:05:09+00:00",
+    "titres_sources": [
+      "«Journée morte», ventes en chute de 40%… Le désarroi des commerçants après les manifestations de samedi"
+    ]
   }
 ]

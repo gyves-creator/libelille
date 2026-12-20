@@ -1,0 +1,38 @@
+{
+  "slug": "nice-lou-anne-guiton-vise-les-jo-de-los-angeles-depuis-l-olympic-nice-natation",
+  "titre": "Nice : Lou-Anne Guiton vise les JO de Los Angeles depuis l'Olympic Nice Natation",
+  "chapeau": "La nageuse Lou-Anne Guiton a rejoint l'Olympic Nice Natation cet été et y trouve un environnement favorable à sa préparation. Elle vise une qualification pour les Jeux Olympiques de Los Angeles.",
+  "corps": "## Un choix de vie et de sport\n\nPour la dossiste Lou-Anne Guiton, l'installation sur la Côte d'Azur s'inscrit dans une démarche globale de bien-être et de performance. Depuis son arrivée à Nice, la sportive met en avant l'aspect humain de la ville comme un facteur déterminant dans son épanouissement. Ce contexte lui permet de se concentrer pleinement sur son objectif principal : décrocher un ticket pour les Jeux Olympiques de Los Angeles.\n\n## Une dynamique positive au club\n\nLicenciée à l'Olympic Nice Natation depuis l'été, Lou-Anne Guiton s'est rapidement intégrée à la structure du club. Son parcours récent confirme cette bonne adaptation, avec notamment une médaille obtenue lors des derniers championnats de France en petit bassin. Cette performance illustre la progression constante de l'athlète, qui considère que l'atmosphère conviviale de la métropole niçoise contribue directement à la qualité de ses entraînements et à ses résultats sportifs.\n\n## L'horizon olympique\n\nLa nageuse se projette désormais sur la échéance majeure de 2028. La qualification pour Los Angeles reste l'objectif central de sa saison et de sa préparation quotidienne. En choisissant Nice, elle a privilégié un cadre de vie qu'elle décrit comme stimulant et accueillant, loin des simples exigences physiques de la haute performance. Cette synergie entre le bien-être personnel et la rigueur sportive semble être la clé de sa stratégie pour atteindre le plus haut niveau international.",
+  "mots_cles": [
+    "Lou-Anne Guiton",
+    "Olympic Nice Natation",
+    "Jeux Olympiques",
+    "natation",
+    "Nice"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-20T12:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2021-11-06_Training_6_November_at_Ulla-Klinger-Cup_2021_%28Martin_Rulsch%29_0972.jpg/1280px-2021-11-06_Training_6_November_at_Ulla-Klinger-Cup_2021_%28Martin_Rulsch%29_0972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Martin Rulsch , Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Training_6_November_at_Ulla-Klinger-Cup_2021_(Martin_Rulsch)_0972.jpg",
+    "legende": "Training at the 8th International Ulla-Klinger-Cup on 6 November 2021. Depicted: Olympic Nice Natation.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2021-11-06 Training 6 November at Ulla-Klinger-Cup 2021 (Martin Rulsch) 0972.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« À Nice, c’est l’humain » : la nageuse Lou-Anne Guiton, qui vise une qualification pour les JO de Los Angeles, nous explique pourquoi elle se sent si bien sur la Côte d’Azur",
+      "url": "https://www.nicematin.com/sports/natation/a-nice-c-est-l-humain-la-nageuse-lou-anne-guiton-qui-vise-une-qualification-pour-les-jo-de-los-angeles-nous-explique-pourquoi-elle-se-sent-si-bien-sur-la-cote-d-azur-10778218"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« À Nice, c’est l’humain » : la nageuse Lou-Anne Guiton, qui vise une qualification pour les JO de Los Angeles, nous explique pourquoi elle se sent si bien sur la Côte d’Azur",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMjdaRVZxZXhHMlRUaDRYdE1ockdpVU1WZEJQUTdwWlRDMkZRNjMxeGxETVRXRElwcFpuOW9kUVBKeHpmcGh4cWpheHRtMnlCOG41bllxdVhDT3VRVzdoVkdielo2N2ItSGJKOFUyZW1SLXBwVFBSVTFRNmtHd003elpYZm12QnRyUTBJVVFDQnRyWFdMaXBCaFJ0WXpDX28zYlpuOHVRN0tGMFplOUJ4SG5ONXdXMEhDLWtNUFBxdEI4QlZlN1F1LV9iczdNVVl5Rl9OUVZTWUw4Mk5fc0tVUzJMZDVFazNsSDUwaEtZMlZCMVJNd3VkWEtGamZmX2JoYWt6ejNTeHE3MjI1UHdPaVNhVjZrMTRWeXNsU3JJR2lTRFI2WVVhT3Nic0ViYXdoUnN2YmRReGhpYmtY?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}
