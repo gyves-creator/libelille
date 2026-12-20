@@ -60,6 +60,10 @@ ia:
       url: "https://api.groq.com/openai/v1/chat/completions"
       cle_env: GROQ_API_KEY
       modele: "openai/gpt-oss-20b"
+    - nom: mistral   # 5e secours : offre gratuite Mistral (Experiment)
+      url: "https://api.mistral.ai/v1/chat/completions"
+      cle_env: MISTRAL_API_KEY
+      modele: "mistral-medium-latest"
 
 # Rubriques d'actualité alimentées chaque jour par le robot.
 # « filtre » : ne garder que les dépêches dont le titre ou le résumé correspond (expression régulière).
