@@ -1,0 +1,33 @@
+{
+  "slug": "documentaire-du-monde-dix-ans-de-macronisme-a-l-elysee",
+  "titre": "Documentaire du Monde : dix ans de macronisme à l’Élysée",
+  "chapeau": "Le documentaire produit par Le Monde offre un accès inédit aux coulisses de l’Élysée sous la présidence d’Emmanuel Macron. Il met en lumière le contraste entre la promesse de 2017 d’une plus grande place de la société civile et la centralisation du pouvoir observée au cours des dix dernières années.",
+  "corps": "Depuis son accession à la présidence en 2017, Emmanuel Macron avait affiché l’ambition de placer la société civile au cœur du processus décisionnel, promettant une transformation du mode de gouvernance française. Cette promesse, largement relayée pendant la campagne, visait à rompre avec les pratiques perçues comme trop hiérarchisées et à favoriser une participation plus large des acteurs non institutionnels.\n\n## Une verticalisation du rapport Élysée‑Pays\n\nLe film réalisé par Le Monde, présenté comme inédit, retrace les dix années de mandat du chef de l’État. Les images et témoignages recueillis montrent un dispositif où les décisions circulent de façon descendante, l’Élysée jouant un rôle centralisateur. Cette dynamique, qualifiée de « verticalisation », se traduit par une concentration des arbitrages au niveau du palais présidentiel, avec un impact direct sur les administrations locales et les instances de la société civile. Le documentaire souligne que, malgré les discours initiaux, le mode de fonctionnement a évolué vers une gouvernance plus hiérarchisée.\n\n## Le documentaire comme témoignage de l’époque macroniste\n\nEn suivant le fil des événements politiques, économiques et sociaux depuis 2017, le reportage propose une analyse des mécanismes internes qui ont façonné le « macronisme ». Les journalistes de l’équipe ont suivi des réunions, des briefings et des moments décisifs, offrant ainsi une perspective rare sur les processus de décision. Le film ne se limite pas à une simple chronique ; il interroge les effets de la centralisation sur la capacité des acteurs extérieurs à influencer les orientations politiques.\n\n## Perspectives et enseignements\n\nLe documentaire invite à réfléchir sur l’écart entre les attentes suscitées par le programme électoral et la réalité de l’exercice du pouvoir. Il laisse entrevoir les défis auxquels la présidence devra répondre pour concilier efficacité décisionnelle et ouverture aux contributions de la société civile. En rendant visibles les mécanismes internes de l’Élysée, le film constitue une source d’information précieuse pour les observateurs du paysage politique français.",
+  "mots_cles": [
+    "Macron",
+    "Élysée",
+    "documentaire",
+    "macronisme",
+    "société civile"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-20T06:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Palais_de_l%27%C3%89lys%C3%A9e_Rue_du_Faubourg_Saint-Honor%C3%A9_Paris.jpg/1280px-Palais_de_l%27%C3%89lys%C3%A9e_Rue_du_Faubourg_Saint-Honor%C3%A9_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_de_l%27%C3%89lys%C3%A9e_Rue_du_Faubourg_Saint-Honor%C3%A9_Paris.jpg",
+    "legende": "The entrance gate of the Palais de l'Élysée seen from the Rue du Faubourg Saint-Honoré in Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais de l'Élysée Rue du Faubourg Saint-Honoré Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

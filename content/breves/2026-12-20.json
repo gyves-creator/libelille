@@ -34,5 +34,23 @@
     "titres_sources": [
       "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée"
     ]
+  },
+  {
+    "titre": "Some People ouvre un centre culturel à Kharkiv",
+    "texte": "Le collectif Some People a inauguré le Centre pour la nouvelle culture dans une ancienne usine soviétique, à moins de 30 km du front. L’initiative vise à retenir la jeunesse créative de la deuxième plus grande ville ukrainienne.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T06:03:41+00:00",
+    "titres_sources": [
+      "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre"
+    ]
+  },
+  {
+    "titre": "Jordanie exécute neuf condamnés pour terrorisme",
+    "texte": "Neuf personnes ont été pendues après condamnation pour terrorisme, dont trois pour l’attaque d’une église orthodoxe grecque en octobre dans le sud du pays. C’est la plus importante série d’exécutions du royaume depuis près de dix ans.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T06:03:41+00:00",
+    "titres_sources": [
+      "La Jordanie exécute neuf condamnés à mort pour « terrorisme »"
+    ]
   }
 ]
