@@ -1,0 +1,33 @@
+{
+  "slug": "clement-beaune-demission-si-le-pen-ou-melenchon-elu-en-2027",
+  "titre": "Clément Beaune : démission si Le Pen ou Mélenchon élu en 2027",
+  "chapeau": "Le Haut‑commissaire au Plan, Clément Beaune, a déclaré qu’il quitterait ses fonctions si Marine Le Pen ou Jean‑Luc Mélenchon remportaient l’élection présidentielle de 2027. Cette décision vient s’ajouter à une promesse antérieure de démission en cas de victoire de Le Pen.",
+  "corps": "## Annonce du Haut‑commissaire\nDans une communication publique diffusée dimanche, le Haut‑commissaire au Plan, Clément Beaune, a indiqué qu’il se retirerait de son poste si le scrutin présidentiel de 2027 était remporté par Marine Le Pen ou par Jean‑Luc Mélenchon. Il rappelle qu’il avait déjà exprimé son intention de démissionner en cas d’élection de Le Pen. La nouvelle déclaration élargit ainsi son engagement à l’ensemble des deux principaux candidats de l’opposition identifiés comme susceptibles de gagner le second tour.\n\n## Contexte institutionnel\nLe Haut‑commissaire au Plan, fonction rattachée au ministère de l’Économie et des Finances, est chargé de la coordination et du suivi des politiques publiques de planification économique. Le titulaire du poste, nommé par le gouvernement, intervient notamment dans la définition des orientations de la stratégie de croissance nationale. La décision de démissionner en fonction du résultat électoral souligne la sensibilité de la fonction aux orientations politiques du chef de l’État, bien que la loi ne prévoie pas d’obligation de quitter ses fonctions à la suite d’un changement de président.\n\n## Réactions et portée\nAucun autre responsable n’a immédiatement commenté la déclaration de Beaune. Le texte ne précise pas les modalités de la démission éventuelle, ni les éventuelles conséquences pour la continuité des travaux du Commissariat. La mesure, présentée comme un choix personnel, s’inscrit dans le cadre d’un débat plus large sur la neutralité des hauts fonctionnaires vis‑à‑vis des orientations politiques du gouvernement. Les observateurs soulignent que la fonction de Haut‑commissaire au Plan, bien que relevant du pouvoir exécutif, doit garantir la continuité de l’expertise économique indépendamment du parti au pouvoir.\n\n## Perspective électorale\nL’élection présidentielle de 2027 se profile comme un moment décisif pour la direction future du pays. Les deux candidats mentionnés, Marine Le Pen, présidente du Rassemblement National, et Jean‑Luc Mélenchon, leader de La France Insoumise, représentent des courants politiques distincts. Le positionnement de Beaune indique une volonté de dissocier son mandat de l’éventuelle orientation politique du futur président, tout en rappelant son engagement personnel à ne pas servir sous une administration dont les orientations divergeraient de sa vision du rôle du Plan.",
+  "mots_cles": [
+    "Clément Beaune",
+    "Haut‑commissaire au Plan",
+    "élection présidentielle 2027",
+    "Marine Le Pen",
+    "Jean‑Luc Mélenchon"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-20T10:03:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Cl%C3%A9ment_Beaune_-_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lukasz Kobus / European Union, 2023 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Beaune_-_2023_(cropped).jpg",
+    "legende": "On 19 Septembre 2023, Paolo Gentiloni, European Commissioner for Economy, received the visit of Clément Beaune, Minister attached to the French Minister for Ecological Transition and Territorial Cohes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Clément Beaune - 2023 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
