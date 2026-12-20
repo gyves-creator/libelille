@@ -1,0 +1,33 @@
+{
+  "slug": "jacques-peyrat-ancien-maire-de-nice-s-est-eteint-a-95-ans",
+  "titre": "Jacques Peyrat, ancien maire de Nice, s'est éteint à 95 ans",
+  "chapeau": "Jacques Peyrat, qui a dirigé la capitale azuréenne de 1995 à 2008, est décédé ce dimanche 20 décembre 2026 à l'âge de 95 ans. Son décès marque la fin d'une époque politique majeure pour la ville de Nice.",
+  "corps": "## Une figure historique de la politique niçoise\n\nL'annonce de la disparition de Jacques Peyrat intervient ce dimanche 20 décembre 2026. L'homme politique, qui a exercé ses fonctions de maire de Nice pendant treize années, entre 1995 et 2008, s'est éteint à 95 ans. Sa longue carrière au sein de l'exécutif local l'a établi comme l'une des personnalités les plus marquantes de l'histoire municipale récente de la ville.\n\n## Un mandat aux orientations spécifiques\n\nDurant son mandat, Jacques Peyrat a dirigé une commune devenue la deuxième plus grande ville de France par sa population. Cette période de gouvernance locale a été caractérisée par des choix politiques distinctifs qui ont durablement influencé l'image et l'organisation administrative de Nice. Bien que les détails de ses réalisations soient nombreux, c'est sa présence constante dans le paysage politique azuréen qui reste gravée dans la mémoire des habitants.\n\n## Un héritage politique durable\n\nLe décès de l'ancien premier magistrat met un terme à une dynamique politique qui a structuré la vie publique locale pendant plus d'une décennie. Son départ laisse un vide dans la sphère politique de la région, où il comptait parmi les figures les plus anciennes encore en activité avant cette date. Les réactions officielles et les hommages sont attendus dans les prochains jours pour saluer sa mémoire et son engagement au service de la collectivité.",
+  "mots_cles": [
+    "Jacques Peyrat",
+    "Nice",
+    "Maire",
+    "Décès",
+    "Politique locale"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-20T11:41:20+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/J.P..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Musi075",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J.P..jpg",
+    "legende": "Jacques PEYRAT 2008",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:J.P..jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "L’ancien maire de Nice Jacques Peyrat est mort à 95 ans",
+      "url": "https://www.nicematin.com/societe/politique/l-ancien-maire-de-nice-jacques-peyrat-est-mort-a-95-ans-10778428"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}

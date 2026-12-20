@@ -1,0 +1,38 @@
+{
+  "slug": "zaporijjia-sous-les-bombes-et-pont-de-kertch-touche",
+  "titre": "Zaporijjia sous les bombes et pont de Kertch touché",
+  "chapeau": "Le président ukrainien dénonce des bombardements intenses sur Zaporijjia, faisant quatre morts et 65 blessés en 24 heures. Par ailleurs, une nouvelle attaque a interrompu le trafic ferroviaire sur le pont de Crimée.",
+  "corps": "La ville de Zaporijjia, située dans le sud-est de l'Ukraine, fait l'objet d'une offensive aérienne russe particulièrement violente. Volodymyr Zelensky a qualifié la situation de « bombardements constants et brutaux » sur sa plateforme de messagerie. Selon les chiffres avancés par le chef de l'État ukrainien, cette intensité des frappes a coûté la vie à quatre personnes et en a blessé soixante-cinq au cours des dernières vingt-quatre heures. Ces pertes humaines s'inscrivent dans un contexte de tensions militaires persistantes dans la région, où les infrastructures civiles et les zones habitées sont régulièrement visées.\n\n## Une infrastructure stratégique de nouveau ciblée\n\nSimultanément, le pont de Kertch, qui relie la Crimée à la Russie continentale, a été la cible d'une nouvelle attaque. Les autorités russes ont confirmé l'incident, précisant que le trafic ferroviaire avait dû être interrompu à la suite de cet événement. Ce pont constitue une artère logistique majeure pour l'approvisionnement des forces stationnées en Crimée et dans les régions occupées. Les récentes frappes sur cette structure témoignent de la poursuite des opérations visant à dégrader les capacités de mouvement et de ravitaillement de l'armée russe dans cette zone géographique stratégique.\n\n## Une escalade des tensions\n\nCes deux incidents, survenus dans un intervalle de temps très court, illustrent l'ampleur des hostilités qui se déroulent sur plusieurs fronts. Alors que l'Ukraine subit des assauts aériens sur son territoire métropolitain, les cibles russes situées en Crimée continuent d'être attaquées. La situation sécuritaire reste instable, avec des conséquences directes sur la population civile à Zaporijjia et sur les flux de transport essentiels pour la Russie.",
+  "mots_cles": [
+    "Ukraine",
+    "Zaporijjia",
+    "Zelensky",
+    "pont de Kertch",
+    "bombardements"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-20T11:40:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sehensw%C3%BCrdichkeiten_der_Stadt_Saporischschja.jpg/1280px-Sehensw%C3%BCrdichkeiten_der_Stadt_Saporischschja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "see above: Compilation by DDima",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sehensw%C3%BCrdichkeiten_der_Stadt_Saporischschja.jpg",
+    "legende": "Das Bild zeigt ein paar Sehenswürdichkeiten der ukrainischen Großstadt Saporischschja. Insgesamt wurden fünf Bilder in einem Bild dargestellt, die u.a. auch über Wikimedia Commons abgerufen werden kön",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sehenswürdichkeiten der Stadt Saporischschja.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+      "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+      "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}

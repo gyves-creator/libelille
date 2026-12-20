@@ -1,0 +1,38 @@
+{
+  "slug": "sortie-de-route-au-nord-de-nantes-deux-jeunes-blesses-gravement",
+  "titre": "Sortie de route au nord de Nantes : deux jeunes blessés gravement",
+  "chapeau": "Un accident de la circulation a impliqué quatre adolescents de 17 et 18 ans au nord de Nantes jeudi matin. Deux d'entre eux, blessés grièvement, ont été transférés au CHU.",
+  "corps": "## Un drame survenu en début de matinée\n\nL'accident s'est produit jeudi 20 décembre 2026, en début de matinée, sur un axe routier situé au nord de l'agglomération nantaise. Une voiture transportant quatre jeunes âgés de 17 et 18 ans a quitté la chaussée. Les circonstances exactes de la sortie de route, telles que la vitesse ou la présence d'autres véhicules, ne sont pas précisées dans les informations disponibles à ce stade.\n\n## Bilan humain et prises en charge\n\nSur les quatre occupants du véhicule, deux passagers ont été blessés gravement. Ils ont été immédiatement transférés vers le Centre Hospitalier Universitaire (CHU) de Nantes pour y recevoir des soins. Les deux autres jeunes impliqués dans l'accident ont également été blessés, mais leur état est décrit comme moins critique. Les services de secours ont été alertés et ont géré la prise en charge des victimes sur place avant l'évacuation sanitaire.\n\n## Enquête et information aux usagers\n\nLes autorités compétentes ont ouvert une enquête afin de déterminer les causes précises de cet accident. En l'absence de condamnation ou d'éléments déterminants, la présomption d'innocence s'applique à l'ensemble des personnes impliquées, qui sont pour l'instant considérées comme des victimes ou des témoins selon leur rôle exact dans le déroulement des faits. La circulation a pu être perturbée localement durant les opérations de secours et de constat, mais aucune information spécifique sur des déviations permanentes ou des fermetures de route n'a été communiquée. Les habitants et usagers de cet axe sont invités à prudence et à consulter les informations officielles de la préfecture ou des services de police pour toute mise à jour concernant la fluidité du trafic.",
+  "mots_cles": [
+    "accident",
+    "Nantes",
+    "jeunes",
+    "blessés",
+    "route"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-20T11:41:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nantes_-_Chateau_Gaudiniere_%281%29.jpg/1280px-Nantes_-_Chateau_Gaudiniere_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Selbymay",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_Chateau_Gaudiniere_(1).jpg",
+    "legende": "Château de la Gaudinière - Nantes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nantes - Chateau Gaudiniere (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Quatre jeunes de 17 et 18 ans ont été impliqués dans une sortie de route au nord de Nantes : deux passagers sont blessés gravement",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQVlAyTTFmVGNfcWZ5cHI0WlJ0aXRQc3NvcEN0aHhjZGtFWnMzQ056QldsVHdzZkRMenRVcDhnSFZrd2xNTGNXWXROUFJCbzRvM0lxRWhCbmZOMldtZzlGRThDZHdDQXR0emdEa29kTFU1dmhBRnJ2WG82SmhvbDFURUR5QjBxV1hWOFVhYWk2SXpUaGxPNm5hUDJweUc2eW9ORVp4MU4xVVZzdWQxQVRDRDVxWk5lVmYxZ2VpMVdsMk4xSDJIVnJvR2dCbUtXemM0M1dJX1BHTjhxT1c0bVh1bHlfVHlXUFVoVnFGVHdweHBaaTU2ZDNpYi03bTFyNFYyeloxbkZRUHk4UUV2bHlLZ2NBZmh5bGdFMmZkcGs2S3FkdGs?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "La voiture quitte la route au nord de Nantes : quatre jeunes sont blessés, deux sont transférés au CHU de Nantes",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMS1ra2Z4dGxVbUZGZWNvbEs3N2o5YkVJLXhUN3RNcTRGaVM5S3RKeFllZXdNTEF6R3VMeDkybmZzY3dYWFVlSVdWdkE5Z0hNU3ZYY3k0Tm11WVd3bHhnZ0lsaHpTMVJodkRDcHRvV3NvRm8xbnVhaWplMjJVbExTSDM3MEVFT3JSS1M5ZjE0RVB1TTZ4cjJhVGhvTUZSMEo1dXpSa0hSSWVTSzBZeUlubnlLMUQtamx1TXZZcnlDYklxczJ2dGdwYWN6a2UtWlp2dnhtb2R3NGR1eE1Gc3RRR01wZVRXY0hSeXJmdWU3Tjc0b0k3SU8yLUdsTWVrUVI4NWRwa3NOakw5Ym84cFc5ai1Pb0lyX3pvb2pUQmpBdENPZTQ?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}

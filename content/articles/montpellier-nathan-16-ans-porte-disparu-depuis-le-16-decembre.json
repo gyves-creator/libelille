@@ -1,0 +1,38 @@
+{
+  "slug": "montpellier-nathan-16-ans-porte-disparu-depuis-le-16-decembre",
+  "titre": "Montpellier : Nathan, 16 ans, porté disparu depuis le 16 décembre",
+  "chapeau": "Un adolescent de 16 ans, Nathan, est recherché par les forces de l'ordre après avoir quitté Saint-Mathieu-de-Tréviers le 16 décembre. La gendarmerie lance un appel à témoins, sa dernière localisation connue pointant vers Montpellier.",
+  "corps": "## Une trace perdue depuis le 16 décembre\n\nLes recherches se poursuivent activement pour retrouver Nathan, un adolescent de 16 ans, dont la disparition inquiète la communauté locale. L'adolescent a quitté son domicile à Saint-Mathieu-de-Tréviers le mercredi 16 décembre. Depuis cette date, aucune nouvelle de lui n'a été confirmée, ce qui a conduit les autorités à qualifier la situation de disparition inquiétante. Sa famille et les services de secours sont mobilisés pour établir sa localisation exacte.\n\n## Des pistes orientées vers Montpellier\n\nSelon les éléments recueillis, Nathan pourrait avoir pris la direction de Montpellier. Cette hypothèse guide actuellement les investigations menées par les gendarmeries des Hérault et de la région. Les forces de l'ordre examinent les différentes hypothèses quant à ses déplacements et à ses contacts potentiels dans la métropole. La proximité géographique entre Saint-Mathieu-de-Tréviers et Montpellier rend cette piste crédible, justifiant une intensification des patrouilles et des vérifications dans les quartiers résidentiels et les zones de passage fréquentées par les jeunes.\n\n## Appel à témoins et mobilisation\n\nFace à l'absence de nouvelles, la gendarmerie a lancé un appel à témoins. Toute personne ayant vu Nathan depuis le 16 décembre, ou possédant des informations susceptibles d'aider à l'identifier, est priée de contacter les autorités. La collaboration du public est essentielle pour faire avancer l'enquête, notamment pour recueillir des témoignages sur ses déplacements ou ses éventuelles rencontres. Les familles des communes environnantes, notamment à Saint-Mathieu-de-Tréviers et dans l'agglomération montpelliéraine, sont invitées à la vigilance et à signaler toute information utile, même minime, qui pourrait s'avérer déterminante.\n\nLes enquêteurs restent disponibles pour répondre aux interrogations des proches et coordonner les actions de recherche. La priorité absolue est de retrouver l'adolescent en sécurité. En attendant, les familles sont encouragées à partager l'information autour d'elles pour maximiser les chances de le localiser rapidement.",
+  "mots_cles": [
+    "disparition",
+    "adolescent",
+    "Montpellier",
+    "Saint-Mathieu-de-Tréviers",
+    "gendarmerie"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-20T11:41:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/St_Mathieu_Tr%C3%A9viers.jpg/1280px-St_Mathieu_Tr%C3%A9viers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sapin88",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mathieu_Tr%C3%A9viers.jpg",
+    "legende": "Saint-Mathieu-de-Tréviers , Hérault .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:St Mathieu Tréviers.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Disparition inquiétante près de Montpellier : Nathan, 16 ans, recherché depuis le 16 décembre après avoir quitté Saint-Mathieu-de-Tréviers",
+      "url": "https://www.midilibre.fr/2026/12/20/disparition-inquietante-pres-de-montpellier-nathan-16-ans-recherche-depuis-le-16-decembre-apres-avoir-quitte-saint-mathieu-de-treviers-13712971.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Disparition inquiétante près de Montpellier : Nathan, 16 ans, recherché depuis le 16 décembre après avoir quitté Saint-Mathieu-de-Tréviers",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORWpjajZ6Qk1fVzhid2hHV0VhYl9LNlF6Wi1KNlJnQVlzdWpZZ0NTcWlpX19hRjMyejNaczNIMWEzV1k3eVVDM3dnLUVlY09XbmM4Z2M4cUlfVjZ4Q2tmRTZQR09xajd4aTN1NWRIUnNzbFJURS1BN1lXdjR4WWlUVHZSM0dvMUdqQWRMQ3FyWnBVNS1zSlVuMEhzV1pRTVhuX2pKUmVlV0xfUmNGOHNYcHhSbm96eWtYeUs0TFNnNGpuQzctQnh3U0VNdjBLa3o2VnlyNDl1VFNKcUZESEZWNERSZE4yT2wzck0yTUxhU2tkYnlFQno1dkh6VUtXVmpMWEtnaWNXNXU2Q1UzZE95eA?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}
