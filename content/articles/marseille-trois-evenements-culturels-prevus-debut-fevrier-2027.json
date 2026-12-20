@@ -1,0 +1,43 @@
+{
+  "slug": "marseille-trois-evenements-culturels-prevus-debut-fevrier-2027",
+  "titre": "Marseille : trois événements culturels prévus début février 2027",
+  "chapeau": "Des concerts et soirées sont programmés à Marseille les 26 et 27 février 2027. Les habitants sont invités à se renseigner auprès des lieux concernés pour les modalités d'accès.",
+  "corps": "## Programmation culturelle du début février 2027\nLe 26 février 2027, le collectif ou l'artiste connu sous le nom de Nelick animera une soirée intitulée « Goofy & Sexy Party » au sein du club Le Dodu, situé à Marseille. Aucun détail supplémentaire n’est fourni quant au genre musical ou aux conditions d’entrée, les intéressés sont donc invités à consulter directement le site ou les réseaux du lieu pour connaître les tarifs et les éventuelles restrictions.\n\nLe 27 février 2027, le projet ou groupe Von Bikräv se produira au Petit Cab, également à Marseille. Comme pour l’événement précédent, aucune information supplémentaire n’est précisée concernant le programme, les horaires ou les modalités de réservation. Les spectateurs souhaitant assister à cette représentation sont encouragés à se rapprocher du Petit Cab pour obtenir les renseignements nécessaires.\n\nPar ailleurs, la tournée de Vacra, annoncée sous le libellé « Vacra à Marseille 2027 », propose des billets pour un concert ou une série de performances dans la ville. Les canaux de vente ne sont pas détaillés dans les informations disponibles, mais il est indiqué que les billets sont en cours de commercialisation.\n\n## Perspectives pour 2027 à Marseille\nUn article intitulé « Bloc-Notes : Qu’est-ce qui va changer (ou pas) à Marseille en 2027 » évoque des éventuels changements à venir dans la ville pour l’année 2027, sans toutefois préciser la nature de ces évolutions. Aucun détail concret n’est fourni, il convient donc de rester attentif aux annonces officielles pour connaître les impacts éventuels sur la vie locale.\n\n### Informations pratiques\nPour obtenir les dernières mises à jour concernant les événements cités, les résidents peuvent consulter les sites internet ou les pages de réseaux sociaux des établissements Le Dodu, Petit Cab et de la tournée de Vacra. En cas de besoin, les services d’information de la mairie de Marseille restent accessibles pour toute question relative à la programmation culturelle ou aux éventuelles modifications prévues pour 2027.",
+  "mots_cles": [
+    "Marseille",
+    "événements culturels",
+    "février 2027",
+    "concerts",
+    "tournée"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-20T08:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg/1280px-Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Olena Ilnytska",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg",
+    "legende": "Marseille à l'entrée du Vieux-Port dans le premier arrondissement : à gauche (dans le quartier de la Joliette), le J4 avec le MuCEM (musée des Civilisations de l'Europe et de la Méditerranée) et la vi",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mucem et Cathédrale Sainte-Marie-Majeure de Marseille.jpg"
+  },
+  "sources": [
+    {
+      "media": "Unidivers",
+      "titre": "Nelick présente Goofy & Sexy Party, Le Dodu, MARSEILLE – 26 février 2027",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUM3VGgtUUYzZTFhR1JwaFdjb1puNlZCb1EtQ0d3aF9OVkxWSlA1Mmd2YVgxOWNhRG1fWmVvNVBqQzkzVGFkTTRDbVFMZHZWX1BfcndHWWotV1JxNTlEUXdmTzVIZUZQX1VkSE1ycDRhNWVjQ3pRZXdOOGpCQUlxSi1qVUZLQUJqUkQzZDFVSXFFTHFhT05ZNjljTEFXWGJINGc?oc=5"
+    },
+    {
+      "media": "Gomet",
+      "titre": "Bloc-Notes : Qu’est-ce qui va changer (ou pas) à Marseille en 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDlrZ3hCMFpFTERZb2lvY1pLT2dHakFvVzdyUkFLcDJJNHNoNURtTEFEbVYxeTFqNm00empvUzhIM3lUeTZybkZXN21reXJnTnpERHRhRFVjYTJzSjItdUpKWWNneURWNndMdmxKbFBteENBSzJFc2JUNm1ZbXhkQkhCX2V5Sms?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Vacra à Marseille 2027 | Tournée de Vacra : billets",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GRXpoNFFnWUdteE5MWlc1ZjFYLXlBZUUtN2lMa093NmFuSDVpVVhqc0NSMmIxWEd4ckQ5Q2c1SUoxNlBsV2JlY1oxMWFNY25NclZQUFZnQUZpMTF5Q2xoTWdNcGl5MHdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
