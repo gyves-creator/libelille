@@ -317,5 +317,23 @@
     "titres_sources": [
       "Quatre bébés sont morts de froid à Gaza depuis novembre, selon le ministère de la Santé palestinien"
     ]
+  },
+  {
+    "titre": "Paris : hausse du stationnement dévoile la précarité du financement public",
+    "texte": "Une étude de l'Atelier parisien d'urbanisme indique que la hausse du prix du stationnement expose la fragilité du financement des trottoirs et rues de Paris. Les exigences d'adaptation au climat menacent désormais les équilibres budgétaires traditionnels.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-20T17:36:09+00:00",
+    "titres_sources": [
+      "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour"
+    ]
+  },
+  {
+    "titre": "RER B : circulation fortement perturbée après un incendie à Massy-Palaiseau",
+    "texte": "Un incendie survenu à la gare de Massy-Palaiseau contraint la RATP à annoncer une forte perturbation du RER B dans les prochains jours. Des bus de substitution circulent entre Bourg-la-Reine et Orsay-Ville, tandis que la compagnie recommande le télétravail ou le report des déplacements.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-20T17:36:09+00:00",
+    "titres_sources": [
+      "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau"
+    ]
   }
 ]
