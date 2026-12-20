@@ -200,5 +200,23 @@
     "titres_sources": [
       "Vous allez mourir souvent, et vous allez adorer ça, Mortal Shell 2 est en promo"
     ]
+  },
+  {
+    "titre": "SpaceX tente de récupérer les étages du Starship",
+    "texte": "SpaceX diffuse le 16e vol du Starship ce dimanche 20 décembre 2026 à 22 heures, heure de Paris. L'entreprise tentera d'attraper les deux étages de la fusée avec sa tour de lancement.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-20T15:04:24+00:00",
+    "titres_sources": [
+      "SpaceX va tenter d’attraper les 2 étages de la fusée Starship ce soir : voici comment suivre ce 16e vol en direct"
+    ]
+  },
+  {
+    "titre": "À Kramatorsk, les soldats traquent les drones russes",
+    "texte": "À Kramatorsk, à 12 km du front, les soldats sillonner les rues pour abattre les drones kamikazes russes. Cette présence croissante des engins menace désormais la ville du Donbass.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T15:04:24+00:00",
+    "titres_sources": [
+      "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »"
+    ]
   }
 ]

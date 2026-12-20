@@ -1,0 +1,38 @@
+{
+  "slug": "deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-contre-des-personnalites-pol",
+  "titre": "Deux jeunes mis en examen pour un projet d’attentat contre des personnalités politiques et médiatiques",
+  "chapeau": "Deux adolescents, âgés de 17 et 18 ans, ont été mis en examen pour association de malfaiteurs terroriste. Le ministre de l’Intérieur a indiqué qu’ils auraient préparé un attentat visant notamment des membres de La France insoumise et des journalistes.",
+  "corps": "## Mise en examen et accusations\r\nLes deux jeunes hommes, l’un étant mineur, ont été placés en garde à vue puis écroués avant d’être mis en examen pour association de malfaiteurs terroriste. Selon les autorités, ils auraient élaboré un projet d’attentat visant des personnalités politiques, sans distinction de bord, ainsi que des représentants des médias. Le dossier précise que l’un d’eux aurait fait état de références à l’extrême droite, voire au nazisme, ce qui a renforcé la gravité de l’enquête.\r\n\r\n## Réactions du ministre de l’Intérieur\r\nLe ministre de l’Intérieur a confirmé l’existence d’un « projet d’attentat » et a souligné le caractère « nihiliste violent » de la mouvance à laquelle les deux suspects appartiendraient. Il a rappelé que la lutte contre le terrorisme implique la surveillance de toute forme de radicalisation, qu’elle émane de l’extrême droite, de l’extrême gauche ou d’autres idéologies. Aucun détail supplémentaire n’a été communiqué sur les moyens techniques ou les étapes déjà franchies par les jeunes.\r\n\r\n## Cadre juridique et contexte\r\nEn France, l’association de malfaiteurs en vue de la préparation d’actes terroristes constitue une infraction pénale sévèrement punie. La mise en examen permet aux autorités judiciaires de poursuivre l’enquête tout en maintenant les droits de la défense. Le fait que l’un des suspects soit mineur entraîne l’application de mesures spécifiques prévues par le code de la justice pénale des mineurs, notamment en matière de détention et de suivi judiciaire.\r\n\r\n## Enjeux de la prévention\r\nLes autorités soulignent l’importance de détecter précocement les signes de radicalisation, notamment chez les jeunes, afin d’éviter la concrétisation de projets violents. Les services de renseignement et de police travaillent en coordination avec les structures éducatives et sociales pour identifier les comportements à risque. Le cas présent illustre la vigilance accrue portée aux réseaux qui prônent un nihilisme violent, concept qui désigne une idéologie prônant la destruction sans objectif politique clair, mais qui peut néanmoins se traduire par des actes terroristes.\r\n\r\nLes investigations se poursuivent pour déterminer l’étendue du réseau, les éventuels complices et les moyens matériels mobilisés. La justice devra trancher sur la responsabilité pénale des deux jeunes, tout en tenant compte de leur âge et de la nature des faits reprochés.",
+  "mots_cles": [
+    "terrorisme",
+    "mise en examen",
+    "Laurent Nuñez",
+    "radicalisation",
+    "France insoumise"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-20T15:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Laurent_Nu%C3%B1ez.jpg/1280px-Laurent_Nu%C3%B1ez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arthur Empereur",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laurent_Nu%C3%B1ez.jpg",
+    "legende": "Laurent Nuñez, secrétaire d'État auprès du ministre de l'Intérieur, échange avec des fonctionnaires de police nationale, lors d'un déplacement au commissariat de Trappes, le 25 octobre 2019.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Laurent Nuñez.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
