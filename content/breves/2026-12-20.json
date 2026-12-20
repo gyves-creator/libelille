@@ -143,5 +143,24 @@
     "titres_sources": [
       "Avec « Dans le secret des services », Jean-Christophe Notin plonge dans les entrailles de l’architecture du renseignement hexagonal"
     ]
+  },
+  {
+    "titre": "Unité CRS 8 déployée à Paris avant les manifestations du 19 décembre",
+    "texte": "La préfecture de police justifie le déploiement de cette unité spécialisée contre les violences urbaines par les appels aux pillages sur les réseaux sociaux. Le ministre de l'Intérieur, Laurent Nuñez, a également défendu ce dispositif sécuritaire renforcé pour le week-end de mobilisation.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-20T13:33:51+00:00",
+    "titres_sources": [
+      "Manifestations du 19 décembre : l’unité CRS 8, spécialisée dans les violences urbaines, déployée à Paris dimanche",
+      "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale"
+    ]
+  },
+  {
+    "titre": "Lycéen blessé à Tours : le ministre de l'Intérieur juge les propos inappropriés",
+    "texte": "Laurent Nuñez a qualifié de inappropriés les propos des policiers filmés lors de l'incident à Tours, tout en évoquant des moments de décompensation. Cette réaction intervient après la diffusion d'images montrant le tir de LBD ayant touché un adolescent de 16 ans au visage.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-20T13:33:51+00:00",
+    "titres_sources": [
+      "Lycéen éborgné à Tours : \"Les propos\" des policiers \"sont inappropriés mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez"
+    ]
   }
 ]
