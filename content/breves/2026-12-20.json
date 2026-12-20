@@ -290,5 +290,23 @@
     "titres_sources": [
       "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone"
     ]
+  },
+  {
+    "titre": "Serie A : Mario Gila opéré du genou, fin de saison confirmée",
+    "texte": "Le défenseur espagnol de l'AC Milan a subi une intervention chirurgicale du genou gauche après sa blessure face à Côme. Il manquera désormais le reste de la compétition de Serie A.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-20T16:33:40+00:00",
+    "titres_sources": [
+      "Serie A : fin de saison confirmée pour le défenseur espagnol de l'AC Milan Mario Gila"
+    ]
+  },
+  {
+    "titre": "Pop culture : Avengers Doomsday, Harry Potter et IA au centre des débats",
+    "texte": "Les scènes post-générique d'Avengers Doomsday préparent la suite, tandis que la série Harry Potter d'HBO recueille des retours élogieux. Par ailleurs, des déclarations sur l'intelligence artificielle en lien avec GTA 6 font parler.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-20T16:33:40+00:00",
+    "titres_sources": [
+      "Scènes post-génerique d’Avengers Doomsday, premiers retours sur la série Harry Potter, le recap Pop Culture de la semaine"
+    ]
   }
 ]
