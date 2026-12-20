@@ -254,5 +254,23 @@
     "titres_sources": [
       "Rugby : deux anciens joueurs du Stade Toulousain et de Castres bientôt entendus dans une affaire de trafic de cocaïne"
     ]
+  },
+  {
+    "titre": "Censure : la librairie Le Phénix subit un nettoyage",
+    "texte": "La librairie parisienne Le Phénix, détenue par un groupe d'État chinois, a récemment subi un nettoyage interne. Cette intervention survient alors que Pékin resserre son contrôle politique.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T16:03:33+00:00",
+    "titres_sources": [
+      "A la librairie parisienne Le Phénix, Pékin se prend les pieds dans la censure"
+    ]
+  },
+  {
+    "titre": "Soudan : des frappes de drones tuent des civils au Darfour",
+    "texte": "Des attaques de drones ont causé la mort de dizaines de personnes, dont des enfants, dans un camp de déplacés du Darfour. L'ONU indique que les drones sont responsables de la majorité des décès civils cette année.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T16:03:33+00:00",
+    "titres_sources": [
+      "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour"
+    ]
   }
 ]

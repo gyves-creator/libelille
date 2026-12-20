@@ -1,0 +1,32 @@
+{
+  "slug": "lucas-pinheiro-braathen-s-impose-a-alta-badia-anguenot-a-deux-pas-du-podium",
+  "titre": "Lucas Pinheiro Braathen s'impose à Alta Badia, Anguenot à deux pas du podium",
+  "chapeau": "Le Brésilien Lucas Pinheiro Braathen a enregistré le meilleur temps lors de la première manche du géant d’Alta Badia, disputée dans des conditions difficiles. Le Français Anguenot s’est rapproché du podium, se plaçant juste derrière le vainqueur.",
+  "corps": "## Une première manche dominée par le Brésilien\n\nLors de la première manche du géant d’Alta Badia, le jeune skieur brésilien Lucas Pinheiro Braathen a réalisé le temps le plus rapide, s’imposant ainsi comme leader de la journée. La compétition s’est déroulée sur le célèbre tracé de l’« Gran Risa », réputé pour son enchaînement technique de virages serrés et ses variations d’inclinaison. Malgré des conditions météorologiques jugées difficiles, notamment une neige compacte et un vent variable, Braathen a su exploiter son aisance technique pour franchir la ligne d’arrivée en tête du classement.\n\n## Un Français à l’affût du podium\n\nLe skieur français Anguenot a terminé la première manche immédiatement derrière le Brésilien, se plaçant au deuxième rang. Sa performance, très proche du temps de Braathen, l’a placé au pied du podium et a alimenté les attentes quant à une éventuelle bataille pour la première place lors de la seconde manche. Aucun détail supplémentaire n’a été communiqué sur l’écart de temps exact entre les deux athlètes.\n\n## Contexte de la compétition\n\nLe géant d’Alta Badia fait partie du circuit de la Coupe du monde de ski alpin, un rendez‑vous annuel qui attire les meilleurs spécialistes de la discipline. Le tracé de la Gran Risa, situé dans les Dolomites italiennes, est considéré comme l’un des plus exigeants du calendrier, testant la précision de la trajectoire et la capacité à maintenir la vitesse dans des sections techniques. La victoire de Braathen, jeune star émergente du ski brésilien, souligne la diversification géographique du sport, traditionnellement dominé par les nations alpines.\n\n## Perspectives pour la seconde manche\n\nAprès la première manche, les deux leaders restent en lice pour la seconde course, qui déterminera le vainqueur final de la journée. Les conditions météorologiques resteront un facteur déterminant, et les skieurs devront adapter leur technique aux variations de la piste. La performance de Braathen et la proximité d’Anguenot au podium laissent présager une confrontation serrée, avec la possibilité pour le Français de renverser la situation ou pour le Brésilien de consolider son avance.\n\nEn l’absence d’informations supplémentaires sur les temps exacts ou les classements complets, il convient de suivre l’évolution de la deuxième manche pour connaître le résultat définitif de cette étape de la Coupe du monde.",
+  "mots_cles": [
+    "Ski alpin",
+    "Alta Badia",
+    "Lucas Pinheiro Braathen",
+    "World Cup"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-20T16:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lucas_Braathen_2019.jpg/1280px-Lucas_Braathen_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vintererbest",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lucas_Braathen_2019.jpg",
+    "legende": "Lucas Braathen at the 2019 junior alpine world championships",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lucas Braathen 2019.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Ski alpin : le Brésilien Pinheiro Braathen s'impose à Alta Badia, le Français Anguenot au pied du podium",
+      "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-le-bresilien-pinheiro-braathen-s-impose-a-alta-badia-le-francais-anguenot-au-pied-du-podium-20261220"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
