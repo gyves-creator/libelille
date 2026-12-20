@@ -52,5 +52,23 @@
     "titres_sources": [
       "La Jordanie exécute neuf condamnés à mort pour « terrorisme »"
     ]
+  },
+  {
+    "titre": "Manifestation pro-Netanyahou : 29 policiers blessés en Israël",
+    "texte": "Une manifestation favorable à Benjamin Netanyahou aurait dégénéré, faisant trente‑neuf blessés parmi les forces de l’ordre. L’ancien Premier ministre aurait lancé des appels à la mobilisation pour renverser le nouveau gouvernement dirigé par le général Gadi Eisenkot.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T06:33:31+00:00",
+    "titres_sources": [
+      "Une manifestation pro-Nétanyahou dégénère en Israël, 29 policiers blessés"
+    ]
+  },
+  {
+    "titre": "Campagne d’Édouard Philippe en difficulté, chute des intentions de vote",
+    "texte": "La campagne présidentielle d’Édouard Philippe aurait reconnu des problèmes de communication, accompagnés d’une baisse nette des intentions de vote dans les sondages récents. Même au sein du cercle du maire du Havre, une inquiétude serait exprimée.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-20T06:33:31+00:00",
+    "titres_sources": [
+      "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?"
+    ]
   }
 ]
