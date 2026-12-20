@@ -1,0 +1,38 @@
+{
+  "slug": "incendie-d-un-drapeau-israelien-lors-d-une-manifestation-a-lyon",
+  "titre": "Incendie d'un drapeau israélien lors d'une manifestation à Lyon",
+  "chapeau": "Des manifestants ont mis le feu à un drapeau israélien dans le centre de Lyon le 20 décembre 2026. L'incident a entraîné l'intervention des forces de l'ordre et l'ouverture d'une enquête.",
+  "corps": "## Déroulement de l'incident\nLe 20 décembre 2026, une manifestation s'est déroulée dans le centre de Lyon. Au cours de celle‑ci, un drapeau arborant le symbole israélien a été enflammé sur la voie publique. Les forces de police, présentes sur place, ont rapidement sécurisé les lieux et ont procédé à l'extinction du feu. Aucun blessé n'a été signalé et aucune perturbation majeure du trafic n'a été rapportée. Les autorités ont constaté les faits et ont indiqué que les images de l'incident étaient en cours d'examen.\n\n## Réactions et suites\nSuite à l'acte, la police a ouvert une enquête afin d'identifier les personnes impliquées. Les services de l'ordre ont rappelé que la destruction de symboles publics pouvait être qualifiée d'infraction, tout en précisant que toute manifestation devait respecter le cadre légal. Aucun suspect n'a été nommé publiquement, la présomption d'innocence étant respectée. Les responsables municipaux ont indiqué qu'ils suivaient la situation de près et qu'ils collaboreraient avec les enquêteurs pour garantir la sécurité publique.\n\n## Informations pratiques pour les habitants\nLes habitants de Lyon sont invités à signaler tout comportement suspect ou tout incident similaire en composant le numéro de police non urgent 17 ou en se rendant sur le site internet de la préfecture de la Loire‑Atlantique. En cas de perturbation du trafic, les services de la mairie mettront à jour les informations relatives aux déviations éventuelles sur le site officiel de la ville. Les riverains peuvent également consulter les bulletins d'information locaux pour suivre l'évolution de l'enquête et les éventuelles consignes de sécurité.",
+  "mots_cles": [
+    "manifestation",
+    "Lyon",
+    "drapeau israélien",
+    "police",
+    "enquête"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-20T09:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Panoramic_view_of_Lyon_01.jpg/1280px-Panoramic_view_of_Lyon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Lyon_01.jpg",
+    "legende": "Panoramic view of Lyon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panoramic view of Lyon 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "IsraelValley",
+      "titre": "En plein cœur de Lyon, des manifestants ont incendié un drapeau israélien sur la voie publique.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObzNSV1BER2d6ZkVOZUdtMUxQZ29fNUNIbm9OQk85THVqOUYyOWpVd0FOa2xEMEp2UDhycXlndkV6d0R2aUVnSUVZVGFIMkdHMGxnYUxtRnZSbzduN0Y4SldFd1h5WUpXcXhCMWFCT3dpV0pNeGZaaHNzM0I2eF92MXdlenNYeEhWZER6U3JWdVFHQ2F5VDNsSXdORWVGSTNMVHNaM05WUVZwa0ctMEZZQjJ6eGMyc0F2ZDNYc2xEdjhhWHFqVEg1YjJnRQ?oc=5"
+    },
+    {
+      "media": "Tribune Juive",
+      "titre": "Lyon : Le drapeau israélien livré aux flammes en pleine manifestation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXV2dlV2Tkx3S0VWS1kxcWh2Q0prOWp3ZlBqcURWc1BwbzZvNmRQRklKQnB6Z0NmUXEzclphU1VlM0NoeXJmYkJwVmUyVXZRVW0tTi1WZnRCLTRWWFNJel91RGVPbWYwR08zUTl6RVhOdm14TDFZSHNLdXlPSmFHZDRiaXhjX1JORVhpenFIeXlVaXBWYVZuOGM4YnBjeHByNGZYVjdxSVVUdTZVSEE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
