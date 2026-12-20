@@ -448,5 +448,23 @@
     "titres_sources": [
       "EN DIRECT - UBB-Pau : les Palois surprennent déjà Penaud et les Girondins"
     ]
+  },
+  {
+    "titre": "Les Français interrogés sur l’avenir des 35 heures",
+    "texte": "Selon un sondage, les Français estimeraient que le débat sur la durée du travail se cristallise entre les candidats à l’élection présidentielle. Certains prônent le dépassement des 35 heures, d’autres la mise en place de 32 heures pour les métiers pénibles sans perte de salaire.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-20T20:33:29+00:00",
+    "titres_sources": [
+      "\"C'est du temps qu'on ne récupère jamais\" : que pensent les Français des 35 heures ?"
+    ]
+  },
+  {
+    "titre": "Vidéo d’une adolescente iranienne sans voile devient virale",
+    "texte": "Une vidéo montrant Arefeh Azimi, 13 ans, sans voile et courant vers un joueur dans un stade iranien, semblerait devenir virale sur les réseaux. Elle serait perçue comme le visage de l’insoumission de la jeunesse iranienne dans la lutte pour l’accès des femmes aux stades.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T20:33:29+00:00",
+    "titres_sources": [
+      "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale"
+    ]
   }
 ]
