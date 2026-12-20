@@ -59,7 +59,7 @@ ia:
       natif: true   # API native : les nouvelles clés « AQ. » sont refusées par la route compatible OpenAI
       cle_env: GEMINI_API_KEY
       modele: "gemini-3.8-flash"
-      delai: 45     # secondes max d'attente (Gemini 3 peut être très lent)
+      delai: 90     # secondes max d'attente (Gemini 3 peut être très lent)
 
 # Rubriques d'actualité alimentées chaque jour par le robot.
 # « filtre » : ne garder que les dépêches dont le titre ou le résumé correspond (expression régulière).
