@@ -335,5 +335,23 @@
     "titres_sources": [
       "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau"
     ]
+  },
+  {
+    "titre": "L'Asvel s'impose face à Nanterre en basket",
+    "texte": "L'Asvel a battu Nanterre ce dimanche lors de la 12e journée de championnat. Cette victoire permet à l'équipe lyonnaise de renouer avec le succès.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-20T18:03:34+00:00",
+    "titres_sources": [
+      "Basket : l'Asvel renoue avec la victoire face à Nanterre"
+    ]
+  },
+  {
+    "titre": "Handball : la France mène de huit buts face à l'Allemagne",
+    "texte": "Les Bleues ont pris une avance de huit buts à la mi-temps de la finale contre l'Allemagne. Elles visent le titre de championnes d'Europe dimanche.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-20T18:03:34+00:00",
+    "titres_sources": [
+      "DIRECT. Euro de handball : des Bleues époustouflantes basculent avec huit buts d'avance à la mi-temps... Suivez la finale France-Allemagne avec nous"
+    ]
   }
 ]
