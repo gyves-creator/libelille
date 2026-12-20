@@ -272,5 +272,23 @@
     "titres_sources": [
       "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour"
     ]
+  },
+  {
+    "titre": "Monaco affronte Riviera en 32e de coupe de France",
+    "texte": "Les 32e de finale de la Coupe de France se poursuivent dimanche à 17 h 30 avec cinq rencontres. Monaco, unique club de Ligue 1 présent, affronte le côté Riviera, évoluant en National 2.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-20T16:20:22+00:00",
+    "titres_sources": [
+      "EN DIRECT - Coupe de France : Monaco à l’épreuve face aux voisins de Riviera, Concarneau défie Fleury, Endoume rêve d’un exploit… Suivez le multiplex"
+    ]
+  },
+  {
+    "titre": "Tempête Diane cause un disparu et un blessé en Espagne",
+    "texte": "La tempête Diane a frappé le nord de l’Espagne samedi, générant des vents supérieurs à 100 km/h et des vagues de plusieurs mètres. Un homme est porté disparu au Pays basque et un autre blessé devant la Sagrada Familia à Barcelone.",
+    "rubrique": "international",
+    "publie_le": "2026-12-20T16:20:22+00:00",
+    "titres_sources": [
+      "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone"
+    ]
   }
 ]
