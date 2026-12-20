@@ -1,0 +1,33 @@
+{
+  "slug": "incendie-sur-le-rer-b-circulation-fortement-perturbee-a-massy-palaiseau",
+  "titre": "Incendie sur le RER B : circulation fortement perturbée à Massy-Palaiseau",
+  "chapeau": "Un sinistre survenu à la station Massy-Palaiseau entraîne des perturbations majeures sur la ligne B du RER pour les prochains jours. La RATP maintient des bus de substitution et incite les voyageurs à modifier leurs habitudes de déplacement.",
+  "corps": "La circulation sur la ligne B du RER reste sévèrement impactée à la suite d'un incendie qui a endommagé les installations de la station Massy-Palaiseau. Les autorités ferroviaires annoncent que cette situation de crise se prolongera durant les prochains jours, rendant le service régulier impossible sur l'ensemble du troncon concerné. Cette interruption prolongée affecte directement les milliers de pendulaires qui empruntent quotidiennement cette ligne majeure du réseau parisien.\n\n## Une organisation de substitution limitée\n\nPour faire face à cette coupure, des bus de substitution ont été déployés. Toutefois, leur couverture géographique est restreinte : ils ne circulent qu'entre les gares de Bourg-la-Reine et Orsay-Ville. Cette solution d'appoint ne permet donc pas de relier l'intégralité de la ligne, laissant les usagers des extrémités nord et sud sans moyen de transport direct. La RATP rappelle que ces navettes routières sont le seul mode de liaison disponible actuellement pour les trajets couverts par ce corridor spécifique.\n\n## Recommandations aux voyageurs\n\nFace à l'amplitude des désagréments, l'opérateur du réseau de transport met en garde les usagers contre les difficultés d'accès aux gares. Il est vivement conseillé de privilégier le télétravail lorsque les employeurs le permettent, afin de réduire la pression sur les infrastructures déjà saturées. Pour ceux qui doivent impérativement se déplacer, la RATP recommande de reporter les trajets aux heures creuses ou d'envisager des itinéraires alternatifs par d'autres lignes de métro ou de RER, bien que ces derniers soient eux aussi susceptibles d'être congestionnés par les flux de report. Les passagers sont invités à consulter les informations en temps réel avant de quitter leur domicile.",
+  "mots_cles": [
+    "RER B",
+    "incendie",
+    "Massy-Palaiseau",
+    "transport",
+    "perturbations"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-20T19:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mi79_renov%C3%A9_bourg_la_reine.jpg/1280px-Mi79_renov%C3%A9_bourg_la_reine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Niran91",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mi79_renov%C3%A9_bourg_la_reine.jpg",
+    "legende": "MI79 Rénové à Bourg La Reine",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mi79 renové bourg la reine.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}
