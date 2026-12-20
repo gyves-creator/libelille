@@ -218,5 +218,23 @@
     "titres_sources": [
       "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »"
     ]
+  },
+  {
+    "titre": "Urbaniste Tirot critique le partage de responsabilités dans le logement",
+    "texte": "L'urbaniste François Tirot aurait affirmé que la médiocrité architecturale résulte d’un système où élus, promoteurs et architectes se renvoient mutuellement la responsabilité, aggravant la crise du logement. Il proposerait également des pistes visant à rehausser la qualité des projets architecturaux.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-20T15:33:36+00:00",
+    "titres_sources": [
+      "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »"
+    ]
+  },
+  {
+    "titre": "Projet de taxe lapin évoqué lors du vote du budget santé",
+    "texte": "Le projet de « taxe lapin », destiné à sanctionner les 27 millions de consultations médicales non honorées chaque année, aurait refait surface lors de l’adoption du budget de la Sécurité sociale le 18 décembre. Les modalités de cette éventuelle pénalité restent toutefois floues.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-20T15:33:36+00:00",
+    "titres_sources": [
+      "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?"
+    ]
   }
 ]
