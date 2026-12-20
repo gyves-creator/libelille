@@ -1,0 +1,38 @@
+{
+  "slug": "un-accident-mortel-a-millery-fait-un-mort-et-un-blesse-grave-parmi-deux-jeunes-d",
+  "titre": "Un accident mortel à Millery fait un mort et un blessé grave parmi deux jeunes de 18 ans",
+  "chapeau": "Un violent accident de la route s'est produit tôt dimanche matin à Millery, à l'ouest de Lyon. Deux jeunes de 18 ans ont été éjectés du véhicule, l'un succombant à ses blessures, l'autre restant gravement blessé.",
+  "corps": "## Accident sur la voie sud de Lyon\nVers cinq heures du matin, un grave accident a eu lieu sur la commune de Millery, dans le sud de l'agglomération lyonnaise. Deux jeunes, tous deux âgés de dix-huit ans, ont été projetés hors de leur automobile après que le véhicule a perdu le contrôle. L'un des deux a été déclaré mort sur les lieux, tandis que l'autre a été transporté d'urgence à l'hôpital avec des blessures jugées graves.\n\n## Conséquences pour la circulation locale\nL'incident a entraîné la fermeture temporaire de la portion de route concernée afin de permettre aux secours d'intervenir et aux services de la voirie de sécuriser le site. Les automobilistes circulant dans le secteur ont été invités à emprunter les détours indiqués par les panneaux de signalisation. Aucun autre véhicule n'a été signalé impliqué dans l'accident.\n\n## Réactions des autorités et consignes aux habitants\nLes services de secours ont été rapidement mobilisés, assurant le transport du blessé vers l'établissement hospitalier le plus proche. La préfecture du Rhône a rappelé que les numéros d'urgence (112) restent à disposition pour toute situation nécessitant une intervention immédiate. Les habitants de Millery et des communes avoisinantes sont priés de suivre les indications des forces de l'ordre et de la police municipale concernant les déviations et les restrictions de stationnement temporaires.\n\n## Informations pratiques\nEn cas de besoin d'assistance ou pour connaître les itinéraires de déviation, les riverains peuvent consulter le site internet de la mairie de Millery ou appeler le service d'information routière au 09 72 40 30 00. La situation reste sous surveillance et pourra évoluer en fonction des opérations de nettoyage et de sécurisation du tronçon routier.",
+  "mots_cles": [
+    "accident",
+    "Millery",
+    "jeunes",
+    "circulation",
+    "Lyon"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-20T09:33:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Les_anciens_couvents_de_Lyon_-_037_-_Presqu%27%C3%AEle_d%27Ainay.jpg/1280px-Les_anciens_couvents_de_Lyon_-_037_-_Presqu%27%C3%AEle_d%27Ainay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Adolphe Vachet",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_anciens_couvents_de_Lyon_-_037_-_Presqu%27%C3%AEle_d%27Ainay.jpg",
+    "legende": "Illustration de l'ouvrage « Les anciens couvents de Lyon » (1895) par Adolphe Vachet",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Les anciens couvents de Lyon - 037 - Presqu'île d'Ainay.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Rhône. Un jeune de 18 ans décède dans un accident de la route au sud de Lyon",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNU1I0ZlJSYjNwT2hPMi1RakV1bG8xTGl5eEJGSUtBXzVJY0lQempXX2pvTkoxWkNCbTQ0WlpUS3VvOUdFN1I0YllHV0xVN0hqdm0yNm5tY1BabnFZOFNxa29IUVFDNE15OW0zRUhxNzJyUk01alRJMVdYNzRCM3JNQVpTN2NPWTQxZ2NkbmdtdzJVMUtoWUoyU0p3cmZ5OVVsRjJnMzlyNWt3VXllaVc5NkpvZHJsc1pvWGlrR2lJZFlZeE5YcEo2WW1EY18ySnE2T05SUXcxNm5ETHA2XzBDcTNjVUhrUVA3NVFRaU1USE9DNzZzd1lYS24tc3RJOUhWM21j?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Rhône. Un jeune de 18 ans décède dans un accident de la route au sud de Lyon",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/20/un-jeune-de-18-ans-decede-dans-un-accident-de-la-route-a-millery-au-sud-de-lyon-une-autre-victime-en-urgence-absolue"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
