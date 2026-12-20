@@ -1,0 +1,33 @@
+name: Test des IA
+
+# Vérifie que chaque IA (Groq, Gemini) répond avec la clé enregistrée dans les secrets. Lancement à la main.
+on:
+  workflow_dispatch:
+
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tester chaque IA
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          from pipeline.util import charger_config
+          from pipeline import redaction
+          messages = [{"role": "system", "content": "Réponds en JSON."},
+                      {"role": "user", "content": 'Réponds exactement {"ok": true}'}]
+          for f in charger_config()["ia"]["fournisseurs"]:
+              try:
+                  r = redaction._appeler(f, messages)
+                  print(f"✓ {f['nom']} ({f['modele']}) répond : {r[:60]}")
+              except Exception as exc:
+                  print(f"✗ {f['nom']} ({f['modele']}) : {str(exc)[:300]}")
+          PY

@@ -153,6 +153,9 @@ def _appeler(fournisseur, messages):
             json=corps,
             timeout=120,
         )
+        if r.status_code == 429 and ("per day" in r.text or "TPD" in r.text or "RPD" in r.text):
+            # limite du jour atteinte pour ce modèle : inutile d'attendre, on passe tout de suite au suivant
+            raise EchecRedaction(f"{fournisseur['nom']} : limite du jour atteinte")
         if r.status_code == 429 or r.status_code >= 500:
             time.sleep(10 * (tentative + 1))
             continue
