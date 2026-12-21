@@ -215,5 +215,23 @@
     "titres_sources": [
       "Si c’est vous qui gérez la musique le 31 décembre, ce bon plan est pour vous"
     ]
+  },
+  {
+    "titre": "LFI teste un jeu des 7 familles pour convaincre les parents à Noël",
+    "texte": "La France Insoumise a testé un jeu des 7 familles, destiné à inciter les jeunes à convaincre leurs parents de voter Mélenchon à Noël. Le dispositif mise sur les idées plutôt que le chantage affectif.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T11:03:56+00:00",
+    "titres_sources": [
+      "«Dans la famille “qui se fait du souci pour les plus riches”, je voudrais…» : Le Figaro a testé le jeu de LFI pour convaincre vos parents à Noël de voter Mélenchon"
+    ]
+  },
+  {
+    "titre": "Grève massive annoncée sur la ligne L le 4 janvier",
+    "texte": "Les syndicats des transports d'Île-de-France annoncent une nouvelle journée de grève massive sur la ligne L le 4 janvier. Ils précisent que le mouvement se poursuivra tant que nécessaire.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T11:03:56+00:00",
+    "titres_sources": [
+      "Transports en Île-de-France : vers une «nouvelle journée de grève massive» sur la ligne L le 4 janvier"
+    ]
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "slug": "marine-le-pen-demande-davantage-de-transparence-a-la-cour-de-cassation-apres-le",
+  "titre": "Marine Le Pen demande davantage de transparence à la Cour de cassation après le rejet de ses QPC",
+  "chapeau": "La candidate du Rassemblement national a sollicité la Cour de cassation pour qu’elle précise les motifs de son refus. Cette requête intervient suite au rejet de ses questions prioritaires de constitutionnalité la semaine précédente.",
+  "corps": "## Contexte juridique de la demande\nLa procédure des questions prioritaires de constitutionnalité (QPC) permet à tout justiciable de contester la conformité d’une loi à la Constitution. Après que la Cour de cassation a rejeté les QPC présentées par la candidate du Rassemblement national, celle‑ci a demandé que la juridiction explique les raisons de ce refus. La demande porte sur la transparence du raisonnement judiciaire et sur la publication éventuelle des motivations détaillées.\n\n## Objectifs exprimés par la candidate\nLa requête formulée par la candidate du RN vise à obtenir un éclaircissement sur le « jeu » de la Cour de cassation, terme employé pour désigner la façon dont la juridiction a appliqué les règles de droit dans ce cas précis. L’objectif affiché est de rendre le processus judiciaire plus lisible pour le public et de permettre aux électeurs de mieux comprendre les décisions qui peuvent impacter la campagne présidentielle.\n\n## Réactions institutionnelles et limites du débat\nAucun communiqué officiel de la Cour de cassation n’a été publié à ce jour concernant la demande de précision. De même, aucune réponse publique d’un autre acteur institutionnel n’a été rapportée. En l’absence d’information supplémentaire, il n’est pas possible de confirmer si la Cour envisage de publier ses motivations ou si elle maintiendra la confidentialité habituelle des délibérations.\n\n## Implications pour la campagne présidentielle\nCette démarche s’inscrit dans le cadre plus large de la campagne, où chaque candidat cherche à clarifier sa position sur les institutions et à rassurer les électeurs quant à la légalité de son programme. La demande de transparence judiciaire peut être perçue comme une tentative de mettre en avant le respect du droit et la volonté d’un contrôle accru des décisions judiciaires. Toutefois, sans indication supplémentaire sur la réaction de la justice, l’impact réel de cette initiative sur le déroulement de la campagne reste à déterminer.",
+  "mots_cles": [
+    "Marine Le Pen",
+    "Cour de cassation",
+    "questions prioritaires de constitutionnalité",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-21T11:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Marine_Le_Pen_VIVA_24_%28cropped%29.jpg/1280px-Marine_Le_Pen_VIVA_24_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vox España",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_VIVA_24_(cropped).jpg",
+    "legende": "Marine Le Pen in May 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marine Le Pen VIVA 24 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
