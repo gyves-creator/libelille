@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-lance-une-mutuelle-solidaire-et-accueille-un-match-de-d1-feminine-en-j",
+  "titre": "Marseille lance une mutuelle solidaire et accueille un match de D1 féminine en janvier 2027",
+  "chapeau": "La ville de Marseille met en place une mutuelle solidaire dès janvier 2027, destinée aux habitants. Le même mois, l’Olympique Marseille Féminines affrontera Le Havre lors de la 13e journée de la D1 Arkema.",
+  "corps": "## Une mutuelle solidaire pour les Marseillais\nLa collectivité marseillaise a annoncé le lancement d’une mutuelle solidaire qui prendra effet en janvier 2027. Cette initiative vise à offrir une couverture mutualiste à la population locale, sans préciser les modalités d’adhésion ni les prestations couvertes. Les résidents sont invités à consulter les informations complémentaires qui seront publiées sur le site officiel de la mairie, où ils pourront également trouver les coordonnées du service dédié pour toute question.\n\n## Un rendez‑vous footballistique féminin\nDans le même temps, le club Olympique Marseille Féminines participera à la 13e journée du championnat de D1 Arkema. Le match opposera les Marseillaises à l’équipe du Le Havre Féminines et se déroulera le samedi 16 janvier 2027. Il s’inscrit dans le calendrier de la saison féminine de football français, qui regroupe les meilleures équipes du pays. Aucun détail n’a été communiqué concernant le lieu exact du match ni les horaires, les supporters seront donc priés de suivre les annonces officielles du club.\n\n## Contexte et informations pratiques\nLa mutuelle solidaire s’inscrit dans une tendance nationale où plusieurs collectivités locales créent des dispositifs de protection sociale mutualisée afin de renforcer la solidarité territoriale. Quant à la D1 féminine Arkema, il s’agit du premier niveau du football féminin en France, reconnu pour son niveau de jeu élevé et son rôle dans la promotion du sport chez les femmes.\n\nLes habitants souhaitant s’informer sur la mutuelle peuvent se rendre sur le site de la mairie de Marseille ou appeler le standard municipal pendant les heures d’ouverture. Les supporters désireux d’assister au match devront attendre la confirmation du lieu et des modalités d’accès, généralement communiquées par le club quelques semaines avant la rencontre.\n\nEn résumé, le début de l’année 2027 sera marqué à Marseille par le déploiement d’un nouveau dispositif de protection sociale et par un événement sportif majeur pour les adeptes du football féminin.",
+  "mots_cles": [
+    "Marseille",
+    "mutuelle solidaire",
+    "football féminin",
+    "D1 Arkema",
+    "Olympique Marseille"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-21T08:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Football_Club_de_Marseille_1898-1999.jpg/1280px-Football_Club_de_Marseille_1898-1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Football_Club_de_Marseille_1898-1999.jpg",
+    "legende": "Equipe de rugby du Football Club de Marseille lors de la saison 1898-1999",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Football Club de Marseille 1898-1999.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Marseille lance sa mutuelle solidaire dès janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemRVelpMa1d5cXpKNUFldUV1OHJzV0c1YXNTbUpQS00wTjFsV0hvUGFsYjVsaUlqVjVSZ1BSdXF0dDBMRmt6YzRCT3hEVmE3SW5yMDFvOW1VWWdoRTBWUUZJQmpMdlo3Nm4tUVV2dy1majNqZlJTRUt1cTlGaXhkaVBCa0lGNjBsNllzQTFuYkVYY0dYQTdR?oc=5"
+    },
+    {
+      "media": "RMC Sport",
+      "titre": "Composition Le Havre Féminines - Olympique Marseille Féminines, D1 féminine Arkema, 13ème journée, match du samedi 16 janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMndEdXBCc19OU0FwTjdKRTBHaFVzMUlqMkFxTUxoUDYwdTlhNXJYSDBURlFLdmZ1cmJnMTJveHVuMXY2VVlrWkRtZk9vVkVvQmRwTmNkZW5GRWFFcWJxcUF0LWg5a1FvVWgwVmQ3djBWRW02ODduQU0ydW4tb1lQUjFVQXFURVA3RC1obTFURmxRa3NaMVFpQ1BLemZlWU1sWjFqMm5xeWIzeGNXY3BNanQxU3pJUFYtS0tna215TWR3MVlyYkJ0Q2RTLVNmVUtHY0pydFNqWmRtTW8?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "paris-basketball-se-prepare-a-affronter-jda-dijon-en-betclic-elite",
+  "titre": "Paris Basketball se prépare à affronter JDA Dijon en Betclic Élite",
+  "chapeau": "Le club parisien a exprimé le souhait de se rassurer avant son duel contre Dijon dans le championnat de première division. Un replay du match sera mis à disposition pour les supporters.",
+  "corps": "## Préparatifs du Paris Basketball\nLe Paris Basketball a indiqué vouloir se rassurer avant son prochain affrontement avec le JDA Dijon. Cette volonté de consolider la confiance de l'équipe intervient dans le cadre du championnat Betclic Élite, la première division du basket‑ball masculin français. Aucun détail n’a été communiqué sur les modalités d’entraînement ou les changements tactiques envisagés, la déclaration se limitant à l’intention du club de se préparer mentalement et sportivement.\n\n## Le duel Paris‑Dijon\nL’affrontement opposera le Paris Basketball, basé à la Halle Georges Carpentier, au JDA Dijon, club de la ville de Bourgogne. Le match s’inscrit dans le calendrier de la Betclic Élite, qui réunit les meilleures équipes du pays. Aucun horaire précis n’a été indiqué dans les informations disponibles, mais il s’agit d’une rencontre officielle du championnat.\n\n## Diffusion et replay du match\nUn enregistrement du match sera proposé en replay, permettant aux supporters qui n’auront pas pu assister à la rencontre en direct de la visionner ultérieurement. Aucun canal de diffusion n’a été précisé, mais la mise à disposition d’un replay est habituelle pour les matchs de la Betclic Élite, afin de garantir un accès large aux contenus sportifs.\n\n## Contexte du championnat\nLa Betclic Élite constitue le plus haut niveau du basket‑ball professionnel en France. Les équipes y disputent une saison régulière suivie de phases finales, avec des enjeux de classement européen et de relégation. Le Paris Basketball, club relativement récent sur la scène française, cherche à consolider sa place parmi les équipes établies, tandis que le JDA Dijon figure parmi les clubs historiques du championnat.\n\nLes habitants de Paris peuvent suivre les évolutions du club via les canaux habituels de communication du Paris Basketball, ainsi que les plateformes sportives proposant le replay. En cas de besoin d’informations complémentaires, le site officiel du club ou le service d’information de la mairie de Paris restent les interlocuteurs privilégiés.",
+  "mots_cles": [
+    "Paris Basketball",
+    "JDA Dijon",
+    "Betclic Élite",
+    "replay",
+    "basketball"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-21T08:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Paris_Basketball_SQBB_match.jpg/1280px-Paris_Basketball_SQBB_match.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chris93",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Basketball_SQBB_match.jpg",
+    "legende": "Vue du match inaugural du Paris Basketball contre Saint-Quentin dans sa nouvelle salle de l'Arena de la Porte de la Chapelle le 11 février 2024. Vue des gradins N.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Basketball SQBB match.jpg"
+  },
+  "sources": [
+    {
+      "media": "BasketEurope.com",
+      "titre": "Betclic Élite : le Paris Basketball avait à cœur de se rassurer face à Dijon",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTQ5d1N1VEpxcUE4WFlqVGJfT2NXUTdxVDBaVDRqdjNFRk14SXVYR1N4dkVHSEJJRUVLZmpmNEJQNTlFRlZUNV9hdkJmMjJfdjhybGlPNm9tcmJUYzAtSGpiVWZtTzZtMXpISUF1b1BLWk1mTTBNYmNXUlpYc181amdxdmE3amt0c0VFOTdPdFZSMjRaR3hGZVZmczhvNWQ1MVg0WGxDY0M?oc=5"
+    },
+    {
+      "media": "L'Équipe",
+      "titre": "Basket - Le replay de Paris Basketball - JDA Dijon",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmp6N20zeVFXdlRiLWRXV2xFbWk5ajVMTDNJbnFneHJkUGdlek5tVGRFOWJhdlVfNV9PZElPVEpDTFQyZHE1NTY5WjVaZFlQVzdUTElnNnVJVkFleGdNSWNwMUl1aW5iMmVhbDFIWWpSeEJXSWRlLWFJb0RoeGpkVHJmT2RjWE5Gc1haajExcmpwNXFGX0E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
