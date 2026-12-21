@@ -617,5 +617,23 @@
     "titres_sources": [
       "A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours"
     ]
+  },
+  {
+    "titre": "Frappe en Irak fait quatre morts, dont un chef du Hezbollah Kataeb",
+    "texte": "Une frappe a tué un responsable du Kataeb Hezbollah et trois Iraniens en Irak. Le Premier ministre Ali al-Zaïdi a qualifié l’incident d’attaque criminelle contre la souveraineté et a ordonné une enquête immédiate.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T21:03:00+00:00",
+    "titres_sources": [
+      "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe"
+    ]
+  },
+  {
+    "titre": "Victimes demandent au Pape de ne pas nommer l’archevêque de Paris",
+    "texte": "Un collectif de victimes de violences sexuelles a demandé au Pape de ne pas nommer l’archevêque de Paris cardinal. Le groupe accuse Mgr Laurent Ulrich d’avoir maintenu dans l’Église un prêtre condamné pour viols sur mineurs.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T21:03:00+00:00",
+    "titres_sources": [
+      "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris"
+    ]
   }
 ]
