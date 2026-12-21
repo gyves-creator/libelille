@@ -271,5 +271,23 @@
       "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul",
       "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul"
     ]
+  },
+  {
+    "titre": "Produits structurés d’assurance-vie : promesses de gains, risques cachés",
+    "texte": "Les produits structurés d’assurance‑vie sont présentés comme peu risqués tout en promettant des rendements attractifs dans le contexte financier actuel. Leur mécanisme, pourtant complexe et onéreux, incite à un décryptage approfondi avant toute souscription.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T12:03:36+00:00",
+    "titres_sources": [
+      "Assurance-vie : les produits structurés, une martingale coûteuse"
+    ]
+  },
+  {
+    "titre": "Matchs de foot amateurs reportés dans les Yvelines à cause des pluies",
+    "texte": "Dans les Yvelines, les entraînements du club de jeunes licenciés sont suspendus depuis plusieurs semaines parce que le terrain est impraticable après de fortes pluies hivernales. Ces reports, attribués à l’intensification des précipitations liées au changement climatique, perturbent la pratique du football amateur local.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-21T12:03:36+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"C'était une piscine !\" : les matchs de foot amateurs reportés à cause des pluies hivernales"
+    ]
   }
 ]
