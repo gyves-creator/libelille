@@ -1,0 +1,33 @@
+{
+  "slug": "macron-en-visite-au-liban-pour-celebrer-noel-avec-les-casques-bleus-francais",
+  "titre": "Macron en visite au Liban pour célébrer Noël avec les Casques bleus français",
+  "chapeau": "Le président français a fait escale au Liban afin de fêter les fêtes de fin d'année aux côtés des soldats français de la FINUL. Cette visite intervient alors que la présence de la force de l'ONU dans le sud du pays est menacée, mais que la France a obtenu un report de certaines missions jusqu'à fin 2027.",
+  "corps": "## Une visite officielle au cœur du sud libanais\nLe chef de l'État s'est rendu dans la zone sud du Liban, à proximité de la frontière israélienne, pour partager le moment de Noël avec les troupes françaises intégrées à la Force intérimaire des Nations Unies au Liban (FINUL). Cette rencontre a été présentée comme un geste de soutien aux militaires en poste, alors même que la situation sécuritaire locale reste tendue.\n\n## Le débat autour du maintien de la FINUL\nDepuis plusieurs mois, les États-Unis et Israël réclament le retrait de la force de l'ONU du Liban, estimant que sa présence n'est plus adaptée aux enjeux régionaux. La France, qui contribue de manière significative à la mission, a mené des discussions pour obtenir un prolongement de certaines de ses tâches, permettant ainsi de maintenir une partie de l'engagement jusqu'à la fin de l'année 2027.\n\n## Contexte de la mission française\nLes soldats français font partie d'un contingent multinational déployé depuis 1978 dans le cadre de la FINUL, dont le mandat initial était de surveiller le retrait israélien du Sud-Liban et de soutenir le gouvernement libanais. Aujourd'hui, les troupes françaises opèrent dans un environnement où les tensions frontalières et les incidents sporadiques restent fréquents, ce qui rend leur présence à la fois stratégique et délicate.\n\n## Perspectives pour l'avenir\nAlors que la France a réussi à obtenir un report de certaines missions, le futur de la présence française dans le sud du Liban dépendra des négociations internationales et de l'évolution de la situation sécuritaire. La visite de Macron souligne l'importance accordée par Paris à la continuité de son engagement, même dans un contexte où le retrait de la FINUL est largement débattu.",
+  "mots_cles": [
+    "Macron",
+    "Liban",
+    "FINUL",
+    "Casques bleus",
+    "politique étrangère"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-21T15:03:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hon._Toma%C3%AFno_Ndam_Njoya_S%C3%A9cr%C3%A9taire_Assembl%C3%A9e_Nationale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Amirahsakhina",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Hon._Toma%C3%AFno_Ndam_Njoya_S%C3%A9cr%C3%A9taire_Assembl%C3%A9e_Nationale.jpg",
+    "legende": "Hémicycle Assemblée Nationale Cameroun",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hon. Tomaïno Ndam Njoya Sécrétaire Assemblée Nationale.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

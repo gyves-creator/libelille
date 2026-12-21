@@ -398,5 +398,24 @@
     "titres_sources": [
       "Automobile : l’UE échoue à trouver un compromis pour soutenir l’industrie face à la concurrence chinoise"
     ]
+  },
+  {
+    "titre": "Deux ours polaires abattus près d’une ferme en Islande",
+    "texte": "Deux ours polaires repérés près d’une ferme du nord de l’Islande ont été abattus lors d’une opération d’urgence. Bien que protégés, ils peuvent être tués s’ils menacent personnes ou bétail, l’espèce étant classée vulnérable par l’UICN.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T15:03:49+00:00",
+    "titres_sources": [
+      "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
+      "\"Des prédateurs féroces et imprévisibles, que nous connaissons mal\" : en Islande, deux ours polaires abattus à l'issue d'une vaste opération"
+    ]
+  },
+  {
+    "titre": "Fuite de données personnelles chez le prestataire du PSG",
+    "texte": "Le club aurait alerté ses supporters par courriel d’une faille de sécurité chez son prestataire de billetterie mobile, révélant adresse postale, date de naissance et numéro de téléphone des détenteurs de billets. L’incident rappelle des fuites similaires survenues récemment chez d’autres clubs français.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T15:03:49+00:00",
+    "titres_sources": [
+      "Fuite de données au PSG : adresse, date de naissance et numéro de téléphone ont été exposés"
+    ]
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "slug": "deces-de-swann-15-ans-a-mont-de-marsan-plainte-et-enquete",
+  "titre": "Décès de Swann, 15 ans, à Mont-de-Marsan: plainte et enquête",
+  "chapeau": "Swann, un adolescent de 15 ans, est décédé le 13 décembre aux urgences de l'hôpital de Mont-de-Marsan après avoir été admis pour un simple mal de gorge. Sa mère, indignée, a déposé une plainte et une enquête a été ouverte pour faire la lumière sur les circonstances de ce décès.",
+  "corps": "## Les faits\nLe 13 décembre, Swann, âgé de quinze ans, a été conduit aux urgences de l'hôpital de Mont‑de‑Marsan (Landes) pour un mal de gorge. Selon le témoignage de sa mère, l’état de santé du jeune garçon ne présentait initialement aucun signe alarmant. Malgré les soins prodigués, Swann est décédé dans le service d’urgence. La cause exacte du décès n’a pas été précisée dans les informations disponibles, bien que le titre d’une des dépêches évoque la mononucléose comme hypothèse.\n\n## Réactions et suite de l’enquête\nTrès affectée, la mère de Swann a exprimé sa colère, affirmant que les services hospitaliers l’avaient « laissé mourir ». Elle a déposé une plainte afin que les circonstances de la prise en charge soient examinées. Une enquête a été ouverte par les autorités compétentes pour déterminer les éventuelles défaillances médicales ou administratives. Aucun détail supplémentaire n’a été communiqué sur le déroulement de l’enquête ou les conclusions préliminaires.\n\n## Contexte sanitaire\nLa mononucléose infectieuse, souvent appelée « maladie du baiser », se manifeste généralement par une fatigue intense, de la fièvre et un mal de gorge. Dans la plupart des cas, la maladie évolue de façon bénigne, mais des complications rares peuvent survenir, notamment chez les adolescents. Le décès de Swann soulève ainsi des interrogations quant à la prise en charge de ce type d’infection dans les services d’urgence, même si aucune information médicale précise n’a été rendue publique à ce jour.\n\n## Perspectives\nL’enquête en cours devra clarifier si le diagnostic initial, le traitement administré ou un éventuel retard dans la prise en charge ont contribué à la mort du jeune patient. Les conclusions de cette investigation seront essentielles pour évaluer les pratiques hospitalières et, le cas échéant, mettre en place des mesures correctives afin d’éviter la répétition de tels drames.",
+  "mots_cles": [
+    "Swann",
+    "mononucléose",
+    "Mont-de-Marsan",
+    "enquête",
+    "plainte"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-21T15:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/H%C3%B4pital_Sainte-Anne_%28Mont-de-Marsan%29_01.jpg/1280px-H%C3%B4pital_Sainte-Anne_%28Mont-de-Marsan%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jibi44",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Sainte-Anne_(Mont-de-Marsan)_01.jpg",
+    "legende": "Hôpital Sainte-Anne (Mont-de-Marsan, Landes, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôpital Sainte-Anne (Mont-de-Marsan) 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Comment Swann, 15 ans, a-t-il pu succomber à une mononucléose ?",
+      "url": "https://www.franceinfo.fr/societe/justice/comment-swann-15-ans-a-t-il-pu-succomber-d-une-mononucleose_8338577.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
