@@ -251,5 +251,25 @@
     "titres_sources": [
       "Ces 340 € d’aides disparaissent : pourquoi personne ne regrettera la prime pour les voitures électriques d’occasion"
     ]
+  },
+  {
+    "titre": "Une frappe des Houthis tue un travailleur à Jazan, deux blessés",
+    "texte": "Les autorités saoudiennes ont indiqué qu'une frappe des Houthis a touché le port industriel de Jazan, sur la mer Rouge, tuant un travailleur philippin et blessant deux personnes, alors que les attaques contre les infrastructures saoudiennes s'intensifient.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T11:47:05+00:00",
+    "titres_sources": [
+      "L’Arabie saoudite annonce un mort dans une frappe contre le port de Jazan",
+      "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort"
+    ]
+  },
+  {
+    "titre": "Julien Odoul critique la candidature de David Lisnard à Miss France",
+    "texte": "Le 21 décembre 2026, le porte-parole du RN et député de l'Yonne, Julien Odoul, a déclaré que l'élection de David Lisnard à Miss France était étrange, le reprochant un double‑jeu et une dépendance aux voix macronistes.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-21T11:47:05+00:00",
+    "titres_sources": [
+      "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul",
+      "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul"
+    ]
   }
 ]
