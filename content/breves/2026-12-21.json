@@ -380,5 +380,23 @@
     "titres_sources": [
       "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin"
     ]
+  },
+  {
+    "titre": "Sécurité spatiale, priorité pour la prochaine élection",
+    "texte": "Le chercheur Paul Wohrer aurait appelé les candidats à la présidentielle à placer la sécurité spatiale au cœur du programme du prochain quinquennat. Il estime que les raisons de la modération des tensions dans l’espace sont de plus en plus négligées.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-21T14:33:35+00:00",
+    "titres_sources": [
+      "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »"
+    ]
+  },
+  {
+    "titre": "L’UE n’a pas trouvé d’accord pour soutenir l’automobile européenne",
+    "texte": "L’UE aurait échoué à parvenir à un compromis pour soutenir l’industrie automobile face à la concurrence chinoise. Les négociations restent bloquées sur la définition du «Made in Europe», conditionnant les subventions, et sur les exigences de réduction des émissions de CO₂.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T14:33:35+00:00",
+    "titres_sources": [
+      "Automobile : l’UE échoue à trouver un compromis pour soutenir l’industrie face à la concurrence chinoise"
+    ]
   }
 ]
