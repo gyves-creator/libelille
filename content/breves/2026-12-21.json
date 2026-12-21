@@ -362,5 +362,23 @@
     "titres_sources": [
       "Israël nomme pour la première fois un ambassadeur au Maroc"
     ]
+  },
+  {
+    "titre": "Staline présenté comme modèle dans une série télé russe",
+    "texte": "Le réalisateur Vladimir Bortko décrit Staline comme modèle de vertu et de clairvoyance dans une série télévisée à succès. Il affirme que Poutine et Staline sont équivalents, rappelant la création d’une centaine de bustes et statues sous la présidence de Vladimir Poutine.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T14:03:36+00:00",
+    "titres_sources": [
+      "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie"
+    ]
+  },
+  {
+    "titre": "L’AMF lance une enquête sur les liens des Français aux cryptomonnaies",
+    "texte": "Des jeunes hommes continuent de se laisser séduire par la performance du bitcoin dans leurs investissements en cryptomonnaies. L’Autorité des marchés financiers a lancé une enquête à grande échelle pour analyser les rapports des Français avec les cryptoactifs.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T14:03:36+00:00",
+    "titres_sources": [
+      "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin"
+    ]
   }
 ]
