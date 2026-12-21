@@ -673,5 +673,23 @@
       "Le Français Clément Noël s'empare de la 2e place sur le slalom d'Alta Badia, simplement battu par le Suisse Loïc Meillard",
       "Ski alpin : Meillard en tête du slalom d'Alta Badia après la première manche, les Français bien placés"
     ]
+  },
+  {
+    "titre": "Polémique autour des colis de Noël offerts aux retraités",
+    "texte": "Des retraités se plaignent sur les réseaux sociaux que les paniers municipaux sont moins généreux qu’auparavant, tandis que des jeunes les qualifient d’égoïstes. Le débat anime les discussions de fin d’année.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T21:51:33+00:00",
+    "titres_sources": [
+      "Noël : pourquoi les colis offerts aux retraités font-ils polémique sur les réseaux sociaux ?"
+    ]
+  },
+  {
+    "titre": "SpaceX réussit le rattrapage du Super Heavy lors du 16e vol du Starship",
+    "texte": "Le Starship a décollé le 21 décembre 2026 et, quelques minutes après, le propulseur Super Heavy a été attrapé par la tour Mechazilla, marquant une première étape majeure. La prochaine phase visera à récupérer le booster après le déploiement des satellites Starlink.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T21:51:33+00:00",
+    "titres_sources": [
+      "16e vol du Starship : première grande étape réussie pour SpaceX, le rattrapage du Super Heavy par la tour Mechazilla"
+    ]
   }
 ]
