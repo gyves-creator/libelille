@@ -34,5 +34,23 @@
     "titres_sources": [
       "Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile"
     ]
+  },
+  {
+    "titre": "Les commerces misent sur l'IA contre le vol à l'étalage",
+    "texte": "Les commerçants auraient recours à l'intelligence artificielle pour renforcer la surveillance face à la hausse des vols à l'étalage, notamment dans les rayons surgelés. Ces systèmes viseraient à réduire les pertes et à dissuader les voleurs.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T06:03:41+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Même le surgelé se vole\" : dans les magasins, les commerçants face à l'explosion des vols à l'étalage se tournent vers l'IA"
+    ]
+  },
+  {
+    "titre": "Circulation suspendue sur le pont de Kertch, seuls les trains",
+    "texte": "La circulation resterait suspendue sur le pont de Kertch en Crimée, les dernières frappes ukrainiennes ayant endommagé le lien depuis les attaques de novembre. Seuls les trains continueraient à traverser, l'armée ukrainienne réaffirmant son objectif de voir le pont sombrer dans la mer Noire.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T06:03:41+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens"
+    ]
   }
 ]
