@@ -344,5 +344,23 @@
     "titres_sources": [
       "Tesla annonce un « miracle de Noël » pour ses clients en Suisse"
     ]
+  },
+  {
+    "titre": "Décès en détention d’un journaliste en Azerbaïdjan",
+    "texte": "Natig Javadli, journaliste détenu depuis deux ans, est décédé en prison en Azerbaïdjan. Son décès relance les appels des ONG pour enquêter sur les conditions de détention des reporters dans un contexte de répression accrue.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T13:34:23+00:00",
+    "titres_sources": [
+      "En Azerbaïdjan, mort en prison d’un journaliste incarcéré depuis deux ans dans le cadre d’une campagne de répression"
+    ]
+  },
+  {
+    "titre": "Israël nomme son premier ambassadeur au Maroc",
+    "texte": "Israël a désigné son premier ambassadeur auprès du Maroc, marquant une étape diplomatique majeure. Cette nomination intervient une semaine après la décision réciproque du Maroc d’établir un ambassadeur en Israël.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T13:34:23+00:00",
+    "titres_sources": [
+      "Israël nomme pour la première fois un ambassadeur au Maroc"
+    ]
   }
 ]
