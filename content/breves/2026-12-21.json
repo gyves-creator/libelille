@@ -635,5 +635,23 @@
     "titres_sources": [
       "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris"
     ]
+  },
+  {
+    "titre": "Un étudiant américain reconstitue 182 dossiers Epstein grâce à l'IA",
+    "texte": "Un étudiant des États‑Unis a utilisé un nouveau modèle d’intelligence artificielle pour reconstituer 182 documents saisis par le FBI en 2019 sur l’île privée de Jeffrey Epstein. Les dossiers, auparavant détruits par déchiquetage, sont désormais exploitables.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T21:03:42+00:00",
+    "titres_sources": [
+      "Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA"
+    ]
+  },
+  {
+    "titre": "Un Tunisien décrit neuf mois de détention et de torture en Libye",
+    "texte": "Nawfel Saidi, ressortissant tunisien, a passé près de neuf mois en détention dans une prison contrôlée par une milice de Tripoli, où il a été fouetté avec un câble électrique et privé d’eau et de soins. Son témoignage est publié dans un livre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T21:03:42+00:00",
+    "titres_sources": [
+      "Fouetté avec un câble électrique, privé d’eau, de soins… En Libye, un ancien détenu raconte les geôles d’une milice tripolitaine"
+    ]
   }
 ]
