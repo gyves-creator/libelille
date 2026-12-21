@@ -1,0 +1,33 @@
+{
+  "slug": "le-gouvernement-lecornu-accelere-le-legislatif-avant-la-presidentielle-2027",
+  "titre": "Le gouvernement Lecornu accélère le législatif avant la présidentielle 2027",
+  "chapeau": "Le Premier ministre Sébastien Lecornu a placé plusieurs projets de loi à l'ordre du jour de l'Assemblée nationale après l'adoption du budget. Le calendrier législatif se veut resserré à l'approche du scrutin présidentiel de 2027.",
+  "corps": "## Un agenda législatif compressé\nAprès le vote du budget sans opposition, le gouvernement a présenté un ensemble de textes à examiner avant le début de la campagne présidentielle. Parmi les mesures annoncées figurent l’interdiction de l’accès aux réseaux sociaux pour les mineurs de moins de quinze ans ainsi que des initiatives visant à renforcer la lutte contre le racisme et l’antisémitisme. Le Premier ministre Sébastien Lecornu a indiqué que ces dossiers devaient être traités rapidement afin de ne pas être reportés à la législature suivante.\n\n## Priorités du gouvernement avant le scrutin\nLe gouvernement a justifié cette accélération par la volonté d’agir sur des sujets jugés prioritaires pour la société, tout en tenant compte du temps limité imposé par le calendrier électoral. Les projets de loi seront soumis aux commissions parlementaires, puis débattus en séance publique avant le vote final. Aucun détail supplémentaire n’a été communiqué sur le nombre de projets ou les dates précises de leur examen.\n\n## Contexte de la présidentielle 2027\nL’élection présidentielle française est prévue pour 2027, avec un premier tour suivi d’un second tour selon le mode habituel. Les candidats devront se présenter aux électeurs après la clôture de la campagne officielle, dont les modalités sont détaillées sur le site service‑public.gouv.fr. Le gouvernement en place continue d’exercer ses prérogatives législatives jusqu’à la dissolution éventuelle de l’Assemblée, ce qui explique la concentration d’activités parlementaires en ce moment.\n\n## Perspectives et incertitudes\nLe calendrier serré laisse peu de marge de manœuvre aux parlementaires pour débattre en profondeur de chaque texte. Si certains projets sont adoptés rapidement, d’autres pourraient être reportés ou modifiés en fonction des discussions parlementaires. Le gouvernement a souligné que le respect du délai imposé par le calendrier électoral reste une priorité, sans préciser les conséquences éventuelles d’un éventuel report de certains dossiers.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "Sébastien Lecornu",
+    "projets de loi",
+    "réseaux sociaux",
+    "racisme"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-21T05:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/221130-D-XI929-0125_%2852533918486%29.jpg/1280px-221130-D-XI929-0125_%2852533918486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "U.S. Secretary of Defense",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:221130-D-XI929-0125_(52533918486).jpg",
+    "legende": "Secretary of Defense Lloyd J. Austin III and French Defense Minister Sebastien Lecornu participate in a bilateral exchange at the Pentagon, Washington, D.C., Nov. 30, 2022. (DoD photo by U.S. Air Forc",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:221130-D-XI929-0125 (52533918486).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ?",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

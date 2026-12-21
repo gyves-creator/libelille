@@ -1,0 +1,37 @@
+{
+  "slug": "neuf-mises-en-examen-apres-la-cyberattaque-du-credit-mutuel-arkea",
+  "titre": "Neuf mises en examen après la cyberattaque du Crédit Mutuel Arkéa",
+  "chapeau": "Neuf personnes ont été mises en examen à la suite de la cyberattaque qui a visé le groupe bancaire Crédit Mutuel Arkéa. Le préjudice financier est estimé entre une centaine de millions et 220 millions d’euros, avec cinq des suspects placés en détention provisoire.",
+  "corps": "## Chronologie et faits reprochés\nLe parquet de Paris a indiqué que le piratage des systèmes informatiques du Crédit Mutuel Arkéa s’est déroulé du 1er juillet au 15 décembre 2026. Au cours de cette période, les auteurs auraient accédé aux données, procédé à des vols d’informations et lancé des opérations de blanchiment d’argent. L’enquête a permis d’identifier neuf individus présumés responsables de ces faits. Parmi eux, cinq ont été placés en détention provisoire, tandis que les quatre autres restent en liberté sous contrôle judiciaire.\n\n## Estimation du préjudice financier\nLes autorités judiciaires ont évoqué un préjudice financier « d’une centaine de millions d’euros », sans préciser de chiffre exact. Une autre source a indiqué que le montant pourrait atteindre 220 millions d’euros, tout en soulignant que cette estimation n’est pas certaine à ce stade et que le préjudice définitif ne pourra être déterminé qu’une fois l’enquête terminée. Cette fourchette reflète l’incertitude qui entoure les pertes réelles subies par le groupe bancaire.\n\n## Réactions du groupe et contexte bancaire\nLe Crédit Mutuel Arkéa, filiale du groupe Crédit Mutuel, est l’un des principaux acteurs bancaires français, présent dans plusieurs régions et offrant une gamme complète de services financiers. Aucun communiqué officiel du groupe n’a été publié dans les dépêches consultées, mais la gravité de l’incident place la banque parmi les victimes récentes de cyberattaques ciblant le secteur financier, un domaine où la protection des données et la continuité des services sont essentielles.\n\n## Suite de l’enquête\nLe parquet de Paris poursuit son investigation afin de déterminer l’ampleur exacte des dommages et d’identifier d’éventuels complices supplémentaires. Les neuf personnes mises en examen devront comparaître devant la justice, où les charges porteront sur le piratage, le vol de données et le blanchiment d’argent. Le déroulement des procédures et les décisions de justice permettront d’éclaircir le rôle de chaque suspect et d’établir la responsabilité financière du préjudice.\n\nCette affaire souligne la vulnérabilité persistante des infrastructures numériques des établissements bancaires et rappelle l’importance d’une vigilance accrue face aux menaces cybernétiques.",
+  "mots_cles": [
+    "cyberattaque",
+    "Crédit Mutuel Arkéa",
+    "mise en examen",
+    "préjudice financier"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-21T05:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cr%C3%A9dit_Mutuel_Ark%C3%A9a_b%C3%A2timent_Mirabeau.jpg/1280px-Cr%C3%A9dit_Mutuel_Ark%C3%A9a_b%C3%A2timent_Mirabeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FJaffres",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9dit_Mutuel_Ark%C3%A9a_b%C3%A2timent_Mirabeau.jpg",
+    "legende": "©Simon Cohen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Crédit Mutuel Arkéa bâtiment Mirabeau.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
+      "url": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
