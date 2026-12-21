@@ -1,0 +1,33 @@
+{
+  "slug": "bce-conseille-de-garder-une-petite-reserve-de-liquide",
+  "titre": "BCE conseille de garder une petite réserve de liquide",
+  "chapeau": "La Banque centrale européenne met en garde contre les retards et perturbations liés aux cyberattaques sur les systèmes bancaires. Elle recommande aux ménages de disposer d’une petite somme d’argent liquide à domicile pour faire face à d’éventuelles interruptions.",
+  "corps": "## Contexte de la menace cybernétique\nLes établissements financiers européens sont de plus en plus exposés à des attaques informatiques visant leurs plateformes de paiement et de transfert. Ces incidents, bien que rarement aboutissant à la perte définitive de fonds, peuvent entraîner des délais de traitement plus longs et des dysfonctionnements temporaires des services en ligne. La dépendance croissante aux systèmes numériques rend les banques vulnérables à des perturbations qui, même temporaires, affectent la confiance des usagers.\n\n## Recommandation de la BCE\nDans ce cadre, la Banque centrale européenne a indiqué que les citoyens n’ont pas à craindre la disparition de leurs avoirs, mais doivent se préparer à des retards et à des perturbations accrues. Anneli Tuominen, membre du conseil de surveillance de l’institution, a souligné la nécessité pour chaque ménage de conserver une petite réserve d’argent liquide. Cette mesure, qualifiée de « précaution », vise à garantir la capacité de régler les dépenses courantes si les canaux électroniques sont momentanément indisponibles.\n\n## Implications pour les ménages\nLa recommandation ne précise pas de montant exact, laissant chaque foyer libre d’évaluer la somme jugée suffisante selon ses besoins quotidiens. L’objectif est de permettre le paiement de biens essentiels – alimentation, transport, médicaments – sans recourir immédiatement à des solutions alternatives comme les cartes prépayées ou les services de transfert d’argent en ligne, qui pourraient eux aussi être affectés.\n\n## Perspectives à moyen terme\nCette alerte s’inscrit dans une stratégie plus large de résilience du système financier européen. En incitant les citoyens à diversifier leurs moyens de paiement, la BCE cherche à réduire la pression sur les infrastructures numériques en cas de cyberincident majeur. Aucun chiffre officiel n’a été communiqué quant à la fréquence ou la gravité des attaques récentes, mais la mise en garde reflète une vigilance accrue des autorités monétaires face à la cybersécurité.\n\nEn résumé, la BCE ne prévoit pas de perte de fonds mais anticipe des perturbations temporaires. Elle encourage donc la constitution d’une petite réserve de liquide afin de garantir la continuité des transactions de base en cas de panne des services bancaires numériques.",
+  "mots_cles": [
+    "BCE",
+    "cyberattaque",
+    "réserve liquide",
+    "paiement",
+    "sécurité bancaire"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-21T16:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DXR",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+    "legende": "The Seat of the European Central Bank and Frankfurt Skyline at dawn , as seen from west .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Cyberattaques bancaires : la BCE conseille aux Européens d’avoir une petite réserve d’argent liquide chez eux",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-bancaires-la-bce-conseille-aux-europeens-d-avoir-une-petite-reserve-d-argent-liquide-chez-eux-20261221"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
