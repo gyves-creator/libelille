@@ -307,5 +307,23 @@
     "titres_sources": [
       "«On ne va pas s’arrêter de chercher, il faut le retrouver» : l’inquiétude et la détresse des proches de Luka, disparu à la sortie d’une discothèque allemande"
     ]
+  },
+  {
+    "titre": "Vol de données de la Commission de la carte de presse",
+    "texte": "Un compte se faisant appeler Hanot1 aurait annoncé le vol massif de données personnelles concernant des dizaines de milliers de journalistes, incluant près de 100 000 photos. La Commission de la carte de presse a confirmé être la cible de cette intrusion.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T13:03:33+00:00",
+    "titres_sources": [
+      "La Commission de la carte de presse victime d'un vol de données touchant les informations \"personnelles\" de \"dizaines de milliers de journalistes\""
+    ]
+  },
+  {
+    "titre": "Quatre Polonais arrêtés pour sabotage présumé au profit de la Russie",
+    "texte": "Quatre hommes polonais ont été arrêtés en Pologne, soupçonnés d’organiser des actes de sabotage pour le renseignement militaire russe. Ils seraient liés à l’incendie d’un bâtiment d’une organisation pro‑ukrainienne en Lettonie et à un projet d’attaque contre un entrepôt.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T13:03:33+00:00",
+    "titres_sources": [
+      "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie"
+    ]
   }
 ]
