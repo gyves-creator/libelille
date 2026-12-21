@@ -1,0 +1,38 @@
+{
+  "slug": "vol-de-bonnets-de-noel-dans-une-laverie-de-la-salvetat-saint-gilles",
+  "titre": "Vol de bonnets de Noël dans une laverie de La Salvetat-Saint-Gilles",
+  "chapeau": "Une laverie automatique située à La Salvetat-Saint-Gilles a été cambriolée pour la seconde fois, les bonnets destinés à son jeu‑concours de Noël ayant disparu. La vidéo de surveillance a permis d’identifier le vol, sans préciser d’impact immédiat sur le service.",
+  "corps": "## Deuxième vol signalé dans la même laverie\n\nPour la deuxième fois, les bonnets de Noël préparés pour un jeu‑concours ont été dérobés dans la même laverie automatique de La Salvetat-Saint-Gilles, commune de l’agglomération toulousaine. Selon les informations communiquées par le commerce, les objets ont disparu alors que la clientèle utilisait les machines. La récurrence de l’incident a conduit les responsables à consulter les enregistrements de la vidéosurveillance, qui ont confirmé le vol.\n\n## Réaction du commerce et mesures envisagées\n\nLe gérant de la laverie a indiqué que les bonnets, destinés à être remis aux participants du concours de Noël, ont été récupérés par une cliente qui n’était pas la destinataire prévue. Aucun détail supplémentaire n’a été fourni sur l’identité de la personne ou sur la manière dont les bonnets ont été emportés. Aucun dommage matériel majeur n’a été signalé, la laverie restant opérationnelle. Les autorités locales n’ont pas été mentionnées comme intervenues, et aucune enquête officielle n’a été annoncée dans les éléments disponibles.\n\n## Conséquences pour les habitants\n\nPour les résidents du quartier, le principal impact réside dans la possible suspension temporaire du jeu‑concours ou dans la nécessité de réorganiser la distribution des lots. Aucun changement de service de la laverie n’a été indiqué, de sorte que les usagers peuvent continuer à y déposer leur linge comme d’habitude. En cas de nouvelles informations, les habitants sont invités à suivre les communications de l’établissement.\n\n## Conseils pratiques\n\nLes clients de la laverie sont encouragés à rester vigilants et à signaler tout comportement suspect au personnel. En cas de besoin d’assistance ou pour obtenir des précisions sur le concours, il est possible de contacter directement la laverie par téléphone. Aucun numéro d’urgence spécifique n’a été communiqué dans les faits rapportés.\n\nEn attendant, la communauté locale reste attentive à d’éventuelles mises à jour concernant le suivi de cet incident et les éventuelles mesures de sécurité renforcées au sein de l’établissement.",
+  "mots_cles": [
+    "vol",
+    "laverie",
+    "La Salvetat-Saint-Gilles",
+    "bonnets de Noël",
+    "jeu concours"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-21T07:33:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ferris_wheel_on_the_bank_of_Garonne_river_in_Toulouse%2C_France.jpg/1280px-Ferris_wheel_on_the_bank_of_Garonne_river_in_Toulouse%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shishirdasika",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_on_the_bank_of_Garonne_river_in_Toulouse,_France.jpg",
+    "legende": "Ferris wheel on the bank of Garonne river in Toulouse, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ferris wheel on the bank of Garonne river in Toulouse, France.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "\"Bonjour, chère voleuse de bonnets !\", près de Toulouse, la cliente d'une laverie repart avec les bonnets d'un jeu concours, elle ne s'attendait pas à ce message quelques jours plus tard",
+      "url": "https://www.ladepeche.fr/2026/12/21/bonjour-chere-voleuse-de-bonnets-pres-de-toulouse-la-cliente-dune-laverie-repart-avec-les-bonnets-dun-jeu-concours-elle-ne-sattendait-pas-a-ce-message-13714011.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "\"Bonjour, chère voleuse de bonnets !\", près de Toulouse, la cliente d'une laverie repart avec les bonnets d'un jeu concours, elle ne s'attendait pas à ce message quelques jours plus tard",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRmk4WDFsZGdYQ0tMeDRUSzlITC1la0I5enl5dEhKQkZGd1YxdTNHc25yX2lZSm9FZEUySWNhcW5lQzhxdEFVS19MZkRZYzM1NTJPc01fS3JZUDFjakZYbVVEX2hYdkh1Vm5nQ0NHMnY5V3h2U2RJNFpTZTFCODQ1Mld3OE5PRXNSQlJja1R6MDB3bEFUSlQzZEwwckNYZXZHa0VQcm9JeEpTN0VXUmFKSWZ2cFNvRGh5dXZJQ1I0eDZRYzJpcGZxemNwS05oa3pZcEx6LU44X2tnOEpWVXZ3VWFjYUZzQzlZbC1kSlNaWmVYN3JYMXFrc3VUM0tUbVA2X2RjVlBSSG5LS2d5NUJEaU11YkdWZXUzb3QzU29XTTFlaG81TEE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

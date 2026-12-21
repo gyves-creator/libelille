@@ -1,0 +1,38 @@
+{
+  "slug": "chauffage-retabli-apres-plus-d-un-mois-d-interruption-dans-une-residence-des-mou",
+  "titre": "Chauffage rétabli après plus d’un mois d’interruption dans une résidence des Moulins à Nice",
+  "chapeau": "Les habitants d’une résidence sociale du quartier des Moulins à Nice ont retrouvé le chauffage après plus d’un mois d’absence. L’intervention de Côte d’Azur Habitat a permis d’identifier la cause et de réactiver le système.",
+  "corps": "## Une coupure prolongée qui a touché plusieurs foyers\nDans un immeuble de la résidence sociale du quartier des Moulins, le chauffage était hors service depuis plus de trente jours, plongeant les résidents, dont une femme de 93 ans, dans le froid. Les habitants ont signalé le problème à plusieurs reprises, sans réponse immédiate, ce qui a contraint certains à se rendre dans les commerces voisins pour se réchauffer.\n\n## Les démarches des locataires et l’intervention du bailleur\nLe fils de la résidente âgée a multiplié les appels auprès du gestionnaire du parc immobilier, Côte d’Azur Habitat, afin d’obtenir des informations et d’accélérer la résolution. Après ces relances, le bailleur a déclaré avoir localisé l’origine de la panne et avoir entrepris les réparations nécessaires. Le chauffage a ainsi été rétabli, mettant fin à la situation difficile rencontrée par les occupants.\n\n## Conséquences et recommandations pour les locataires\nCette interruption a rappelé l’importance de la réactivité des services de gestion locative en cas de défaillance des équipements essentiels. Les locataires sont invités à signaler rapidement tout dysfonctionnement et, en cas de délai prolongé, à solliciter l’assistance du service client du bailleur ou, le cas échéant, à contacter la mairie de Nice pour obtenir des informations complémentaires.\n\n## Informations pratiques\nPour toute réclamation relative à des problèmes de chauffage ou d’autres services dans les résidences gérées par Côte d’Azur Habitat, il est possible de joindre le service client au numéro indiqué sur le contrat de location ou de consulter le site internet de l’entreprise. En cas d’urgence, le numéro d’assistance de la mairie de Nice reste disponible pour orienter les habitants vers les services compétents.",
+  "mots_cles": [
+    "chauffage",
+    "Nice",
+    "résidence sociale",
+    "Côte d'Azur Habitat",
+    "quartier des Moulins"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-21T07:33:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/L%27exposition_des_arts_d%C3%A9coratifs%2C_Ecole_nationale_d%27art_d%C3%A9coratif_de_Nice%2C_Pavillon_de_la_C%C3%B4te_d%27Azur_-_A46324.jpg/1280px-L%27exposition_des_arts_d%C3%A9coratifs%2C_Ecole_nationale_d%27art_d%C3%A9coratif_de_Nice%2C_Pavillon_de_la_C%C3%B4te_d%27Azur_-_A46324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Léon Auguste",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27exposition_des_arts_d%C3%A9coratifs,_Ecole_nationale_d%27art_d%C3%A9coratif_de_Nice,_Pavillon_de_la_C%C3%B4te_d%27Azur_-_A46324.jpg",
+    "legende": "Lieu : Paris Lieu : Paris (VIIe-VIIIe arr.), France Mission : 1925 - Exposition internationale des Arts Décoratifs et Industriels modernes Paris Thème : Enseignement Thème : Habitat / Architecture Thè",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:L'exposition des arts décoratifs, Ecole nationale d'art décoratif de Nice, Pavillon de la Côte d'Azur - A46324.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Elle s’échappe dans les magasins pour avoir chaud » : à Nice, cette femme de 93 ans (et ses voisins) passent plus d’un mois sans chauffage",
+      "url": "https://www.nicematin.com/societe/elle-s-echappe-dans-les-magasins-pour-avoir-chaud-a-nice-cette-femme-de-93-ans-et-ses-voisins-passent-plus-d-un-mois-sans-chauffage-10777092"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Elle s’échappe dans les magasins pour avoir chaud » : à Nice, cette femme de 93 ans (et ses voisins) passent plus d’un mois sans chauffage",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSDR0ekdJZnJpdmJPYUZSZFdkcFdnUzJLMXlvbHFHNDl3QkY1NC1NWmtyUVNFVGVTakp6YklfNG0xQkU5MUFmNjNzQ0ptTFpKUktRVnIwT05iNXdjQ2x0YV9yU184clR5RWdCaFlBd3VLQzRZSzZsRWlIZGUydkhtX3liRkZGWDFqU3JwQXhmNGNmSkRjNmkyVUs5WDVaeW9Uck4xT2hWdkFVTE9yXzZHSUVua2pXZ3FKN2ozY21ZREwwejJ3aUxsMHItRGgtSjlyYXluM2M1dTJxMVdCay1CUjQ0VTN6aXlmb2IzYWVVbTVTRTZ5SFVYQ0ZLdVlrYW1xZ1Y1dA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

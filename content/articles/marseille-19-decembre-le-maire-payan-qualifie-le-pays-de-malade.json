@@ -1,0 +1,32 @@
+{
+  "slug": "marseille-19-decembre-le-maire-payan-qualifie-le-pays-de-malade",
+  "titre": "Marseille, 19 décembre : le maire Payan qualifie le pays de malade",
+  "chapeau": "Une manifestation a eu lieu le 19 décembre dans la ville de Marseille. Le maire Benoît Payan a déclaré que le pays était « malade » lors de cet événement.",
+  "corps": "## Déclaration du maire\nLe 19 décembre, une manifestation s’est déroulée à Marseille. Au cours de cette réunion, le maire de la ville, Benoît Payan, a affirmé que le pays était « malade ». Cette phrase a été prononcée dans le cadre du rassemblement, sans précision supplémentaire sur le thème ou les revendications des manifestants.\n\n## Contexte local\nMarseille, deuxième plus grande ville de France, connaît régulièrement des mobilisations citoyennes. Les manifestations peuvent porter sur des sujets variés, tels que le logement, l’emploi, la sécurité ou les questions sociales. Le maire, élu en 2020, intervient souvent lors de ces rassemblements pour exprimer la position de la municipalité. Dans le présent cas, aucune information n’a été communiquée concernant d’éventuelles perturbations de la circulation, de modifications de service public ou de mesures de sécurité particulières. Les habitants sont donc invités à rester attentifs aux éventuelles consignes qui pourraient être diffusées par les services municipaux.\n\n## Réactions et suite possible\nAucun détail n’a été fourni sur la taille du public, les organisations à l’origine de la manifestation ou les suites judiciaires éventuelles. L’administration municipale n’a pas indiqué de mesures spécifiques à prendre pour les résidents. En l’absence d’informations complémentaires, il convient de suivre les canaux officiels de la ville – site internet de la mairie, comptes de réseaux sociaux ou lignes téléphoniques dédiées – pour être informé de toute évolution, notamment d’éventuelles déviations de trafic ou d’annulations de services.\n\n## Informations pratiques\nPour toute question relative à la manifestation ou aux services municipaux, les habitants peuvent contacter la mairie de Marseille au numéro général 04 91 49 50 00 ou consulter le site officiel de la ville. En cas de besoin urgent, le service de police municipale reste joignable via le 17. Les autorités locales rappellent que la liberté de réunion est un droit fondamental, mais que la sécurité publique doit être assurée pour tous les usagers des espaces publics.",
+  "mots_cles": [
+    "Marseille",
+    "manifestation",
+    "Benoît Payan",
+    "déclaration"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-21T07:33:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marseille_vue_de_la_mer.jpg/1280px-Marseille_vue_de_la_mer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Celeda",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_vue_de_la_mer.jpg",
+    "legende": "Les deux gratte-ciel de Marseille domine le port.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille vue de la mer.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Manifestation du 19 décembre : \"Ce pays est malade\", dit le maire de Marseille Benoît Payan",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVkFnVTlENVJKOUt0a3N4dzlLaXk0NXVLMjEyR2UyVHJsM2dYWHZnOGwtZzQ4UUpYZ3ZQME1keWc0QVZkWDBydVFnaHN0YTZmbkVtcjJ0SUdxaHRYc1pwVXR2elNOUlpENF9Cbms1azJodkVDOENwV3RHbkpKazltdWJlRkFVTGpjcWdRYmhBUV8wMVYxUUhsNHMzVDlxT0RFYW9YZmEyTTRjQ0pOazRVOG8yeDQ1UVJadUhkenk5bmI3ZmNBQWptQUt0cmQxTXM0NFlFRTlRdXZ1YTdYbWVSUUliQzJqUmswTnF6SDZmc2gzbGRxcDEycS1FcmlXNXYycHBBNjA2SDlEWGho?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

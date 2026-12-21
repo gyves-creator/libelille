@@ -89,5 +89,23 @@
     "titres_sources": [
       "Face à la \"crise profonde\" dans l'enseignement supérieur, la Cour des comptes appelle à une \"réforme structurelle\""
     ]
+  },
+  {
+    "titre": "GPT 6.3 : la lecture labiale reste très limitée",
+    "texte": "Des publications sur les réseaux sociaux ont testé la fonction de lecture labiale du nouveau modèle GPT 6.3, mais la capacité du système à décrypter le discours dans les vidéos reste très limitée.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T07:34:40+00:00",
+    "titres_sources": [
+      "VRAI OU FAUX. Le nouveau modèle de l'intelligence artificielle ChatGPT est-il vraiment capable de lire sur les lèvres ?"
+    ]
+  },
+  {
+    "titre": "Barrot rencontre son homologue israélien, discute d’un retrait du sud",
+    "texte": "Le ministre français des Affaires étrangères, Jean‑Noël Barrot, a rencontré son homologue israélien le dimanche 20 décembre et a évoqué le retrait des troupes israéliennes du sud.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T07:34:40+00:00",
+    "titres_sources": [
+      "Israël : vers un réchauffement des relations diplomatiques avec la France ?"
+    ]
   }
 ]

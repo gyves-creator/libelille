@@ -1,0 +1,38 @@
+{
+  "slug": "espace-k-de-strasbourg-relance-et-la-ville-en-tete-du-classement-a-mi-saison",
+  "titre": "Espace K de Strasbourg relancé et la ville en tête du classement à mi-saison",
+  "chapeau": "L’Espace K, lieu culturel de Strasbourg, reprend ses activités après une période d’interruption. La ville apparaît également parmi les leaders à la mi-saison d’un classement national, aux côtés de Fos.",
+  "corps": "## Reprise de l’Espace K\nLe 21 décembre 2026, l’Espace K, site culturel implanté dans le paysage urbain de Strasbourg, a été annoncé comme étant de nouveau opérationnel. Après une phase d’arrêt ou de travaux, le lieu retrouve sa pleine capacité d’accueil et de programmation. Cette remise en service est susceptible de revitaliser l’offre culturelle du quartier, en proposant concerts, expositions ou ateliers qui attirent à la fois les habitants et les visiteurs. Le redémarrage d’un tel espace contribue généralement à dynamiser le commerce local et à renforcer le tissu associatif, même si aucun détail précis sur les activités à venir n’a été communiqué.\n\n## Strasbourg en tête du classement à la mi-saison\nLe même jour, il a été indiqué que Strasbourg partage la première place d’un classement à la mi-saison avec la ville de Fos. Le classement concerne une compétition ou un championnat dont la nature n’est pas précisée dans les informations disponibles. Cette position de tête reflète une performance supérieure des équipes ou des participants associés à la ville, ce qui peut susciter un engouement parmi les supporters locaux. La présence de Strasbourg parmi les leaders à ce stade de la saison renforce l’intérêt pour les rencontres à venir et peut entraîner une hausse de la fréquentation des stades ou des salles concernées.\n\n## Informations pratiques\nPour les habitants souhaitant profiter de la réouverture de l’Espace K, il est recommandé de consulter le site officiel de la ville de Strasbourg ou les réseaux d’information locaux afin d’obtenir le programme détaillé et les éventuelles modalités d’accès. De même, les supporters désireux de suivre les performances de leurs équipes dans le cadre du classement à la mi-saison peuvent se référer aux canaux de diffusion habituels pour connaître les dates et lieux des prochains matchs ou événements. En cas de besoin d’assistance, le service d’information de la mairie reste joignable via le numéro unique d’accueil municipal.",
+  "mots_cles": [
+    "Strasbourg",
+    "Espace K",
+    "classement mi-saison",
+    "culture",
+    "sport"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-21T07:34:23+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_6.jpg/1280px-V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_sur_la_Route_des_Forts,_Strasbourg_6.jpg",
+    "legende": "Vélo sur la Route des Forts, Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vélo sur la Route des Forts, Strasbourg 6.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. L’Espace K se (re)met sur son 31",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUpmWmlCcktJRV9VRlNMN2g0UG56WlBtTGRCWFdYd19LMHl5SjdNSFBTbWl5Rm50SEViekRQOW9vX1FUYTJmY1hrUDIxX3dqY1BtamVfMS0zd0tDSEJGY3p6RWd5ckVCbTJVZUloeEpPMm10SlRtclZvYmNPTWw4TnA2NHA?oc=5"
+    },
+    {
+      "media": "BADZINE France",
+      "titre": "TOP 12 - Strasbourg et Fos en tête à la mi-saison",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMF82ZEFlLUxNbUhVTFRqN0JIdC1PWUJ2azQxZDlPcDVzekhBVmlMVGtSN2JDUzlteHlCZGFtOVVYUGdicG44MTBBbm1zZERVZC1Sck9la1B0RmxvV3FEWUZvVkpELTdPTTBXLWZ5a0FLYmFDQlFlcm5EdE13ZXplaVlTeXEtRi1NcHhGdVhR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
