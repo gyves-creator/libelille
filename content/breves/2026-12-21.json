@@ -599,5 +599,23 @@
     "titres_sources": [
       "États-Unis : une violente tempête de neige paralyse le nord-ouest du pays et perturbe les départs en vacances de Noël"
     ]
+  },
+  {
+    "titre": "Tony Parker et Manu Ginobili intronisés au Hall of Fame FIBA",
+    "texte": "Tony Parker, ancien meneur de l’équipe de France, sera intronisé au Hall of Fame de la FIBA aux côtés de Manu Ginobili. Cette reconnaissance souligne leur contribution au basket international.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-21T20:33:33+00:00",
+    "titres_sources": [
+      "Basket : Tony Parker bientôt intronisé au Hall of Fame de la Fiba"
+    ]
+  },
+  {
+    "titre": "Trois morts par balles à Lille et Roubaix, deux enquêtes ouvertes",
+    "texte": "Trois personnes ont été tuées par balles en deux jours, une à Roubaix au Cul‑de‑Four le 18 décembre et une à Lille‑Sud le lendemain, selon la police. Les habitants dénoncent le trafic de drogue et le sentiment d’abattement persiste malgré les projets de rénovation.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T20:33:33+00:00",
+    "titres_sources": [
+      "A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours"
+    ]
   }
 ]
