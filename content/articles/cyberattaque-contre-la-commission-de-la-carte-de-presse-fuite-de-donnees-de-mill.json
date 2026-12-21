@@ -1,0 +1,38 @@
+{
+  "slug": "cyberattaque-contre-la-commission-de-la-carte-de-presse-fuite-de-donnees-de-mill",
+  "titre": "Cyberattaque contre la Commission de la carte de presse : fuite de données de milliers de journalistes",
+  "chapeau": "Une intrusion informatique a permis le vol de données personnelles de journalistes inscrits auprès de la Commission de la carte de presse. Le parquet de Paris a ouvert une enquête suite aux revendications d’un compte nommé « Hanot1 ».",
+  "corps": "## Une attaque revendiquée par un cybercriminel\nL’organisme chargé de délivrer les cartes de presse, qui en attribue chaque année plus de 35 000, a été la cible d’un piratage. Un compte en ligne se présentant sous le pseudonyme « Hanot1 » a publié, ce lundi, une liste d’informations extraites du système de la commission. Parmi les données divulguées figurent le nom, le prénom, le numéro de téléphone, l’adresse postale, le pseudonyme professionnel et la photographie d’un grand nombre de journalistes. Le même message indique que près de 100 000 photos auraient été récupérées.\n\n## Réaction des autorités judiciaires\nLe parquet de Paris a immédiatement ouvert une enquête afin de déterminer l’origine de la brèche et d’identifier les auteurs. Aucun suspect n’a encore été nommé, et les investigations portent sur les traces numériques laissées par le compte « Hanot1 ». La commission a été informée de l’incident et travaille en parallèle avec les services de cybersécurité pour sécuriser ses bases de données et prévenir de nouvelles fuites.\n\n## Conséquences pour la profession journalistique\nLa perte de données personnelles expose les journalistes à des risques de harcèlement, d’usurpation d’identité et de ciblage par d’autres campagnes de désinformation. La commission, qui assure la délivrance de la carte de presse officielle, a rappelé l’importance de la protection des informations sensibles liées à l’activité des professionnels de l’information. Des mesures de renforcement de la sécurité informatique sont attendues, bien que les détails n’aient pas encore été communiqués.\n\n## Contexte et portée du vol\nLes cartes de presse sont un dispositif reconnu par les autorités françaises pour identifier les journalistes habilités à exercer leur métier. Le volume de données concernées, estimé à « des dizaines de milliers » de professionnels, représente une proportion importante de la communauté médiatique française. La divulgation de ces informations pourrait avoir des répercussions sur la confiance accordée aux systèmes de gestion des identités professionnelles dans le secteur des médias.",
+  "mots_cles": [
+    "cyberattaque",
+    "Commission de la carte de presse",
+    "données personnelles",
+    "journalistes",
+    "enquête"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-21T19:03:51+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Denis_Pekarev_Press_accreditation_card_Vatican_Press_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Accreditation card issued by the Pontifical Commission for Social Communications , Sala Stampa della Santa Sede (Vatican",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Denis_Pekarev_Press_accreditation_card_Vatican_Press_Office.jpg",
+    "legende": "Accreditation card issued by the Pontifical Commission for Social Communications , Sala Stampa della Santa Sede (Vatican Press Office), to journalist Denis Pekarev , valid for the years 1980–1982 . Is",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Denis Pekarev Press accreditation card Vatican Press Office.jpg"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
+    },
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "La Commission de la carte de presse victime d'un vol de données touchant les informations \"personnelles\" de \"dizaines de milliers de journalistes\"",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-commission-de-la-carte-de-presse-victime-d-un-vol-de-donnees-touchant-les-informations-personnelles-de-dizaines-de-milliers-de-journalistes_8338631.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

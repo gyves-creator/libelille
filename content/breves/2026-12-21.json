@@ -545,5 +545,23 @@
     "titres_sources": [
       "INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour \"non-assistance à personne en péril\""
     ]
+  },
+  {
+    "titre": "IA et élections : influence limitée selon les scrutins passés",
+    "texte": "D’après les résultats des scrutins antérieurs en France et à l’étranger, l’intelligence artificielle générative n’aurait pas encore perturbé les campagnes électorales, la menace de désinformation étant jugée marginale. D’autres applications de l’IA se développeraient davantage.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-21T19:04:00+00:00",
+    "titres_sources": [
+      "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées"
+    ]
+  },
+  {
+    "titre": "Samovar : 24 salariés démissionnent après audit sur violences",
+    "texte": "Il semblerait que vingt‑quatre salariés de l’école de clowns Samovar aient quitté leur poste en septembre, dénonçant l’inertie de la direction après la diffusion d’un audit externe révélant des violences sexuelles et sexistes. Cette démission massive mettrait la direction, conduite par Franck Dinet, sous pression.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T19:04:00+00:00",
+    "titres_sources": [
+      "« Colérique, impulsif, dictatorial » : au Samovar, l’école qu’il a créée, Franck Dinet, le faiseur de clowns, est désormais sur la sellette"
+    ]
   }
 ]
