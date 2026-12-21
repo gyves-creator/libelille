@@ -473,5 +473,23 @@
       "Le groupe Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
       "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises"
     ]
+  },
+  {
+    "titre": "Le patron de Mistral AI rejoint la contestation contre Anthropic",
+    "texte": "Le patron de Mistral AI aurait rejoint, le 21 decembre 2026, une fronde visant Anthropic, déjà menacée de perte d’abonnés à Claude. Cette décision intensifierait la pression sur le développeur d’IA, dont certains clients envisageraient de se désabonner.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T17:03:35+00:00",
+    "titres_sources": [
+      "« Pas terrible pour rendre la pareille » : le patron de Mistral AI enfonce Anthropic, déjà menacé d’une hémorragie d’abonnés à Claude"
+    ]
+  },
+  {
+    "titre": "Vidéo d’une nuit dans le métro ukrainien lors d’une alerte aérienne",
+    "texte": "Une vidéo montrerait une nuit dans le métro ukrainien, alors qu’une alerte aérienne retentit. Elle illustrerait la persistance des menaces d’attaques russes à l’approche du nouvel hiver.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T17:03:35+00:00",
+    "titres_sources": [
+      "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne"
+    ]
   }
 ]
