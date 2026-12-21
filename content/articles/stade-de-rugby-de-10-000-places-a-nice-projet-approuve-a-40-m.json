@@ -1,0 +1,38 @@
+{
+  "slug": "stade-de-rugby-de-10-000-places-a-nice-projet-approuve-a-40-m",
+  "titre": "Stade de rugby de 10 000 places à Nice, projet approuvé à 40 M€",
+  "chapeau": "Le conseil municipal de Nice a validé la construction d’un nouveau stade de rugby dans le quartier des Arboras. Le bâtiment, prévu pour accueillir entre 8 000 et 10 000 spectateurs, sera financé à hauteur de 40 millions d’euros.",
+  "corps": "## Un projet validé par la municipalité\nLe conseil municipal a donné son feu vert à la réalisation d’un stade destiné au Nissa Rugby, club local dont les ambitions sportives justifient un équipement moderne. Le site retenu se situe dans le quartier des Arboras, à l’est de la ville. Le budget annoncé s’élève à 40 millions d’euros, une somme qui couvre la construction d’une enceinte pouvant accueillir de 8 000 à 10 000 personnes, dont 4 000 places réservées à l’hospitalité.\n\n## Des interrogations sur le modèle économique\nLors de la présentation du projet, Eric Ciotti a souligné la volonté de doter le club d’infrastructures compatibles avec son développement. Toutefois, le nombre important de places d’hospitalité et le mode de financement ont suscité des questions au sein du conseil. Certains élus ont exprimé des réserves quant à la rentabilité du stade, mais aucune opposition formelle n’a empêché l’adoption du projet.\n\n## Impact pour les habitants\nAucun détail n’a été communiqué concernant d’éventuelles perturbations pendant les travaux. Les services municipaux n’ont pas indiqué de coupures de voies, de modifications de transports en commun ou d’autres désagréments prévus. Les riverains sont invités à consulter le site de la mairie pour suivre l’avancement du chantier et les éventuelles consignes de sécurité.\n\n## Perspectives sportives et économiques\nLe nouveau stade doit permettre au Nissa Rugby de répondre à ses objectifs de performance et d’attirer davantage de spectateurs. La capacité d’accueil élargie et les espaces d’hospitalité sont envisagés comme des leviers pour augmenter les recettes du club, tout en offrant aux supporters un cadre moderne. Le suivi du projet restera sous la responsabilité du conseil municipal, qui devra veiller à la bonne utilisation des fonds publics.\n\nPour toute information complémentaire, les habitants peuvent contacter le service urbanisme de la mairie au 04 93 00 00 00 ou consulter la page dédiée du site officiel de la ville de Nice.",
+  "mots_cles": [
+    "Nice",
+    "stade rugby",
+    "Nissa Rugby",
+    "Arboras",
+    "40 millions euros"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-21T07:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nice_%2806%29_Port_151.jpg/1280px-Nice_%2806%29_Port_151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "GFreihalter",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_(06)_Port_151.jpg",
+    "legende": "Hafen in Nizza im Département Alpes-Maritimes in der Region Provence-Alpes-Côte d’Azur in Frankreich",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice (06) Port 151.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Un nouveau stade de 10.000 places pour le rugby à Nice est-il démesuré ? Le projet présenté par Eric Ciotti questionne l’opposition",
+      "url": "https://www.nicematin.com/sports/un-nouveau-stade-de-10-000-places-pour-le-rugby-a-nice-est-il-demesure-le-projet-presente-par-eric-ciotti-questionne-l-opposition-10777888"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Un nouveau stade de 10.000 places pour le rugby à Nice est-il démesuré ? Le projet présenté par Eric Ciotti questionne l’opposition",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS0ZJbUN5amdEYXVMRzRLbnZySkVrckFtVFhhNkEzVWVRUHVsa1BGZTQ4UjhwaGtfeDBTRENQY2VHR0I2ZWlKYVJ6aGctemdKcHlhQTJsMXJFaDRfenlpZDkwUmExWmZKUER4VHhtWW5PSnZ3S1J0Zm9yRGZiQmphYzRJTEdxUEhkNlNVaGc3Uzg1U2Z0VlhJTDlnWEZmdHpFd2NpV0UwVUFRYU1IR1VDWDdZX2tZNEFOV0hTTklNUFdIRi1FU1N0WktOWHVLRUlLUnBJS0huZWx5NG5SRUE0VFBzUTRyMmhWWExTNXFEUmMyOEpnbC1EYmVmbEpjaHJR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

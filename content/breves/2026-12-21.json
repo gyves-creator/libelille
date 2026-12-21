@@ -71,5 +71,23 @@
     "titres_sources": [
       "Deportivo-Real Madrid : Mbappé aux anges pour ses 28 ans, Diomandé phénoménal, Bellin«goal», Aubameyang en tenaille… Les tops et flops"
     ]
+  },
+  {
+    "titre": "Jaecoo 5 électrique : lancement à 32 490 €, plus de 1 000 commandes",
+    "texte": "Le Jaecoo 5 électrique, présenté en septembre 2026 en France à 32 490 €, aurait suscité plus de 1 000 commandes, mais sa batterie serait jugée limitée selon un essai réalisé dans l’Hérault. Ce SUV de 4,38 m promet des performances similaires à son modèle hybride.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T07:04:27+00:00",
+    "titres_sources": [
+      "J’ai essayé le Jaecoo 5 électrique : un équipement royal pour 32 490 euros, mais une batterie timide"
+    ]
+  },
+  {
+    "titre": "Cour des comptes : appel à une réforme structurelle de l'enseignement supérieur",
+    "texte": "La Cour des comptes aurait recommandé une réforme structurelle de l’enseignement supérieur face à une crise profonde. Elle propose d’établir une stratégie nationale pour les cinq prochaines années, incluant la revalorisation des filières techniques et professionnelles.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T07:04:27+00:00",
+    "titres_sources": [
+      "Face à la \"crise profonde\" dans l'enseignement supérieur, la Cour des comptes appelle à une \"réforme structurelle\""
+    ]
   }
 ]

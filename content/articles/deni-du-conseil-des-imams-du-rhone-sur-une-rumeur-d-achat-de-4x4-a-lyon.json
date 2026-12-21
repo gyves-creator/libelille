@@ -1,0 +1,38 @@
+{
+  "slug": "deni-du-conseil-des-imams-du-rhone-sur-une-rumeur-d-achat-de-4x4-a-lyon",
+  "titre": "Déni du conseil des imams du Rhône sur une rumeur d'achat de 4x4 à Lyon",
+  "chapeau": "Une vidéo générée par intelligence artificielle a circulé ce week‑end, laissant croire à l'arrestation d'un imam lyonnais pour détournement de fonds de la mosquée. Le conseil théologique des imams du Rhône a publié un démenti officiel, précisant qu'aucune telle affaire n'existe.",
+  "corps": "## Une rumeur alimentée par une vidéo truquée\nUne séquence diffusée sur les réseaux sociaux montre, de façon très réaliste, l'arrestation d'un imam de la métropole lyonnaise, accusé d'avoir acheté un véhicule tout‑terrain d'une valeur de 200 000 euros avec les finances de sa mosquée. La mise en scène, créée à l'aide d'une intelligence artificielle, a été prise pour une vraie opération policière par plusieurs milliers d'internautes au cours du week‑end.\n\n## Le conseil des imams réagit rapidement\nFace à la diffusion massive de ce contenu, le conseil théologique des imams du Rhône a publié un communiqué de démenti. Il indique que les faits présentés dans la vidéo sont totalement fictifs et qu'aucune procédure judiciaire n’a été engagée contre un imam de la région. Le conseil précise que les fonds de la mosquée sont gérés conformément aux règles de transparence et de légalité, et qu'aucune dépense de ce type n’a été réalisée.\n\n## Contexte de désinformation et d'outils numériques\nCette affaire s’inscrit dans un phénomène plus large d’utilisation croissante des deepfakes, des vidéos synthétiques capables de reproduire des scènes réalistes à partir d’algorithmes d’intelligence artificielle. Les autorités et les organisations communautaires soulignent la difficulté croissante de vérifier l’authenticité de contenus en ligne, notamment lorsqu’ils concernent des personnalités publiques ou des institutions religieuses. Le conseil des imams du Rhône invite les internautes à faire preuve de vigilance et à recourir à des sources officielles avant de partager ce type d’information.\n\n## Conseils pratiques aux habitants\nPour les habitants de Lyon et des communes avoisinantes, il n’y a aucune incidence sur la vie quotidienne : aucune route n’est fermée, aucun service public n’est perturbé et aucune mesure de sécurité supplémentaire n’est requise. En cas de doute sur la véracité d’une information, il est recommandé de consulter les sites officiels des institutions concernées ou de contacter les services de la préfecture. Les numéros d’urgence restent inchangés, et les autorités locales restent à l’écoute pour toute signalisation d’éventuelles tentatives de désinformation.",
+  "mots_cles": [
+    "Lyon",
+    "deepfake",
+    "imams du Rhône",
+    "désinformation",
+    "mosquée"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-21T07:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Panoramic_view_of_Lyon_and_trees.jpg/1280px-Panoramic_view_of_Lyon_and_trees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Lyon_and_trees.jpg",
+    "legende": "Panoramic view of Lyon and trees",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panoramic view of Lyon and trees.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Lyon. Non, un imam n’a pas acheté un 4x4 à 200 000 euros avec l’argent de la mosquée",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmtTUmNQNkJnZWhaenpqeEVaZmRUTGVIQmFpZHg1dkg3Z3VsYnpxSjB4MGtZWFEwa0k4b0NpZ0dWTmJtMHJqSjFMdXNIaGczaUluT2ZBdUpPcmxtbG1CaGZPNHNwZ0hubG12VlgzUlU3TTVuc2xMenN2VnRXZ1FMeDVfbXJuMm1uM1hnSjdVc2FrWkwyQ2hPVXRsdXV1c3BwcUpsRzF4VXkxM2dmdXlWQjdoM1UzeURPV3NnRmxnQmtFZHZXUEZBbUlINS1DRmpnazRoNzZmV1NnYUU?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Lyon. Non, un imam n’a pas acheté un 4x4 à 200 000 euros avec l’argent de la mosquée",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/21/non-un-imam-lyonnais-n-a-pas-achete-un-4x4-a-200-000-euros-avec-l-argent-de-la-mosquee"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

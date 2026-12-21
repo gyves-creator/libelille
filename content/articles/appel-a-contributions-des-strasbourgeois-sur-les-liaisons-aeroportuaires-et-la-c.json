@@ -1,0 +1,37 @@
+{
+  "slug": "appel-a-contributions-des-strasbourgeois-sur-les-liaisons-aeroportuaires-et-la-c",
+  "titre": "Appel à contributions des Strasbourgeois sur les liaisons aéroportuaires et la crèche protestante",
+  "chapeau": "La rédaction invite les habitants à faire part de leurs avis sur la réouverture des liaisons avec l'aéroport de Strasbourg et sur la situation d'une crèche protestante. Les contributions doivent être envoyées à l'adresse indiquée, avec les coordonnées complètes.",
+  "corps": "## Un appel ouvert aux résidents de la région\nLa rédaction a lancé un appel à la participation du public afin de recueillir les points de vue des habitants de Strasbourg et des communes avoisinantes sur deux sujets d'actualité locale : la possible restauration des liaisons de transport avec l'aéroport de Strasbourg et les interrogations entourant une crèche protestante. Les lecteurs sont invités à adresser leurs courriers à l'adresse électronique fournie, en précisant obligatoirement leur nom, prénom, commune de résidence et leurs coordonnées afin de permettre un suivi éventuel.\n\n## Thèmes de discussion\nLes liaisons avec l'aéroport de Strasbourg font régulièrement l'objet de débats, notamment en ce qui concerne la fréquence des lignes de bus ou de tramway, les horaires adaptés aux voyageurs et l'impact sur la mobilité régionale. Quant à la crèche protestante, le sujet suscite des questions relatives à son fonctionnement, à son accès et à la transparence de sa gestion. Aucun détail supplémentaire n'est fourni dans l'appel, laissant aux contributeurs le soin d'exprimer leurs préoccupations ou suggestions.\n\n## Modalités de participation\nLes contributions doivent être envoyées à l'adresse **dnastrasbourg@dna.fr**. L'email doit contenir les informations d'identification requises (nom, prénom, commune) ainsi que les coordonnées de contact. Aucun format particulier n'est imposé, mais la rédaction précise que les informations permettent de joindre les auteurs si besoin. Les lettres seront traitées dans le cadre du courrier des lecteurs, sans garantie de publication.\n\n## Informations pratiques\nPour toute question relative à l'envoi ou aux thèmes abordés, les habitants peuvent consulter le site officiel de la mairie de Strasbourg ou appeler le standard municipal. Aucun numéro spécifique n'est indiqué dans l'appel, mais les services d'information municipaux restent disponibles pour orienter les citoyens.\n\nLes résidents intéressés sont donc encouragés à faire part de leurs avis, afin que la rédaction puisse refléter la diversité des opinions locales sur ces deux dossiers d'intérêt public.",
+  "mots_cles": [
+    "Strasbourg",
+    "aéroport",
+    "crèche protestante",
+    "courrier des lecteurs"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-21T07:04:11+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_5.jpg/1280px-V%C3%A9lo_sur_la_Route_des_Forts%2C_Strasbourg_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9lo_sur_la_Route_des_Forts,_Strasbourg_5.jpg",
+    "legende": "Vélo sur la Route des Forts, Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vélo sur la Route des Forts, Strasbourg 5.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Rétablir des liaisons avec l'aéroport de Strasbourg, la vérité sur la crèche protestante... c'est vous qui le dites",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUmlaV2J6V1FvY3JkMmo5dTF5Z1JsQllXSlB1UWFaUnlGanJtT0xfdks5RnRmRU5udVFaRzBpelE3ZlE0ZnM1LWVzRFB4YmdjdTh6aTNkR0ZpMllydk9sUHJEOWZvWkFEMnhzM21UdkRwV054anNwejlxMWpkOEV4bVN2SGFtMUcxM1ZwVmFPRllmUm5lazBXSWhMcW5MOVE1dTR0MFp3MS05OU5tLUFadkVpTmljSFFYUU1KYkJ2T2VuSno3VkFWSHVudjRpLUo0aFV3YUI5elJvTmJyb092bDlSaw?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Courrier des lecteurs. Rétablir des liaisons avec l'aéroport de Strasbourg, la vérité sur la crèche protestante... c'est vous qui le dites",
+      "url": "https://www.dna.fr/societe/2026/12/21/retablir-des-liaisons-avec-l-aeroport-de-strasbourg-la-verite-sur-la-creche-protestante-c-est-vous-qui-le-dites"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

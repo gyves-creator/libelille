@@ -1,0 +1,38 @@
+{
+  "slug": "accident-grave-a-trebons-sur-la-grasse-une-automobiliste-de-29-ans-evacuee-en-ur",
+  "titre": "Accident grave à Trébons-sur-la-Grasse : une automobiliste de 29 ans évacuée en urgence",
+  "chapeau": "Une jeune femme de 29 ans a été grièvement blessée dans un accident sur la route de Trébons-sur-la-Grasse, au sud‑est de Toulouse, le 20 décembre. Les services de secours ont dû l’extraire de son véhicule avant de la prendre en charge en urgence absolue.",
+  "corps": "## Accident et interventions des secours\nDans la soirée du 20 décembre, un accident de la circulation a eu lieu à Trébons‑sur‑la‑Grasse, commune du Lauragais en Haute‑Garonne. Une conductrice âgée de 29 ans a vu son véhicule quitter la chaussée pour s’immobiliser dans un champ. Les sapeurs‑pompiers sont intervenus rapidement, ont procédé à l’extraction de la victime et l’ont transportée vers un centre hospitalier en état d’urgence absolue. Les circonstances exactes de l’accident n’ont pas été précisées.\n\n## Conséquences pour la circulation locale\nL’incident a entraîné une intervention importante des services de secours sur la voie concernée. Il est probable que la route ait été momentanément fermée ou partiellement restreinte afin de sécuriser le site et de permettre les opérations de secours. Les automobilistes circulant dans le secteur sont invités à rester vigilants, à suivre les indications du dispositif de police locale et à privilégier des itinéraires alternatifs si possible. Les informations actualisées sur les déviations peuvent être consultées sur le site internet de la mairie ou via les panneaux d’information routière.\n\n## Recommandations aux habitants et usagers\nEn cas d’urgence, le numéro d’appel d’urgence national 112 reste le dispositif de référence. Les résidents de Trébons‑sur‑la‑Grasse et des communes avoisinantes sont encouragés à vérifier les conditions de circulation avant tout déplacement, notamment en consultant les services d’information trafic de la préfecture ou les applications mobiles dédiées. Les autorités locales rappellent que toute obstruction ou ralentissement de la circulation doit être respecté afin de garantir la sécurité des équipes d’intervention et des usagers.\n\n## Contexte général\nLe Lauragais, zone rurale du sud‑est toulousain, connaît chaque année plusieurs accidents liés à des sorties de route, souvent aggravés par les conditions météorologiques ou l’état des voies secondaires. Les services de secours de la région sont régulièrement mobilisés pour ce type d’incident, avec des protocoles d’extraction et de prise en charge médicale adaptés aux situations graves. Cette accidentologie souligne l’importance de la vigilance et du respect des limitations de vitesse, notamment sur les portions de routes traversant des zones agricoles où les risques de sortie de chaussée sont plus élevés.",
+  "mots_cles": [
+    "accident",
+    "Trébons-sur-la-Grasse",
+    "urgence",
+    "circulation",
+    "sapeurs-pompiers"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-21T07:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Trebonsg_place.JPG/1280px-Trebonsg_place.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jack ma",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trebonsg_place.JPG",
+    "legende": "Place centrale, Trébons-sur-la-Grasse, Haute-Garonne, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Trebonsg place.JPG"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Sa voiture termine sa course dans un champ : au sud-est de Toulouse, une jeune femme de 29 ans évacuée en urgence absolue",
+      "url": "https://www.ladepeche.fr/2026/12/21/sa-voiture-termine-sa-course-dans-un-champ-au-sud-est-de-toulouse-une-jeune-femme-de-29-ans-evacuee-en-urgence-absolue-13714008.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Sa voiture termine sa course dans un champ : au sud-est de Toulouse, une jeune femme de 29 ans évacuée en urgence absolue",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSU9samdteXNNaGlHand6cEN5dDg5OTdGNkk3V0NFYVp5TU10R0o1dDExd09DbmFHT1RscVFaTUZNTXZsMHRVUUpkMXdJeXpwQ1lFMVJmSzhyT3MwcE0zNnkxR1YtcEJCVkhPYTY2NFlMTDZzMzJ4Znl4OWpVYnpCWWEzb1dYdlZ2VlljLUdWcklVN2xsaXh4ZFdEYVNiRGNGbjhEaGZLa0RtZVNEYTV4ZlNNNFFaZEJQakN3bVYzVGl3MW9veWROY01JTGUwU3FJc20zcUotZkF4WWZhVExHaml5clByRkNaZjBJM3Z5MVJyUlJ4VllBdGpjcw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
