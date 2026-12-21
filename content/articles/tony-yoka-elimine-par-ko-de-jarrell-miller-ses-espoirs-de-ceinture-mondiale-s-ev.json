@@ -1,0 +1,38 @@
+{
+  "slug": "tony-yoka-elimine-par-ko-de-jarrell-miller-ses-espoirs-de-ceinture-mondiale-s-ev",
+  "titre": "Tony Yoka éliminé par KO de Jarrell Miller, ses espoirs de ceinture mondiale s'évanouissent",
+  "chapeau": "Le boxeur français Tony Yoka a été mis hors combat à la quatrième reprise par l'Américain Jarrell Miller. Cette défaite met un terme à la série de victoires qui alimentait ses ambitions de titre mondial chez les lourds.",
+  "corps": "## Une défaite décisive en plein combat\nLors d'un affrontement qui s'est soldé par un knockout à la quatrième reprise, Tony Yoka a vu son projet de devenir champion du monde des poids lourds s'effondrer. L'Américain Jarrell Miller, considéré comme l'un des principaux prétendants au titre, a imposé son jeu et a mis fin à la progression du boxeur français.\n\n## Conséquences sur la trajectoire du champion olympique\nAvant ce duel, Yoka accumulait une série de victoires qui le positionnaient comme un candidat sérieux pour une confrontation au sommet. Sa défaite contre Miller, survenue au moment où il cherchait à confirmer son niveau face à un adversaire de renom, compromet désormais ses perspectives de combat pour la ceinture mondiale. Les observateurs du sport soulignent que cette perte pourrait obliger le boxeur à revoir son calendrier et à envisager d'autres oppositions avant de pouvoir prétendre à nouveau à un titre mondial.\n\n## Le contexte du combat et les enjeux du poids lourd\nLe poids lourd reste l'une des divisions les plus suivies du boxe, où chaque victoire contre un adversaire de haut rang peut rapidement propulser un boxeur vers une occasion de titre. Jarrell Miller, déjà identifié comme un prétendant majeur, renforce ainsi sa position en éliminant un concurrent direct. Pour le public français, la défaite de Yoka représente un revers notable, d'autant plus que le boxeur était porté par l'espoir de retrouver les sommets après son succès olympique.\n\n## Perspectives d'avenir pour le boxeur français\nÀ la suite de ce revers, il appartient à la commission de boxe et à l'entourage de Yoka de déterminer les prochaines étapes de sa carrière. Une reconquête du rang de challenger nécessitera probablement de nouveaux combats contre des adversaires de calibre similaire, afin de regagner la confiance des promoteurs et des fans. Le boxeur reste toutefois une figure reconnue du sport français, ce qui pourrait faciliter la mise en place de futures opportunités.",
+  "mots_cles": [
+    "Tony Yoka",
+    "Jarrell Miller",
+    "boxe poids lourd",
+    "défaite par KO",
+    "championnat mondial"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-21T10:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tony_Yoka_%28FRA%29_Rio_2016.jpg/1280px-Tony_Yoka_%28FRA%29_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cristiana Giustino",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tony_Yoka_(FRA)_Rio_2016.jpg",
+    "legende": "Pódio da categoria peso superpesado acima de 91kg masculino, Jogos Olímpicos Rio 2016. Ouro: Tony Victor James Yoka/FRA. Prata: Joe Joyce/GBR. Bronzes: Filip Hrgovic/CRO e Ivan Dychko/KAZ.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tony Yoka (FRA) Rio 2016.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "La défaite face à Jarrell Miller met-elle un terme définitif aux ambitions de ceinture mondiale de Tony Yoka ?",
+      "url": "https://www.lefigaro.fr/sports/boxe/la-defaite-face-a-jarrell-miller-met-elle-un-terme-definitif-aux-ambitions-de-ceinture-mondiale-de-tony-yoka-20261221"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Tony Yoka compromet ses rêves de ceinture mondiale des lourds après sa défaite par K.-O. contre Jarrell Miller",
+      "url": "https://www.franceinfo.fr/sports/boxe/tony-yoka-compromet-ses-reves-de-ceinture-mondiale-des-lourds-apres-sa-defaite-par-k-o-contre-jarrell-miller_8338320.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
