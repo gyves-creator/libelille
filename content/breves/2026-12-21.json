@@ -143,5 +143,23 @@
     "titres_sources": [
       "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre"
     ]
+  },
+  {
+    "titre": "Starship reporté, nouvelle tentative possible lundi soir",
+    "texte": "Un problème de fuite a empêché le décollage du 16e vol du Starship prévu le 20 décembre, le lanceur restant au sol. La météo prévue pour ce soir étant plus favorable, SpaceX envisagerait un nouvel essai dès lundi soir.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T09:03:37+00:00",
+    "titres_sources": [
+      "La fuite qui a retardé le 16e vol du Starship dimanche est finalement un mal pour un bien : la météo s’annonce meilleure pour décoller ce soir"
+    ]
+  },
+  {
+    "titre": "Bilan du bâtiment : 20 000 emplois perdus en 2026",
+    "texte": "La Fédération française du bâtiment a indiqué une perte de 20 000 postes salariés et intérimaires en 2026, portant le recul total à près de 110 000 depuis 2022. Ce déclin accentue les inquiétudes sur la santé du secteur.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T09:03:37+00:00",
+    "titres_sources": [
+      "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026"
+    ]
   }
 ]
