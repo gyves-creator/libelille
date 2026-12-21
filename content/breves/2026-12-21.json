@@ -125,5 +125,23 @@
     "titres_sources": [
       "Le bilan des inondations en Equateur monte à 19 morts à San Vicente, un cimetière emporté par les coulée de boue"
     ]
+  },
+  {
+    "titre": "CATL porte plainte contre le Pentagone pour exclusion de liste militaire",
+    "texte": "Le principal fabricant mondial de batteries pour véhicules électriques, CATL, aurait saisi la justice américaine pour contester son retrait de la liste des entreprises militaires chinoises du Pentagone. Cette action vise à rétablir son accès aux contrats de défense aux États‑Unis.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T08:33:37+00:00",
+    "titres_sources": [
+      "Une décision « arbitraire et capricieuse » : le numéro un des batteries CATL porte plainte contre le Pentagone"
+    ]
+  },
+  {
+    "titre": "Jean-Noël Barrot visite Gaza, conduit un convoi de tentes françaises",
+    "texte": "Le ministre français des Affaires étrangères aurait pénétré brièvement la bande de Gaza, première visite d’un titulaire du portefeuille depuis le début du conflit. Il aurait fait passer sept camions contenant des tentes achetées par la France destinées aux familles palestiniennes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T08:33:37+00:00",
+    "titres_sources": [
+      "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre"
+    ]
   }
 ]
