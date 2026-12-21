@@ -453,5 +453,25 @@
     "titres_sources": [
       "Enfant placé dans le Morbihan : la colère des parents ne retombe pas"
     ]
+  },
+  {
+    "titre": "Justice lancée contre responsables de l'explosion du port de Beyrouth",
+    "texte": "Le juge de l’enquête a délivré des mandats d’arrêt par contumace contre l’ancien président Michel Aoun, trois anciens ministres et un ex‑sté. Nawaf Salam assure qu’aucun responsable ne sera protégé; le Parlement doit statuer sur le jugement de l’ex‑président devant une juridiction spéciale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-21T16:33:39+00:00",
+    "titres_sources": [
+      "\"Aucun responsable ne sera protégé\" : six ans après l'explosion meurtrière au port de Beyrouth, le Premier ministre libanais salue \"une étape essentielle vers la justice\"",
+      "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous mandats d’arrêt"
+    ]
+  },
+  {
+    "titre": "Fnac Darty subit une cyberattaque, données clients exposées",
+    "texte": "Le groupe a indiqué qu’une cyberattaque a pu exposer les coordonnées de ses clients, sans toucher aux données bancaires ni aux mots de passe. Aucun chiffre précis n’a été communiqué, mais des mesures correctives ont été déployées pour sécuriser les informations.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-21T16:33:39+00:00",
+    "titres_sources": [
+      "Le groupe Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
+      "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises"
+    ]
   }
 ]
