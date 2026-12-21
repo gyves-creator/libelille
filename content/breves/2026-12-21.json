@@ -325,5 +325,24 @@
     "titres_sources": [
       "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie"
     ]
+  },
+  {
+    "titre": "Décès de Swann, 15 ans, à l’hôpital de Mont-de-Marsan, plainte de la mère",
+    "texte": "Le 13 décembre, Swann, 15 ans, est décédé aux urgences de l’hôpital de Mont‑de‑Marsan après une admission pour un simple mal de gorge, la cause étant une mononucléose. Sa mère a déposé une plainte et une enquête a été ouverte.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-21T13:33:39+00:00",
+    "titres_sources": [
+      "Comment Swann, 15 ans, a-t-il pu succomber d'une mononucléose ?",
+      "\"Je suis en colère, ils l'ont laissé mourir\" : la mère du jeune Swann, décédé à 15 ans à l'hôpital de Mont-de-Marsan, porte plainte"
+    ]
+  },
+  {
+    "titre": "Tesla déploie la conduite assistée FSD en Suisse avant la France et l’Allemagne",
+    "texte": "Le 21 décembre 2026, Tesla a annoncé le lancement de sa conduite assistée FSD (Supervised) pour les propriétaires suisses, qualifié de « miracle de Noël ». Cette mise à disposition place la Suisse en avance sur la France et l’Allemagne, où le FSD n’est pas encore disponible.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-21T13:33:39+00:00",
+    "titres_sources": [
+      "Tesla annonce un « miracle de Noël » pour ses clients en Suisse"
+    ]
   }
 ]
