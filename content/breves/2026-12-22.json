@@ -270,5 +270,24 @@
     "titres_sources": [
       "Une mosaïque \"magistrale\" du temps d'Alexandre le Grand découverte en Grèce"
     ]
+  },
+  {
+    "titre": "Libération des stocks de gazole prolongée jusqu'à fin janvier",
+    "texte": "Le ministre de la Transition écologique a indiqué que la libération des stocks de gazole se poursuivra jusqu'à fin janvier, afin de maintenir le prix du litre en dessous de 2 euros. L'objectif est de limiter la hausse des carburants pour les consommateurs.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T12:03:38+00:00",
+    "titres_sources": [
+      "\"La libération des stocks de gazole doit s'effectuer jusque fin janvier\"",
+      "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre"
+    ]
+  },
+  {
+    "titre": "Jimmy Lai, opposant de Hong Kong, hospitalisé en état critique",
+    "texte": "Le 79‑ans Jimmy Lai, figure de l'opposition à Hong Kong, a été admis à l'hôpital dans un état de santé fragile. Il reste incarcéré dans une cellule dépourvue de chauffage et de climatisation.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T12:03:38+00:00",
+    "titres_sources": [
+      "Hongkong : le célèbre opposant prodémocratie Jimmy Lai est hospitalisé"
+    ]
   }
 ]
