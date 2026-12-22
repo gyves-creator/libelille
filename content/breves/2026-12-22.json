@@ -619,5 +619,23 @@
     "titres_sources": [
       "Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue"
     ]
+  },
+  {
+    "titre": "Benjamin Illy visite la fac de Nanterre pour un repas à 1 €",
+    "texte": "Le reporter Benjamin Illy se rend à l’université de Nanterre, dans les Hauts‑de‑Seine, pour partager un repas à un euro avec des étudiants. Cette initiative s’inscrit dans son reportage sur les Français avant le deuxième tour de la présidentielle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-22T20:03:35+00:00",
+    "titres_sources": [
+      "C'est Benjamin... à la fac de Nanterre, pour partager un repas à 1 euro"
+    ]
+  },
+  {
+    "titre": "Mise en service de la ligne 18 du Grand Paris Express prévue en 2027",
+    "texte": "Île‑de‑France Mobilités a confirmé que la ligne 18 du Grand Paris Express ne sera pas mise en service cette année. Le premier tronçon, reliant Massy‑Palaiseau à Saclay, devrait être opérationnel au premier trimestre 2027.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T20:03:35+00:00",
+    "titres_sources": [
+      "Grand Paris Express : la mise en service de la ligne 18 désormais espérée «au premier trimestre 2027»"
+    ]
   }
 ]
