@@ -160,5 +160,23 @@
     "titres_sources": [
       "Les Bleues \"encore sur un petit nuage\" après leur sacre face à l'Allemagne à l'Euro de handball"
     ]
+  },
+  {
+    "titre": "Nvidia envisage le rachat de Hugging Face pour 13 milliards $",
+    "texte": "Quatre sénateurs américains ont exprimé leurs craintes quant au pouvoir que donnerait à Nvidia le rachat de Hugging Face, évalué à près de 13 milliards de dollars. Le dirigeant français Clément Delangue affirme que cette intégration vise à contrer la concentration des pouvoirs dans l’IA.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-22T09:33:36+00:00",
+    "titres_sources": [
+      "« Je pense que c’est une erreur » : pour lutter contre la concentration des pouvoirs dans l’IA, le patron français de Hugging Face défend son rachat par Nvidia"
+    ]
+  },
+  {
+    "titre": "Meta lance Muse Network, réseau d’assistants IA interconnectés",
+    "texte": "Meta déploie Muse Network, une plateforme où les agents d’intelligence artificielle d’un utilisateur peuvent dialoguer avec ceux de ses proches et collègues. Déployée progressivement, elle vise à automatiser l’organisation quotidienne.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-22T09:33:36+00:00",
+    "titres_sources": [
+      "Meta s’invite dans le ping-pong du quotidien : voici Muse Network, un réseau où vos agents IA et ceux de votre entourage s’organisent à votre place"
+    ]
   }
 ]
