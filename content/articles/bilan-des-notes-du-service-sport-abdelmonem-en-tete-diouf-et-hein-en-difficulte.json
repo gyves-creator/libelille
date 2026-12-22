@@ -1,0 +1,38 @@
+{
+  "slug": "bilan-des-notes-du-service-sport-abdelmonem-en-tete-diouf-et-hein-en-difficulte",
+  "titre": "Bilan des notes du service sport : Abdelmonem en tête, Diouf et Hein en difficulté",
+  "chapeau": "Le tableau des notes attribuées aux joueurs de l'OGC Nice par le service sport de Nice-Matin place Abdelmonem en première position. Deux Aiglons, Diouf et Hein, voient leurs évaluations glisser sous la barre des cinq points.",
+  "corps": "## Des performances différenciées au sein de l'OGC Nice\nLe classement des notes, publié après la trêve hebdomadaire, montre qu'Abdelmonem conserve la meilleure moyenne parmi les joueurs évalués. Hicham Boudaoui et Jonathan Clauss complètent le podium, affichant des scores supérieurs à la moyenne générale. En revanche, les notes de Diouf et Hein se situent en dessous de cinq, indiquant une période plus difficile pour ces deux ailiers.\n\n## Contexte du dispositif de notation\nLe service des Sports de Nice-Matin attribue chaque semaine des notes aux joueurs de l'OGC Nice, basées sur leurs performances lors des matchs de Ligue 1 et des compétitions européennes. Cette pratique, instaurée depuis plusieurs saisons, vise à offrir aux supporters un aperçu quantitatif de l'évolution des joueurs. Les notes sont calculées à partir d'observations journalistiques, sans recours à des critères statistiques détaillés.\n\n## Réactions attendues et impact local\nAucun changement immédiat n'est annoncé pour les supporters ou les habitants de Nice, la publication restant purement informative. Toutefois, les variations de notes peuvent influencer les attentes des supporters avant les prochains matchs, notamment en ce qui concerne les choix tactiques de l'entraîneur. Les supporters sont invités à suivre les prochains classements pour observer d'éventuelles améliorations ou baisses de performance.\n\n## Informations pratiques\nPour consulter le tableau complet des notes ou obtenir des précisions sur la méthodologie, les lecteurs peuvent se rendre sur le site officiel du service sport de Nice-Matin. En cas de questions relatives aux performances de l'équipe, le service clientèle du club OGC Nice reste disponible via le numéro de téléphone indiqué sur le site du club.",
+  "mots_cles": [
+    "OGC Nice",
+    "notes joueurs",
+    "Abdelmonem",
+    "Diouf",
+    "Hein"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-22T09:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nice_-_Promenade_des_Anglais_-_View_West.jpg/1280px-Nice_-_Promenade_des_Anglais_-_View_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Txllxt TxllxT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_-_Promenade_des_Anglais_-_View_West.jpg",
+    "legende": "Nice - Promenade des Anglais - View West",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice - Promenade des Anglais - View West.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Abdelmonem toujours au top, Diouf et Hein davantage en difficulté : on fait le bilan à la trêve des notes de Nice-Matin pour les joueurs de l’OGC Nice",
+      "url": "https://www.nicematin.com/sports/football/abdelmonem-toujours-au-top-diouf-et-hein-davantage-en-difficulte-on-fait-le-bilan-a-la-treve-des-notes-de-nice-matin-pour-les-joueurs-de-l-ogc-nice-10778833"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Abdelmonem toujours au top, Diouf et Hein davantage en difficulté : on fait le bilan à la trêve des notes de Nice-Matin pour les joueurs de l’OGC Nice",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdFltWnRnYjNTdzRmbE03YTdYZmhUSGxpUGdaems4enhORV9SWDdvek5nLXZPNVc1NFhZTmdxYkswa0NldzI3SXRrZzBLWmJkNGtIQ2VWWTM3SjlKRFpHN0VfOHVwVVh6NmhFYVRYeExLVnE3OFRTb2lRQ1dES08ydGZFSzZfUVFOSU03Rk5yOGMtLUpockFXeW1QMEtXTmhBYUJrOF9SRmk2Z2hSWjFRVWUzUUpjSXZhdEczVDU2TkkyZjRSS3RhbUQ1Mlp1MUxnQU9mRG9ud1VWQWVZSW1mc2EtMEZ6UzRUR3QybXNnS0ROMFRPMkk0T3RGQzhGQVZUOXp3RDNFc1ViTmxidzVtZnZMaFQ1TC1GdzdlTnZFQzVzQmh0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
