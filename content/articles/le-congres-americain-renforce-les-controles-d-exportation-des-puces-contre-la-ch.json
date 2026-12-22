@@ -1,0 +1,33 @@
+{
+  "slug": "le-congres-americain-renforce-les-controles-d-exportation-des-puces-contre-la-ch",
+  "titre": "Le Congrès américain renforce les contrôles d'exportation des puces contre la Chine",
+  "chapeau": "Le Congrès des États‑Unis a adopté lundi 21 décembre un texte visant à durcir les restrictions d’exportation des semi‑conducteurs et des équipements de fabrication. La mesure, perçue comme un moyen de freiner la Chine dans la course à l’intelligence artificielle, suscite des menaces de représailles et une vive critique de l’Europe.",
+  "corps": "## Un texte législatif ciblant les semi‑conducteurs\nLe texte adopté par le Congrès impose de nouvelles limites aux exportations de puces électroniques conçues par des entreprises américaines, ainsi qu’aux machines indispensables à leur production. L’objectif déclaré est de ralentir le développement de l’intelligence artificielle en Chine, en réduisant l’accès du pays aux technologies de pointe. La loi prévoit également d’étendre ces restrictions aux alliés des États‑Unis, les obligeant à appliquer des règles similaires.\n\n## Réactions de Pékin et de l’Europe\nLe gouvernement chinois a réagi en menaçant de prendre des mesures de rétorsion, sans préciser la nature de ces représailles. De son côté, l’Union européenne a dénoncé la proposition comme une « atteinte massive » à sa souveraineté, estimant que les restrictions imposées aux partenaires européens portent atteinte à leurs capacités industrielles et à leur autonomie stratégique.\n\n## Contexte du conflit technologique\nLes semi‑conducteurs sont au cœur de la compétition technologique mondiale, notamment dans les domaines de l’intelligence artificielle, du cloud computing et de la défense. Depuis plusieurs années, les États‑Unis cherchent à limiter le transfert de ces composants vers la Chine, afin de préserver leur avance technologique. Cette nouvelle législation s’inscrit dans une série d’initiatives visant à contrôler les flux de technologies sensibles, tout en tentant de mobiliser les alliés autour d’une politique commune.\n\n## Implications pour les acteurs du secteur\nLes entreprises américaines de la chaîne de valeur des puces devront se conformer à des exigences plus strictes pour exporter leurs produits, ce qui pourrait impacter leurs ventes à l’international. Les partenaires européens, notamment les fabricants de matériel de fabrication de puces, devront également ajuster leurs procédures pour répondre aux nouvelles exigences. Le dispositif pourrait entraîner des retards dans les projets de recherche et développement qui reposent sur des composants avancés, tout en poussant les acteurs concernés à rechercher des alternatives hors du périmètre des restrictions américaines.",
+  "mots_cles": [
+    "exportation",
+    "semi-conducteurs",
+    "intelligence artificielle",
+    "États‑Unis",
+    "Chine"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-22T19:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Martin Falbisoner",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "legende": "US Capitol , west side",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:US Capitol west side.JPG"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’intelligence artificielle",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
