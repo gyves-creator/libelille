@@ -1,0 +1,38 @@
+{
+  "slug": "34-personnes-sanctionnees-apres-pillages-du-17-octobre-a-montpellier",
+  "titre": "34 personnes sanctionnées après pillages du 17 octobre à Montpellier",
+  "chapeau": "Le 17 octobre, des actes de pillage ont été signalés dans plusieurs quartiers de Montpellier. Une cellule d’enquêteurs réservistes, créée par le commissariat fin octobre, a identifié et sanctionné 34 personnes impliquées.",
+  "corps": "## Des faits de délinquance signalés le 17 octobre\nLe vendredi 17 octobre, plusieurs incidents qualifiés de pillages ont été recensés dans différents quartiers de la ville de Montpellier, dans le sud de la France. Les autorités locales ont indiqué que ces faits ont entraîné des dommages matériels et des troubles de l’ordre public, justifiant une mobilisation rapide des forces de police.\n\n## Une cellule d’enquêteurs réservistes mise en place\nFace à l’ampleur des actes, le commissariat de Montpellier a constitué, à la fin du mois d’octobre, une cellule d’enquêteurs réservistes. Cette équipe, composée de policiers volontaires et de réservistes, a pour mission de rassembler les témoignages, d’analyser les vidéos de surveillance et d’identifier les auteurs. Selon le commissariat, le travail de cette cellule a permis d’établir l’identité de 34 personnes mises en cause et de prononcer les sanctions correspondantes.\n\n## Conséquences pour les habitants\nPour les riverains, la mise en œuvre de la cellule d’enquête signifie un suivi renforcé des faits de délinquance et une réponse judiciaire plus rapide. Les sanctions prononcées visent à dissuader de nouveaux actes similaires et à rétablir le calme dans les quartiers concernés. Les services de police restent en alerte et encouragent les citoyens à signaler tout comportement suspect via le numéro d’urgence ou les plateformes en ligne de la police municipale.\n\n## Informations pratiques\nLes habitants souhaitant obtenir davantage d’informations ou signaler des faits similaires peuvent contacter la police de Montpellier au 17 ou se rendre sur le site officiel de la mairie. Des points de dépôt de témoignages ont été installés dans plusieurs mairies d’arrondissement pour faciliter la coopération du public avec les enquêteurs. Les autorités rappellent que toute collaboration contribue à la sécurité collective et à la prévention de nouveaux incidents.",
+  "mots_cles": [
+    "pillages",
+    "Montpellier",
+    "cellule d’enquête",
+    "sanctions",
+    "police"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-22T08:33:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Th%C3%A9%C3%A2tre_Municipal_Com%C3%A9die_-_Montpellier_%28FR34%29_-_2021-07-12_-_1.jpg/1280px-Th%C3%A9%C3%A2tre_Municipal_Com%C3%A9die_-_Montpellier_%28FR34%29_-_2021-07-12_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Municipal_Com%C3%A9die_-_Montpellier_(FR34)_-_2021-07-12_-_1.jpg",
+    "legende": "Théâtre municipal de Comédie, Montpellier.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Théâtre Municipal Comédie - Montpellier (FR34) - 2021-07-12 - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Pillages du 17 octobre à Montpellier : 34 mis en cause identifiés et sanctionnés, l’efficace travail de la cellule d’enquête créée par le commissariat",
+      "url": "https://www.midilibre.fr/2026/12/22/pillages-du-17-octobre-a-montpellier-34-mis-en-cause-identifies-et-sanctionnes-lefficace-travail-de-la-cellule-denquete-creee-par-le-commissariat-13714880.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Pillages du 17 octobre à Montpellier : 34 mis en cause identifiés et sanctionnés, l’efficace travail de la cellule d’enquête créée par le commissariat",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWklLc19RQVpoZlgzeTNxMVZWNGcyMjIwZUpZWUVxX0ZqSDRONG9oT2FUcGpvTDBHZTVJMmkyQnVZV3JlR2JaYjB2SDhmbEwxNVVFRkg2aU0tUVk0TWNHWGtoemRWcmVSelhyVGpCNTNKN0ZhWkx5eXR3MTZBOUtwMHgwX3AzQjRnSXlGeWs1NFI3QXlNSVRNd2ZJX0p1QmU4ZDRCREdfM1kzbHlybGdxcHNlZWxXQU40WGJEc2pIMDRxMW1ndnZ0VWRIeG5BajV6SHFwNzhackRxUXgwUXJ5bnhlMmZHWlFuT1JlMWJtQ203Q0d2bGp0OENQUG94OHV6TVNWdEE0MjY2ZTJFMUp5dDdMbDRWYkdUVU95VlZuRQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
