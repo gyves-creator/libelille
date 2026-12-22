@@ -34,5 +34,23 @@
     "titres_sources": [
       "Le nouveau Premier ministre israélien, Gadi Eisenkot, va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\""
     ]
+  },
+  {
+    "titre": "La BCE recommande de garder de l'argent liquide face aux cyberattaques",
+    "texte": "La Banque centrale européenne conseille aux clients de disposer d'une réserve de liquidités en cas de cyberattaque ciblant les établissements bancaires. Cette recommandation vise à limiter les risques de blocage des comptes en ligne.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T06:03:52+00:00",
+    "titres_sources": [
+      "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?"
+    ]
+  },
+  {
+    "titre": "Jeunes actifs désillusionnés par l'incompétence managériale",
+    "texte": "Selon le constat, de nombreux jeunes salariés seraient confrontés à un management jugé incompétent, ce qui affecterait leur motivation. Cette situation soulèverait des interrogations sur les critères de promotion et la culture d’entreprise en France.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T06:03:52+00:00",
+    "titres_sources": [
+      "« Des chefs qui ne savent ni écouter leur équipe ni donner envie de travailler » : la désillusion des jeunes actifs devant l’incompétence de leur manageur"
+    ]
   }
 ]

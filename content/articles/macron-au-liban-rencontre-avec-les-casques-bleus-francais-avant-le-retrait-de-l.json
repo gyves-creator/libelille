@@ -1,0 +1,33 @@
+{
+  "slug": "macron-au-liban-rencontre-avec-les-casques-bleus-francais-avant-le-retrait-de-l",
+  "titre": "Macron au Liban : rencontre avec les casques bleus français avant le retrait de l'UNIFIL",
+  "chapeau": "Le président français poursuit sa visite au Liban en se rendant à Beyrouth pour réaffirmer le soutien au président libanais Joseph Aoun. Il a également rencontré les troupes françaises de l'UNIFIL, dont le retrait progressif débute le 31 décembre.",
+  "corps": "## Une visite officielle au cœur de Beyrouth\nLe deuxième jour de son déplacement officiel, le chef de l’État français s’est rendu à la capitale libanaise afin de rencontrer le président du pays, Joseph Aoun. Cette entrevue s’inscrit dans le cadre d’un renforcement des liens bilatéraux et d’un soutien affiché à la stabilité politique du Liban, pays confronté à des défis économiques et sécuritaires persistants.\n\n## Rencontre avec les casques bleus français\nDurant son séjour, Emmanuel Macron a reçu les soldats français intégrés à la Force intérimaire des Nations unies au Liban (UNIFIL). Les forces françaises, engagées depuis plusieurs années dans la mission de maintien de la paix, ont été informées que le retrait de leurs contingents devait s’amorcer progressivement à compter du 31 décembre. Le président a souligné l’importance de la coopération entre Paris et Beyrouth, tout en rappelant le rôle historique de la France dans la création et le soutien de l’UNIFIL.\n\nCette réunion a permis de faire le point sur les conditions opérationnelles du déploiement et de préparer la transition vers une présence réduite. Aucun détail supplémentaire n’a été communiqué quant au calendrier exact du retrait ou aux modalités de remplacement des effectifs français par d’autres composantes de la mission.\n\n## Contexte de l’engagement français au Liban\nLa participation de la France à l’UNIFIL remonte à la mise en place de la force en 1978, suite aux conflits frontaliers. Au fil des décennies, les troupes françaises ont joué un rôle clé dans la surveillance du cessez‑le‑feu le long de la frontière sud du Liban et dans le soutien aux autorités locales. Le retrait annoncé s’inscrit donc dans une évolution de la mission, qui cherche à adapter sa présence aux réalités sécuritaires actuelles tout en maintenant un cadre de coopération internationale.\n\n## Perspectives pour la suite\nLa visite de Macron, conjuguée à la rencontre avec les casques bleus, souligne la volonté de la France de rester un acteur engagé dans la région, même si la présence militaire française diminue. Le soutien politique affiché au président Joseph Aoun pourrait contribuer à consolider les efforts de réformes internes au Liban. La mise en œuvre du retrait progressif à la fin de l’année devra toutefois être suivie de près pour évaluer son impact sur la stabilité du pays et sur la capacité de l’UNIFIL à poursuivre sa mission.",
+  "mots_cles": [
+    "Macron",
+    "Liban",
+    "casques bleus",
+    "UNIFIL",
+    "retrait"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-22T06:03:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/H%C3%A9micycle_de_l%27assembl%C3%A9e_populaire_nationale_%28Alg%C3%A9rie%29.jpg/1280px-H%C3%A9micycle_de_l%27assembl%C3%A9e_populaire_nationale_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Magharebia",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9micycle_de_l%27assembl%C3%A9e_populaire_nationale_(Alg%C3%A9rie).jpg",
+    "legende": "The APN returns with the 7th legislature, though protests continue over May 10th election results. www.magharebia.com/r/3vw8 عودة المجلس الشعبي الوطني في الفترة التشريعية السابعة رغم تواصل الاحتجاجات ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hémicycle de l'assemblée populaire nationale (Algérie).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "DIRECT. Au deuxième jour de sa visite au Liban, Emmanuel Macron attendu à Beyrouth pour soutenir le président Joseph Aoun",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
