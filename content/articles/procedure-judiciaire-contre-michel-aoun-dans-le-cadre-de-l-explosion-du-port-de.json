@@ -1,0 +1,37 @@
+{
+  "slug": "procedure-judiciaire-contre-michel-aoun-dans-le-cadre-de-l-explosion-du-port-de",
+  "titre": "Procédure judiciaire contre Michel Aoun dans le cadre de l'explosion du port de Beyrouth",
+  "chapeau": "Les autorités libanaises ont lancé, le 21 décembre, une procédure judiciaire à l'encontre de l'ex-président Michel Aoun pour son rôle présumé dans l'explosion du port de Beyrouth en août 2020. L'ancien chef de l'Etat dénonce la décision, la qualifiant d'arrangement au détriment des victimes.",
+  "corps": "## Une procédure inédite contre l’ancien président\nLe 21 décembre, le parquet libanais a annoncé l’ouverture d’une enquête judiciaire visant Michel Aoun, ancien président du Liban, pour son éventuelle responsabilité dans l’explosion qui a ravagé le port de Beyrouth en août 2020. Cette démarche, qualifiée d’inédite, intervient six ans après le drame qui avait fait plus de deux cents morts et provoqué d’importants dégâts matériels. Le même jour, des mandats d’arrêt ont également été émis à l’encontre d’un ancien Premier‑ministre, élargissant le champ des investigations à d’autres responsables politiques.\n\n## Réaction de Michel Aoun\nMichel Aoun a réagi à l’annonce de la procédure en accusant la justice libanaise de « brader le sang des victimes ». Selon ses propos, la décision viserait à couvrir un « arrangement » qui, selon lui, se ferait aux dépens des familles des victimes. Aucun détail supplémentaire n’a été fourni sur les accusations précises portées contre l’ancien chef de l’État, ni sur les modalités de la procédure engagée.\n\n## Contexte de l’explosion de 2020\nL’explosion du port de Beyrouth, déclenchée par la détonation d’une grande quantité d’ammonium nitrate stockée sur les quais, a été l’un des événements les plus meurtriers de l’histoire récente du Liban. Elle a entraîné la mort de plus de deux cents personnes, fait des milliers de blessés et laissé la ville en ruines. Depuis, plusieurs enquêtes ont été ouvertes, mais les responsabilités politiques restent largement débattues. La nouvelle procédure judiciaire s’inscrit donc dans un contexte de pressions internes et internationales pour établir les responsabilités et apporter une forme de justice aux victimes.\n\n## Perspectives juridiques\nLa mise en œuvre de la procédure contre Michel Aoun et l’émission de mandats d’arrêt contre d’autres figures politiques suggèrent une volonté accrue des autorités libanaises d’approfondir les investigations. Toutefois, la nature exacte des chefs d’accusation, les délais de la procédure et les éventuelles suites judiciaires restent à préciser. Le développement de cette affaire sera suivi de près tant par les institutions libanaises que par la communauté internationale, qui a suivi depuis le drame de 2020.",
+  "mots_cles": [
+    "Michel Aoun",
+    "explosion Beyrouth",
+    "procédure judiciaire",
+    "victimes"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-22T15:03:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Michel_Aoun%2C_February_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Υπουργείο Εξωτερικών",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michel_Aoun,_February_2020_(cropped).jpg",
+    "legende": "Συνάντηση ΥΠΕΞ Ν. Δένδια με Πρόεδρο Λιβάνου M. Aoun (Βηρυτός, 19.02.2020)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Michel Aoun, February 2020 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise de « brader le sang des victimes »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Explosion du port de Beyrouth : des arrestations en série",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-du-port-de-beyrouth-des-arrestations-en-serie_8339660.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

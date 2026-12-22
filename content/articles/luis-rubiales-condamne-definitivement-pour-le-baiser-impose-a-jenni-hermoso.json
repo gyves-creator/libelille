@@ -1,0 +1,43 @@
+{
+  "slug": "luis-rubiales-condamne-definitivement-pour-le-baiser-impose-a-jenni-hermoso",
+  "titre": "Luis Rubiales condamné définitivement pour le baiser imposé à Jenni Hermoso",
+  "chapeau": "Le tribunal suprême d'Espagne a confirmé la condamnation de l'ancien président de la fédération espagnole de football pour agression sexuelle. La décision, rendue le 22 décembre 2026, porte une amende de 10 800 euros.",
+  "corps": "## Décision de la Cour suprême\nLa Cour suprême espagnole a rendu, ce mardi 22 décembre, un arrêt définitif condamnant Luis Rubiales, ancien dirigeant de la Fédération espagnole de football, pour agression sexuelle. Le jugement confirme la peine d'amende de 10 800 euros qui avait été prononcée lors des précédentes étapes de la procédure. Cette décision met un terme à la procédure judiciaire engagée après les faits reprochés à Rubiales.\n\n## Contexte de l’incident\nLes faits remontent à la cérémonie de remise des médailles qui a suivi la victoire de l'équipe nationale féminine, la Roja, au Mondial 2023. Au cours de cet événement, Luis Rubiales aurait embrassé de force la joueuse Jenni Hermoso, alors que celle‑ci célébrait la conquête du titre mondial. Le baiser, imposé sans le consentement de la joueuse, a été qualifié d'agression sexuelle par les autorités judiciaires.\n\n## Répercussions et suite juridique\nLa confirmation de la condamnation par la plus haute juridiction espagnole signifie que la sanction financière est désormais définitive et que les recours possibles sont limités. Aucun autre volet de la peine, tel qu'une interdiction d'exercer des fonctions sportives, n'est mentionné dans les informations disponibles. La décision réaffirme la position des instances judiciaires espagnoles face aux comportements jugés inappropriés dans le cadre professionnel et public.\n\n## Enjeux pour le football espagnol\nL'affaire a relancé le débat sur la gouvernance du football en Espagne, notamment en ce qui concerne la responsabilité des dirigeants et le respect des droits des athlètes. Bien que les informations fournies ne détaillent pas les mesures prises par la fédération à la suite du jugement, le cas illustre la volonté des juridictions d’appliquer le droit même aux personnalités sportives de haut niveau. La condamnation de Rubiales, figure emblématique du football espagnol, marque une étape importante dans la reconnaissance juridique des violences sexuelles dans le sport.",
+  "mots_cles": [
+    "Luis Rubiales",
+    "Jenni Hermoso",
+    "Cour suprême",
+    "agression sexuelle",
+    "Coupe du monde 2023"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-22T15:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023_05_06_Final_de_la_Copa_del_Rey_-_52879312518.jpg/1280px-2023_05_06_Final_de_la_Copa_del_Rey_-_52879312518.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Junta de Andalucía",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_05_06_Final_de_la_Copa_del_Rey_-_52879312518.jpg",
+    "legende": "El presidente de la Junta de Andalucía, Juanma Moreno, ha acompañado esta noche al Rey Felipe VI en la celebración de la Final de la Copa del Rey en el Estadio de La Cartuja de Sevilla que están dispu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2023 05 06 Final de la Copa del Rey - 52879312518.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé la joueuse Jenni Hermoso de force",
+      "url": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Sport : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Affaire du baiser forcé : la Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle sur Jenni Hermoso",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Espagne : la Cour suprême confirme la condamnation de Luis Rubiales pour le baiser forcé à Jenni Hermoso",
+      "url": "https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

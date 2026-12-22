@@ -397,5 +397,23 @@
     "titres_sources": [
       "Les États-Unis approuvent une possible vente d’équipements militaires à l’Arabie saoudite"
     ]
+  },
+  {
+    "titre": "Explosion dans une mine de charbon du Bengale-Occidental, 42 morts",
+    "texte": "Une explosion dans une houillère du Bengale-Occidental, survenue le dimanche 13 décembre, aurait fait au moins 42 morts. Les secours poursuivraient les opérations tandis que les autorités s’interrogeraient sur les conditions d’exploitation, notamment le recours à des opérateurs privés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T15:03:51+00:00",
+    "titres_sources": [
+      "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations"
+    ]
+  },
+  {
+    "titre": "Edouard Philippe soutient le vignoble alsacien lors d’une visite dans le Bas-Rhin",
+    "texte": "En déplacement dans le Bas-Rhin, le candidat Horizons Edouard Philippe aurait déclaré soutenir le vignoble alsacien, qu’il qualifierait d’investisseur et d’ambassadeur de ses territoires. Il aurait profité de la visite pour annoncer plusieurs mesures destinées à renforcer le secteur viticole.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-22T15:03:51+00:00",
+    "titres_sources": [
+      "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\""
+    ]
   }
 ]
