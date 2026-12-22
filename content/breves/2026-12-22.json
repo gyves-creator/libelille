@@ -415,5 +415,24 @@
     "titres_sources": [
       "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\""
     ]
+  },
+  {
+    "titre": "Première bande-annonce du film Zelda dévoilée par Nintendo",
+    "texte": "Nintendo a présenté, lors d’un Direct du 22 décembre, la première bande‑annonce du film en prises de vues réelles The Legend of Zelda, réalisé par Wes Ball. Le long‑métrage devrait arriver dans les salles françaises le 28 avril 2027.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-22T15:33:37+00:00",
+    "titres_sources": [
+      "The Legend of Zelda : les 6 choses à retenir de la première bande-annonce",
+      "The Legend of Zelda : la première bande-annonce du film est tombée, et c’est canon"
+    ]
+  },
+  {
+    "titre": "Guinée, première raffinerie d’or ouverte dans la capitale",
+    "texte": "La Guinée, riche en gisements d’or, de fer et de bauxite, attirerait de plus en plus de partenaires étrangers. Le quotidien aurait eu un accès inédit à la première raffinerie d’or du pays, implantée dans la capitale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T15:33:37+00:00",
+    "titres_sources": [
+      "Forte de ses gisements immenses, la Guinée s’impose comme un acteur incontournable du grand jeu minier"
+    ]
   }
 ]
