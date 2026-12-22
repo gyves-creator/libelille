@@ -1,0 +1,33 @@
+{
+  "slug": "ouverture-d-un-nouveau-burger-king-pres-d-un-hopital-a-marseille",
+  "titre": "Ouverture d'un nouveau Burger King près d'un hôpital à Marseille",
+  "chapeau": "Un nouveau restaurant de la chaîne Burger King a ouvert ses portes à Marseille, à proximité d'un établissement hospitalier. L'établissement devrait attirer les riverains et les usagers du secteur.",
+  "corps": "## Un nouveau point de restauration rapide dans le quartier hospitalier\nUn établissement de la célèbre enseigne américaine de restauration rapide a été inauguré récemment dans la ville de Marseille. Situé à quelques mètres d'un hôpital local, le restaurant s'inscrit dans la dynamique de développement commercial du quartier. Aucun détail supplémentaire n'a été fourni quant à l'adresse exacte ou aux horaires d'ouverture.\n\n## Impacts attendus sur la circulation et les services de proximité\nL'arrivée d'un fast‑food de cette envergure peut entraîner une hausse du trafic automobile et piétonnier aux heures de repas, notamment aux abords de l'hôpital. Les riverains sont ainsi invités à rester vigilants et à respecter les consignes de stationnement. Les lignes de transport en commun desservant le secteur pourraient également connaître un léger afflux de passagers, bien que les autorités locales n'aient pas encore publié de mesures spécifiques.\n\n## Le contexte de l'implantation de Burger King à Marseille\nBurger King, présent en France depuis plusieurs décennies, développe régulièrement de nouveaux points de vente dans les zones urbaines à fort potentiel de fréquentation. L'ouverture d'un restaurant à proximité d'un hôpital répond à une logique de proximité avec les salariés, les patients et les visiteurs, qui recherchent des options de restauration rapide. Aucun communiqué officiel n'a précisé les raisons exactes du choix de ce site.\n\n## Informations pratiques pour les usagers\nLes personnes intéressées peuvent se rendre directement au restaurant en voiture ou en transports en commun, en suivant les indications habituelles pour accéder à l'hôpital voisin. En cas de besoin d'informations complémentaires sur le stationnement ou les éventuelles déviations, il est recommandé de consulter le site internet de la mairie de Marseille ou de contacter le service d'information de la ville.",
+  "mots_cles": [
+    "Burger King",
+    "Marseille",
+    "ouverture",
+    "restaurant",
+    "hôpital"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-22T07:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Marseille_Vieux-Port_20.jpg/1280px-Marseille_Vieux-Port_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_20.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 20.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Burger King ouvre un nouveau restaurant à Marseille : il est situé près de cet hôpital",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWNwOC1TWGdldG80U2I5amIwS1h3czNlekhoelhfN2d1ZmxtcFZIOERYVHBwelR1LWxRdG5oNW5PQXdSRjlMZ0drQkdReXZrODBJQjlOaGVvb01qQ3JrRzFMRmh4V2FFTFRvVU1FcktrV0s1cnFrajBtV3RnQlRqSWNOWUZZVHVsVzQtZktoY0RSZTE4c3BhRDVTZEZkV2NRODd5VTVVMXJuV3ViVmV5NGIxRWt1bWtnMl8yeHV1bkR1ZXctOE5QMjVqRG0wbjdESHlIQlRDQ2NFdGxuZ3ZSV01kZlBNbGNqVlZzdDNR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

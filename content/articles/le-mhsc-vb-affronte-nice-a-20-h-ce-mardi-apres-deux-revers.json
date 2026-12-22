@@ -1,0 +1,33 @@
+{
+  "slug": "le-mhsc-vb-affronte-nice-a-20-h-ce-mardi-apres-deux-revers",
+  "titre": "Le MHSC VB affronte Nice à 20 h ce mardi après deux revers",
+  "chapeau": "Le Montpellier Handball Sportif Volley-Ball se rend à Nice le 22 décembre à 20 h pour un nouveau duel. Après deux défaites consécutives, le club héraultais espère rebondir face à l’équipe niçoise.",
+  "corps": "## Un déplacement prévu à Nice\nLe MHSC VB, équipe de Montpellier, prendra le départ de la ville ce mardi 22 décembre en direction de Nice, où le match est programmé à 20 h. Le transport se fera à bord d’un Volstar, moyen habituel pour les déplacements sportifs du club. Aucun renseignement n’indique de perturbation du trafic routier ou des transports en commun dans la région.\n\n## Un contexte de défaites récentes\nLes deux dernières rencontres du club se sont soldées par des revers. En Coupe, le MHSC VB a été éliminé par Nice sur le score de 0‑3, puis a subi une défaite 1‑3 contre Tourcoing. Ces résultats placent l’équipe dans une situation de redressement, le staff technique cherchant à rétablir la dynamique avant la reprise du championnat.\n\n## Les enjeux du match de ce soir\nAffronter à nouveau Nice offre à Montpellier l’opportunité de mesurer ses progrès depuis la lourde défaite en Coupe. Le club espère ainsi montrer une meilleure organisation et une plus grande combativité, comme le suggèrent les propos tenus par les joueurs après les revers précédents. Aucun détail supplémentaire n’est fourni sur la composition de l’effectif ni sur les stratégies envisagées.\n\n## Informations pratiques pour les supporters\nLes supporters souhaitant suivre le match à Nice sont invités à consulter les sites officiels du club et de la ville de Nice pour connaître les modalités de billetterie et les éventuelles consignes de déplacement. En cas de besoin, le service d’information de la mairie de Montpellier reste joignable pour tout renseignement relatif aux transports en commun ou aux itinéraires alternatifs.\n\nEn résumé, le MHSC VB se déplace ce soir à Nice dans l’espoir de renverser la tendance négative de ses deux dernières performances. Le résultat de ce duel sera déterminant pour la suite de la saison et pour le moral de l’équipe et de ses supporters.",
+  "mots_cles": [
+    "MHSC VB",
+    "Nice",
+    "Coupe",
+    "match",
+    "Volstar"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-22T07:04:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Coupe_de_France_2016-17_Montpellier_finaliste_2017-05-27.jpg/1280px-Coupe_de_France_2016-17_Montpellier_finaliste_2017-05-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wenflou",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Coupe_de_France_2016-17_Montpellier_finaliste_2017-05-27.jpg",
+    "legende": "Monpelier finaliste de la coupe de France 2016-17. A Bercy, le 27 mai 2017.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Coupe de France 2016-17 Montpellier finaliste 2017-05-27.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"On est un peu comme un lion blessé\" : éliminé en Coupe puis battu par Tourcoing, le MHSC VB veut montrer les crocs à Nice",
+      "url": "https://www.midilibre.fr/2026/12/22/on-est-un-peu-comme-un-lion-blesse-elimine-en-coupe-puis-battu-par-tourcoing-le-mhsc-vb-veut-montrer-les-crocs-a-nice-13714338.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

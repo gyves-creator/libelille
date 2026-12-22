@@ -1,0 +1,33 @@
+{
+  "slug": "manifestation-illegale-a-paris-poubelles-en-feu-et-courses-poursuites",
+  "titre": "Manifestation illégale à Paris : poubelles en feu et courses-poursuites",
+  "chapeau": "Une manifestation non autorisée aurait dégénéré dans la capitale, avec des poubelles incendiées et des interventions policières. L'événement s'est produit le jour de l'anniversaire du président Macron, suscitant des perturbations locales.",
+  "corps": "## Une manifestation qui aurait mal tourné\nDes témoins auraient signalé la tenue d'une manifestation non autorisée dans plusieurs rues de Paris, où des manifestants auraient mis le feu à des poubelles publiques. Selon les premières informations, l'incendie de ces contenants a rapidement attiré l'attention des forces de l'ordre, qui ont engagé des courses-poursuites pour disperser les participants et rétablir l'ordre.\n\n## Intervention de la police et impacts sur la circulation\nLes services de police auraient été mobilisés pour contenir la situation, procédant à des contrôles et à des arrestations. Des véhicules de police auraient circulé dans les secteurs concernés, entraînant des ralentissements et, dans certains cas, la mise en place de déviations temporaires. Les riverains et usagers des transports publics ont été invités à éviter les zones affectées afin de réduire les risques de congestion.\n\n## Contexte et précautions pour les habitants\nL'événement aurait coïncidé avec la date anniversaire du président Emmanuel Macron, ce qui aurait pu contribuer à la visibilité de la manifestation. Les autorités locales auraient rappelé que les rassemblements non déclarés sont illégaux et peuvent entraîner des sanctions. En attendant les résultats d'une enquête, les services de secours et de police continueraient de surveiller la zone, tandis que les habitants sont encouragés à suivre les consignes de sécurité diffusées par la mairie et à consulter les sites officiels pour les mises à jour sur les éventuelles fermetures de voies ou modifications d'horaires de transport.\n\n## Informations pratiques\nEn cas de besoin, les riverains peuvent contacter le numéro d'urgence de la police (17) ou se rendre sur le site internet de la préfecture de police de Paris pour obtenir les dernières informations concernant les déviations et les mesures de sécurité en vigueur.",
+  "mots_cles": [
+    "manifestation",
+    "Paris",
+    "police",
+    "incendie",
+    "sécurité"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-22T07:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Paris%2C_Seine_--_2014_--_1321.jpg/1280px-Paris%2C_Seine_--_2014_--_1321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris,_Seine_--_2014_--_1321.jpg",
+    "legende": "River Seine near Pont Neuf , Paris , France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris, Seine -- 2014 -- 1321.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOejZEZGNUZFY4SjY0UHc5TnRtc0N5RXlEN0dxenNYOEJsOUFWYWNwRUlqT2VpeXBZQjgtLXNFNFgyUVk4YWx6OTdqQmRBVmFJNzQtNjBFZDNJUkVzdWk4QzZhQ2tsZmxyX2FZemZWdFhZcDhrdWhWZGZIUmRZNmVRejU0R3V2MU1LbUl1bXFiVWNjYU10Ym5ObmpOalZUZEk3S1BKN1VQSWtveGEyWGNqUWJ5d2NCT0MzTTNOZ0M1UGd4U3NPYW5NMVJya0tHWFJXUDVicC1EMUMyVE9rTWtWWUlqU2hWSS0yOE9WYzNUUnYzZjFCWm9YVHRhSFBKVEp6NXFBbW5oQnhBUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

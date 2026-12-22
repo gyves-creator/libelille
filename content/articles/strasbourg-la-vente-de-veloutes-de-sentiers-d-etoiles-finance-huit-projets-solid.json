@@ -1,0 +1,38 @@
+{
+  "slug": "strasbourg-la-vente-de-veloutes-de-sentiers-d-etoiles-finance-huit-projets-solid",
+  "titre": "Strasbourg : la vente de veloutés de Sentiers d’étoiles finance huit projets solidaires",
+  "chapeau": "Jusqu’au 23 décembre, le chalet installé rue du Dôme propose près de 10 000 litres de veloutés salés et sucrés. Les recettes permettront de soutenir huit actions destinées aux personnes handicapées et aux femmes atteintes de cancer.",
+  "corps": "## Une vente de veloutés au cœur du quartier du Dôme\nLe stand de l’association Sentiers d’étoiles, installé sous son chalet le long de la rue du Dôme, propose aux habitants et visiteurs de Strasbourg des soupes chaudes, tant salées que sucrées. La commercialisation s’étend jusqu’au 23 décembre et a permis de distribuer 9 276 litres de produits, soit près de dix mille litres au total.\n\n## Des fonds affectés à des projets solidaires\nLes recettes générées par cette initiative seront réinvesties dans huit projets solidaires. Les actions ciblent deux publics spécifiques : les personnes en situation de handicap et les femmes confrontées à un cancer. Aucun détail supplémentaire n’a été communiqué sur la nature précise de chaque projet, mais l’objectif déclaré est de soutenir financièrement ces causes.\n\n## Impact local et mobilisation communautaire\nCette opération s’inscrit dans la dynamique de solidarité locale qui caractérise de nombreuses associations strasbourgeoises. En proposant un produit simple et accessible, Sentiers d’étoiles mobilise la population du quartier du Dôme ainsi que les usagers de la ville, tout en sensibilisant aux besoins des publics visés. La vente de veloutés, populaire pendant la période hivernale, constitue un moyen de collecte efficace sans recourir à des événements de grande envergure.\n\n## Informations pratiques pour les habitants\nLe chalet reste ouvert chaque jour jusqu’au 23 décembre, aux horaires habituels de l’association. Les habitants peuvent se rendre sur place pour acheter un bol de soupe ou simplement soutenir la cause. Pour toute question relative aux projets financés ou aux modalités de participation, il est possible de contacter la mairie de Strasbourg via le site officiel ou d’appeler le numéro d’information communal.",
+  "mots_cles": [
+    "Strasbourg",
+    "Sentiers d'étoiles",
+    "veloutés",
+    "solidarité",
+    "handicap"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-22T07:04:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2007%2C_Petite_France_%C3%A0_Strasbourg_9.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_9.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 9.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Sentiers d’étoiles : succès solidaire, près de 10 000 litres de veloutés vendus cette année",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3hrdWJrR1FPSVhfZ2hlRWRFYXdDSFFTSkpEUTlkdXNyZm9hWVdYRDZkTXpxbWxDRWVKUF9rc1pFQmNKRGRjVGEtUW1JWDhtLUxHZ01NY203NkwzQnJKei1oWjlNX1hyeGdaMkRVSElfSmNUMWpOa0REX0ViSHZiaXdvcmpzcTg4Z3pOeE1aNjJydU9pOUJnTVBKaHRlMlhHYTZOUUZYWFdXZWE1Y2c?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Sentiers d’étoiles : succès solidaire, près de 10 000 litres de veloutés vendus cette année",
+      "url": "https://www.dna.fr/societe/2026/12/22/sentiers-d-etoiles-pres-de-10-000-litres-de-veloutes-vendus-cette-annee"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

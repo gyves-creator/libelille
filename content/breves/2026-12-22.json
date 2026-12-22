@@ -70,5 +70,23 @@
     "titres_sources": [
       "En Espagne, la tempête Diane détruit 320 voitures BYD tout juste débarquées de Chine"
     ]
+  },
+  {
+    "titre": "Intérêt croissant pour la philosophie dans les entreprises d'IA",
+    "texte": "Il semblerait que le développement des IA génératives suscite un intérêt croissant pour les compétences philosophiques. Ces compétences seraient mobilisées tant pour optimiser les langages de programmation que pour assurer la supervision éthique des algorithmes.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T07:04:59+00:00",
+    "titres_sources": [
+      "De Kant au code : que font des philosophes dans les entreprises d’IA ?"
+    ]
+  },
+  {
+    "titre": "Bolloré arrête Bluebus et lance un plan social dans les batteries",
+    "texte": "Il semblerait que le groupe Bolloré ait mis fin à l’activité Bluebus et annoncé un plan social dans sa division batteries, suite à un investissement de plus de 3 milliards d’euros sans résultat. Les salariés se trouvent alors dans l’incertitude quant à leur avenir professionnel.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T07:04:59+00:00",
+    "titres_sources": [
+      "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »"
+    ]
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "slug": "greve-du-tcl-trafic-perturbe-a-lyon-ce-mardi",
+  "titre": "Grève du TCL : trafic perturbé à Lyon ce mardi",
+  "chapeau": "Le mouvement de grève du réseau de transports en commun lyonnais se poursuit ce mardi, entraînant des perturbations du trafic. Les habitants sont invités à consulter les informations officielles et à envisager des solutions de déplacement alternatives.",
+  "corps": "## Impact du mouvement social\nLe service de transport public de la métropole lyonnaise, géré par le TCL, est en grève ce mardi, ce qui se traduit par une réduction ou une suspension de certaines lignes de bus, de tramway et de métro. Cette situation entraîne des retards, des annulations et des modifications d'horaires qui affectent les déplacements quotidiens des usagers. Les zones les plus concernées sont celles où les lignes de transport sont les plus fréquentées, mais aucune précision n’est fournie sur les tronçons ou les lignes spécifiquement touchés.\n\n## Recommandations pour les usagers\nFace à ces perturbations, les autorités locales conseillent aux voyageurs de vérifier régulièrement les bulletins d’information diffusés par le service de transport et les canaux de communication de la ville. Il est recommandé de privilégier les itinéraires alternatifs, d’utiliser le covoiturage, le vélo ou la marche lorsque cela est possible. Les automobilistes doivent également anticiper des ralentissements éventuels et envisager des déviations, notamment sur les axes habituels desservis par les lignes de transport en commun. Les services d’urgence et les lignes de secours restent opérationnels, mais il est conseillé de rester attentif aux consignes de sécurité en cas de modification du trafic.\n\n## Contexte et perspectives\nLes grèves dans le secteur des transports publics sont souvent liées à des revendications sociales ou à des négociations contractuelles. Bien que les motifs exacts de la mobilisation actuelle ne soient pas détaillés, il s’agit d’un phénomène récurrent qui peut impacter la mobilité urbaine pendant plusieurs jours. Les négociations entre les partenaires sociaux et la direction du TCL peuvent conduire à un rétablissement progressif du service, mais aucune date de reprise n’est annoncée à ce stade.\n\n## Informations pratiques\nPour obtenir les dernières mises à jour, les usagers peuvent consulter le site internet officiel du TCL ou appeler le numéro d’information dédié aux perturbations du service. En cas de besoin urgent, le numéro d’assistance de la mairie de Lyon reste disponible pour orienter les citoyens vers les solutions de déplacement les plus adaptées.",
+  "mots_cles": [
+    "grève",
+    "TCL",
+    "trafic",
+    "Lyon",
+    "perturbations"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-22T07:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rame_Station_Saint_Genis_Laval_H%C3%B4pital_Lyon_Sud_M%C3%A9tro_Lyon_Ligne_B_-_Saint-Genis-Laval_%28FR69%29_-_2025-12-23_-_4.jpg/1280px-Rame_Station_Saint_Genis_Laval_H%C3%B4pital_Lyon_Sud_M%C3%A9tro_Lyon_Ligne_B_-_Saint-Genis-Laval_%28FR69%29_-_2025-12-23_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rame_Station_Saint_Genis_Laval_H%C3%B4pital_Lyon_Sud_M%C3%A9tro_Lyon_Ligne_B_-_Saint-Genis-Laval_(FR69)_-_2025-12-23_-_4.jpg",
+    "legende": "Rame à la station Saint-Genis-Laval Hôpital Lyon Sud de la ligne B du métro de Lyon, Saint-Genis-Laval.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rame Station Saint Genis Laval Hôpital Lyon Sud Métro Lyon Ligne B - Saint-Genis-Laval (FR69) - 2025-12-23 - 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "LYON 1ère",
+      "titre": "Grève TCL : le trafic encore perturbé ce mardi",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWhFTkw5ZWttYTNJaWlyRW5QTTFHMWZWRnlYRlhxNW9yOVNNb1Rza0V3SkVyTHJkT2dBdm01MnUtNUJVSkUyVzNTZEFLWDhObzVoRFZlZGpXRDhBcnNBQ3l2cUhkaDlKQ2ZZVVhFT2xaNmhWM09oNld5cGZ5SW0wRXNMUmw5ejRyaVNsZFdIZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
