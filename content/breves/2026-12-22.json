@@ -673,5 +673,23 @@
     "titres_sources": [
       "SpaceX a récupéré le deuxième étage de sa mégafusée Starship, réussissant un doublé historique"
     ]
+  },
+  {
+    "titre": "Hamza 'La Douane' exclu du stage à l'Elysée pour manque d'exemplarité",
+    "texte": "Le collégien de 14 ans, connu sous le pseudonyme « La Douane », ne pourra pas effectuer de stage à l'Elysée, les autorités indiquant qu'il ne satisfait pas aux conditions d'exemplarité requises. Il avait annoncé un entretien mardi à la présidence pour cette demande.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-22T21:33:32+00:00",
+    "titres_sources": [
+      "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\""
+    ]
+  },
+  {
+    "titre": "Journée rouge du 22 décembre : tarif Tempo d'EDF multiplié par quatre",
+    "texte": "Ce mardi 22 décembre, la journée est classée rouge dans le dispositif Tempo d'EDF, entraînant un prix du kilowattheure quatre fois supérieur à celui des jours bleus. Les abonnés sont invités à surveiller leur consommation pour éviter une forte hausse de la facture.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T21:33:32+00:00",
+    "titres_sources": [
+      "\"On mange froid\" : comment les abonnés de l'offre Tempo d'EDF s'adaptent-ils aux journées rouges ?"
+    ]
   }
 ]
