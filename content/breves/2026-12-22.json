@@ -361,5 +361,23 @@
     "titres_sources": [
       "\"On peut nous trouver partout\" : que deviennent les données volées lors de cyberattaques ?"
     ]
+  },
+  {
+    "titre": "L’Europe veut préserver ses acteurs d’IA face aux USA et Chine",
+    "texte": "Selon les responsables, l’Union européenne cherche à soutenir des entreprises locales d’intelligence artificielle pour contrer la domination américaine déjà établie et la concurrence chinoise attendue dès 2025.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T14:03:37+00:00",
+    "titres_sources": [
+      "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise"
+    ]
+  },
+  {
+    "titre": "Brompton confronté à la contrefaçon de vélos pliables en Asie",
+    "texte": "La société britannique signale une recrudescence de copies asiatiques de ses vélos pliables, rappelant une précédente victoire devant la justice européenne contre un fabricant coréen fondée sur le droit d’auteur.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T14:03:37+00:00",
+    "titres_sources": [
+      "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques"
+    ]
   }
 ]
