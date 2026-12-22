@@ -1,0 +1,33 @@
+{
+  "slug": "prolongation-des-soldes-d-hiver-saluee-par-la-federation-du-pret-a-porter-femini",
+  "titre": "Prolongation des soldes d'hiver saluée par la fédération du prêt-à-porter féminin",
+  "chapeau": "La Fédération française du prêt‑à‑porter féminin a accueilli favorablement la décision de prolonger les soldes d'hiver. Elle en profite pour appeler à un examen du calendrier annuel des soldes et propose d’évaluer les retombées de ces extensions.",
+  "corps": "## Une seconde prolongation en 2026\nLa fédération du prêt‑à‑porter féminin a annoncé que les soldes d'hiver bénéficient d’une nouvelle prolongation, marquant ainsi la deuxième fois cette année que la période de promotion est allongée. La première extension avait été accordée durant l’été, en réponse aux canicules qui avaient perturbé le commerce. Cette mesure d’exception vise à soutenir les enseignes et les consommateurs face à des conditions climatiques inhabituelles.\n\n## Appel à une réflexion sur le calendrier des soldes\nDans le communiqué diffusé mardi, la fédération a souligné l’importance d’une réflexion plus large sur le calendrier des soldes tout au long de l’année. Elle estime que les ajustements ponctuels, comme les prolongations actuelles, ne sauraient remplacer une révision structurelle du dispositif. L’objectif affiché est d’assurer une meilleure adéquation entre les périodes de forte affluence et les besoins du secteur du prêt‑à‑porter féminin.\n\n## Proposition de mesure des effets économiques\nParallèlement à son appel, la fédération propose de mettre en place un dispositif d’évaluation des impacts économiques générés par ces extensions. L’idée est de quantifier les effets sur le chiffre d’affaires des commerçants, sur les stocks et sur le comportement d’achat des consommatrices. Aucun détail quant aux modalités de cette mesure n’a été communiqué, mais la démarche s’inscrit dans une volonté de disposer de données précises pour alimenter le débat sur le futur du calendrier des soldes.\n\n## Contexte du dispositif de soldes en France\nLe système des soldes en France, encadré par le Code de la consommation, prévoit traditionnellement deux périodes annuelles : les soldes d’hiver et les soldes d’été, chacune d’une durée maximale de six semaines. Les autorités peuvent exceptionnellement prolonger ces périodes en cas de circonstances particulières, comme les épisodes de chaleur extrême qui ont affecté le commerce en 2026. Les propositions de la fédération s’inscrivent donc dans un contexte où le cadre légal reste rigide, mais où les acteurs du secteur cherchent à adapter les règles aux réalités économiques et climatiques actuelles.\n\nCes initiatives pourraient, si elles sont suivies d’études concrètes, alimenter le débat sur une éventuelle réforme du calendrier des soldes, afin d’équilibrer les exigences du marché et les attentes des consommatrices.",
+  "mots_cles": [
+    "soldes",
+    "prêt-à-porter féminin",
+    "fédération",
+    "prolongation",
+    "calendrier"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-22T11:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Paris_Place_de_la_Bourse_-_AFP_-_Palais_Brongniart.jpg/1280px-Paris_Place_de_la_Bourse_-_AFP_-_Palais_Brongniart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guilhem Vellut from Paris, France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Place_de_la_Bourse_-_AFP_-_Palais_Brongniart.jpg",
+    "legende": "Siège de l'Agence France-Presse (AFP) à gauche et Palais Brongniart, Place de la Bourse, rue du Quatre-Septembre dans l'alignement, 2e arrondissement, Paris, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Place de la Bourse - AFP - Palais Brongniart.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "La Fédération française du prêt-à-porter féminin \"salue\" la prolongation des soldes d'hiver, et propose d'en \"mesurer les effets\"",
+      "url": "https://www.franceinfo.fr/economie/la-federation-francaise-du-pret-a-porter-feminin-salue-la-prolongation-des-soldes-d-hiver-et-propose-d-en-mesurer-les-effets_8339918.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
