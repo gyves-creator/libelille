@@ -637,5 +637,23 @@
     "titres_sources": [
       "Grand Paris Express : la mise en service de la ligne 18 désormais espérée «au premier trimestre 2027»"
     ]
+  },
+  {
+    "titre": "Cyberattaques en série ciblent grandes enseignes européennes",
+    "texte": "Des cybercriminels auraient piraté plusieurs enseignes, dont Fnac, Darty, Ikea et Leclerc, dans divers pays, et auraient récupéré numéros de téléphone, adresses et habitudes d’achat, rendant les fraudes plus redoutables. Les autorités alertent sur le risque accru pour les consommateurs.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-22T20:33:34+00:00",
+    "titres_sources": [
+      "Fnac, Darty, Ikea, Leclerc… Des cyberattaques en série qui n’épargnent aucun pays"
+    ]
+  },
+  {
+    "titre": "Irregularités de 600 000 € au centre de gestion de Corse-du-Sud",
+    "texte": "Des irrégularités d’environ 600 000 euros auraient été relevées dans le centre de gestion de la fonction publique territoriale de Corse-du-Sud, entraînant le dépôt de deux plaintes. Le directeur général des services aurait été écarté suite à ces faits.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-22T20:33:34+00:00",
+    "titres_sources": [
+      "Achat de sèche-cheveux, primes, rémunérations élevées… Près de 600 000 euros d'irrégularités pointées dans le fonctionnement du centre de gestion de la fonction publique territoriale de Corse-du-Sud"
+    ]
   }
 ]
