@@ -1,0 +1,33 @@
+{
+  "slug": "une-femme-retrouvee-morte-au-vieux-port-de-marseille",
+  "titre": "Une femme retrouvée morte au Vieux Port de Marseille",
+  "chapeau": "Une femme a été découverte sans vie sur le Vieux Port, au cœur de Marseille. Les autorités ont ouvert une enquête pour déterminer les circonstances de ce décès.",
+  "corps": "## Déroulement des faits\nDans la nuit du 22 décembre, les services de secours ont été appelés sur le Vieux Port, l’un des lieux les plus fréquentés de la ville. Sur place, ils ont constaté le corps d’une femme, dont l’identité n’a pas encore été communiquée. Aucun détail supplémentaire n’a été fourni sur les circonstances de la découverte, le nombre de témoins éventuels ou les éventuelles mesures de sécurité prises immédiatement après l’incident.\n\n## Enquête et suites\nUne enquête a été ouverte afin d’établir les faits entourant ce décès. Les enquêteurs, généralement issus de la police judiciaire, procèdent à la collecte d’éléments de preuve, à l’interrogation de personnes susceptibles d’avoir été présentes aux alentours et à l’examen du corps pour déterminer la cause du décès. Aucun suspect n’a été désigné à ce jour, et la présomption d’innocence reste applicable.\n\n## Conséquences pour les habitants et les usagers\nAucun renseignement n’a été communiqué concernant d’éventuelles perturbations du trafic, la fermeture de voies ou la mise en place de déviations autour du Vieux Port. Les autorités locales n’ont pas indiqué de restrictions d’accès ou de consignes particulières pour les riverains et les visiteurs. En l’absence d’information officielle, il est recommandé aux usagers de rester attentifs aux éventuelles annonces locales et de suivre les consignes de la police si elles sont émises.\n\n## Informations pratiques\nPour toute information complémentaire, les habitants peuvent contacter le numéro d’urgence national (112) ou se rendre sur le site internet de la préfecture de la Bouches‑du‑Rhone, où seront publiées les mises à jour relatives à l’enquête. En cas de besoin, le service de police municipale de Marseille reste joignable pour signaler tout élément susceptible d’aider les investigations.",
+  "mots_cles": [
+    "Marseille",
+    "Vieux Port",
+    "décès",
+    "enquête",
+    "police"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-22T07:33:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vieux-Port_%28Marseille%29_abc3.jpg/1280px-Vieux-Port_%28Marseille%29_abc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Patafisik",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieux-Port_(Marseille)_abc3.jpg",
+    "legende": "Vieux-Port (Marseille)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieux-Port (Marseille) abc3.jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Vieux Port : une femme retrouvée morte à Marseille",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2hvZ3EteTM1ZkRlcnI1N3ZpWi1TakxBLThmNHpENU5sVG1jdWlBNnlFOTdDbUxFbTJwdkRKYWQ3QWVXb040bXN4Tk12WVg0bjZSMndiVk96TVhxdV9IdEw1X3BYRlp2YjNGLTJxUDhlRTZ2QWxuUXpld3l0Ny00ZlNnRHVpMTkxejE1TTlUZ0hYSV9Ja1BueXJ3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

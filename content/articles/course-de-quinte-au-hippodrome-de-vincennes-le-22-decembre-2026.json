@@ -1,0 +1,38 @@
+{
+  "slug": "course-de-quinte-au-hippodrome-de-vincennes-le-22-decembre-2026",
+  "titre": "Course de Quinté au hippodrome de Vincennes le 22 décembre 2026",
+  "chapeau": "Une course de Quinté a eu lieu le mardi 22 décembre 2026 à l'hippodrome de Vincennes, dans le 12e arrondissement de Paris. Les pronostics de la journée ont été présentés par le journaliste spécialisé Hervé Fortin.",
+  "corps": "## Déroulement de la course\nLe mardi 22 décembre, le programme hippique de la journée comprenait le Quinté+ intitulé « Prix de la Tremblade ». La course s’est déroulée sur l’hippodrome de Vincennes, site dédié aux courses de trot situé à la lisière est de Paris. Aucun détail supplémentaire n’a été communiqué sur le nombre de partants ni sur les performances observées, la diffusion se limitant à des vidéos de la course et aux classements en temps réel.\n\n## Pronostics et suivi des résultats\nLes pronostics de la journée ont été élaborés par Hervé Fortin, analyste reconnu dans le domaine des courses de trot. Son travail a été présenté sous forme de prévisions disponibles en ligne, sans indication précise des chevaux favoris ou des cotes. Les résultats de la course ont été mis à jour rapidement après le passage du Quinté, permettant aux parieurs de vérifier leurs mises.\n\n## Impact local et consignes pratiques\nL’organisation d’une course de Quinté à Vincennes attire habituellement un public important, ce qui peut entraîner un afflux de véhicules dans les rues avoisinantes et une fréquentation accrue des transports en commun desservant le quartier. Les autorités locales n’ont pas publié de consignes spécifiques pour le 22 décembre, mais il est d’usage de recommander aux riverains de vérifier les informations de trafic et les horaires de transport avant de se déplacer. En cas de besoin, le service d’information routière de la préfecture reste joignable pour toute question relative aux déviations éventuelles.\n\n## Informations complémentaires\nPour ceux qui souhaitent suivre les prochaines courses ou obtenir des pronostics détaillés, le site officiel de l’hippodrome de Vincennes propose un agenda complet ainsi que des liens vers les vidéos des courses. Les amateurs de paris hippiques peuvent également consulter les plateformes spécialisées qui diffusent les cotes et les analyses des experts. En cas de doute ou de besoin d’assistance, le numéro du service client de la société de paris en ligne reste disponible pendant les heures d’ouverture.",
+  "mots_cles": [
+    "Quinté",
+    "hippodrome de Vincennes",
+    "pronostics",
+    "course hippique",
+    "Paris"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-22T07:33:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_Brouhot_car_in_Paris%2C_1910.jpg/1280px-A_Brouhot_car_in_Paris%2C_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexandre Louis",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Brouhot_car_in_Paris,_1910.jpg",
+    "legende": "Photograph of 2 men and 2 children in an automobile, Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Brouhot car in Paris, 1910.jpg"
+  },
+  "sources": [
+    {
+      "media": "Equidia",
+      "titre": "Quinté+: PRIX DE LA TREMBLADE - PARIS-VINCENNES - 22/12/2026 : partants, pronostics et résultats en vidéos - Course 1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94MUF4YzVsaWlzT3V3a1NleG1EMjNHb0UyaG1qbGNaOGJHYTk1aXc2NkpRTlU5Rzh4U2w3akRZSnktLTc0OHlxeGtkZWlJbi1kNHU4MlloWWw5aTA?oc=5"
+    },
+    {
+      "media": "ici.fr",
+      "titre": "Quinté à Paris Vincennes du mardi 22 décembre : les pronostics hippiques d'Hervé Fortin",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRzg1amVjcFBHR2RLWXlJc004dUtCSGE5OHg3Zm1vcW1qaUEtOUdhZURGTHAyZ0tyWlJVLXFlN3huSmlBeHN3cTZHR08wTnh3MzNrbHRCNEM3NEhLQmR3Q2RLam5kaEFjNXRrNlRNem1KTERzcldlUlNvMW1sMld3eGdUQmN0UzhpUDUzbmRjeHhTNDVBMUdjc0J1dUh3UWthakFLYW5NMGM0X1ZBRzZ1enhvOGNUekJKTnYzRmNVRy1GeWM3elRBcG44RmdlcDdEZVltNnRvZTA0TW1vUWN0SlBQRlBITGVobUVQM2EzUkMtUHN1?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

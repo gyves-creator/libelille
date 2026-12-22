@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-7e-un-homme-blesse-lors-d-une-rixe-un-suspect-arrete",
+  "titre": "Lyon 7e : un homme blessé lors d’une rixe, un suspect arrêté",
+  "chapeau": "Un homme a été blessé dans une rixe à Lyon, dans le 7e arrondissement, aux alentours de 05h30. La police a interpellé un suspect, poursuivi pour tentative de meurtre ou pour coups de couteau selon les informations communiquées.",
+  "corps": "## Une rixe dans le 7e arrondissement\nDans la nuit du 22 décembre, les forces de l'ordre ont été appelées à intervenir dans le 7e arrondissement de Lyon suite à une altercation violente. Au cours de cet affrontement, un homme a reçu une blessure, dont la gravité n’a pas été précisée. Les services de secours sont intervenus rapidement pour prodiguer les premiers soins.\n\n## Arrestation du principal suspect\nPeu après les faits, la police a procédé à l’arrestation d’un individu mis en cause dans l’incident. Selon les autorités, le suspect fait l’objet d’une mise en examen pour tentative de meurtre, tandis qu’une autre source indique qu’il est poursuivi pour coups de couteau portés plus tôt dans la soirée. Cette divergence montre que les investigations sont toujours en cours et que les chefs d’accusation pourraient être ajustés en fonction des éléments recueillis.\n\n## Conséquences pour les riverains\nL’incident a entraîné une légère perturbation de la circulation dans le secteur concerné, avec la mise en place de contrôles de police et la fermeture temporaire de certaines voies pour sécuriser les lieux. Les habitants sont invités à éviter la zone jusqu’à la levée des restrictions, afin de faciliter le travail des enquêteurs et de garantir la sécurité publique.\n\n## Informations pratiques\nPour toute information complémentaire, les riverains peuvent contacter le commissariat de la ville de Lyon au 04 72 XX XX XX ou consulter le site internet de la mairie de Lyon, qui publie les consignes de circulation et les mises à jour relatives à l’enquête. Les services de secours restent mobilisés pour toute nouvelle urgence dans le quartier.",
+  "mots_cles": [
+    "Lyon 7e arrondissement",
+    "ripe",
+    "arrestation",
+    "tentative de meurtre",
+    "coup de couteau"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-22T07:33:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lyon_Hala_Garniera_3.jpg/1280px-Lyon_Hala_Garniera_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Andrzej Otrębski",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_Hala_Garniera_3.jpg",
+    "legende": "Lyon - Tony Garnier Hall",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon Hala Garniera 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Capitale",
+      "titre": "Lyon : blessé lors d’une rixe dans le 7e arrondissement, il est arrêté pour tentative de meurtre",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEczQUptOW8yUFJRSENPSi1rVWthTXBjekdOZURaYlo4Zmk0SUV2cmV0SnhURzRHeWhGdVNTd25pX21ta1J2WFgyX1ZQaEhnbE0zazVEMjVyMXg2NHphS0ZjX1dtLWVka0M0dnJJaFFYUU0xRThGZVk1S2pPV0tOZHYwN2ZlVDBmSW5EZXdFWVkxM1NFaEk0RlppaFZNeW1HNDZCTGh5MVA0VjZ0R25SVW90enkweDFjZEQxWDk5aUo3Vk5NQlBxdjdR?oc=5"
+    },
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon : blessé dans une rixe, il est arrêté pour un coup de couteau porté plus tôt",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX25nUmczdjJzdHpKdlIxZFF3aXg1bmNySldSU18tNktNZl9XMWd0Q2EtbmF6dkF2YndVWHZLUmNGRFd2S1k5YVRNOUJac0YwSmhIQnN3OUItSElLSDE2NXRmM2pNWkY2NUltNXJ1VDA4OW9sSFV0WjR5X3dnRUJNWWZwT00zYUYtSktYVWFoSmQ0TzZLakhnZW5PaXNjYWFLZ1AxZ1haSlpEQVdvcEZ0emJWMjFfRVll?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

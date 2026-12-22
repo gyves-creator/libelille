@@ -1,0 +1,38 @@
+{
+  "slug": "chef-arnaud-darbas-partage-sa-recette-d-entremet-vanille-pour-les-fetes-a-toulou",
+  "titre": "Chef Arnaud Darbas partage sa recette d'entremet vanille pour les fêtes à Toulouse",
+  "chapeau": "Le chef toulousain Arnaud Darbas, étoilé au Guide Michelin depuis mars 2026, a dévoilé la recette de son entremet à la vanille de Madagascar pour le menu de fin d'année. Dans le même temps, le chef Bertrand Millar propose une entrée de noix de Saint-Jacques à la flamme et gravlax de truite.",
+  "corps": "## Une étoile Michelin pour Agapes\nArnaud Darbas, âgé de 31 ans, a obtenu sa première étoile Michelin en mars 2026, confirmant la réputation grandissante de son établissement \"Agapes\" situé à Toulouse. Le petit restaurant, connu pour son approche créative et son attention aux produits de qualité, se prépare à la période des fêtes en proposant aux amateurs de gastronomie une nouvelle création sucrée.\n\n## Recettes partagées pour les fêtes\nDans le cadre d'une série dédiée aux menus de fin d'année, le chef Darbas et son équipe ont publié la recette détaillée de leur entremet à la vanille de Madagascar. Le dessert, présenté comme un hommage aux arômes exotiques, repose sur une mousse légère et une génoise moelleuse, le tout agrémenté d'une sauce à la vanille provenant de l'île. Aucun détail supplémentaire sur les quantités ou les techniques n'a été communiqué au-delà de la description générale du plat.\n\nParallèlement, le chef Bertrand Millar, à la tête du restaurant \"L'Écorce\", a partagé la composition d'une entrée festive composée de noix de Saint-Jacques cuites à la flamme et d'un gravlax de truite. Cette proposition, également destinée aux menus de Noël, met en avant des produits de la mer préparés avec des techniques de cuisson rapides pour préserver leur fraîcheur.\n\n## Un aperçu de la gastronomie toulousaine pendant les fêtes\nCes publications offrent aux habitants de Toulouse un aperçu des tendances culinaires qui animeront les tables de fin d'année. Elles permettent également aux consommateurs de reproduire à domicile des plats habituellement réservés aux restaurants étoilés. Les deux chefs invitent les lecteurs à visiter leurs établissements pour déguster les versions finales de ces recettes.\n\nPour obtenir davantage d'informations sur les menus proposés ou pour réserver une table, les intéressés peuvent consulter le site internet d'Agapes ou contacter directement le restaurant. Aucun changement d'accès ou de circulation n'est à signaler dans le quartier lié à ces publications.",
+  "mots_cles": [
+    "chef",
+    "Toulouse",
+    "recette",
+    "Michelin",
+    "fêtes"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-22T07:33:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Giant_wheel_on_the_bank_of_Garonne_river_in_Toulouse%2C_France.jpg/1280px-Giant_wheel_on_the_bank_of_Garonne_river_in_Toulouse%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shishirdasika",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant_wheel_on_the_bank_of_Garonne_river_in_Toulouse,_France.jpg",
+    "legende": "Giant wheel on the bank of Garonne river in Toulouse, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Giant wheel on the bank of Garonne river in Toulouse, France.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Nos recettes de chefs étoilés pour le menu des fêtes : en dessert, l'entremet à la vanille de Madagascar d'Arnaud Darbas d'Agapes, à Toulouse",
+      "url": "https://www.ladepeche.fr/2026/12/22/nos-recettes-de-chefs-etoiles-pour-le-menu-des-fetes-en-dessert-lentremet-a-la-vanille-de-madagascar-darnaud-darbas-dagapes-a-toulouse-13703319.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Nos recettes de chefs étoilés pour le menu des fêtes : en dessert, l'entremet à la vanille de Madagascar d'Arnaud Darbas d'Agapes, à Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNnRubUgwcU90Xzk1RXdCallEWkZScWl5dm1sUVdoYUFDY0p6UGpSNExlMGpicWtaaEExUFNSdzlpSzdQbXRUQVB5aGNZQVd1bmY1dnNuamJkTmhEMDJ1Uk05VkZLelRDay1QUDlRWlZNQnlQWHdvVFJBc3BNTTlHSEl4T1ZZRTlrbDQ1UEJja2REdjM2ZGFPRVVZUm9qYk8yNlo2NnpzTDVyb1NCS1JYdUhsaDd1MFFhNWdEOTZieE9Zb3BJRjZnV01PZkxEQmpNekk5NXJBUDBOcm9US2U1TXdoNlc2M3dKOFdEa2ZUNXdiUmE0VnFrbVJqUFY5cTUyNlVfZl95NFprQThoN2hnbQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
