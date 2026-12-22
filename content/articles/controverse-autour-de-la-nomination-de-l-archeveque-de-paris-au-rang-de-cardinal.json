@@ -1,0 +1,38 @@
+{
+  "slug": "controverse-autour-de-la-nomination-de-l-archeveque-de-paris-au-rang-de-cardinal",
+  "titre": "Controverse autour de la nomination de l'archevêque de Paris au rang de cardinal",
+  "chapeau": "Un collectif de victimes de violences sexuelles s'oppose à la prochaine élévation de l'archevêque de Paris au cardinalat. Il reproche à Laurent Ulrich d'avoir maintenu dans l’Église un prêtre condamné pour viols sur mineures.",
+  "corps": "## Accusations portées contre l'archevêque de Paris\nUn groupe de victimes de violences sexuelles a dénoncé la candidature de l'archevêque de Paris, Laurent Ulrich, à la création du cardinalat prévue pour février. Le collectif affirme que, pendant son mandat à Lille, Mgr Ulrich aurait conservé au sein de l’Église Jacques Delfosse, un prêtre reconnu coupable d’abus sexuels sur des mineurs. Selon le collectif, cette décision aurait été prise malgré la condamnation du prêtre, ce qui soulève des questions sur la gestion des cas d’abus au sein de la hiérarchie ecclésiastique.\n\n## Réponse de l'archevêque\nLaurent Ulrich a contesté les accusations en déclarant qu’il avait interdit à Jacques Delfosse d’exercer ses fonctions religieuses. Il n’a pas fourni de détails supplémentaires sur les mesures prises ni sur le statut actuel du prêtre au sein de l’institution.\n\n## Demande adressée au Saint-Père\nLe collectif a adressé une requête au pape, identifié dans les informations comme Léon XIV, demandant de ne pas confirmer la nomination de Mgr Ulrich au rang de cardinal. Cette demande s’inscrit dans un contexte plus large de pressions exercées sur les autorités ecclésiastiques pour qu’elles renforcent la transparence et la responsabilité face aux scandales d’abus sexuels.\n\n## Contexte institutionnel\nLe cardinalat représente l’un des plus hauts honneurs de l’Église catholique, conférant à son titulaire un rôle prééminent dans les conseils pontificaux et, le cas échéant, dans l’élection d’un futur pape. La nomination d’un archevêque à ce rang est généralement annoncée par le Saint-Père et suscite un examen public de la trajectoire du candidat. Les accusations de maintien d’un prêtre condamné dans les rangs ecclésiastiques ont déjà conduit, par le passé, à des débats sur les procédures de discipline et de protection des victimes au sein de l’Église.\n\nLes autorités ecclésiastiques n’ont pas encore commenté la requête du collectif ni confirmé la décision finale du pape concernant la nomination de Laurent Ulrich.",
+  "mots_cles": [
+    "cardinal",
+    "violences sexuelles",
+    "Laurent Ulrich",
+    "Jacques Delfosse",
+    "église"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-22T05:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mgr_Ulrich_%28cropped%29.jpg/1280px-Mgr_Ulrich_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mory Hugo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mgr_Ulrich_(cropped).jpg",
+    "legende": "Mgr Ulrich, archevêque de Lille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mgr Ulrich (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
+      "url": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

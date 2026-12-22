@@ -1,0 +1,38 @@
+{
+  "slug": "le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-la-chine-p",
+  "titre": "Le Congrès américain adopte des restrictions à l'exportation de puces, la Chine promet de réagir",
+  "chapeau": "Le texte voté par le Congrès impose de nouvelles limites à l'exportation de semi-conducteurs vers la Chine. L'Union européenne a exprimé son regret, tandis que Pékin annonce une réponse vigoureuse.",
+  "corps": "## Une décision américaine qui risque d’alimenter les tensions\nLe Congrès des États-Unis a adopté, lundi, un projet de loi visant à restreindre l'exportation de puces informatiques vers la Chine. Cette mesure s’inscrit dans le cadre d’une politique plus large de contrôle des technologies sensibles, jugées essentielles à la sécurité nationale. Le texte, bien que déjà voté, doit encore être promulgué par le président Donald Trump avant d’entrer en vigueur.\n\n## Réactions de l’Union européenne et de la Chine\nL’Union européenne a exprimé son « regret » face à la décision américaine, soulignant les possibles répercussions sur les chaînes d’approvisionnement et les relations commerciales transatlantiques. Aucun détail supplémentaire n’a été fourni sur les raisons de ce mécontentement. De son côté, la Chine a annoncé qu’elle répondrait « de façon vigoureuse » à ces nouvelles restrictions, sans préciser les mesures envisagées.\n\n## Un contexte de rivalité technologique\nLes restrictions sur les puces s’inscrivent dans un contexte de rivalité croissante entre les deux premières économies mondiales. Les semi-conducteurs, composants essentiels des appareils électroniques, des serveurs et des systèmes d’intelligence artificielle, sont au cœur d’un enjeu stratégique où chaque pays cherche à sécuriser son accès aux technologies de pointe. Les alliés européens, déjà critiques, redoutent que ces mesures ne fragmentent davantage le marché mondial des technologies et n’accentuent les tensions déjà présentes entre Washington et Pékin.\n\n## Perspectives d’application et implications futures\nSi le président Trump signe le texte, les nouvelles règles obligeront les entreprises américaines à obtenir des autorisations spécifiques avant d’exporter des puces vers la Chine. Cette procédure pourrait ralentir les flux commerciaux et inciter les acteurs du secteur à rechercher des alternatives de production hors des États-Unis. La réponse annoncée par la Chine pourrait prendre la forme de contre-mesures commerciales ou de mesures de rétorsion diplomatique, bien que les détails restent à préciser. Le suivi de l’évolution de ce dossier sera crucial pour évaluer son impact sur les relations transatlantiques et sur la dynamique du marché mondial des semi-conducteurs.",
+  "mots_cles": [
+    "puces informatiques",
+    "exportation",
+    "Congrès américain",
+    "Chine",
+    "Union européenne"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-22T05:03:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel Torok",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+    "legende": "Official 2025 inaugural portrait of Donald Trump by Daniel Torok .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:January 2025 Official Presidential Portrait of Donald J. Trump.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
+      "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
