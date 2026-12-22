@@ -106,5 +106,23 @@
     "titres_sources": [
       "\"Un jour je serai au départ de Paris-Roubaix, c'est sûr\" : Remco Evenepoel revient sur sa première saison chez Red-Bull et se projette sur 2027"
     ]
+  },
+  {
+    "titre": "Data centers sollicitent le réseau gazier comme solution de secours",
+    "texte": "Le transporteur NaTran a reçu une dizaine de demandes d’opérateurs de data centers entre 2025 et 2026 pour se raccorder au réseau gazier, principalement envisagé comme secours afin de sécuriser l’alimentation.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T08:03:56+00:00",
+    "titres_sources": [
+      "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement"
+    ]
+  },
+  {
+    "titre": "Visite virtuelle du Musée de la vie romantique pour réviser le bac",
+    "texte": "Le musée propose une visite consacrée à George Sand, présentée sous forme d’une série Netflix intitulée L’école buissonnière, pour aider les lycéens franciliens à réviser en plein air grâce à des parcours virtuels.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-22T08:03:56+00:00",
+    "titres_sources": [
+      "Un jour, une visite pour préparer le bac : au Musée de la vie romantique, la vie de George Sand comme une série Netflix"
+    ]
   }
 ]

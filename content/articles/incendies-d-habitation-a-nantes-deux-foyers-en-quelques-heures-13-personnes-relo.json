@@ -1,0 +1,38 @@
+{
+  "slug": "incendies-d-habitation-a-nantes-deux-foyers-en-quelques-heures-13-personnes-relo",
+  "titre": "Incendies d'habitation à Nantes : deux foyers en quelques heures, 13 personnes relogées",
+  "chapeau": "Deux incendies d'habitation se sont déclarés à Nantes en quelques heures ce matin, obligeant les services de secours à intervenir rapidement. Au total, treize résidents ont été relogés suite aux sinistres, dont trois après un feu de cheminée qui a atteint les combles.",
+  "corps": "## Deux foyers en succession rapide\nDans la nuit du 22 décembre, deux incendies d'habitation ont éclaté dans la ville de Nantes à quelques heures d'intervalle. Les premiers secours ont été alertés et les équipes de pompiers sont intervenues sur les deux sites. Les dégâts ont nécessité le déplacement immédiat des occupants, qui ont été hébergés dans des structures d'accueil temporaire.\n\n## Un feu de cheminée à l'origine d'un des sinistres\nL'un des incendies a été identifié comme provenant d'une cheminée. Le feu s'est propagé aux combles de la maison, rendant l'habitation inhabitable. Les pompiers ont maîtrisé le brasier et ont évacué les occupants. Trois personnes ont été relogées à la suite de cet incident.\n\n## Conséquences pour les riverains\nAu total, treize personnes ont dû être relogées après les deux incendies. Les autorités locales ont mis en place des mesures d'accompagnement pour les sinistrés, notamment l'attribution de logements d'urgence et l'assistance sociale. Aucun détail supplémentaire n'a été communiqué concernant d'éventuelles perturbations de la circulation ou des services publics.\n\n## Informations pratiques\nLes habitants concernés sont invités à se rapprocher de la mairie de Nantes ou du service d'accueil des sinistrés pour connaître les démarches à suivre. En cas d'urgence, le numéro national d'appel aux secours, le 112, reste disponible. Pour suivre l'évolution de la situation, le site officiel de la ville de Nantes propose des mises à jour régulières.",
+  "mots_cles": [
+    "incendie",
+    "Nantes",
+    "relogement",
+    "pompiers",
+    "cheminée"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-22T08:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Quai_Fernand-Crouan_-_Nantes_-03.jpg/1280px-Quai_Fernand-Crouan_-_Nantes_-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François de Dijon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quai_Fernand-Crouan_-_Nantes_-03.jpg",
+    "legende": "Quai Fernand-Crouan aire de détente avec la Loire en crue. (Nantes, Loire-Atlantique, Pays de la Loire, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quai Fernand-Crouan - Nantes -03.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "Deux incendies d'habitation en quelques heures à Nantes, 13 personnes ont dû être relogées",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOelJVUzdVOW5mWWcxRHpZbTNQUVZ4cXpQMFRqdTdKZkZocFp4UE5IQXV2V2tqLVkyM3ZLaV9KTGNQcFkyQTBPQ21yQUJwc0IyWTJoRE5CeWdsZmFNYm53OW5aQmdpdlJGRUdEdFBYY3hGZWFiOS1FZFNScDZDazFiS1QxQ3JxUTdfcHptUmlWWTIwY1RjbUtoVXpka0RwSzc5czg1Q1ZSQkVIVVVkSXpQaHBQZ2xRRjUtSzlEaFBlZFJUOVBKeDUzNTlzMVZEVjB3YzM5bm5VNlFiTVE1VmhtZi16N2dyQUo5dE5UaEN1Vk9NeWtpZTZpQWoxNDFiZkc0eVI4Y2drQ2JNTGFiM0E?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Trois personnes ont été relogées après un feu de cheminée qui s’est déclaré dans leur maison à Nantes",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWGxNTXg3RXQ0NlVzN1J2X3h1c0FwMl9vamgxN3FnUVgwWmQ1d2cyN3hpRFJkNnBGUUxMYXd5bjQ5OWZCV050UmxDRFZSbmFxZ2tBNlVUS3doY0E1QnlhZHppUlJLYlp3dkVXQTE0aF9Yb2RfMk5FRkMwWExRbkFGSjlqdjllQldTVFViU3VBaWlaNlJWSWwxaWY4Q1hxNFpEeHY5NWUyaS0tTTF3TlI3bDNoTTZIOXhhekZONHRHZEwwOFJobXBTdFZwQTlwdGZjWW5ZMlpvVDAzNlJ3eUpzcGdGajVvV0VNTklsMlcyQjVVWGhwRFhiYVZwYVdlMHdyeFdRRFV3UDhsMmlxOHBqeTUwMk5rUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
