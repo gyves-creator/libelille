@@ -510,5 +510,23 @@
     "titres_sources": [
       "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés"
     ]
+  },
+  {
+    "titre": "Opposition de gauche italienne s'accorde sur programme avant législatives",
+    "texte": "Il semblerait que les forces de l’opposition de gauche en Italie aient trouvé un accord sur un programme commun avant les élections législatives. Elles auraient adopté une formulation vague concernant l’aide militaire à Kiev, afin de ménager les divergences internes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T18:03:36+00:00",
+    "titres_sources": [
+      "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives"
+    ]
+  },
+  {
+    "titre": "Personnel de la RTS proteste contre la suppression de 16 émissions",
+    "texte": "Le personnel de la radio publique suisse aurait exprimé son émotion, évoquant des salariés qui pleurent dans les couloirs, face à la refonte annoncée des programmes. La réforme prévoit la suppression de seize émissions, dont certaines étaient diffusées depuis plusieurs décennies.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-22T18:03:36+00:00",
+    "titres_sources": [
+      "\"Des salariés pleurent dans les couloirs\" : les personnels de la RTS dénoncent \"une destruction brutale\" du média de service public suisse après l'annonce d'une refonte des programmes de la radio"
+    ]
   }
 ]
