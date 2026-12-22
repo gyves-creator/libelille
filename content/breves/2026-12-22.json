@@ -52,5 +52,23 @@
     "titres_sources": [
       "« Des chefs qui ne savent ni écouter leur équipe ni donner envie de travailler » : la désillusion des jeunes actifs devant l’incompétence de leur manageur"
     ]
+  },
+  {
+    "titre": "Techno, soutien pour une journaliste ukrainienne en temps de guerre",
+    "texte": "Daryna, journaliste spécialisée en cybersécurité, utilise la musique techno pour gérer ses émotions depuis l’invasion russe. Elle fréquente le club K41 de Kiev, où la scène musicale lui offre un sentiment d’appartenance.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T06:33:34+00:00",
+    "titres_sources": [
+      "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre"
+    ]
+  },
+  {
+    "titre": "Tempête Diane endommage 320 voitures BYD au port de Gijón",
+    "texte": "La tempête Diane a endommagé environ 320 voitures hybrides BYD entre le 19 et le 20 décembre 2026, alors qu’elles étaient entreposées sur le port de Gijón. Parmi elles, 255 ont été touchées par un incendie.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-22T06:33:34+00:00",
+    "titres_sources": [
+      "En Espagne, la tempête Diane détruit 320 voitures BYD tout juste débarquées de Chine"
+    ]
   }
 ]
