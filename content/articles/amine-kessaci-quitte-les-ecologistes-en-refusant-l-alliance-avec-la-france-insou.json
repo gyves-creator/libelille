@@ -1,0 +1,38 @@
+{
+  "slug": "amine-kessaci-quitte-les-ecologistes-en-refusant-l-alliance-avec-la-france-insou",
+  "titre": "Amine Kessaci quitte Les Ecologistes en refusant l’alliance avec La France insoumise",
+  "chapeau": "Le militant anti‑narcotrafic marseillais Amine Kessaci a annoncé sa démission du parti Les Ecologistes. Il justifie cette décision par le refus de soutenir la coalition avec le parti de Jean‑Luc Mélenchon.",
+  "corps": "## Une rupture politique à Marseille\nLe porte‑parole du groupe Les Ecologistes à Marseille, Amine Kessaci, a annoncé mardi son départ du parti. Cette décision intervient immédiatement après que le parti a accepté de rejoindre une coalition avec La France insoumise (LFI), le mouvement dirigé par Jean‑Luc Mélenchon. Kessaci, connu pour son engagement contre le trafic de stupéfiants, a déclaré qu’il ne pouvait « jamais » militer pour La France insoumise, soulignant ainsi l’incompatibilité de ses convictions avec la ligne prise par les Ecologistes.\n\n## Motifs de la démission\nDans une prise de parole publique, le militant a indiqué que le parti avait choisi de s’associer à une coalition politique incluant Jean‑Luc Mélenchon et LFI. Il a précisé respecter la décision collective, mais qu’il ne pouvait ni la partager ni l’incarner. Cette position reflète une divergence idéologique entre la ligne écologiste traditionnelle et les orientations plus radicales de la coalition de gauche à laquelle LFI appartient.\n\n## Conséquences pour le mouvement local\nLe départ de Kessaci, figure médiatique du parti à Marseille, pourrait affecter la visibilité des Ecologistes dans la région. Son rôle de porte‑parole était central dans la communication du parti, notamment sur les questions de lutte contre le trafic de drogue et de protection de l’environnement urbain. La perte d’un tel porte‑voix pourrait entraîner une réorganisation interne et une redéfinition des stratégies de campagne, surtout à l’approche des échéances électorales locales.\n\n## Le contexte de l’alliance LFI‑Ecologistes\nL’alliance entre Les Ecologistes et La France insoumise s’inscrit dans une dynamique plus large de regroupement des forces de gauche en vue de renforcer leur poids face aux partis traditionnels. Cette coalition vise à unir les luttes écologistes avec les revendications sociales portées par LFI. Toutefois, comme le montre le cas de Kessaci, elle suscite des tensions internes, certains membres estimant que les positions de LFI sont trop éloignées des priorités écologistes ou de leurs propres convictions personnelles.",
+  "mots_cles": [
+    "Amine Kessaci",
+    "Les Ecologistes",
+    "La France insoumise",
+    "coalition politique",
+    "Marseille"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-22T10:03:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "FavierMathieu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
+    "legende": "Amine KESSACI 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Amine Kessaci 2024-rev1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Amine Kessaci quitte Les Ecologistes à Marseille, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

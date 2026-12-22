@@ -178,5 +178,24 @@
     "titres_sources": [
       "Meta s’invite dans le ping-pong du quotidien : voici Muse Network, un réseau où vos agents IA et ceux de votre entourage s’organisent à votre place"
     ]
+  },
+  {
+    "titre": "Coupe du monde de fleuret à Paris retirée",
+    "texte": "La Fédération Internationale d’Escrime aurait retiré à la Fédération Française l’organisation du Challenge International de Paris, Coupe du monde de fleuret hommes prévue du 15 au 17 janvier 2027. Cette décision serait motivée par les exigences liées à la participation des sportifs russes.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-22T10:03:37+00:00",
+    "titres_sources": [
+      "Escrime : sur fond de refus d’accueillir les sportifs russes, la France se voit retirer l’organisation de la Coupe du monde de fleuret",
+      "La Fédération Internationale d’Escrime décide de retirer à la Fédération Française l’organisation de la Coupe du monde «suite aux exigences concernant les sportifs russes»"
+    ]
+  },
+  {
+    "titre": "Universités françaises exposées aux pressions politiques, selon experts",
+    "texte": "Dans une tribune, le député Pouria Amirshahi et l’universitaire Yoann Bazin indiqueraient que les universités françaises, affaiblies et dépendantes de financements révocables, sont exposées aux ingérences politiques. Ils soutiendraient que l’extrême droite n’aurait pas besoin d’une loi majeure ni d’une majorité absolue pour contrôler l’université.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-22T10:03:37+00:00",
+    "titres_sources": [
+      "« L’extrême droite n’aura besoin ni d’une grande loi ni d’une majorité absolue pour mettre l’institution universitaire au pas »"
+    ]
   }
 ]
