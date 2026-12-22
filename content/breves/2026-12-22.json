@@ -325,5 +325,23 @@
     "titres_sources": [
       "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens"
     ]
+  },
+  {
+    "titre": "Marine Le Pen et le référendum : la critique de Pierre Brunet",
+    "texte": "Le juriste Pierre Brunet estime que la candidate du Rassemblement national, Marine Le Pen, use le référendum sans accepter un éventuel rejet du peuple ou du juge, s’écartant ainsi de la tradition gaullienne. Il rappelle que de Gaulle engageait sa responsabilité lorsqu’il sollicitait le suffrage.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-22T13:03:36+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »"
+    ]
+  },
+  {
+    "titre": "Cour suprême espagnole confirme condamnation de Luis Rubiales",
+    "texte": "La Cour suprême d'Espagne a confirmé la condamnation de Luis Rubiales pour agression sexuelle sur la footballeuse Jenni Hermoso. Cette décision met fin à la procédure engagée après le baiser imposé lors du Mondial féminin 2023.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T13:03:36+00:00",
+    "titres_sources": [
+      "Affaire du baiser forcé : la Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle sur Jenni Hermoso"
+    ]
   }
 ]
