@@ -434,5 +434,25 @@
     "titres_sources": [
       "Forte de ses gisements immenses, la Guinée s’impose comme un acteur incontournable du grand jeu minier"
     ]
+  },
+  {
+    "titre": "Trois accusés du procès Maradona condamnés à 8-10 ans",
+    "texte": "Un tribunal argentin a condamné les trois principaux responsables de la mort de Diego Maradona à des peines de huit, neuf et dix ans de prison pour négligence. Le jugement clôt le procès engagé après le décès de la légende en 2020.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-22T16:03:55+00:00",
+    "titres_sources": [
+      "Des peines allant de huit à dix ans de prison pour les trois principaux accusés dans le procès de la mort de Diego Maradona",
+      "Procès de la mort de Maradona : le tribunal prononce de 8 à 10 ans de prison pour les trois principaux accusés"
+    ]
+  },
+  {
+    "titre": "Explosion à Baric, Serbie : 20 morts et 1 800 blessés",
+    "texte": "L'explosion de l'usine Prva Iskra à Baric a fait 20 morts et plus de 1 800 blessés, selon les autorités. L'incident a dévasté la localité de 6 600 habitants.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T16:03:55+00:00",
+    "titres_sources": [
+      "Le bilan de l'explosion meurtrière dans une usine d'armement en Serbie passe à 20 morts",
+      "Explosion d’une usine en Serbie : le bilan passe à 20 morts"
+    ]
   }
 ]
