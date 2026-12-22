@@ -528,5 +528,24 @@
     "titres_sources": [
       "\"Des salariés pleurent dans les couloirs\" : les personnels de la RTS dénoncent \"une destruction brutale\" du média de service public suisse après l'annonce d'une refonte des programmes de la radio"
     ]
+  },
+  {
+    "titre": "États‑Unis prévoient exercices militaires près de Cuba",
+    "texte": "Le commandement américain de la région a indiqué que des manœuvres auront lieu mardi dans les Caraïbes, à proximité de la base navale de Guantanamo. Cette opération survient alors que les tensions entre Washington et La Havane se sont intensifiées depuis capture du président vénézuélien.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T18:33:40+00:00",
+    "titres_sources": [
+      "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions accrues entre les deux Etats",
+      "Les Etats-Unis annoncent mener des exercices militaires près de Cuba"
+    ]
+  },
+  {
+    "titre": "Retour de Meghan et Harry au Royaume-Uni, famille royale divisée",
+    "texte": "La presse britannique rapporterait que le couple a repris résidence au Royaume-Uni six mois après son retour des États‑Unis, où il vivait six ans. Ce nouveau chapitre serait entaché de tensions familiales, la monarchie restant soutenue par plus de la moitié des Britanniques.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T18:33:40+00:00",
+    "titres_sources": [
+      "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée"
+    ]
   }
 ]
