@@ -307,5 +307,23 @@
     "titres_sources": [
       "Le trafic de drogue recrute de plus en plus d'adolescents"
     ]
+  },
+  {
+    "titre": "En trois jours, 600 migrants débarquent à Lampedusa, record de fin d'année",
+    "texte": "Environ 600 personnes ont accosté sur l'île de Lampedusa en trois jours, un afflux inhabituel pour la fin de l'année. Les ONG ont multiplié les opérations de sauvetage pour les accueillir.",
+    "rubrique": "international",
+    "publie_le": "2026-12-22T12:58:50+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Trois opérations de sauvetage l'une derrière l'autre\" : l'Italie face à un afflux inhabituel de migrants en fin d'année"
+    ]
+  },
+  {
+    "titre": "Historiens contestent le tableau Vichy de gauche présenté par un député RN",
+    "texte": "Un député du Rassemblement national a partagé un tableau répertoriant quinze membres du régime de Vichy supposés issus de la gauche. Les historiens précisent que seul un d'eux était encore à gauche en 1940, les autres étaient à droite ou n'avaient jamais été classés à gauche.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-22T12:58:50+00:00",
+    "titres_sources": [
+      "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens"
+    ]
   }
 ]
