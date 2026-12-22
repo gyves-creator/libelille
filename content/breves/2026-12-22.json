@@ -454,5 +454,23 @@
       "Le bilan de l'explosion meurtrière dans une usine d'armement en Serbie passe à 20 morts",
       "Explosion d’une usine en Serbie : le bilan passe à 20 morts"
     ]
+  },
+  {
+    "titre": "Famille de Maël à Tours dénonce attitude inhumaine de la police",
+    "texte": "La famille du lycéen Maël, victime d’un éborgnement à Tours, accuse les policiers d’un comportement inhumain, reprochant notamment qu’ils se soient vantés d’avoir blessé des personnes innocentes. Elle réclame des excuses sincères de la part des forces de l’ordre.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-22T16:33:47+00:00",
+    "titres_sources": [
+      "La famille de Maël, lycéen éborgné à Tours, dénonce l'attitude \"inhumaine\" des policiers présents lors des faits"
+    ]
+  },
+  {
+    "titre": "Bercy gèle 6,5 % du budget 2027, soit 10,9 milliards d’euros",
+    "texte": "Dans une circulaire du 22 décembre, le ministère des Finances a suspendu immédiatement 6,5 % des crédits, équivalant à 10,9 milliards d’euros, afin de laisser libre cours au futur exécutif. Les ministres sont ainsi priés de reporter les engagements structurants après la présidentielle.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-22T16:33:47+00:00",
+    "titres_sources": [
+      "Budget 2027 : les ministres priés de reporter les « engagements structurants » après la présidentielle"
+    ]
   }
 ]
