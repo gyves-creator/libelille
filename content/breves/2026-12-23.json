@@ -378,5 +378,24 @@
     "titres_sources": [
       "Ça y est, le père Noël commence sa tournée : voici comment suivre son traîneau en temps réel sur Flightradar24, le site qui traque les avions du monde entier"
     ]
+  },
+  {
+    "titre": "L'Espagne boycottera l'Eurovision pour la deuxième année consécutive",
+    "texte": "La télévision publique espagnole a confirmé le boycott du concours d'Eurovision, qui se tiendra à Bourgas en mai, en solidarité avec les Pays‑Bas et l'Irlande. Cette décision vise à protester contre la participation d'Israël, invoquant le conflit à Gaza.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T14:33:37+00:00",
+    "titres_sources": [
+      "L’Espagne va boycotter l’Eurovision pour la deuxième année consécutive, annonce la télévision publique",
+      "L'Espagne va boycotter l'Eurovision pour la seconde année consécutive pour dénoncer la participation d'Israël"
+    ]
+  },
+  {
+    "titre": "Nvidia sous le feu d'une enquête sur ses puces utilisées en Iran",
+    "texte": "Une enquête a révélé la présence de puces Nvidia sur des drones iraniens employés contre des positions américaines au Moyen‑Orient. Cette révélation vient s'ajouter aux soupçons déjà portés sur l'entreprise pour des ventes à la Chine.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T14:33:37+00:00",
+    "titres_sources": [
+      "Nvidia fragilisé par une enquête du \"New York Times\" sur la présence de ses puces dans des drones iraniens"
+    ]
   }
 ]
