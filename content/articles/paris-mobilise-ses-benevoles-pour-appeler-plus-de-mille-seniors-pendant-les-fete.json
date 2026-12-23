@@ -1,0 +1,33 @@
+{
+  "slug": "paris-mobilise-ses-benevoles-pour-appeler-plus-de-mille-seniors-pendant-les-fete",
+  "titre": "Paris mobilise ses bénévoles pour appeler plus de mille seniors pendant les fêtes",
+  "chapeau": "La mairie de Paris a fait appel à ses équipes de volontaires pour contacter plus d'un millier de personnes âgées durant la période des fêtes. L’objectif est de vérifier leur bien‑être et de lutter contre l’isolement, un dispositif initialement destiné aux situations de crise.",
+  "corps": "## Un dispositif d’appel aux personnes âgées\n\nDans le cadre d’une action menée par les services municipaux, des bénévoles ont passé plus d’un millier d’appels téléphoniques aux seniors résidant dans la capitale. Chaque appel visait à s’assurer que les personnes concernées ne se sentaient pas seules pendant les célébrations de fin d’année et à identifier d’éventuels besoins d’accompagnement. La démarche s’inscrit dans la politique de la ville visant à renforcer le lien social auprès d’une population souvent exposée au risque d’isolement.\n\n## Un élargissement au‑delà des crises\n\nCe dispositif d’appel a été mis en place à l’origine pour répondre à des périodes de crise, comme la canicule, où les personnes vulnérables peuvent être particulièrement exposées aux aléas climatiques. La municipalité indique que le succès de ces opérations a conduit à son extension à d’autres moments de l’année, notamment pendant les fêtes, afin de prévenir le sentiment de solitude qui peut s’accentuer à ces dates.\n\nL’initiative repose sur la mobilisation de bénévoles, souvent issus de structures associatives locales, qui reçoivent une formation de base pour mener les entretiens téléphoniques de façon bienveillante et efficace. Aucun chiffre précis n’a été communiqué concernant le nombre de seniors réellement aidés ou les retours recueillis, la mairie se limitant à la mention du volume d’appels effectués.\n\n## Contexte de l’isolement des seniors\n\nEn France, la solitude des personnes âgées constitue un enjeu de santé publique reconnu, avec des études montrant un lien entre isolement social et détérioration de la santé physique et mentale. Les périodes festives peuvent accentuer ce phénomène, d’où la pertinence d’interventions ciblées. Les actions municipales s’inscrivent donc dans une stratégie plus large, qui comprend également des visites à domicile, la mise à disposition d’activités culturelles et la coordination avec les services sociaux.\n\nCette campagne d’appels, bien que limitée à la période des fêtes, pourrait servir de modèle pour d’autres collectivités désireuses d’adopter des mesures similaires afin de soutenir leurs aînés tout au long de l’année.",
+  "mots_cles": [
+    "Paris",
+    "seniors",
+    "isolement",
+    "bénévoles",
+    "fêtes"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-23T19:06:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Paris%2C_H%C3%B4tel_de_Ville_--_2014_--_1714.jpg/1280px-Paris%2C_H%C3%B4tel_de_Ville_--_2014_--_1714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris,_H%C3%B4tel_de_Ville_--_2014_--_1714.jpg",
+    "legende": "Hôtel de Ville , Paris , France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris, Hôtel de Ville -- 2014 -- 1714.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "REPORTAGE. \"Tout va bien ?\" : La ville de Paris appelle les seniors pour s'assurer qu'ils ne se sentent pas seuls pendant les fêtes",
+      "url": "https://www.franceinfo.fr/societe/solitude-et-isolement/reportage-tout-va-bien-la-ville-de-paris-appelle-les-seniors-pour-s-assurer-qu-ils-ne-se-sentent-pas-seuls-pendant-les-fetes_8341799.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
