@@ -1,0 +1,38 @@
+{
+  "slug": "un-gateau-geant-rend-hommage-a-l-oncopole-de-toulouse",
+  "titre": "Un gâteau géant rend hommage à l'Oncopole de Toulouse",
+  "chapeau": "Deux habitantes de Tarnaise ont confectionné un gâteau de 60 × 80 cm reproduisant l’Oncopole de Toulouse. Ce geste, motivé par la guérison d’une des créatrices, vise à remercier le personnel soignant.",
+  "corps": "## Un hommage gourmand\n\nLe dessert, mesurant soixante centimètres sur quatre‑vingt, a été entièrement réalisé en pâte à sucre. Des dizaines de détails architecturaux et des personnages miniatures ont été reproduits, donnant à l’ensemble l’apparence d’un véritable trompe‑l’œil de l’Oncopole. La précision des façades, des fenêtres et des espaces verts a été soulignée comme remarquable, témoignant d’un travail minutieux et d’une grande créativité.\n\n## Un geste de reconnaissance\n\nL’initiative émane de deux femmes originaires de la région de Tarnaise, dont l’une a traversé une maladie cancéreuse. Après son rétablissement, elles ont souhaité exprimer leur gratitude envers le personnel de l’établissement qui les a accompagnées pendant le traitement. « Je voulais remercier tout le personnel », a déclaré l’une d’elles, soulignant le caractère personnel et émouvant du projet.\n\n## Réactions et contexte\n\nLe gâteau a rapidement suscité l’admiration des professionnels de santé et des visiteurs, qui ont apprécié la façon originale dont il rend hommage à un centre spécialisé dans la lutte contre le cancer. L’Oncopole de Toulouse, reconnu pour ses activités de recherche, de prise en charge et d’innovation médicale, bénéficie ainsi d’une visibilité supplémentaire grâce à ce geste artistique. Aucun autre événement n’a été signalé dans les environs liés à cette création, et aucune information supplémentaire n’a été fournie quant à une éventuelle exposition publique ou à une distribution du gâteau.\n\n## Informations pratiques\n\nPour toute demande d’information relative à l’Oncopole ou aux initiatives de soutien aux patients, il est recommandé de consulter le site officiel de l’établissement ou de contacter le service d’accueil de l’hôpital. Aucun numéro d’urgence spécifique n’a été communiqué dans le cadre de cette actualité.",
+  "mots_cles": [
+    "gâteau",
+    "Oncopole",
+    "Toulouse",
+    "remerciement",
+    "cancer"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-23T08:33:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Centre_de_Recherche_Pierre_Fabre%2C_Oncopole%2C_Toulouse_01.JPG/1280px-Centre_de_Recherche_Pierre_Fabre%2C_Oncopole%2C_Toulouse_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Don-vip",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_de_Recherche_Pierre_Fabre,_Oncopole,_Toulouse_01.JPG",
+    "legende": "Centre de R&amp;D Pierre Fabre, Oncopole, Toulouse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre de Recherche Pierre Fabre, Oncopole, Toulouse 01.JPG"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "TÉMOIGNAGES. \"Je voulais remercier tout le personnel\"... L'incroyable gâteau de deux Tarnaises qui ont reproduit l'Oncopole de Toulouse en trompe-l'œil après le cancer de l'une d'elles",
+      "url": "https://www.ladepeche.fr/2026/12/23/temoignages-je-voulais-remercier-tout-le-personnel-lincroyable-gateau-de-deux-tarnaises-qui-ont-reproduit-loncopole-de-toulouse-en-trompe-loeil-apres-13706157.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "TÉMOIGNAGES. \"Je voulais remercier tout le personnel\"... L'incroyable gâteau de deux Tarnaises qui ont reproduit l'Oncopole de Toulouse en trompe-l'œil après le cancer de l'une d'elles",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONVVkaDBxTU9IbzNZd0dSUWxobGtld3dzaTk2b2MtNHJINDlicFJNUU4tOTZwQ1U3cmh6ZDRxWVAyazhTS1F1V00zTnEzMlV0c3FjazY2Q3lxSF9JV3cxcWFPLVdpTHduZzFSNlViNFFVR2Q3NEc3Wll6anBJRlZTTXBQLUR6MnotVzVSSnR2MUg3N01GZ182S3hwT3NPS0FnM0UtWEZKaG1GX04wZlhza19HVDB1ak9OSVZuV0Z1bEQ1NmR6Smt0WkdWeG9hTVJPWjFrc2ZhTTJ6dVBFcWpWTXRySzNtb2NFU0Q0YlZqOW51dW8tQ1lOWlpabWFCcmFvSHVKSTRMYXM5Q0p5T05JT2tRNFI1NkRfaFNMYXEyMnQ3NFI3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

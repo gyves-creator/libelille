@@ -124,5 +124,23 @@
     "titres_sources": [
       "Commerces vandalisés : Noël va-t-il les sauver ?"
     ]
+  },
+  {
+    "titre": "Edouard Philippe rencontre les syndicats du Havre",
+    "texte": "Le 18 décembre, Edouard Philippe a rencontré les syndicats du Havre au sujet de la grève des fonctionnaires territoriaux, qui réclament une hausse salariale et ont suspendu la collecte des ordures pendant dix jours. Il tente de reprendre la main sur le conflit.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-23T08:33:46+00:00",
+    "titres_sources": [
+      "Edouard Philippe, rattrappé par un conflit social au Havre, tente de reprendre la main"
+    ]
+  },
+  {
+    "titre": "Le sénateur Hervé Marseille critique le budget 2027",
+    "texte": "Le sénateur Hervé Marseille, président du groupe Union centriste et indépendants au Sénat, a déclaré le mercredi 23 décembre que le budget 2027, qui comprend 27 milliards d’impôts et de taxes, ne sera jamais appliqué. Il a exprimé son regret sur le programme télévisé « 4 Vérités ».",
+    "rubrique": "politique",
+    "publie_le": "2026-12-23T08:33:46+00:00",
+    "titres_sources": [
+      "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille"
+    ]
   }
 ]
