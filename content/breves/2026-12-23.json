@@ -288,5 +288,23 @@
     "titres_sources": [
       "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?"
     ]
+  },
+  {
+    "titre": "Des outils d'IA à l'origine d'une hausse des cyberattaques",
+    "texte": "Selon les autorités, un nouvel outil de piratage intégré à l'intelligence artificielle, ultra‑rapide et persistant, serait désormais utilisé par les cybercriminels. Cette technologie expliquerait l'augmentation récente du nombre d'attaques et de fuites de données.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T12:33:33+00:00",
+    "titres_sources": [
+      "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés"
+    ]
+  },
+  {
+    "titre": "Stellantis ferme les sites de Rennes et Sochaux en février",
+    "texte": "Le constructeur automobile Stellantis a annoncé la fermeture de ses usines de Rennes et de Sochaux en février, invoquant une baisse de ses ventes. Cette mesure vise à ajuster la production, maîtriser les coûts et soutenir la santé financière du réseau de concessionnaires.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T12:33:33+00:00",
+    "titres_sources": [
+      "Stellantis va fermer ses sites de Rennes et Sochaux en février face à la chute de ses ventes"
+    ]
   }
 ]
