@@ -620,5 +620,23 @@
     "titres_sources": [
       "Avec l'avancement de l'élection présidentielle, Paris-Roubaix s'interroge sur son calendrier"
     ]
+  },
+  {
+    "titre": "Première trêve de Noël prévue en Ukraine dès mercredi 23h",
+    "texte": "Un cessez‑le‑feu de 24 à 26 décembre doit débuter mercredi à 23 h, première trêve appliquée parmi les trois convenues entre Moscou, Kiev et Washington. Les autorités ukrainiennes déclarent être prêtes à garantir le silence.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T20:03:53+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures"
+    ]
+  },
+  {
+    "titre": "Paris‑Roubaix et premier tour de l’élection présidentielle 2027 le 11 avril",
+    "texte": "Le dimanche 11 avril, la course Paris‑Roubaix est prévue le même jour que le premier tour de l’élection présidentielle 2027. Les organisateurs évoquent la recherche de la meilleure solution pour assurer la sécurité.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T20:03:53+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 avancée : prévue le même jour, Paris-Roubaix cherche «la meilleure solution possible»"
+    ]
   }
 ]
