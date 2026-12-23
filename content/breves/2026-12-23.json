@@ -216,5 +216,23 @@
     "titres_sources": [
       "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance"
     ]
+  },
+  {
+    "titre": "Première séance du nouveau Parlement espagnol amidée incertaine",
+    "texte": "Le Parlement espagnol, où la droite détient une majorité relative, devrait se réunir mercredi 23 décembre pour sa première séance. Les négociations avec l'extrême droite, nécessaires à la formation du gouvernement, se prolongent, maintenant le climat politique incertain.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T11:03:47+00:00",
+    "titres_sources": [
+      "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections"
+    ]
+  },
+  {
+    "titre": "Étudiants de l'ENS offrent du tutorat gratuit aux lycéens pendant les fêtes",
+    "texte": "Des étudiants de l'École normale supérieure envisagent de proposer des séances de tutorat gratuites aux lycéens durant les vacances de Noël. Ils souhaitent ainsi soutenir le mouvement lycéen en offrant de l’aide en maths, philosophie et physique‑chimie.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-23T11:03:47+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Ça nous permet de retrouver un rythme\" : des étudiants de l'ENS proposent des cours gratuits aux lycéens"
+    ]
   }
 ]

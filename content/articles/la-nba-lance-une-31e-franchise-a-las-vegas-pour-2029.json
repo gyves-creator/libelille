@@ -1,0 +1,38 @@
+{
+  "slug": "la-nba-lance-une-31e-franchise-a-las-vegas-pour-2029",
+  "titre": "La NBA lance une 31e franchise à Las Vegas pour 2029",
+  "chapeau": "La ligue américaine de basketball a validé la création d’une nouvelle équipe qui jouera à Las Vegas dès 2029. Cette décision porte le nombre de clubs à 31, avec une éventuelle 32e franchise envisagée pour Seattle.",
+  "corps": "## Une expansion officielle à Las Vegas\nLa National Basketball Association (NBA) a officiellement approuvé la mise en place d’une nouvelle franchise dans la ville du Nevada. Le club, qui sera le 31e de la ligue, devrait prendre part à la saison 2029. Cette décision s’inscrit dans la volonté de la NBA d’étendre sa présence géographique et de capter de nouveaux marchés, notamment dans le Sud‑Ouest des États-Unis où le basket-ball connaît une popularité croissante.\n\n## Perspectives d’une deuxième équipe\nEn parallèle de l’annonce de Las Vegas, des discussions sont évoquées concernant la création d’une 32e équipe dans la ville de Seattle. Cette éventuelle franchise n’est pas encore confirmée, mais elle apparaît comme une option envisagée par la ligue dans le cadre de son plan d’expansion à moyen terme. Aucun calendrier précis n’a été communiqué pour ce projet.\n\n## Contexte de l’expansion NBA\nActuellement, la NBA compte trente clubs répartis entre les deux côtes américaines et le Canada. L’ajout d’une équipe à Las Vegas représente la première fois que la ligue s’installe dans une métropole du désert du Nevada, un marché qui a déjà accueilli des équipes de la Women's National Basketball Association (WNBA) et d’autres compétitions sportives majeures. Le choix de Las Vegas s’appuie sur la capacité de la ville à accueillir des événements de grande envergure, grâce à ses infrastructures modernes et à son attractivité touristique.\n\n## Implications pour la saison 2029\nL’intégration de la nouvelle franchise impliquera une réorganisation du calendrier et du système de répartition des matchs. La NBA devra ajuster le format des playoffs et la répartition des droits télévisés afin de tenir compte du nombre accru d’équipes. Les détails opérationnels restent à définir, mais la ligue a indiqué que les préparatifs seront engagés dès les prochaines années pour garantir une transition fluide.\n\nCes développements marquent une étape importante dans la stratégie d’expansion de la NBA, qui cherche à consolider sa position de principale ligue de basketball au niveau mondial tout en diversifiant son audience.",
+  "mots_cles": [
+    "NBA",
+    "expansion",
+    "Las Vegas",
+    "franchise",
+    "basketball"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-23T11:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Las_Vegas_composite.png/1280px-Las_Vegas_composite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Composite made by Ruhrfisch ( talk ), photos by Mfield , Kcferret , Sam916 , Fxer , Arichnad , Johnwalton , wolfgangstau",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas_composite.png",
+    "legende": "Composite of seven photos for use in the Las Vegas Strip article. Top is \"Night Panorama of the Las Vegas Strip, featuring Project City Center construction to the right\"; second row is \"the Las Vegas ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Las Vegas composite.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "La NBA approuve la création d'une nouvelle franchise à Las Vegas",
+      "url": "https://www.franceinfo.fr/sports/basket/nba/la-nba-approuve-la-creation-d-une-nouvelle-franchise-a-las-vegas_8341172.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "NBA : la Ligue approuve la création d'une nouvelle franchise à Las Vegas",
+      "url": "https://www.lefigaro.fr/sports/basket/nba/nba-la-ligue-approuve-la-creation-d-une-nouvelle-franchise-a-las-vegas-20261223"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
