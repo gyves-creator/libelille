@@ -142,5 +142,24 @@
     "titres_sources": [
       "Budget 2027 : \"Il y a quand même 27 milliards d'impôts et de taxes\", regrette le sénateur Hervé Marseille"
     ]
+  },
+  {
+    "titre": "NBA approuve une 31e franchise à Las Vegas pour 2029",
+    "texte": "La ligue de basket américaine a validé la création d’une nouvelle équipe à Las Vegas, qui rejoindra la compétition en 2029. Cette 31e franchise viendra élargir le championnat, sans précision supplémentaire sur d’éventuelles autres expansions.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T09:03:40+00:00",
+    "titres_sources": [
+      "La NBA approuve la création d'une nouvelle franchise à Las Vegas",
+      "NBA : la Ligue approuve la création d'une nouvelle franchise à Las Vegas"
+    ]
+  },
+  {
+    "titre": "Meta déploie l’application Muse sur Mac dans l’Union européenne",
+    "texte": "Meta a rendu disponible l’application Muse pour les ordinateurs Mac dans l’Union européenne, élargissant ainsi la portée de son agent IA. L’outil permet à l’assistant de rechercher des fichiers, lire des messages et interagir avec les applications à distance.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T09:03:40+00:00",
+    "titres_sources": [
+      "Meta lance l'application Muse sur Mac : votre agent peut maintenant contrôler votre ordinateur à distance"
+    ]
   }
 ]
