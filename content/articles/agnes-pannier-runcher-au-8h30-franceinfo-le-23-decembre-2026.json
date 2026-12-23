@@ -1,0 +1,32 @@
+{
+  "slug": "agnes-pannier-runcher-au-8h30-franceinfo-le-23-decembre-2026",
+  "titre": "Agnès Pannier-Runcher au 8h30 franceinfo le 23 décembre 2026",
+  "chapeau": "Agnès Pannier-Runcher, députée EPR du Pas-de-Calais, a été invitée à l'émission matinale \"8h30 franceinfo\" le 23 décembre 2026. Au cours de l'entretien, les thèmes du budget, du calendrier présidentiel et de la situation de David Lisnard ont été abordés.",
+  "corps": "## Une présence parlementaire dans le journal télévisé matinal\nLe 23 décembre 2026, Agnès Pannier-Runcher, élue députée du Pas-de-Calais sous l'étiquette En Marche‑Renaissance, a participé à l'émission \"8h30 franceinfo\", diffusée chaque matin sur la chaîne d'information en continu France Info. Ce programme, consacré à l'actualité nationale et internationale, accueille régulièrement des responsables politiques afin d’éclairer les auditeurs sur les grandes orientations du gouvernement et les débats parlementaires.\n\n## Les sujets évoqués lors de l'émission\nAu cours de l'intervention, plusieurs dossiers d'actualité ont été présentés. Le budget, pilier de la politique économique, a été évoqué comme un enjeu majeur pour la prochaine législature. Le calendrier présidentiel, qui structure les échéances institutionnelles, a également fait l'objet de précisions, notamment en ce qui concerne les projets de réforme prévus dans les mois à venir. Enfin, la situation de David Lisnard, personnalité politique connue pour son mandat à la tête de la ville de Cannes, a été mentionnée, bien que les détails précis n'aient pas été développés dans le résumé disponible.\n\n## Contexte institutionnel et rôle du député\nEn tant que députée, Agnès Pannier-Runcher représente les électeurs du Pas-de-Calais à l'Assemblée nationale. Son rôle consiste à légiférer, à contrôler l'action du gouvernement et à porter les préoccupations locales au niveau national. Sa présence dans un programme d'information généraliste permet de rendre compte de l'activité législative et de répondre aux questions du public sur des sujets budgétaires ou institutionnels. Cette visibilité médiatique contribue à la transparence du processus démocratique.\n\n## Une diffusion d'information au service du débat public\nL'émission \"8h30 franceinfo\" se veut un vecteur d'information rapide et fiable, offrant aux citoyens un accès direct aux explications des responsables politiques. La participation de la députée Pannier-Runcher s'inscrit dans cette logique, en apportant un éclairage sur les grandes orientations budgétaires, le déroulement du calendrier présidentiel et les affaires politiques en cours, comme celle de David Lisnard. Cette approche contribue à la formation d'un débat public éclairé, essentiel au bon fonctionnement de la démocratie.",
+  "mots_cles": [
+    "politique",
+    "budget",
+    "programme télévisé",
+    "députée"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-23T10:04:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Journ%C3%A9e_du_Livre_politique_2010_discours_du_laur%C3%A9at_Fran%C3%A7ois_Bazin.jpg/1280px-Journ%C3%A9e_du_Livre_politique_2010_discours_du_laur%C3%A9at_Fran%C3%A7ois_Bazin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fondapol - Fondation pour l'innovation politique",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_du_Livre_politique_2010_discours_du_laur%C3%A9at_Fran%C3%A7ois_Bazin.jpg",
+    "legende": "IMG_3567",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Journée du Livre politique 2010 discours du lauréat François Bazin.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Budget, calendrier présidentiel, David Lisnard... Le \"8h30 franceinfo\" d''Agnès Pannier-Runacher",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

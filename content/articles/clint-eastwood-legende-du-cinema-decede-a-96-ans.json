@@ -1,0 +1,38 @@
+{
+  "slug": "clint-eastwood-legende-du-cinema-decede-a-96-ans",
+  "titre": "Clint Eastwood, légende du cinéma, décède à 96 ans",
+  "chapeau": "Clint Eastwood est mort le mardi 22 décembre à l’âge de 96 ans, comme l’a confirmé un représentant de sa famille. Acteur, réalisateur et producteur, il laisse une œuvre marquante du septième art.",
+  "corps": "## Une carrière exceptionnelle\nClint Eastwood, figure emblématique de Hollywood, a traversé plus de six décennies de cinéma. Connu d’abord pour ses rôles de cow-boy solitaire, de policier dur à cuire ou de vieillard au caractère ambigu, il a ensuite élargi son champ d’action à la réalisation et à la production. Cette double casquette d’interprète et de créateur a fait de lui un acteur‑réalisateur rare, capable de porter des projets du scénario à l’écran.\n\n## Distinctions et influence économique\nParmi ses nombreux succès, deux films ont été particulièrement salués par l’Académie : *Impitoyable* (titre français de *Unforgiven*) et *Million Dollar Baby*. Pour ces œuvres, il a reçu les Oscars du meilleur réalisateur et du meilleur film, confirmant son statut de réalisateur de premier plan. Au-delà de ces récompenses, une analyse économique a souligné qu’il a contribué à transformer les modèles de production et de distribution du cinéma, en montrant qu’un artiste pouvait également être un chef d’entreprise influent.\n\nSa mort, annoncée par un agent de la famille, marque la fin d’une ère pour le cinéma américain. Malgré son âge avancé, Eastwood a continué à travailler jusqu’à ses dernières années, laissant derrière lui un catalogue diversifié qui a façonné les attentes du public et des critiques. Son influence se ressent tant dans la façon dont les westerns modernes sont abordés que dans la reconnaissance du rôle du réalisateur‑acteur comme pilier de la création cinématographique.\n\nLe monde du septième art rend hommage à un géant dont la contribution dépasse le simple divertissement, englobant des dimensions artistiques, culturelles et économiques. Son héritage restera étudié et célébré par les générations futures de cinéastes et de spectateurs.",
+  "mots_cles": [
+    "Clint Eastwood",
+    "cinéma",
+    "mort",
+    "Oscars",
+    "Hollywood"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-23T10:03:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Colin Dangaard",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_1976_(cropped).jpg",
+    "legende": "Chief Dan George with Sondra Locke and Clint Eastwood at a barbecue promoting The Outlaw Josey Wales",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Clint Eastwood 1976 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Économiquement, Clint Eastwood a révolutionné l’industrie du cinéma",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/economiquement-clint-eastwood-a-revolutionne-l-industrie-du-cinema_8314551.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
