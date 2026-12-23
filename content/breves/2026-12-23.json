@@ -454,5 +454,24 @@
     "titres_sources": [
       "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent »"
     ]
+  },
+  {
+    "titre": "Un objet volant russe abattu en Finlande",
+    "texte": "Selon le chef de l’armée de l’air finlandaise, un engin sans pilote d’origine russe aurait été abattu dans le centre du pays. Cet incident s’inscrit dans une série d’incidents récents en mer Baltique, où la Finlande reste vigilante face à la menace russe.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T16:33:35+00:00",
+    "titres_sources": [
+      "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande",
+      "La Finlande a abattu un engin volant dans le centre du pays"
+    ]
+  },
+  {
+    "titre": "David Beckham aurait perçu 44 M€ de dividendes",
+    "texte": "Selon des informations publiées, l’ancien footballeur anglais aurait encaissé près de 44 millions d’euros de dividendes l’an dernier. Ces gains proviendraient de ses activités commerciales, confirmant son succès dans la reconversion professionnelle.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T16:33:35+00:00",
+    "titres_sources": [
+      "Foot : la reconversion dorée de David Beckham, qui récolte 44 millions d’euros de dividendes"
+    ]
   }
 ]
