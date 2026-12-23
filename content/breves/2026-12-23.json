@@ -34,5 +34,23 @@
     "titres_sources": [
       "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel"
     ]
+  },
+  {
+    "titre": "L'Iran promet une riposte sévère après une attaque US en Irak",
+    "texte": "L'Iran a annoncé qu'il donnerait une réponse décisive et sévère à l'attaque meurtrière attribuée aux États‑Unis sur une autoroute du sud de l'Irak, survenue lundi soir. L'incident a fait quatre morts, dont trois Iraniens et un dirigeant du groupe pro‑iranien Kataeb Hezbollah.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T06:03:43+00:00",
+    "titres_sources": [
+      "L'Iran promet une \"réponse décisive et sévère\" après une attaque meurtrière attribuée aux Etats-Unis en Irak"
+    ]
+  },
+  {
+    "titre": "Fanny Lederlin qualifie l'IA de drogue dure menaçant la société",
+    "texte": "La philosophe Fanny Lederlin a déclaré que l'intelligence artificielle constitue une drogue dure mettant en danger les fondements des sociétés. Elle estime que ce phénomène crée une dépendance chez les utilisateurs et agit de manière prédatrice sur l'économie.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T06:03:43+00:00",
+    "titres_sources": [
+      "« L’IA est une drogue dure qui met en péril les soubassements de nos sociétés »"
+    ]
   }
 ]

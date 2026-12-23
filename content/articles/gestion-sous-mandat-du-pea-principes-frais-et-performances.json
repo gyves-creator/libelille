@@ -1,0 +1,33 @@
+{
+  "slug": "gestion-sous-mandat-du-pea-principes-frais-et-performances",
+  "titre": "Gestion sous mandat du PEA : principes, frais et performances",
+  "chapeau": "La gestion sous mandat du plan d’épargne en actions (PEA) permet à un investisseur de déléguer la sélection des titres à un professionnel. Les coûts et les rendements obtenus dépendent toutefois des établissements qui proposent ce service.",
+  "corps": "## Le principe de la gestion sous mandat\nLe plan d’épargne en actions, dispositif fiscal français destiné à encourager l’investissement en actions européennes, peut être confié à un gestionnaire professionnel. Cette forme de mandat libère l’épargnant de la nécessité de choisir lui‑même les titres et de suivre l’évolution quotidienne des marchés. Le professionnel, généralement un conseiller ou une société de gestion, constitue un portefeuille en fonction du profil de risque et des objectifs de l’investisseur, tout en respectant les règles du PEA.\n\n## Variabilité des frais selon les établissements\nLes frais appliqués à la gestion sous mandat ne sont pas uniformes. Chaque établissement financier propose une grille tarifaire qui peut inclure des frais d’entrée, des commissions de gestion annuelles, ainsi que des frais de transaction. Certains offrent des forfaits tout compris, tandis que d’autres facturent chaque opération séparément. Cette disparité implique que le coût total du service doit être comparé attentivement avant de s’engager.\n\n## Performance du portefeuille sous mandat\nLes performances réalisées par les portefeuilles gérés sous mandat varient également d’un établissement à l’autre. Elles dépendent de la stratégie d’allocation, de la sélection des titres et de la capacité du gestionnaire à anticiper les mouvements de marché. Aucun résultat n’est garanti, et les rendements passés ne préjugent pas des performances futures. Les investisseurs sont donc invités à examiner les historiques de performance fournis par les gestionnaires et à les mettre en perspective avec leurs objectifs de placement.\n\n## Points d’attention avant de confier son PEA\nAvant de choisir la gestion sous mandat, il est recommandé de vérifier la transparence des frais, la réputation du gestionnaire et les modalités de suivi du portefeuille. L’investisseur doit également s’assurer que le mandat correspond à son horizon de placement et à son appétence pour le risque. Enfin, la possibilité de résilier le mandat ou de changer de prestataire doit être clairement définie dans le contrat.\n\nEn résumé, la gestion sous mandat du PEA offre une solution clé en main pour ceux qui souhaitent déléguer leurs investissements, mais elle nécessite une analyse minutieuse des coûts et des performances proposées par les différents établissements.",
+  "mots_cles": [
+    "PEA",
+    "gestion sous mandat",
+    "frais",
+    "performance",
+    "investissement"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-23T06:03:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis%2C_III.jpg/1280px-Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis%2C_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexandre-Théodore Brongniart",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis,_III.jpg",
+    "legende": "Plans du Palais de la Bourse de Paris et du cimetière Mont-Louis en six planches. Précédés d'une notice sur ces plans et sur quelques autres travaux du même artiste. Planche III",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Brongniart - Plans du Palais de la Bourse de Paris et du cimetière Mont-Louis, III.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
