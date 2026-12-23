@@ -1,0 +1,38 @@
+{
+  "slug": "livret-a-net-retrait-de-590-m-en-novembre-les-epargnants-se-tournent-vers-l-assu",
+  "titre": "Livret A : net retrait de 590 M€ en novembre, les épargnants se tournent vers l’assurance‑vie",
+  "chapeau": "En novembre, les Français ont retiré davantage d’argent du Livret A que ce qu’ils y ont versé, générant une décollecte nette de 590 millions d’euros. Cette évolution s’inscrit dans un contexte de rendement plus attractif pour d’autres placements, notamment les assurances‑vie.",
+  "corps": "## Une décollecte nette en novembre\nLe Livret A, produit d’épargne réglementé très répandu en France, a enregistré en novembre un solde négatif : les retraits ont dépassé les dépôts de 590 millions d’euros. Cette situation, qualifiée de « décollecte nette », se confirme depuis plusieurs mois et touche désormais presque chaque période de reporting du produit. Le phénomène reflète une dynamique où les épargnants retirent des fonds pour les placer ailleurs, sans que le Livret A ne bénéficie d’un afflux compensateur.\n\n## Un écart de rendement qui oriente les choix\nLe taux de rémunération du Livret A est fixé à 1,7 %. Ce taux, bien que garanti, se situe en dessous de celui proposé par d’autres solutions d’épargne, comme les contrats d’assurance‑vie. Ces derniers offrent des rendements variables, généralement supérieurs, selon les compagnies d’assurance. L’écart entre le rendement du Livret A et celui des placements concurrentiels apparaît comme un facteur déterminant dans la décision des épargnants de diversifier leurs avoirs.\n\n## Conséquences pour le dispositif d’épargne réglementée\nLe Livret A reste l’un des produits d’épargne les plus populaires en France, notamment en raison de sa sécurité et de sa liquidité. Toutefois, la tendance actuelle de retrait net pourrait réduire le volume total d’épargne collectée sous ce dispositif, impactant potentiellement les ressources destinées au financement du logement social et d’autres missions publiques liées aux fonds du Livret A. Aucun chiffre officiel n’a été communiqué quant à l’impact à moyen terme sur ces missions.\n\n## Perspectives d’évolution\nSi la différence de rendement persiste, il est probable que la dynamique de retrait se maintienne, les épargnants cherchant à optimiser le rendement de leurs économies. Les autorités compétentes n’ont pas indiqué d’éventuelles mesures d’ajustement du taux du Livret A à court terme. En l’absence de modification du cadre de rémunération, le produit pourrait continuer à perdre des parts au profit d’offres d’assurance‑vie jugées plus attractives.",
+  "mots_cles": [
+    "Livret A",
+    "décollecte",
+    "assurance-vie",
+    "épargne",
+    "rendement"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-23T15:03:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Histoiruqe_Taux_du_Livret_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Cyberjey",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Histoiruqe_Taux_du_Livret_A.jpg",
+    "legende": "Historique des taux du Livret A (source Banque de France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Histoiruqe Taux du Livret A.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Livret A : les retraits se poursuivent en novembre, confirmant la désaffection des Français",
+      "url": "https://www.lefigaro.fr/conjoncture/livret-a-les-retraits-se-poursuivent-en-novembre-confirmant-la-desaffection-des-francais-20261223"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -397,5 +397,25 @@
     "titres_sources": [
       "Nvidia fragilisé par une enquête du \"New York Times\" sur la présence de ses puces dans des drones iraniens"
     ]
+  },
+  {
+    "titre": "Missiles russes frappent Kiev, 2 morts, avant trêve de Noël",
+    "texte": "Des missiles russes ont touché Kiev dans la nuit du 23 décembre, faisant au moins deux victimes et provoquant d'importantes coupures d'électricité. L'attaque survient quelques heures avant le début prévu du cessez‑le‑feu de Noël.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T15:03:55+00:00",
+    "titres_sources": [
+      "Guerre en Ukraine : de nouvelles alertes retentissent à Kiev, frappée par la Russie",
+      "Les trêves ont-elles été respectées entre l'Ukraine et la Russie depuis le début de la guerre ?",
+      "Kiev frappée par la Russie juste avant la trêve de Noël"
+    ]
+  },
+  {
+    "titre": "Violences électorales au Nigeria, 33 morts à trois semaines du scrutin",
+    "texte": "Au Nigeria, au moins 33 personnes ont été tuées depuis le lancement de la campagne présidentielle le 19 août, à trois semaines du vote. Des ONG signalent que plusieurs responsables politiques et candidats auraient incité à l'assassinat de leurs opposants.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T15:03:55+00:00",
+    "titres_sources": [
+      "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante"
+    ]
   }
 ]
