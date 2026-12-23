@@ -198,5 +198,23 @@
     "titres_sources": [
       "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »"
     ]
+  },
+  {
+    "titre": "FFR et William Servat mettent fin à leur collaboration",
+    "texte": "La Fédération française de rugby et l’ancien entraîneur adjoint William Servat ont annoncé leur séparation à l’amiable après sept ans de collaboration. Cette décision s’inscrit dans le plan de Fabien Galthié de renouveler son staff.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T10:33:31+00:00",
+    "titres_sources": [
+      "XV de France : la FFR et William Servat actent leur séparation à l’amiable"
+    ]
+  },
+  {
+    "titre": "Évaluateurs de METR interrogent fiabilité des IA d’Anthropic",
+    "texte": "Des évaluateurs du METR ont étudié plus de 100 millions de sessions d’IA chez Anthropic et déclarent ne pas pouvoir affirmer leur fiabilité. Ils ont introduit 1 600 fausses attaques dans le système pour tester la détection.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T10:33:31+00:00",
+    "titres_sources": [
+      "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance"
+    ]
   }
 ]
