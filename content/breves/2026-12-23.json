@@ -324,5 +324,23 @@
     "titres_sources": [
       "Des hommes armés tuent 25 personnes dans le nord du Nigeria"
     ]
+  },
+  {
+    "titre": "Le RN saisit le Conseil constitutionnel contre le budget 2027",
+    "texte": "Le Rassemblement National aurait déposé une saisine auprès du Conseil constitutionnel afin de faire censurer certaines dispositions du budget 2027. Les deux textes budgétaires ont été adoptés vendredi après un long parcours parlementaire ponctué de recours au 49.3.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T13:03:34+00:00",
+    "titres_sources": [
+      "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures"
+    ]
+  },
+  {
+    "titre": "Autonomie de la défense française menacée par les finances",
+    "texte": "Une analyse indique que l’autonomie de la défense française serait menacée par les contraintes budgétaires et le passage à la guerre connectée. La stratégie d’indépendance des années 1960, qui avait créé une industrie de dissuasion nucléaire, est remise en cause par les technologies et l’endettement.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T13:03:34+00:00",
+    "titres_sources": [
+      "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée"
+    ]
   }
 ]
