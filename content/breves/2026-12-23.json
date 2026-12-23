@@ -252,5 +252,23 @@
     "titres_sources": [
       "La lampe Philips Hue qui fait rêver tout le monde a une petite sœur 3 fois moins chère, et c’est elle qu’il faut acheter"
     ]
+  },
+  {
+    "titre": "Interrogation sur le titre de champion de l'année pour Léon Marchand",
+    "texte": "La rédaction du Figaro se demande si Léon Marchand doit recevoir le titre de champion de l'année, sans décision annoncée pour l’instant.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T11:33:31+00:00",
+    "titres_sources": [
+      "Léon Marchand mérite-t-il le titre de champion de l'année décerné par la rédaction du Figaro ?"
+    ]
+  },
+  {
+    "titre": "Le père de Lamine Yamal aurait gagné 60 000 € à la loterie de Noël",
+    "texte": "Mounir Nasraoui, père du footballeur Lamine Yamal, aurait déclaré avoir touché 60 000 euros lors du tirage de la loterie de Noël en Espagne, sans confirmation officielle.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T11:33:31+00:00",
+    "titres_sources": [
+      "Foot : le père de Lamine Yamal décroche le gros lot à la loterie de Noël espagnole"
+    ]
   }
 ]
