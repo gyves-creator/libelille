@@ -638,5 +638,23 @@
     "titres_sources": [
       "Présidentielle 2027 avancée : prévue le même jour, Paris-Roubaix cherche «la meilleure solution possible»"
     ]
+  },
+  {
+    "titre": "La Banque Postale condamnée à 6,5 M€ d'amende par l'ACPR",
+    "texte": "L'Autorité de contrôle prudentiel et de résolution a infligé à La Banque Postale une sanction de 6,5 millions d’euros. Les manquements concernent le conseil, la conformité des procédures et la prise en compte des intérêts des assurés.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T20:33:38+00:00",
+    "titres_sources": [
+      "La Banque Postale sanctionnée d’une amende de 6,5 millions d’euros pour des manquements concernant ses contrats d’assurance"
+    ]
+  },
+  {
+    "titre": "Arrestation à Tours d'un suspect de la cyberattaque de la carte de presse",
+    "texte": "Les forces de l'ordre ont interpellé à Tours un individu soupçonné d'avoir piraté la Commission de la carte de presse. Le vol porte sur les identités, coordonnées et photos de journalistes en activité ou retraités.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T20:33:38+00:00",
+    "titres_sources": [
+      "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse"
+    ]
   }
 ]
