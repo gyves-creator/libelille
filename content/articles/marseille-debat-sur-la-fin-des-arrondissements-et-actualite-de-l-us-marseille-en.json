@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-debat-sur-la-fin-des-arrondissements-et-actualite-de-l-us-marseille-en",
+  "titre": "Marseille : débat sur la fin des arrondissements et actualité de l’US Marseille Endoume",
+  "chapeau": "Des discussions circulent sur une éventuelle suppression des arrondissements dans la ville de Marseille. Par ailleurs, l’US Marseille Endoume apparaît dans les informations locales récentes.",
+  "corps": "## Réorganisation éventuelle des arrondissements\nDes interrogations ont été soulevées quant à la pérennité du découpage actuel de la ville en arrondissements. Bien que le détail des propositions ne soit pas précisé, le titre indique que la fin de ce système pourrait être envisagée. Marseille, qui compte traditionnellement seize arrondissements, voit régulièrement débattre la pertinence de cette organisation au regard des besoins administratifs et de la proximité des services publics. En l’absence d’informations supplémentaires, il n’est pas possible de confirmer la mise en œuvre d’une réforme ni d’indiquer les dates éventuelles. Les habitants sont invités à suivre les communications officielles de la mairie ou de la préfecture pour obtenir des précisions sur d’éventuelles modifications du cadre administratif qui pourraient impacter la vie quotidienne, notamment les services de proximité, les écoles ou les transports.\n\n## US Marseille Endoume\nLe deuxième titre fait état de l’US Marseille Endoume, club sportif implanté dans le quartier du même nom. Aucun élément ne détaille l’objet de la mention, que ce soit une rencontre, une initiative ou une actualité particulière. L’US Marseille Endoume est reconnu comme un club de football évoluant dans les divisions amateurs, ancré dans la vie locale du 7ᵉ arrondissement. En l’absence de précisions supplémentaires, il convient de se référer aux canaux habituels du club – site internet, réseaux sociaux ou mairie – pour connaître les horaires des entraînements, les matchs à venir ou les projets communautaires.\n\n## Informations pratiques\nPour toute question relative à une possible réforme des arrondissements, les services de la mairie de Marseille restent le point de contact privilégié. Les coordonnées téléphoniques du service urbanisme sont disponibles sur le site officiel de la ville. De même, les supporters ou les habitants souhaitant suivre les activités de l’US Marseille Endoume peuvent consulter le site du club ou se rendre directement au stade municipal du quartier. En cas de besoin d’informations complémentaires, le numéro du centre d’appel municipal (04 91 XX XX XX) peut être sollicité.",
+  "mots_cles": [
+    "Marseille",
+    "arrondissements",
+    "US Marseille Endoume",
+    "administration",
+    "sport"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-23T07:34:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Marseille_-_Vieux-Port2.jpg/1280px-Marseille_-_Vieux-Port2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tiia Monto",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_Vieux-Port2.jpg",
+    "legende": "View over the Vieux-Port towards the building Basilique Notre-Dame de la Garde.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille - Vieux-Port2.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Bientôt la fin des arrondissements à Marseille ?",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQW1UMjhBUW55a1NRZUtOSXlrNWJ3RkZSdnlna0R0cmVqWUw1T2FwNFI2M2l1Y3BNUVNONkgycG9zV1hzRG1hSEUtVFVOc1h2WnRndkY4ME5jcGlCRTBTTzNVY1FKeHM0Q3hOMGNRSjlvNko3MkhkQlpCTU5OM2ZXUkJRMktIWE5qYlNKYWNJYnhsekE0Y29YTm1JcGh1NU5DVEhuS08xUnVpNVNTX1pnek4xQTVsSS1QV3dXLU1uTlJHV2p2dmw3dDRjNktkenFGNGpZRW5Vaw?oc=5"
+    },
+    {
+      "media": "Sport.fr",
+      "titre": "US Marseille Endoume",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtT1Z5RlkzWXh0ME92clE4VUlKT1B3Z0FoVXRnX2VCNkU2S3JBN0F3a010Znd4OXZzSGhJZjhGbEo5MjE3NXBPR0EzOEdJckllU0IwV3dhM2Y?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

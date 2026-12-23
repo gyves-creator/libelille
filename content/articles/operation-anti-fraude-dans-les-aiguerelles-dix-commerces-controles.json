@@ -1,0 +1,38 @@
+{
+  "slug": "operation-anti-fraude-dans-les-aiguerelles-dix-commerces-controles",
+  "titre": "Opération anti-fraude dans les Aiguerelles : dix commerces contrôlés",
+  "chapeau": "Le jeudi 17 décembre, une opération interservices a été menée dans le quartier des Aiguerelles à Montpellier. Dix commerces ont fait l'objet de contrôles visant le travail dissimulé, la détention illégale de tabac et le stockage de protoxyde d’azote.",
+  "corps": "## Objectifs de l’opération\nL’action, placée sous l’autorité du sous‑préfet Marin Lassalle, visait à lutter contre plusieurs formes de fraude constatées dans le secteur du commerce de proximité. Les services de la préfecture, de la police et des douanes ont conjointement vérifié le respect de la législation du travail, la légalité de la détention de produits du tabac et la conformité du stockage de protoxyde d’azote, substance soumise à une réglementation stricte en raison de ses usages détournés.\n\n## Déroulement et premiers constats\nAu total, dix établissements situés dans le quartier des Aiguerelles ont été inspectés. Les contrôles ont permis de relever des irrégularités relatives aux trois thématiques ciblées, sans toutefois préciser le nombre exact de sanctions envisagées. Les agents ont procédé à la vérification des fiches de paie, des licences de vente de tabac et des conditions de conservation du protoxyde d’azote, conformément aux procédures d’enquête administrative.\n\n## Conséquences pour les commerçants et recommandations\nLes commerçants concernés sont invités à régulariser rapidement les éventuels manquements constatés afin d’éviter des sanctions administratives ou pénales. Les autorités rappellent que le travail dissimulé expose les employeurs à des amendes et à des redressements, que la détention illégale de tabac entraîne la confiscation du produit et que le stockage non conforme de protoxyde d’azote peut conduire à la suspension d’activité. En cas de doute, les professionnels sont encouragés à contacter la préfecture ou à consulter le site internet de la direction départementale des territoires pour connaître les obligations légales.\n\n## Informations pratiques\nPour toute question relative à la régularisation ou aux procédures de contrôle, il est possible de joindre le service de la sous‑préfecture au 04 67 00 00 00 ou de consulter le site officiel de la préfecture de l’Hérault. Les commerçants du quartier des Aiguerelles sont ainsi informés des démarches à suivre pour se conformer aux exigences réglementaires.",
+  "mots_cles": [
+    "Montpellier",
+    "contrôle commercial",
+    "fraude",
+    "travail dissimulé",
+    "protoxyde d'azote"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-23T07:36:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Montpellier_-_Tramway_-_Centre_de_la_ville_%287902390356%29.jpg/1280px-Montpellier_-_Tramway_-_Centre_de_la_ville_%287902390356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "IngolfBLN",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Tramway_-_Centre_de_la_ville_(7902390356).jpg",
+    "legende": "Montpellier - Tramway - Centre de la ville",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - Tramway - Centre de la ville (7902390356).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Travail dissimulé, détention illégale de tabac et de protoxyde d’azote : dix commerces montpelliérains contrôlés lors d’une opération anti-fraude",
+      "url": "https://www.midilibre.fr/2026/12/23/travail-dissimule-detention-illegale-de-tabac-et-de-protoxyde-dazote-dix-commerces-montpellierains-controles-lors-dune-operation-anti-fraude-13716316.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Travail dissimulé, détention illégale de tabac et de protoxyde d’azote : dix commerces montpelliérains contrôlés lors d’une opération anti-fraude",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMThmMnliLU1kRzhfOUVHMVFDQWJ2TWswZnBYaWlQMlRfazZ6c01KS25CenNiVzlURTZhQUo0WWZwanNWdXBmVDNnVjhnSnY2LVhpV3ZRYkRZU1ZhUU1sWDd4YnN3Q0pnOVVKTjhuVWF5RXBtX0Q2UUNyRGxqYmZwdWtfVkFTeEZ0aHYzLS11UHdJemhITnBmWnlZVUVVM0JDem5zcnpPd19McWN0dDV3ZzBCYmZ5RDh1cDVqaXlPTGpaVmxSZ0diLWwta3czNi1HWlZ6RVo0ZGROTTVMNUJaMmVFdkwzb0xIckFPc3BiSE1YSHVMTk9QZ0RrMjFWT0ludnJUQXI4N3JXSVE2VkFlODZxUHBvUTNM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

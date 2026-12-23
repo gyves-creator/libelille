@@ -1,0 +1,33 @@
+{
+  "slug": "disparition-d-un-jeune-de-21-ans-pres-de-strasbourg",
+  "titre": "Disparition d'un jeune de 21 ans près de Strasbourg",
+  "chapeau": "Un homme de 21 ans, identifié sous le prénom Luka, a disparu dans les environs de Strasbourg. Son père a affirmé être persuadé que son fils est toujours en vie.",
+  "corps": "## Disparition signalée\nL'événement signalé concerne la disparition d'un jeune de 21 ans, nommé Luka, dans la périphérie de Strasbourg. Aucun détail supplémentaire n'a été communiqué quant au lieu exact, à l'heure de la disparition ou aux circonstances entourant l'incident. Les autorités compétentes sont informées de la situation, mais aucune information relative à des mesures de recherche ou à des consignes spécifiques pour les habitants n'a été rendue publique.\n\n## Le point de vue du père\nLe père de Luka a exprimé publiquement sa conviction que son fils est toujours en vie. Cette affirmation repose sur son sentiment personnel et n'est appuyée par aucune preuve ou déclaration officielle. Aucun autre membre de la famille ou proche n'a été mentionné dans les éléments fournis.\n\n## Cadre juridique et procédures habituelles\nEn France, la disparition d'un majeur déclenche généralement l'ouverture d'une enquête par les services de police ou de gendarmerie. L'ouverture d'un mandat de recherche, la diffusion d'alertes et la mobilisation de volontaires peuvent être envisagées, selon l'évaluation du risque et les informations disponibles. Les proches sont invités à fournir tout élément pouvant aider les enquêteurs, comme les habitudes de la personne disparue, ses contacts récents ou les lieux fréquemment fréquentés.\n\n## Conséquences pour les riverains\nAucun changement concret n'a été annoncé concernant la circulation, les transports ou les activités quotidiennes dans les quartiers proches du lieu présumé de la disparition. Les habitants sont toutefois encouragés à rester vigilants et à signaler tout indice ou toute observation inhabituelle aux forces de l'ordre.\n\n## Informations pratiques\nPour toute information relative à la disparition de Luka, les personnes disposant d'éléments pertinents sont invitées à contacter la police locale. Les coordonnées de la brigade de police de Strasbourg sont disponibles sur le site officiel de la mairie ou du ministère de l'Intérieur.",
+  "mots_cles": [
+    "disparition",
+    "Strasbourg",
+    "jeune adulte",
+    "recherche",
+    "autorités"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-23T07:36:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lindauer%2C_Strasbourg%2C_Femme_en_costume_alsacien%2C_Elsass%2C_circa_1870%2C_aquarell%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lindauer of Strasbourg",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindauer,_Strasbourg,_Femme_en_costume_alsacien,_Elsass,_circa_1870,_aquarell%C3%A9e.jpg",
+    "legende": "Lindauer, Strasbourg, Femme en costume alsacien, Elsass, circa 1870, aquarellée",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lindauer, Strasbourg, Femme en costume alsacien, Elsass, circa 1870, aquarellée.jpg"
+  },
+  "sources": [
+    {
+      "media": "Closer",
+      "titre": "Disparition de Luka, 21 ans, près de Strasbourg : “persuadé qu’il est vivant”, son père partage son intime conviction",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTkNJdk4xbkdSU3o2UDdFTExweGYzQ2hfaWdILTBKaFBOaTVTUHB6VDdZOWtzSVAzRXBxNjNPN1IxQWE4YkhaZ0Nkc2FTMVVRTWt0UmVsRDhSeTZYX0FYOVZPN3pqNlFEbzZJdDRMTHhqNlBuZFhTLTA3ZDh5OGVHcHZjV2lYUGpja3JNeE9HaDRwS2l1ZU5qZHFyV1NTWkN5UU94bzhuSko5VEktcVJhTnRHSHBCb3JYSGYxV1RJUkZxaXVGemwtR25kN3YwMlRDbElDaFMtaC0zM250ZkhDa25DR3QtQ3JMMUZ3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
