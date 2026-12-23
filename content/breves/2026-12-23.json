@@ -656,5 +656,24 @@
     "titres_sources": [
       "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse"
     ]
+  },
+  {
+    "titre": "Catherine Pollard nommée secrétaire générale intérimaire de l'ONU",
+    "texte": "Catherine Pollard serait désignée secrétaire générale par intérim de l’ONU, en attendant que le Conseil de sécurité s’entende sur le successeur d’Antonio Guterres. Les divergences entre les membres disposant du droit de veto bloqueraient la nomination définitive.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T21:03:37+00:00",
+    "titres_sources": [
+      "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+      "Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU nomme Catherine Pollard secrétaire générale par intérim"
+    ]
+  },
+  {
+    "titre": "Six morts et onze blessés par la foudre lors d’un match en Afrique du Sud",
+    "texte": "Six personnes seraient décédées et onze blessées lorsqu’une décharge de foudre aurait frappé un match de football en Afrique du Sud. L’incident survient alors que le pays connaît des conditions météorologiques estivales très variables, entre fortes chaleurs et orages violents.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T21:03:37+00:00",
+    "titres_sources": [
+      "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football"
+    ]
   }
 ]
