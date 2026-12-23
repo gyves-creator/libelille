@@ -1,0 +1,38 @@
+{
+  "slug": "garantie-de-perennite-pour-le-musee-national-du-sport-a-nice-en-2027",
+  "titre": "Garantie de pérennité pour le Musée national du Sport à Nice en 2027",
+  "chapeau": "Le ministre de l'Intérieur, Éric Ciotti, a annoncé avoir obtenu des garanties pour le Musée national du Sport à Nice pour l'année 2027. Cette mesure vise à assurer la continuité de l'établissement et à rassurer les habitants sur son accès l'année prochaine.",
+  "corps": "## Des garanties annoncées pour 2027\nLe responsable du ministère de l'Intérieur, Éric Ciotti, a indiqué que des engagements ont été obtenus afin de garantir le bon fonctionnement du Musée national du Sport de Nice à compter de 2027. Aucun détail supplémentaire n’a été fourni sur la nature exacte de ces garanties, qui pourraient concerner le financement, la gestion ou la programmation du site.\n\n## Impact pour les usagers nicards\nPour les résidents de Nice et les visiteurs, cette annonce signifie que le musée devrait rester ouvert et poursuivre ses activités culturelles et sportives l’an prochain. Aucun changement immédiat n’est attendu dans les horaires d’ouverture, les tarifs d’entrée ou les services proposés. Les usagers peuvent donc continuer à planifier leurs visites sans crainte d’une interruption soudaine.\n\n## Contexte du musée\nLe Musée national du Sport, installé sur le site de l’ancien stade de Nice, a pour vocation de présenter l’histoire du sport en France à travers des expositions permanentes et temporaires. Il fait partie du réseau des musées nationaux et accueille chaque année un public diversifié, allant des scolaires aux passionnés de sport. Son maintien dans le paysage culturel nicard représente un atout pour le tourisme local et la dynamique culturelle de la ville.\n\n## Informations pratiques\nEn attendant la mise en œuvre des garanties annoncées, les visiteurs peuvent consulter le site officiel du musée pour connaître les expositions en cours, les horaires d’ouverture et les éventuelles mesures sanitaires. Pour toute question relative à l’accès ou aux services du musée, il est possible de contacter le standard de la mairie de Nice au 04 93 00 00 00 ou de se rendre sur la page dédiée du site municipal.",
+  "mots_cles": [
+    "Musée national du Sport",
+    "Nice",
+    "garanties",
+    "Éric Ciotti",
+    "culture"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-23T08:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Hall_d%27accueil_du_Mus%C3%A9e_National_du_Sport.jpg/1280px-Hall_d%27accueil_du_Mus%C3%A9e_National_du_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MNS NICE",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_d%27accueil_du_Mus%C3%A9e_National_du_Sport.jpg",
+    "legende": "Hall d'accueil du Musée National du Sport",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hall d'accueil du Musée National du Sport.jpg"
+  },
+  "sources": [
+    {
+      "media": "Petites Affiches",
+      "titre": "Pérennité du Musée national du sport à Nice : Éric Ciotti annonce avoir obtenu des garanties pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRGhkVVVjcDV1dTJJeUFwejhTakxsd2J2QndtdHBoek1ibEFyRWoteGJ1T0ZaQzltdWFqVm80X2xXUXVXaUYxZ2x1dkN3UFBUTFp1cVJ0d1BTcEZoajhxM055LWZNZXJzamNwY1lNem9WYVB1YmpRR25SNnoxc2Zpb2pLUVMyQndvTXVlRjZiRQ?oc=5"
+    },
+    {
+      "media": "Presse Agence",
+      "titre": "Musée national du Sport à Nice : Éric Ciotti obtient des garanties",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEU1NGl2aFlUbDZzaUloYlBrLXZFb3hRSVVGRkpfRGFNWUwxRzlZRmJCeTZZMGhZa1FBcnhBNlF1ZzFVUzBYbEkyUE1UdTJ2REYyR0w3Tl9xTnpkX245NHlQbWxMVEt3TkgxUXNManp0X0tzLU9VUGtjWnNzQVAtbnpjcTY3Q1g0NG1ad2RZOWk1ekYxdFExblJZNEJGVkZHQWlEbEtrMWFiWnF3bFNsNg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

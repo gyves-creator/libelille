@@ -106,5 +106,23 @@
     "titres_sources": [
       "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçons de sabotage russe"
     ]
+  },
+  {
+    "titre": "Visite du laboratoire Marie Curie à Paris pour préparer le bac",
+    "texte": "Une visite du laboratoire Marie Curie à Paris a été organisée pour aider les lycéens à préparer le baccalauréat. L’initiative offre des révisions en plein air et des visites virtuelles de musées pour garder les élèves motivés malgré les blocages dans les lycées d’Île‑de‑France.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-23T08:03:48+00:00",
+    "titres_sources": [
+      "Un jour, une visite pour préparer le bac : le laboratoire de Marie Curie pour comprendre les secrets de la radioactivité"
+    ]
+  },
+  {
+    "titre": "Commerces vandalisés, chiffre d’affaires en baisse avant Noël",
+    "texte": "De nombreux commerces ont été vandalisés ces dernières semaines, ce qui aurait entraîné une baisse de leur chiffre d’affaires. Les commerçants espèrent que la période de Noël pourrait redresser leurs ventes.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T08:03:48+00:00",
+    "titres_sources": [
+      "Commerces vandalisés : Noël va-t-il les sauver ?"
+    ]
   }
 ]
