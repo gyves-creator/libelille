@@ -234,5 +234,23 @@
     "titres_sources": [
       "REPORTAGE. \"Ça nous permet de retrouver un rythme\" : des étudiants de l'ENS proposent des cours gratuits aux lycéens"
     ]
+  },
+  {
+    "titre": "115 morts après un raid de vol de bétail au Soudan du Sud",
+    "texte": "Selon les autorités sud-soudanaises, 115 personnes seraient mortes après un raid de vol de bétail. Le pays, le plus jeune du monde, reste traversé par des tensions politiques et ethniques.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T11:27:20+00:00",
+    "titres_sources": [
+      "Au Soudan du Sud, 115 personnes tuées après un vol de bétail"
+    ]
+  },
+  {
+    "titre": "Philips Hue Play proposée à prix réduit grâce à un coupon Amazon",
+    "texte": "Il semblerait que la lampe Philips Hue Play, commercialisée en juin 2026, soit vendue à un prix trois fois inférieur à celui des modèles Hue classiques. Un coupon Amazon disponible permettrait de rendre l’offre encore plus abordable.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T11:27:20+00:00",
+    "titres_sources": [
+      "La lampe Philips Hue qui fait rêver tout le monde a une petite sœur 3 fois moins chère, et c’est elle qu’il faut acheter"
+    ]
   }
 ]
