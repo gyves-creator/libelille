@@ -161,5 +161,23 @@
     "titres_sources": [
       "Meta lance l'application Muse sur Mac : votre agent peut maintenant contrôler votre ordinateur à distance"
     ]
+  },
+  {
+    "titre": "Clint Eastwood, acteur‑réalisateur, décède à 96 ans",
+    "texte": "Il serait décédé ce mardi, à l’âge de 96 ans, après une vie marquée par une passion du sport, du caddie de golf à la boxe, en passant par la production du film Invictus. Son hygiène de vie remarquable était régulièrement soulignée.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T09:33:35+00:00",
+    "titres_sources": [
+      "Caddie de golf à l’adolescence, boxe, Invictus… Clint Eastwood, cet immense passionné de sport"
+    ]
+  },
+  {
+    "titre": "SpaceX récupère les deux étages du Starship en un vol",
+    "texte": "SpaceX aurait capturé le vaisseau Starship avec la tour, complétant la récupération du propulseur Super Heavy réalisée la veille. C’est la première fois que les deux étages d’une fusée orbitale sont récupérés lors du même vol.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T09:33:35+00:00",
+    "titres_sources": [
+      "Voici les images du vaisseau Starship rattrapé par sa tour, l’étape qui manquait à SpaceX pour récupérer une fusée orbitale en entier"
+    ]
   }
 ]
