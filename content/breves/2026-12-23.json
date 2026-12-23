@@ -417,5 +417,24 @@
     "titres_sources": [
       "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante"
     ]
+  },
+  {
+    "titre": "Présidentielle 2027 : premier tour le 11 avril, second le 25 avril",
+    "texte": "Le premier tour de l’élection présidentielle 2027 est prévu le 11 avril, le second le 25 avril. Ces dates coïncident avec les vacances scolaires des trois zones (3 avril‑2 mai) et avaient été contestées par la plupart des partis.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-23T15:33:37+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+      "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril"
+    ]
+  },
+  {
+    "titre": "Mark Carney : 2026, année de consécration du Premier ministre canadien",
+    "texte": "Mark Carney estime que 2026 sera l’année de la consécration internationale du Premier ministre canadien, après son discours de janvier à Davos qui l’a présenté comme opposant à Donald Trump. Il indique cependant que, au Canada, la popularité du chef du gouvernement semble en déclin.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T15:33:37+00:00",
+    "titres_sources": [
+      "Mark Carney : 2026, l’année de la consécration internationale pour le premier ministre canadien"
+    ]
   }
 ]
