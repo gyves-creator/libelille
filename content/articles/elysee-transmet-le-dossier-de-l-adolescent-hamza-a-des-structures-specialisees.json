@@ -1,0 +1,33 @@
+{
+  "slug": "elysee-transmet-le-dossier-de-l-adolescent-hamza-a-des-structures-specialisees",
+  "titre": "Élysée transmet le dossier de l'adolescent Hamza à des structures spécialisées",
+  "chapeau": "Hamza, un adolescent de 14 ans, a quitté l’Élysée sans obtenir de stage après une visite. La présidence a indiqué que son dossier serait confié à des structures spécialisées, invoquant un manque d’exemplarité.",
+  "corps": "## Une visite qui ne débouche pas sur un stage\nLe 23 décembre 2026, un jeune de 14 ans, identifié sous le surnom de \"Hamza la douane\", s’est présenté à l’Élysée. Au cours de cette visite, il aurait évoqué une proposition du président de lui permettre d’observer les cuisines du palais. Aucun stage n’a finalement été accordé et le garçon a quitté les lieux.\n\n## Réaction officielle de la présidence\nDans un communiqué, la présidence a précisé que le dossier de l’adolescent serait \"transmis à des structures spécialisées pour son profil et son âge\". Elle a justifié cette décision en invoquant un \"manque d’exemplarité\" quant à la possibilité d’accorder un stage à un mineur dans le cadre d’une visite officielle. Aucun autre détail n’a été fourni sur les modalités de ce transfert ni sur les structures concernées.\n\n## Cadre plus large du scrutin présidentiel 2027\nCette affaire intervient dans le contexte de la campagne présidentielle prévue pour 2027, qui mobilise l’attention du public sur les questions de jeunesse, d’éducation et de transparence institutionnelle. Bien que le dossier de Hamza ne soit pas directement lié aux programmes des candidats, il alimente le débat public sur les critères d’accès aux institutions et sur la façon dont les autorités traitent les demandes de jeunes citoyens.\n\n## Absence de précisions supplémentaires\nAucun autre commentaire n’a été recueilli auprès de l’adolescent, de sa famille ou d’organisations de défense des droits des mineurs. De même, aucune information supplémentaire n’a été communiquée quant aux éventuelles suites judiciaires ou administratives. Le suivi du dossier dépendra donc des décisions prises par les structures spécialisées mentionnées.\n\nLe cas de Hamza illustre les enjeux de la représentation des jeunes dans les espaces institutionnels, un sujet qui pourrait être repris dans les débats électoraux à l’approche du vote présidentiel de 2027.",
+  "mots_cles": [
+    "Élysée",
+    "Hamza",
+    "stage",
+    "structures spécialisées",
+    "présidentielle 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-23T05:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palais_de_l%27%C3%89lys%C3%A9e_2019.jpg/1280px-Palais_de_l%27%C3%89lys%C3%A9e_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Leynadmar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_de_l%27%C3%89lys%C3%A9e_2019.jpg",
+    "legende": "​2019年9月28日举行希拉克纪念仪式中的爱丽舍宫正面",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais de l'Élysée 2019.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
