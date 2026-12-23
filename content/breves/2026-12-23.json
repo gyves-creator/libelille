@@ -491,5 +491,24 @@
     "titres_sources": [
       "Top 14 : le Stade Toulousain récupère François Cros avant le choc contre Toulon"
     ]
+  },
+  {
+    "titre": "Trevor Nyakane défie Antoine Dupont sur un podcast rugby",
+    "texte": "Lors d’un podcast consacré au rugby, le pilier sud-africain Trevor Nyakane aurait déclaré qu’Antoine Dupont doit d’abord remporter une Coupe du monde avant d’être considéré parmi les meilleurs joueurs. Il aurait ainsi refusé de le qualifier de meilleur de la décennie.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-23T17:33:36+00:00",
+    "titres_sources": [
+      "Rugby : «Dupont ? Il doit gagner une Coupe du monde avant de me parler», la provocation d’un joueur sud-africain",
+      "Rugby : le joueur sud-africain Trevor Nyakane tacle Antoine Dupont"
+    ]
+  },
+  {
+    "titre": "Paris lance un appel téléphonique aux seniors pour les fêtes",
+    "texte": "La mairie de Paris aurait contacté plus d’un millier de personnes âgées pendant la période des fêtes afin de vérifier qu’elles ne se sentent pas isolées. Ce dispositif, né lors de crises comme la canicule, serait en cours d’extension.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-23T17:33:36+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Tout va bien ?\" : La ville de Paris appelle les seniors pour s'assurer qu'ils ne se sentent pas seuls pendant les fêtes"
+    ]
   }
 ]
