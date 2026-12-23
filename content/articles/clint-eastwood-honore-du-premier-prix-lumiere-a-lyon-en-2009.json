@@ -1,0 +1,38 @@
+{
+  "slug": "clint-eastwood-honore-du-premier-prix-lumiere-a-lyon-en-2009",
+  "titre": "Clint Eastwood honoré du premier Prix Lumière à Lyon en 2009",
+  "chapeau": "En octobre 2009, le Festival Lumière de Lyon a décerné à Clint Eastwood son premier Prix Lumière, marquant l’inauguration de l’événement. La cérémonie s’est déroulée à la Halle Tony‑Garnier et a été suivie d’une réception à Gerland lors de l’ouverture d’un match de Ligue 1.",
+  "corps": "## Une première édition sous les projecteurs\nLe 16 octobre 2009, le Festival Lumière, créé par l’Institut Lumière pour célébrer le patrimoine cinématographique, a organisé sa toute première édition à Lyon. Au programme, la remise du Prix Lumière à l’acteur‑réalisateur américain Clint Eastwood, alors âgé de 79 ans. La remise a eu lieu dans la grande salle de la Halle Tony‑Garnier, où l’ensemble de l’équipe de l’Institut, dont les directeurs Bertrand Tavernier et Thierry Frémaux, a accueilli le cinéaste. Le public lyonnais, présent en nombre, a partagé ce moment de reconnaissance internationale, soulignant le rôle de la ville comme capitale du septième art.\n\n## Un hommage prolongé sur le terrain de football\nAprès la soirée cinématographique, l’honneur a été prolongé au stade Gerland, domicile de l’Olympique Lyonnais. Les joueurs et les supporters du club ont participé à une cérémonie d’ouverture du match de Ligue 1 qui s’est tenu les 16 et 17 octobre. Cette double mise en scène, à la fois culturelle et sportive, a permis à la ville de conjuguer ses deux grandes passions : le cinéma et le football. L’accueil de Clint Eastwood à Gerland a ainsi renforcé le lien entre le Festival Lumière et les habitants, qui ont pu le voir à la fois sur la scène de la Halle et dans les tribunes du stade.\n\n## Un événement qui a marqué les esprits\nCette première remise du Prix Lumière a laissé une empreinte durable dans la mémoire collective lyonnaise. Elle a démontré la capacité de la ville à accueillir des figures majeures du cinéma tout en mobilisant ses institutions sportives. Depuis, le Festival Lumière s’est imposé comme un rendez‑vous annuel incontournable, attirant chaque année des réalisateurs, acteurs et professionnels du septième art du monde entier. Le succès de l’édition 2009 a ainsi posé les bases d’une tradition qui continue de valoriser le patrimoine cinématographique tout en renforçant le rayonnement culturel de Lyon.\n\nPour toute information complémentaire sur les éditions futures du Festival Lumière, le site de l’Institut Lumière reste la référence officielle.",
+  "mots_cles": [
+    "Festival Lumière",
+    "Clint Eastwood",
+    "Lyon",
+    "cinéma",
+    "football"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-23T07:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Institut_Lumi%C3%A8re_Lyon.jpg/1280px-Institut_Lumi%C3%A8re_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matt Neale from UK",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_Lyon.jpg",
+    "legende": "Lumière Museum ( fr:Institut Lumière ), Lyon, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Institut Lumière Lyon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "En images. Il était une fois à Lyon : quand Clint Eastwood devint le premier Prix Lumière",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRUdUNnlXMmZwcG9qME9PWjJHbGR0SWFsX1A2VTB5U2FxNERoYUNIMExMNXJjN0ZiZXRycDNicXB2YUlVTElQMnplQlN5Znd3LURCV1VzblZ6WV9YT0lTUmlMN2dLWk9DdnNHWWhPbGU0ODNSVW9pVlNicWxNeGlHYlJ2eWFlY0R6UXV5anM0RnoxejFMN2REMW85QUx4WnlfMzRIaGNKanZwQXBnQXcwazNIWkI4azA2S0VoajhWMFk4MmY4MFVNbDZVRQ?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "En images. Il était une fois à Lyon : quand Clint Eastwood devint le premier Prix Lumière",
+      "url": "https://www.leprogres.fr/culture-loisirs/2026/12/23/clint-eastwood-a-lyon-quand-la-legende-du-cinema-devint-le-premier-prix-lumiere"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

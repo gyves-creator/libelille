@@ -1,0 +1,38 @@
+{
+  "slug": "un-lyceen-interpelle-apres-une-manifestation-non-autorisee-a-nice",
+  "titre": "Un lycéen interpellé après une manifestation non autorisée à Nice",
+  "chapeau": "Un élève du lycée USL 06 a été placé en garde à vue suite à un rassemblement non autorisé le 19 décembre à Nice. L’affaire a ensuite été classée sans suite pour infraction jugée insuffisamment caractérisée.",
+  "corps": "## Manifestation non autorisée et interpellation\nLe samedi 19 décembre, un rassemblement s’est tenu dans la ville de Nice sans autorisation préalable des autorités. À l’issue de cet événement, un lycéen inscrit à l’USL 06 a été interpellé par les forces de l’ordre. Selon les informations disponibles, il aurait passé près de vingt‑quatre heures en garde à vue, procédure qui peut durer jusqu’à quarante‑huit heures dans le cadre d’une enquête judiciaire.\n\n## Décision de classement sans suite\nAprès la phase de garde à vue, l’avocate du jeune a indiqué que la procédure avait été classée sans suite. La justification avancée serait que l’infraction reprochée n’était pas suffisamment caractérisée pour entraîner des poursuites. Aucun détail supplémentaire n’a été fourni sur la nature exacte des faits reprochés ni sur d’éventuelles sanctions administratives.\n\n## Contexte juridique et impact local\nEn France, toute manifestation doit être déclarée à la préfecture et obtenir une autorisation avant de pouvoir se dérouler. L’absence d’autorisation expose les organisateurs et les participants à des sanctions, pouvant aller de l’avertissement à des poursuites pénales. Dans le cas présent, aucune perturbation notable du trafic ou des services publics n’a été signalée, et les habitants de Nice n’ont pas été informés de restrictions de circulation ou de transports en commun liées à cet événement.\n\n## Informations pratiques pour les habitants\nLes résidents souhaitant obtenir davantage d’informations peuvent contacter le commissariat de police de Nice ou consulter le site officiel de la préfecture. En cas de besoin, le numéro d’urgence national (112) reste disponible pour signaler tout incident lié à des rassemblements non autorisés. Les autorités rappellent que toute manifestation doit être déclarée afin de garantir la sécurité des participants et le bon déroulement de la vie quotidienne dans la ville.",
+  "mots_cles": [
+    "manifestation",
+    "garde à vue",
+    "Nice",
+    "lycéen",
+    "classement sans suite"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-23T07:03:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_14.jpg/1280px-Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_H%C3%B4tel_Negresco_Ext%C3%A9rieur_14.jpg",
+    "legende": "Negresco Hotel, Nice, Department of Alpes-Maritimes, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice Hôtel Negresco Extérieur 14.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Interpellé après la manifestation non autorisée de samedi, un lycéen niçois passe 24 heures en garde à vue avant un classement sans suite",
+      "url": "https://www.nicematin.com/societe/social/interpelle-apres-la-manifestation-non-autorisee-de-samedi-un-lyceen-nicois-passe-24-heures-en-garde-a-vue-avant-un-classement-sans-suite-10778712"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Interpellé après la manifestation non autorisée de samedi, un lycéen niçois passe 24 heures en garde à vue avant un classement sans suite",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeVEtSnNTREZWcFpoclZxQWVGek40V3RYVHVVYXFoZjJyTTZQYktiMjM1MnBCNU9qQVcxNUh1VGlaTHNCV1JyR0VLTVRPOXVrTGVsVmhKaGIxeG5sU1JzRVRYMzUtM3BEZF9NR19oTFBuNGFWcnVZdHVfdno4aEFXVTdIMGVSaXR0d3lsekRWYzFBSVRROVVaVi1YUmdIMWlLN0RRZmZUUFczYms0VmM5V0FITjN3OWRDZ3NVQldKSllwNC1icGVIa3BfTmNyN29saUtBaHctNzd6anhGOGY0WjhpM3RVNXMxRWNGZ1Z0ZVZVdUh1NGZyMDR3SEctdnc1NWNRLXphSEFEak81MzhfUURpZlk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

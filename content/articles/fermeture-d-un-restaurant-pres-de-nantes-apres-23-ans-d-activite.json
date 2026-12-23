@@ -1,0 +1,38 @@
+{
+  "slug": "fermeture-d-un-restaurant-pres-de-nantes-apres-23-ans-d-activite",
+  "titre": "Fermeture d'un restaurant près de Nantes après 23 ans d'activité",
+  "chapeau": "Un restaurant situé à proximité de Nantes, tenu par des gérants passionnés, annonce sa fermeture après 23 ans d'existence. Les clients ont exprimé une vive émotion face à la fin de cet établissement local.",
+  "corps": "## Une ère qui s'achève\nAprès plus de deux décennies d'activité, les propriétaires d'un établissement de restauration proche de Nantes ont confirmé la cessation définitive de leur commerce. Les gérants, décrits comme passionnés par leurs clients, ont indiqué que la décision de mettre fin à l'aventure était prise, mettant ainsi un terme à une présence continue dans le paysage culinaire local.\n\n## Réactions des habitués\nLes habitués du lieu ont réagi avec émotion, certains exprimant leur tristesse et leurs souvenirs liés à l'établissement. Des témoignages recueillis montrent que le restaurant occupait une place particulière dans le quotidien de nombreux résidents, qui ont souligné la qualité du service et l'attachement à la convivialité qui caractérisait l'endroit.\n\n## Conséquences pour le quartier\nLa fermeture d'un commerce installé depuis 23 ans peut entraîner des répercussions sur le tissu économique du secteur. En l'absence d'information sur un éventuel repreneur ou sur la réaffectation du local, les autorités locales n'ont pas encore communiqué de mesures d'accompagnement. Les riverains devront donc s'adapter à la perte d'un point de restauration et à la possible modification de la fréquentation du voisinage.\n\n## Perspectives\nAucun détail n'a été fourni quant aux projets futurs pour le local. Les gérants n'ont pas annoncé de nouvelle activité, et aucune indication n'a été donnée sur la date exacte de la fermeture définitive. Les habitants sont invités à suivre les annonces éventuelles de la municipalité ou du service du commerce pour connaître les évolutions à venir.\n\nEn attendant, les clients restent encouragés à profiter des dernières semaines d'ouverture pour rendre hommage à l'établissement qui a marqué leurs souvenirs pendant plus de deux décennies.",
+  "mots_cles": [
+    "restaurant",
+    "fermeture",
+    "Nantes",
+    "commerce local",
+    "23 ans"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-23T07:04:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Nantes_-_cath%C3%A9drale_vue_du_ch%C3%A2teau.jpg/1280px-Nantes_-_cath%C3%A9drale_vue_du_ch%C3%A2teau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eusebius",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_cath%C3%A9drale_vue_du_ch%C3%A2teau.jpg",
+    "legende": "Cathédrale Saint-Pierre et Saint-Paul in Nantes , seen from Nantes castle .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nantes - cathédrale vue du château.jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "« Il y a des clients qui pleurent » : avec émotion, ces gérants passionnés ferment leur restaurant après 23 ans d’activités près de Nantes",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTkRqaGlLY0luU3k4ZmtCLXp5aUdqRldqbkVIcHdYWTAyYnBFQllUN3ZrLXlzZGMxVWZHX2xURU56VF9KOVBqSUpjTGdqcjE3SS1yNEJLV0h5OWRpRnVUMFF4blpCcFVIck9PaW5mTEJ4bHU2ZGV4M2dzdzBtaWt6bTlrUlNUSU4yNVpjWDAwWUloSm5nbWNoSDFuX3A2VTdVTnNjOFNxRDdvNWRHZkljTnNBS2FoQU5SNFB1OEFjdWxpeGdUX1c3YWx1QUxvUGFDcGhfQ3g0djNEV3pKdDNoSk5DcXpHZ0F2UDR2SkREcHgzOGVWeVBoLTBlV0VhdC1hNTFYMXdMMVdvaHZRbTYxNUFjcFh1N2RhVHBoQ0F3?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "« Il y a des clients qui pleurent » : avec émotion, ces gérants passionnés ferment leur restaurant après 23 ans d’activités près de Nantes",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNjQ2U04waUlkdy00c2dEQndGR21vYWxiOEVqNU9mdUxkYVBUS2VZby1URTdKd3d2NzYtNHJIWXlZNGo1bkhGSHpBZGJNcnhzRmhzcWFjVW1leS1td2REbXN1WGtGSUtFWk1COEhBNUlrNXFyeGhFWmJDN0dDREZ4d3VTVDJnSUFfTlkxY1BsTE5QWDZIMnlUbVNoZTNnQ1ZsNk5BVHJ1azRkc1NCd1lCM0hFTGFsalNoekpDM0xaWlFIUXBnVGNndUk1RHkya0hHdldhaWFaYlhpQ0piaS1PVVI1MmxWZkZKejRtVFBwU3hzVTRKQWtjcUhMcllqaFhMQVlZNGRtbTV1ZFRLaUFEejRmOWdrMklBTERrejV4cFQwM2tmQUt5cUR3V2pyY210Zk5YNDl4cUgxRzA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

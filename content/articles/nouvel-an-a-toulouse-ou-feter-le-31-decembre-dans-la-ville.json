@@ -1,0 +1,38 @@
+{
+  "slug": "nouvel-an-a-toulouse-ou-feter-le-31-decembre-dans-la-ville",
+  "titre": "Nouvel an à Toulouse : où fêter le 31 décembre dans la ville",
+  "chapeau": "Le 31 décembre, la ville de Toulouse propose une dizaine d’événements pour célébrer la Saint‑Sylvestre, du cabaret au concert techno. Parmi les lieux mis en avant, la Halle aux Grains et le hangar du Sing Sing offrent des programmes variés pour les habitants.",
+  "corps": "## Des animations pour tous les goûts\n\nToulouse se prépare à accueillir les noctambules et les familles avec une palette d’activités culturelles et festives. Les programmations couvrent le cabaret, le théâtre, le dîner dansant et les nuits électroniques, permettant à chacun de choisir le cadre qui correspond à ses envies. Deux sites emblématiques sont cités : la Halle aux Grains, réputée pour ses spectacles classiques et ses concerts, et le hangar du Sing Sing, qui accueille des soirées techno et des performances plus contemporaines. Les organisateurs invitent les participants à réserver leurs places à l’avance, les capacités étant limitées.\n\n## Conseils pratiques pour la soirée\n\nLes manifestations se déroulent dans différents quartiers de la ville, ce qui implique de planifier ses déplacements. Les autorités municipales recommandent de consulter les horaires des transports en commun, qui peuvent être modifiés le soir du réveillon. Les lignes de bus et de métro assurent un service renforcé jusqu’à tard dans la nuit, mais il est conseillé de vérifier les éventuelles déviations sur le site officiel de la ville. Les visiteurs sont également invités à se munir d’une pièce d’identité et d’un moyen de paiement pour les éventuels contrôles de sécurité à l’entrée des sites.\n\n## Informations complémentaires\n\nPour connaître le programme complet, les tarifs éventuels et les modalités de réservation, les habitants peuvent se rendre sur le portail municipal dédié aux événements de la Saint‑Sylvestre. En cas de besoin d’assistance ou de renseignements de dernière minute, le service d’information de la mairie est joignable au numéro unique de la ville. Les organisateurs insistent sur le respect des consignes sanitaires en vigueur, même si aucune restriction particulière n’est annoncée pour cette soirée.\n\nEn résumé, la ville de Toulouse propose une offre diversifiée pour le réveillon du 31 décembre, avec des lieux phares comme la Halle aux Grains et le hangar du Sing Sing, tout en rappelant aux participants de se tenir informés des éventuels ajustements de transport et de réserver leurs places à l’avance.",
+  "mots_cles": [
+    "Nouvel an",
+    "Toulouse",
+    "Saint‑Sylvestre",
+    "Halle aux Grains",
+    "Sing Sing"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-23T07:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Halle_aux_grains_Toulouse.jpg/1280px-Halle_aux_grains_Toulouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Halle_aux_grains_Toulouse.jpg",
+    "legende": "La Halle au grains , concert hall in Toulouse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Halle aux grains Toulouse.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Où fêter le Nouvel an à Toulouse ? Cabaret, théâtre, dîner dansant, nuit techno... Voici nos dix idées pour un réveillon réussi",
+      "url": "https://www.ladepeche.fr/2026/12/23/ou-feter-la-saint-sylvestre-a-toulouse-cabaret-theatre-diner-dansant-nuit-techno-voici-nos-dix-idees-pour-un-reveillon-reussi-13706941.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Où fêter la Saint-Sylvestre à Toulouse ? Cabaret, théâtre, dîner dansant, nuit techno... Voici nos dix idées pour un réveillon réussi",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRnBCa3MtV3V6bG1JTHRhZDhzV2JaN1ZHUVgtRTJEMW1XTWhHR3g3Q2xnZEtUMThWQUNHYXBTNGJTQU5TV1FWc1VXOS1yYzdaRHZ2NUZLZVA1TTl2bkdpd3hUYzVnMVJWS1AwS1RfSnl0QUI2cEVYeG1CV3ViX3Noai1ER1ZGZ3ZqUGtxQlpCUF9EcWpudXdEOGZJMjBvQUFGOHdYMGxTNTJDOWtfdERtNXA0Mk5yLXZYSERtX19JczN1VkRjRGxGdzdKYXpZeFo2MXNsdDRLdUFYdnozb2l1X3dEbHNWOUxaRFhCY2IwamIwX25pcGFvLUxiMV84QnZHZ0x3dQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

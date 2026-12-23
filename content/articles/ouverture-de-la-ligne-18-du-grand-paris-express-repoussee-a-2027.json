@@ -1,0 +1,38 @@
+{
+  "slug": "ouverture-de-la-ligne-18-du-grand-paris-express-repoussee-a-2027",
+  "titre": "Ouverture de la ligne 18 du Grand Paris Express repoussée à 2027",
+  "chapeau": "L'ouverture de la future ligne 18 du Grand Paris Express a été repoussée au premier trimestre 2027. Cette décision modifie les prévisions de mise en service pour les habitants de la région parisienne.",
+  "corps": "## Report du calendrier\nLes autorités chargées du Grand Paris Express ont indiqué que le lancement de la ligne 18, initialement prévu pour 2026, ne pourra intervenir qu'au cours du premier trimestre 2027. Aucun détail supplémentaire n'a été communiqué sur les raisons de ce décalage, mais la nouvelle date constitue désormais le repère officiel pour les prochains mois.\n\n## Conséquences pour les usagers\nCe report signifie que les résidents des quartiers concernés devront attendre plus longtemps avant de pouvoir bénéficier du nouveau service de transport. La ligne 18, qui doit relier plusieurs communes du Grand Paris, était attendue comme un complément majeur aux lignes existantes, facilitant les déplacements vers les zones périphériques. En l'absence de mise en service, les flux de trafic resteront inchangés et les projets de mobilité associés devront être réévalués.\n\n## Suivi et informations pratiques\nLes usagers sont invités à consulter régulièrement le site officiel du Grand Paris Express pour obtenir les dernières mises à jour concernant le chantier et les éventuelles déviations temporaires. En cas de besoin d'information complémentaire, le service d'accueil de la direction du Grand Paris Express reste joignable via les coordonnées indiquées sur le portail en ligne.\n\nLe report de la ligne 18 s'inscrit dans le cadre plus large du programme d'extension du réseau métropolitain, dont l'objectif reste de renforcer la connectivité de l'agglomération parisienne. Les travaux se poursuivent conformément au planning révisé, et les autorités réaffirment leur engagement à livrer le projet dans les nouveaux délais annoncés.",
+  "mots_cles": [
+    "Grand Paris Express",
+    "ligne 18",
+    "transport public",
+    "Paris",
+    "report"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-23T07:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%28Barcelona%29_A_Paris_Street_%28Winter_Sunshine%29_by_Mari%C3%A0_Pidelaserra_in_MNAC.jpg/1280px-%28Barcelona%29_A_Paris_Street_%28Winter_Sunshine%29_by_Mari%C3%A0_Pidelaserra_in_MNAC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_A_Paris_Street_(Winter_Sunshine)_by_Mari%C3%A0_Pidelaserra_in_MNAC.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:(Barcelona) A Paris Street (Winter Sunshine) by Marià Pidelaserra in MNAC.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "Grand Paris Express : la ligne 18 n’ouvrira finalement qu’en 2027",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEt5SHJuaVNlMVFlWUEybHQ3dno1S0lKUEJwUTJ6V0k1N0tReFBabnV6MmZjaS0tUWw3S21YbDFHTUU0anBoQm1WNG1jQ3RYZUpXVlVkU3ZEcG9KNUZMT2hSR3EzV3R1bUw3Sk8yNlZNZTJNQ0RWX0JOb3hMckN4VGVmMm56dw?oc=5"
+    },
+    {
+      "media": "Europe 1",
+      "titre": "Grand Paris Express : le démarrage de la ligne 18 désormais espéré au premier trimestre 2027",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2lYOXFLVERENVZYR2V1V2c3dHdRZGhJcVc0eVBncmhBbUsySDNMb0RQRk45MGcxWldoTlpHSlZTVFFyTGhfbVBRaWVES2hzQnR0ck5pZ2N0eHJ2MDNOV3B3ZDVzNWItZDc3TDdPNTdTSktpODE0S0lDZlEzczhZTDVCYmhYS013eUpmQUxzczE2X25RaUVoSnNUWGxWTjNmVnBXeGU3N0l1aTFCcXBzYUpPek1vdzl1OTV1b0lFUlZlVzZ2ekJ3NQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

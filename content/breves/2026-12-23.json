@@ -70,5 +70,23 @@
     "titres_sources": [
       "En retard pour Noël ? Voici 5 idées de cadeaux qui n’ont pas besoin d’être livrées"
     ]
+  },
+  {
+    "titre": "Clint Eastwood, icône du cinéma, décède à 96 ans",
+    "texte": "Clint Eastwood serait décédé le mardi 22 décembre, à l’âge de 96 ans, selon une agente de la famille. L’acteur et réalisateur était reconnu pour ses rôles de cow‑boy, flic ou vieillard cynique.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T07:05:02+00:00",
+    "titres_sources": [
+      "Clint Eastwood, légende du cinéma, est mort à 96 ans"
+    ]
+  },
+  {
+    "titre": "Guides pour aborder la présidentielle en famille à Noël",
+    "texte": "Deux ouvrages seraient présentés comme des guides de survie pour discuter de la présidentielle, de l’écologie ou de l’écriture inclusive autour du repas de Noël, afin d’éviter les conflits avant la bûche.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-23T07:05:02+00:00",
+    "titres_sources": [
+      "Guides de survie pour Noël : comment parler en famille des enjeux de la présidentielle sans s’étriper avant la bûche"
+    ]
   }
 ]

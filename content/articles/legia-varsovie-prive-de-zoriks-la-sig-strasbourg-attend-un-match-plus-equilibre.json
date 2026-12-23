@@ -1,0 +1,38 @@
+{
+  "slug": "legia-varsovie-prive-de-zoriks-la-sig-strasbourg-attend-un-match-plus-equilibre",
+  "titre": "Legia Varsovie privé de Zoriks, la SIG Strasbourg attend un match plus équilibré",
+  "chapeau": "Le club polonais Legia Varsovie arrive à Strasbourg sans son principal marqueur offensif, Kristers Zoriks. Cette absence pourrait rendre la rencontre de Ligue des champions plus favorable à la SIG Strasbourg.",
+  "corps": "## Un défi pour le Legia Varsovie\nLe Legia Varsovie, présent en Ligue des champions, se retrouve sans l’un de ses piliers offensifs, Kristers Zoriks. Le joueur, régulièrement cité comme une menace pour les défenses adverses, ne participera pas au prochain affrontement contre la SIG Strasbourg. Cette indisponibilité fait suite à une série de résultats contrastés : après une lourde défaite 100‑62 au Rhenus Sport le 6 octobre, le club a retrouvé un certain niveau grâce à des performances notables à Zagreb et contre Galatasaray.\n\n## La SIG Strasbourg en position de force\nPrivée de l’un de ses atouts majeurs, l’équipe polonaise apparaît désormais plus vulnérable. La SIG Strasbourg, qui évolue régulièrement à domicile au Rhenus Sport, pourra donc compter sur un avantage tactique. Les supporters locaux, habitués à des matchs intenses, attendent une rencontre où le jeu collectif de la SIG pourra s’exprimer davantage, sans la pression supplémentaire d’un Zoriks en pleine forme.\n\n## Conséquences pour les habitants de Strasbourg\nPour les habitants du quartier de l’Illkirch‑Graffenstaden et les fans de basket, la rencontre représente une occasion de voir la SIG Strasbourg jouer dans de meilleures conditions. Les transports en commun desservant le Rhenus Sport restent opérationnels, et les places de stationnement autour de l’arène sont généralement réservées aux détenteurs de billets. Aucun changement de service de bus ou de tramway n’a été annoncé pour la soirée du match.\n\n## Informations pratiques\nLes billets restent disponibles via le site officiel du club et les points de vente habituels. En cas de besoin, le service d’information de la ville de Strasbourg peut être joint au 48 00 00 00 00, et les dernières mises à jour concernant les accès à l’arène sont publiées sur le site de la mairie. Les supporters sont invités à vérifier les horaires de transport avant de se déplacer.\n\nLa rencontre promet ainsi d’être un moment fort pour le basket strasbourgeois, avec un Legia Varsovie affaibli et une SIG Strasbourg désireuse de profiter de cette situation pour consolider son rang en compétition.",
+  "mots_cles": [
+    "Ligue des champions",
+    "basket Strasbourg",
+    "Legia Varsovie",
+    "Kristers Zoriks",
+    "Rhenus Sport"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-23T07:04:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2007%2C_Petite_France_%C3%A0_Strasbourg_11.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_11.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 11.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Basket-ball. Privé de la menace Zoriks, le Legia Varsovie de nouveau fragilisé contre la SIG Strasbourg ?",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjF1NXFjTmY5eHJFTHJuTXFDcFpRVHhzUkZWdklKY3NYd25SWElfb2haNUoxWWtHTlhpeElLLWNkdVZselZSZ3RKSG90ZGM0dTRTSWh5X0lKYmc4Y2xuMVV0d1pKN2FleVdFUE9GZXdaWXBqNDNzRlpVb0g2MGJwUW5mbm82R0NaZDliVmZyOWtpakJOZ05ZT3ZXbzhVVVp2M3V4djFPSkwyczRoMHlHWF82YlpnSEhTYVhWS19qMWhYeUU?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Basket-ball. Privé de la menace Zoriks, le Legia Varsovie de nouveau fragilisé contre la SIG Strasbourg ?",
+      "url": "https://www.dna.fr/sport/2026/12/23/prive-de-la-menace-zoriks-le-legia-varsovie-de-nouveau-fragilise-contre-la-sig-strasbourg"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

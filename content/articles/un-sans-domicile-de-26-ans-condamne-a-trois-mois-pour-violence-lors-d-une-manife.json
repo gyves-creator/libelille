@@ -1,0 +1,43 @@
+{
+  "slug": "un-sans-domicile-de-26-ans-condamne-a-trois-mois-pour-violence-lors-d-une-manife",
+  "titre": "Un sans‑domicile de 26 ans condamné à trois mois pour violence lors d'une manifestation à Montpellier",
+  "chapeau": "Un homme de 26 ans, sans domicile fixe, a été condamné à trois mois de prison ferme après avoir jeté une bouteille en verre sur un commissaire lors de la neuvième action de la mobilisation contre la vie chère à Montpellier le 12 décembre. La décision de justice intervient alors que les autorités locales appellent au respect de l’ordre public pendant les manifestations en cours.",
+  "corps": "## Déroulement des faits\nLe samedi 12 décembre, la ville de Montpellier a été le théâtre de la neuvième étape d’une série de mobilisations contre la hausse du coût de la vie. Au cours de cette manifestation, un homme de 26 ans, identifié comme étant sans domicile fixe, a été interpellé après avoir lancé une bouteille en verre sur un commissaire de police présent sur les lieux. L’incident a été constaté par les forces de l’ordre, qui ont procédé à son arrestation sur place.\n\n## Décision judiciaire\nLe prévenu a comparu devant le tribunal compétent, où il a été reconnu coupable d’atteinte à une personne exerçant une fonction publique. La juridiction a prononcé une peine de trois mois de prison ferme, sans mention de sursis ni de mesures alternatives. Aucun autre détail n’a été communiqué concernant d’éventuelles amendes ou obligations complémentaires.\n\n## Contexte des protestations\nLes manifestations contre la vie chère, qui se succèdent depuis plusieurs mois, rassemblent des habitants de divers milieux, dont des personnes en situation de précarité. Elles visent à dénoncer la hausse des prix des produits de première nécessité et à réclamer des mesures de soutien économique. Les autorités municipales et la police ont rappelé la nécessité de maintenir le calme et le respect des lois, tout en reconnaissant le droit de manifester.\n\n## Impact pour les habitants\nCette condamnation souligne la sévérité avec laquelle les actes de violence lors des rassemblements sont traités. Les habitants de Montpellier sont invités à suivre les consignes de sécurité émises par la police, notamment en évitant les zones de tension lors des prochaines étapes de la mobilisation. En cas de besoin, le numéro d’urgence de la police locale (17) reste disponible, et les informations sur les itinéraires de déviation ou les restrictions de circulation sont publiées sur le site officiel de la mairie.",
+  "mots_cles": [
+    "Montpellier",
+    "manifestation",
+    "vie chère",
+    "condamnation",
+    "ordre public"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-23T07:04:39+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Montpellier_-_Altstadt._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Jola Sik",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Altstadt._-_panoramio.jpg",
+    "legende": "Montpellier - Altstadt.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - Altstadt. - panoramio.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGd3aU5RdHU1clF2elVoUmdkeTlwdnVvQlpvbHVxcm9wMWx6SUF3RUpmSEdEZEhBbExCdm42WFdMbS1qTVM3R1hIX1lXeS15LTdlclZrUG02MldOMmxwdVdvSnQ0RWxDUW51a1VvTHk1S1YxZGhuVXFESmM1S1lVY29kVEZQb0dtMUZtbm9PdE00SlJMOGhUWjVjbldZc0E?oc=5"
+    },
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme",
+      "url": "https://www.midilibre.fr/2026/12/23/interpelle-lors-dune-manifestation-contre-la-vie-chere-un-sans-domicile-fixe-montpellierain-ecope-de-trois-mois-de-prison-ferme-13716017.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNci1lSWRfVWliN2QweEQ3bENaS1I2d2dTVHl5cUhUeGRHbnhVSGVZR2NlWVRVaHpjMFVTa2M0SGpwb2Z3TUZMY0ZrOE9ySG1LaHVXU3NzUG5tT0tQcUpXYVBwaXUyMmVYUmVTdWtzSmduMGFoRGJjY3FhQ0pPM0NSWWo1Xy1YY2RPVkVqaF8xUi1XSlh3Vkt0YTY2MGNQNDVmRVFhU1BVYjRxVGhrYWY4TURlMkdSWGpBYWk4VGsyaUM2VTAyOFpYT0hQNDBTTnFsR2tld0swWXJXYmRHMDV2TEZzNE5xUVpzRk5wOWZmeXZQbzViZ29jU05odjZZdDB2V1Q5eFFVcw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
