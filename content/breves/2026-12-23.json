@@ -510,5 +510,24 @@
     "titres_sources": [
       "REPORTAGE. \"Tout va bien ?\" : La ville de Paris appelle les seniors pour s'assurer qu'ils ne se sentent pas seuls pendant les fêtes"
     ]
+  },
+  {
+    "titre": "Coulée de boue meurtrière à San Gaban, au moins 31 morts",
+    "texte": "Une coulée de boue provoquée par les pluies d'El Niño a fait au moins 31 morts et 120 blessés, un premier décompte évoquant 34 décès, dans la région de San Gaban, sud‑est du Pérou. Les opérations de recherche, de sauvetage et d’évacuation se poursuivent mercredi.",
+    "rubrique": "international",
+    "publie_le": "2026-12-23T18:03:36+00:00",
+    "titres_sources": [
+      "Au Pérou, au moins 34 morts, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+      "Une nouvelle coulée de boue meurtrière au Pérou, conséquence d'El Niño"
+    ]
+  },
+  {
+    "titre": "Élections de la fonction publique : la CGT conserve la première place",
+    "texte": "Les scrutins tenus du 3 au 10 décembre ont révélé que la hiérarchie syndicale reste inchangée, la CGT se maintenant en tête. Ce résultat s’accompagne d’une forte colère exprimée par les participants malgré la hausse de la participation.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-23T18:03:36+00:00",
+    "titres_sources": [
+      "Elections dans la fonction publique : derrière le regain de participation, une très forte colère"
+    ]
   }
 ]
