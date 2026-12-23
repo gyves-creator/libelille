@@ -675,5 +675,23 @@
     "titres_sources": [
       "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football"
     ]
+  },
+  {
+    "titre": "Toll cost dissuade la plupart des usagers de l'A69",
+    "texte": "Depuis son ouverture le 6 novembre, l'autoroute A69 reliant Toulouse à Castres sépare les automobilistes. Si certains apprécient le gain de temps, la majorité estime le péage excessif et préfère les routes nationales et départementales.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T21:33:34+00:00",
+    "titres_sources": [
+      "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?"
+    ]
+  },
+  {
+    "titre": "Stellantis voit son action chuter de 89 % et arrête des sites",
+    "texte": "L'action de Stellantis a perdu 89 % en plus de deux ans, tandis que plusieurs usines sont à l’arrêt et le chômage partiel s’étend. Les syndicats redoutent les conséquences d’un éventuel partenariat avec le constructeur chinois Dongfeng.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T21:33:34+00:00",
+    "titres_sources": [
+      "Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?"
+    ]
   }
 ]
