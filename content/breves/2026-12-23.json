@@ -360,5 +360,23 @@
     "titres_sources": [
       "REPORTAGE. \"Qu'est-ce qui vous fait dire que le nougat est fabriqué à Montélimar ?\" : sur les marchés de Noël, la répression des fraudes traque les arnaques"
     ]
+  },
+  {
+    "titre": "Entrée en vigueur de la garantie émeutes prévue en 2027",
+    "texte": "Le dispositif, une contribution prélevée sur les assurances, devrait être appliqué à partir du 1er janvier 2027. Il viserait à alimenter un fonds destiné à couvrir les risques d’émeutes, alors que les collectivités peinent à s’assurer.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-23T14:03:38+00:00",
+    "titres_sources": [
+      "La «garantie émeutes», une contribution prélevée sur les assurances, entrera bien en vigueur le 1er janvier 2027"
+    ]
+  },
+  {
+    "titre": "Le traîneau du Père Noël suivi en temps réel sur Flightradar24",
+    "texte": "Le site Flightradar24 indique que le traîneau, identifié R3DN053, serait apparu sur la carte le mercredi 23 décembre. Les internautes pourraient ainsi suivre gratuitement sa tournée mondiale de distribution de cadeaux.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-23T14:03:38+00:00",
+    "titres_sources": [
+      "Ça y est, le père Noël commence sa tournée : voici comment suivre son traîneau en temps réel sur Flightradar24, le site qui traque les avions du monde entier"
+    ]
   }
 ]
