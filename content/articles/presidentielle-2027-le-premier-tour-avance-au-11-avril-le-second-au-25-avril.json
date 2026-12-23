@@ -1,0 +1,43 @@
+{
+  "slug": "presidentielle-2027-le-premier-tour-avance-au-11-avril-le-second-au-25-avril",
+  "titre": "Présidentielle 2027 : le premier tour avancé au 11 avril, le second au 25 avril",
+  "chapeau": "L'Élysée a annoncé le 23 décembre 2026 que les deux tours de l'élection présidentielle seront organisés les 11 et 25 avril 2027, soit une semaine avant les dates initialement prévues. Cette décision répond aux demandes de la plupart des partis politiques qui souhaitaient éviter un second tour le lendemain du 1er mai.",
+  "corps": "## Nouvelles dates fixées par l'exécutif\nLe 23 décembre 2026, le président de la République a communiqué que le premier tour de la présidentielle se tiendra le 11 avril 2027 et que le second tour suivra le 25 avril 2027. Ces échéances remplacent les dates provisoires du 18 avril et du 2 mai, qui avaient été envisagées quelques semaines auparavant. Le calendrier ainsi avancé place les scrutins une semaine plus tôt, afin de ne pas coïncider avec les manifestations traditionnelles du 1er mai.\n\n## Motifs et contestations\nLes propositions de report avaient suscité des réactions divergentes au sein de l'arène politique. Une large majorité des responsables de partis a exprimé son opposition aux dates du 18 avril et du 2 mai, invoquant le risque d'un second tour immédiatement après les mobilisations du 1er mai. Les candidats à la présidence, à l'exception de Jean‑Luc Mélenchon, ont également plaidé pour un déplacement du calendrier afin d'éviter cette situation. Les nouvelles échéances coïncident toutefois avec les vacances scolaires des trois zones, qui s'étendent du 3 avril au 2 mai, un point soulevé par certains observateurs.\n\n## Processus décisionnel\nAprès plusieurs semaines de discussions entre l'exécutif et les représentants des partis, l'administration a finalement donné suite aux revendications exprimées. Le communiqué officiel indique que le changement de dates a été effectué pour garantir le bon déroulement du scrutin et préserver la visibilité des manifestations du 1er mai. Aucun autre motif n'a été précisé dans les annonces publiques.\n\n## Contexte institutionnel\nEn France, l'élection présidentielle se déroule en deux tours distincts, le second n'ayant lieu que si aucun candidat n'obtient la majorité absolue au premier tour. Les dates sont fixées par le gouvernement sur proposition du ministre de l'Intérieur, après consultation des autorités électorales. Les électeurs inscrits sur les listes électorales pourront voter aux deux tours aux mêmes bureaux, conformément aux procédures en vigueur. Pour les modalités d'inscription et les informations pratiques, les citoyens sont invités à consulter le site officiel service‑public.gouv.fr.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "dates avancées",
+    "Élysée",
+    "premier tour",
+    "second tour"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-23T16:04:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Biblioth%C3%A8que_du_palais_de_l%27%C3%89lys%C3%A9e.jpg/1280px-Biblioth%C3%A8que_du_palais_de_l%27%C3%89lys%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tangopaso",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_du_palais_de_l%27%C3%89lys%C3%A9e.jpg",
+    "legende": "Library of the Palais de l'Élysée (Paris, France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bibliothèque du palais de l'Élysée.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+      "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
