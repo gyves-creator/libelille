@@ -142,5 +142,25 @@
     "titres_sources": [
       "Cyclisme : victime d'une cyberattaque, la fédération japonaise de keirin annule ses épreuves"
     ]
+  },
+  {
+    "titre": "Megaspeed inculpée à Singapour pour détournement de puces Nvidia",
+    "texte": "Les autorités de Singapour devraient bientôt inculper la société Megaspeed pour détournement de puces Nvidia destinées à la Chine, en violation des contrôles américains à l’exportation de semi‑conducteurs avancés. L’entreprise encourt deux chefs d’accusation, dont un en corruption et d’autres infractions graves.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T09:03:53+00:00",
+    "titres_sources": [
+      "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
+      "La société Megaspeed va être inculpée à Singapour pour détournement de puces Nvidia"
+    ]
+  },
+  {
+    "titre": "Trêve observée entre Russie et Ukraine, mais la méfiance persiste",
+    "texte": "Les autorités russes ont affirmé leur confiance dans le respect de la trêve qui a débuté la nuit de mercredi à jeudi, aucune frappe n’ayant été signalée en Ukraine. Malgré cela, les habitants restent méfiants, redoutant une reprise des bombardements.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T09:03:53+00:00",
+    "titres_sources": [
+      "Les autorités russes rappellent leur \"confiance\" dans le respect de la trêve avec l'Ukraine, qui a commencé cette nuit",
+      "En Ukraine, malgré la nuit calme, les doutes persistent sur le respect de la trêve"
+    ]
   }
 ]

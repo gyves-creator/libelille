@@ -1,0 +1,38 @@
+{
+  "slug": "mise-a-jour-de-noel-pour-le-jeu-lyonnais-pardon-my-french-toast",
+  "titre": "Mise à jour de Noël pour le jeu lyonnais « Pardon my french toast »",
+  "chapeau": "Le jeu vidéo « Pardon my french toast », développé à Lyon, est disponible sur PC et Nintendo Switch depuis la fin octobre. Une mise à jour spéciale fêtes de fin d’année vient d’être déployée à l’approche de Noël.",
+  "corps": "## Un jeu local accessible sur les principales plateformes\nDepuis la fin du mois d’octobre, les habitants de la métropole de Lyon peuvent télécharger « Pardon my french toast » sur ordinateur ou console Nintendo Switch. Le titre, issu d’un projet de jeu de plateau, a été conçu par le duo lyonnais du studio ReRolled. Il se présente comme une aventure ludique où les joueurs contrôlent une petite tranche de pain de mie à travers différents niveaux.\n\n## Une mise à jour festive pour la période de Noël\nÀ l’approche des fêtes, une mise à jour a été ajoutée, introduisant un décor et des défis inspirés de la période de Noël. Cette extension vise à offrir aux joueurs une expérience thématique, avec de nouveaux éléments visuels et des mécaniques de jeu adaptées à l’esprit des célébrations de fin d’année.\n\n## Impact pour les joueurs lyonnais\nCette actualisation ne modifie pas les conditions d’accès au jeu ; il reste téléchargeable gratuitement ou en version payante selon les plateformes habituelles. Aucun changement n’est prévu au niveau des services municipaux, des transports ou de la voirie. Les joueurs de la région peuvent ainsi profiter de la nouveauté sans contrainte supplémentaire.\n\n## Informations pratiques\nLe jeu reste disponible sur les boutiques en ligne habituelles pour PC et Nintendo Switch. Pour toute question technique ou information relative à la mise à jour, les utilisateurs peuvent consulter le site officiel du studio ReRolled ou la page du jeu sur les stores numériques. Aucun numéro d’assistance spécifique n’est indiqué dans les communications disponibles.",
+  "mots_cles": [
+    "jeu vidéo",
+    "Lyon",
+    "Pardon my french toast",
+    "Nintendo Switch",
+    "mise à jour"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-24T09:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Plan_de_distribution_de_la_presqu%27%C3%AEle_Perrache_1828.jpg/1280px-Plan_de_distribution_de_la_presqu%27%C3%AEle_Perrache_1828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Plan_de_distribution_de_la_presqu%27%C3%AEle_Perrache_1828.jpg",
+    "legende": "\"Plan de distribution de la presqu'île Perrache.\" Lithographie Brunet à Lyon. 1 f. pap. 0,548 x 0,257 1/5.000 Plan muet depuis le cours du Midi à la pointe du confluent. Indication des tènements distr",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Plan de distribution de la presqu'île Perrache 1828.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Métropole de Lyon. Les aventures de la petite tranche de pain de mie, un jeu vidéo lyonnais à déguster",
+      "url": "https://www.leprogres.fr/culture-loisirs/2026/12/24/les-aventures-de-la-petite-tranche-de-pain-de-mie-un-jeu-video-lyonnais-a-deguster"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. Les aventures de la petite tranche de pain de mie, un jeu vidéo lyonnais à déguster",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnFiTmtDY2NFNmcwUjZxbEFOXzl0UmE2NUhhMjZsdUluUGJyLWZCR2lKRVUwMURQQzFWQ0U3d3VQSWRaLUVhSjhyemVYLWZGVWhzTkhjQkdLaVpwRUpKbkxrLUhIY2pXS3VNeUxLallQVV9VZHVSX3RVdzYxTnRINE8tUnRuRG1Tbkh5dHlJWTVITHVXdWtNTkNEcHlLVUhveklVNFlOb1E5NE1UX0NOVXl3NEdrN2tFVnA3OWdmVU5XTUI1TzhUenpLOWx2aGM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
