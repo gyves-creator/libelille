@@ -674,5 +674,23 @@
     "titres_sources": [
       "Le site français de paiement des amendes piraté : quelles sont les données dérobées par les hackers ?"
     ]
+  },
+  {
+    "titre": "Suspension du paiement en ligne des contraventions pour suspicion de cyberattaque",
+    "texte": "Les autorités ont suspendu le paiement en ligne des contraventions à titre conservatoire, invoquant une suspicion de cyberattaque visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T21:33:38+00:00",
+    "titres_sources": [
+      "Suspicion de cyberattaque du système de traitement des contraventions : le paiement en ligne des contraventions suspendu \"à titre conservatoire\""
+    ]
+  },
+  {
+    "titre": "Le Porge : Noël difficile après l’incendie dévastateur",
+    "texte": "Les habitants du Porge, en Gironde, ont vu leurs maisons détruites par l’incendie majeur de cet été. Une solidarité locale tente de leur redonner le sourire, certains passant les fêtes dans des mobil-homes.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T21:33:38+00:00",
+    "titres_sources": [
+      "\"J'ai hâte d'être l'année prochaine\" : au Porge, un réveillon au goût amer pour les sinistrés"
+    ]
   }
 ]
