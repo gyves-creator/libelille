@@ -52,5 +52,23 @@
     "titres_sources": [
       "Jake Paul - Cédric Doumbé : Sur quelle chaîne et à quelle heure voir le combat en direct ?"
     ]
+  },
+  {
+    "titre": "Dernière vague de courses de Noël dans les magasins",
+    "texte": "Jeudi, les magasins restent bondés alors que de nombreux consommateurs profitent des dernières heures pour acheter leurs cadeaux de Noël. Certains ont déjà finalisé leurs achats depuis plusieurs jours, tandis que d’autres peinent encore à éviter la cohue.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T06:33:35+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Tous les ans je me dis que l'année prochaine je commence en septembre\" : dernière ligne droite pour trouver les cadeaux de Noël"
+    ]
+  },
+  {
+    "titre": "Noël des chrétiens syriens marqué par la peur",
+    "texte": "Il semblerait que les chrétiens en Syrie célèbrent Noël sous la menace d’attaques, la communauté étant visée de plus en plus ces dernières semaines. Cette recrudescence de violences survient deux ans après l’arrivée au pouvoir du groupe islamiste HTC.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T06:33:35+00:00",
+    "titres_sources": [
+      "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur"
+    ]
   }
 ]
