@@ -1,0 +1,32 @@
+{
+  "slug": "depression-tropicale-zita-vents-violents-et-restrictions-maritimes-prolongees-en",
+  "titre": "Dépression tropicale Zita : vents violents et restrictions maritimes prolongées en Polynésie",
+  "chapeau": "Une dépression nommée Zita devrait atteindre son intensité maximale jeudi soir dans le Pacifique sud, avec des rafales pouvant dépasser 150 km/h. Les autorités ont prolongé les restrictions de navigation autour des atolls les plus exposés.",
+  "corps": "## Conditions météorologiques attendues\r\nLa dépression Zita, classée comme système tropical, progresse vers le centre du Pacifique sud et devrait culminer jeudi soir, ce qui correspond à vendredi en journée pour la métropole. Les prévisions indiquent des vents soutenus pouvant atteindre 150 kilomètres à l'heure sur plusieurs atolls de la Polynésie française. Ces valeurs placent le phénomène dans la catégorie des vents violents, capables de provoquer des dommages matériels, notamment aux toitures, aux panneaux solaires et aux installations côtières.\r\n\r\n## Mesures de sécurité et restrictions maritimes\r\nFace à l'ampleur du risque, les autorités locales ont décidé de prolonger les restrictions maritimes déjà en place. Les interdictions concernent les traversées de petites embarcations et les activités de pêche dans les zones les plus exposées, afin de prévenir les accidents liés aux conditions de mer très agitées. Les pêcheurs et les opérateurs touristiques sont invités à respecter ces consignes et à suivre les bulletins d'alerte diffusés par les services de prévision météorologique.\r\n\r\n## Impacts potentiels sur les populations\r\nLes vents de plus de 150 km/h peuvent entraîner des coupures d'électricité, des inondations localisées et la dérivation de débris. Les services de secours se tiennent en alerte et les centres d'hébergement d'urgence restent prêts à accueillir les habitants des zones les plus vulnérables. Les habitants sont encouragés à sécuriser leurs biens, à stocker de l'eau potable et à se tenir informés via les canaux officiels.\r\n\r\n## Contexte climatologique\r\nLes dépressions tropicales sont des phénomènes fréquents dans le bassin du Pacifique sud pendant la saison chaude. Elles se caractérisent par une basse pression centrale et des vents intenses, mais ne dépassent pas les critères d'un cyclone. La surveillance de ces systèmes repose sur des satellites météorologiques et des modèles de prévision qui permettent d'anticiper leur trajectoire et leur intensité. La prolongation des restrictions maritimes reflète la politique de prévention adoptée depuis plusieurs années pour limiter les pertes humaines et matérielles lors de tels événements.\r\n\r\nLes autorités continueront de mettre à jour les consignes de sécurité en fonction de l'évolution de la dépression Zita, et les populations sont invitées à rester vigilantes jusqu'à la dissipation du phénomène.",
+  "mots_cles": [
+    "dépression Zita",
+    "vent 150 km/h",
+    "restrictions maritimes",
+    "Polynésie française"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-24T10:03:50+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Hon._Toma%C3%AFno_Ndam_Njoya_au_Perchoir_Assembl%C3%A9e_Nationale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Amirahsakhina",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Hon._Toma%C3%AFno_Ndam_Njoya_au_Perchoir_Assembl%C3%A9e_Nationale.jpg",
+    "legende": "Hémicycle Assemblée Nationale Cameroun",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hon. Tomaïno Ndam Njoya au Perchoir Assemblée Nationale.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En Polynésie, la dépression Zita attendue pour jeudi soir, les restrictions maritimes prolongées",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

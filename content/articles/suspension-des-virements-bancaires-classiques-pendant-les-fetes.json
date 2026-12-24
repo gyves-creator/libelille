@@ -1,0 +1,38 @@
+{
+  "slug": "suspension-des-virements-bancaires-classiques-pendant-les-fetes",
+  "titre": "Suspension des virements bancaires classiques pendant les fêtes",
+  "chapeau": "Les virements interbancaires seront interrompus du 25 au 27 décembre 2026 puis du 1er au 3 janvier 2027. Cette fermeture, liée aux systèmes de règlement des paiements européens, incite les usagers à anticiper leurs opérations.",
+  "corps": "## Périodes d’interruption\nLes opérations de virement classiques entre établissements bancaires ne seront plus possibles pendant deux créneaux : du 25 au 27 décembre 2026 inclus, puis du 1er au 3 janvier 2027 inclus. Au total, six jours ouvrés seront affectés, ce qui coïncide avec les principaux jours de congés de fin d’année.\n\n## Motif de la suspension\nCette mesure résulte de la fermeture programmée des systèmes de règlement des paiements européens, infrastructure utilisée par les banques de l’Union européenne pour transférer des fonds en temps réel. Lorsque ces plateformes sont indisponibles, les virements entre banques ne peuvent être traités, d’où la décision de suspendre les opérations pendant les périodes mentionnées.\n\n## Conséquences pour les usagers\nEn l’absence de ce service, les particuliers et les entreprises doivent planifier leurs paiements à l’avance afin d’éviter tout retard. Les dépôts, les prélèvements automatiques et les transferts de fonds prévus durant ces jours seront différés ou devront être exécutés avant ou après les dates de fermeture.\n\n## Contexte du système de paiement européen\nLes systèmes de règlement des paiements européens constituent le socle technique du règlement interbancaire dans la zone euro. Leur disponibilité garantit la fluidité des flux monétaires entre les institutions financières. La fermeture prévue, bien que ponctuelle, impacte l’ensemble du réseau de virements classiques, d’où l’importance d’une communication anticipée auprès du public.",
+  "mots_cles": [
+    "virements",
+    "fêtes",
+    "suspension",
+    "paiement",
+    "banques"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-24T10:03:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Target2_Graph_-_ECB_Data_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "siehe Links in grafik",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Target2_Graph_-_ECB_Data_(1).jpg",
+    "legende": "Target2 Salden",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Target2 Graph - ECB Data (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Les virements bancaires classiques interrompus pendant les fêtes",
+      "url": "https://www.franceinfo.fr/economie/votre-argent/les-virements-bancaires-classiques-interrompus-pendant-les-fetes_8341376.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont du 25 au 27 décembre",
+      "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

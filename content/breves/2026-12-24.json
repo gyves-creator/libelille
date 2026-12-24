@@ -181,5 +181,23 @@
     "titres_sources": [
       "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite"
     ]
+  },
+  {
+    "titre": "L'Opéra de Kiev programme un ballet ukrainien à la place du Casse-Noisette",
+    "texte": "L'Opéra national de Kiev prévoit de remplacer le « Casse‑Noisette », habituel de Noël, par un ballet entièrement ukrainien. Deux représentations sont programmées les 24 et 25 décembre, dans le théâtre récemment endommagé par une attaque de drone russe survenue lors des répétitions.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T10:04:05+00:00",
+    "titres_sources": [
+      "L'Opéra national de Kiev remplace le traditionnel \"Casse-Noisette\" de Noël, jugé trop russe, par un nouveau ballet 100% ukrainien"
+    ]
+  },
+  {
+    "titre": "Wrap Math propose des tutos personnalisés pour emballer vos cadeaux",
+    "texte": "Un site nommé Wrap Math, développé avec Muse, l'IA de Meta, proposerait des tutoriels personnalisés pour emballer ballons, peluches ou même camions avant le soir de Noël. Il calculerait la quantité de papier nécessaire et guiderait l'utilisateur pas à pas.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T10:04:05+00:00",
+    "titres_sources": [
+      "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure"
+    ]
   }
 ]

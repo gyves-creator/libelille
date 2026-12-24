@@ -1,0 +1,38 @@
+{
+  "slug": "renforts-de-police-crs8-deployes-a-strasbourg-et-illkirch-pour-le-reveillon",
+  "titre": "Renforts de police CRS8 déployés à Strasbourg et Illkirch pour le réveillon",
+  "chapeau": "Des unités spécialisées de la CRS8 ont été mobilisées dans plusieurs quartiers de Strasbourg et d’Illkirch‑Graffenstaden après une série de violences urbaines observées depuis dix jours. La présence accrue des forces de l’ordre vise à sécuriser les habitants et les festivités du réveillon.",
+  "corps": "## Contexte des violences récentes\nDepuis une dizaine de jours, des actes de violence ont été signalés dans différents quartiers de Strasbourg ainsi qu’à Illkirch‑Graffenstaden. Les autorités locales ont indiqué que ces incidents justifient le déploiement de moyens supplémentaires pour assurer la sécurité publique, notamment à l’approche du réveillon.\n\n## Intervention de la CRS8\nDes sections de la CRS8, brigade nationale spécialisée dans la lutte contre les violences urbaines et les émeutes, ont été envoyées sur le terrain. Leur mission consiste à renforcer la présence policière, à surveiller les zones les plus sensibles et à intervenir rapidement en cas de débordement. Cette mobilisation s’inscrit dans le dispositif habituel de prévention lors de périodes festives où les risques de troubles peuvent augmenter.\n\n## Conséquences pour les habitants\nLes résidents des quartiers concernés sont invités à rester vigilants et à suivre les consignes des forces de l’ordre. Les déplacements peuvent être ralentis dans les secteurs où les unités de la CRS8 sont actives, notamment aux abords des places publiques et des artères principales. Les transports en commun pourraient subir des ajustements mineurs, mais aucune perturbation majeure n’a été annoncée à ce stade.\n\n## Informations pratiques\nEn cas d’urgence ou pour signaler un incident, les habitants peuvent contacter le numéro d’urgence national (112) ou le numéro dédié de la police locale. Les sites internet de la mairie de Strasbourg et de la préfecture d’Alsace offrent également des mises à jour en temps réel sur les mesures de sécurité et les éventuelles déviations routières. Il est recommandé de consulter régulièrement ces sources avant de se déplacer pendant la soirée du 31 décembre.\n\nLes autorités réaffirment leur volonté de garantir un réveillon serein et sécuritaire pour tous les habitants de la région, en maintenant une présence policière visible et en restant à l’écoute des besoins de la population.",
+  "mots_cles": [
+    "Strasbourg",
+    "Violences urbaines",
+    "CRS8",
+    "Réveillon",
+    "Police"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-24T10:04:00+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Strasbourg-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-2.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg-2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Violences urbaines : des renforts de police déployés pour le réveillon",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGpjdkdfeGZETmVpWUk4NXlHdHlsaG52UG50S1FDcVp6SFc4S3hKVUtfTUpxZ3h2dU9SSjY2R1dIWGpTa013TDB6Z0MyVFNNbjZxSXdXTnJOS0lmY09yYm12akxkWVBjMTdwUnBoUDZqWmZ1eGp1TlZxRUdHWTFzLXJ6aVZfc2x6QzUwaUdIZVdfVkxpdENkTkd5VUxjMUVsenZ6cnZ5T0pCMFNDeFpqWWNMSVZuNFB3THZZ?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Violences urbaines : des renforts de police déployés pour le réveillon",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/24/violences-urbaines-des-renforts-de-police-deployes-pour-le-reveillon"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
