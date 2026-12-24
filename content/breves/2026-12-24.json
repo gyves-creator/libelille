@@ -273,5 +273,23 @@
     "titres_sources": [
       "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées"
     ]
+  },
+  {
+    "titre": "Cyberattaque suspectée du système téléphonique du ministère",
+    "texte": "L'ANSSI aurait détecté des connexions suspectes dans le système téléphonique du ministère de l'Intérieur, ciblant les messageries mobiles des agents. Cette anomalie pourrait indiquer une cyberattaque visant les communications internes.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T12:03:40+00:00",
+    "titres_sources": [
+      "Le système téléphonique du ministère de l’Intérieur pourrait avoir été visé par une cyberattaque"
+    ]
+  },
+  {
+    "titre": "Quatre clubs demandent un réexamen des droits TV du championnat",
+    "texte": "Quatre dirigeants – l'OM, le Paris FC, le Stade rennais et le RC Lens – ont adressé une lettre à Olivier Létang, président du collège de Ligue 1, pour que les droits TV attribués à BeIN Sports soient réexaminés. Réunion du collège prévue le 6 janvier.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T12:03:40+00:00",
+    "titres_sources": [
+      "Quatre patrons de clubs demandent au collège de Ligue 1 de réexaminer l’attribution des droits TV du championnat à BeIN Sports"
+    ]
   }
 ]
