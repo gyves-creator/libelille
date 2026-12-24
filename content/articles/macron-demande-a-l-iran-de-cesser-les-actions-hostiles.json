@@ -1,0 +1,38 @@
+{
+  "slug": "macron-demande-a-l-iran-de-cesser-les-actions-hostiles",
+  "titre": "Macron demande à l'Iran de cesser les actions hostiles",
+  "chapeau": "Le président français Emmanuel Macron a affirmé avoir demandé au président iranien Massoud Pezeshkian de mettre fin aux actions hostiles envers la France. Cette requête intervient après l'attribution d'une cyberattaque à une unité des Gardiens de la Révolution et suite à des échanges sur la situation dans le détroit d'Ormuz.",
+  "corps": "## Attribution d'une cyberattaque à l'Iran\nParis a indiqué qu'une unité relevant des Gardiens de la Révolution était responsable d'une cyberattaque survenue dans la nuit du 11 au 12 octobre, ciblant les contrôleurs de réfrigération de plusieurs supermarchés. Aucun dommage matériel majeur n'a été signalé, mais l'incident a relancé les inquiétudes quant aux capacités de cyber‑espionnage de l'Iran.\n\n## Demande officielle du président français\nDans le cadre d'un entretien téléphonique, le chef de l'État a déclaré avoir demandé à Massoud Pezeshkian, président de l'Iran, d'arrêter « impérativement » les actions hostiles dirigées contre la France. Le terme « actions hostiles » n'a pas été détaillé, mais il englobe notamment les activités cybernétiques attribuées aux forces iraniennes.\n\n## Discussion autour du détroit d'Ormuz\nLors de la même conversation, les deux dirigeants ont abordé la situation dans le détroit d'Ormuz, une voie maritime stratégique où des tensions récentes ont été observées. Aucun engagement concret n'a été annoncé, mais le sujet figure parmi les priorités de la discussion.\n\n## Contexte diplomatique\nCes échanges s'inscrivent dans un contexte de relations tendues entre Paris et Téhéran, marquées par des différends sur des questions de sécurité régionale et de cyberdéfense. La France continue de surveiller les développements et de maintenir le dialogue avec l'Iran afin de désamorcer les risques de nouvelles escalades.",
+  "mots_cles": [
+    "Macron",
+    "Iran",
+    "cyberattaque",
+    "Gardiens de la Révolution",
+    "détroit d'Ormuz"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-24T15:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Washington_Dulles_International_Airport_at_Dusk.jpg/1280px-Washington_Dulles_International_Airport_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Joe Ravi ( Shutterstock iStock Dreamstime )",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg",
+    "legende": "Main Terminal of Washington Dulles International Airport at dusk in Virginia, USA.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Washington Dulles International Airport at Dusk.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Emmanuel Macron dit avoir demandé au président iranien de faire cesser les « actions hostiles » envers la France",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+      "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

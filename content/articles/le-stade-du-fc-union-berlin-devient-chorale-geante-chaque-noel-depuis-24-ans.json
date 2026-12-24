@@ -1,0 +1,38 @@
+{
+  "slug": "le-stade-du-fc-union-berlin-devient-chorale-geante-chaque-noel-depuis-24-ans",
+  "titre": "Le stade du FC Union Berlin devient chorale géante chaque Noël depuis 24 ans",
+  "chapeau": "Depuis vingt‑quatre ans, le stade du FC Union Berlin accueille chaque décembre une réunion de supporters qui chantent des cantiques de Noël à l’unisson. La forte demande oblige les organisateurs à procéder à un tirage au sort pour sélectionner les participants.",
+  "corps": "## Une chorale de supporters dans l’enceinte du football\nChaque fin d’année, le stade du FC Union Berlin se métamorphose en une gigantesque chorale. Les supporters, habituellement connus pour leurs chants guerriers, remplacent leurs slogans par des classiques de Noël tels que « Mon bon sapin » et « Petit flocon de neige ». La tradition, lancée il y a vingt‑quatre ans, s’est imposée comme un moment de trêve où la ferveur du sport laisse place à la convivialité festive.\n\n## Une tradition qui s’étend au-delà de Berlin\nLe phénomène a rapidement dépassé les frontières du quartier de Köpenick. D’autres clubs allemands ont adopté le même format, rassemblant des dizaines de milliers de fans dans leurs stades respectifs. Cette diffusion a donné naissance à une véritable « boule de neige » culturelle, où chaque enceinte de football devient, le temps d’une soirée, un lieu de chant collectif dédié aux fêtes de fin d’année.\n\n## Organisation et enjeux logistiques\nL’engouement pour cet événement dépasse largement les capacités d’accueil du stade. La demande pour participer aux chants est telle que les organisateurs ont instauré un tirage au sort afin de sélectionner les supporters présents sur le terrain. Cette mesure vise à garantir la sécurité et le respect des normes de capacité, tout en maintenant l’esprit de partage qui caractérise la soirée. Aucun chiffre précis n’a été communiqué, mais les estimations indiquent une affluence de plusieurs dizaines de milliers de personnes dans les gradins.\n\n## Un moment de cohésion au cœur du sport\nCette initiative illustre la capacité du football à fédérer au-delà du jeu lui‑même. En substituant les chants habituels par des mélodies de Noël, les supporters créent un espace de solidarité et de détente, renforçant le lien entre le club et sa communauté. La tradition, désormais ancrée dans le calendrier festif, continue d’attirer chaque année de nouveaux participants, tout en conservant son caractère unique et convivial.",
+  "mots_cles": [
+    "Union Berlin",
+    "chant Noël",
+    "tradition sportive",
+    "tirage au sort",
+    "supporters"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-24T15:03:57+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/50th_Anniversary_of_1._FC_Union_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Matz Ben",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:50th_Anniversary_of_1._FC_Union_Berlin.jpg",
+    "legende": "1. FC Union Berlin 50th Anniversary",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:50th Anniversary of 1. FC Union Berlin.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "A Berlin, un stade de foot se transforme depuis 24 ans en chorale géante pour Noël",
+      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-berlin-un-stade-de-foot-se-transforme-depuis-24-ans-en-chorale-geante-pour-noel_8342849.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Foot : depuis 24 ans, le stade du FC Union Berlin réunit les fans pour chanter Noël à l’unisson",
+      "url": "https://www.lefigaro.fr/sports/football/allemagne/foot-depuis-24-ans-le-stade-du-fc-union-berlin-reunit-les-fans-pour-chanter-noel-a-l-unisson-20261224"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
