@@ -1,0 +1,38 @@
+{
+  "slug": "trois-associations-lgbt-deposent-plainte-contre-cyril-hanouna-pour-transphobie",
+  "titre": "Trois associations LGBT+ déposent plainte contre Cyril Hanouna pour transphobie",
+  "chapeau": "Mousse, Stop Homophobie et Familles LGBT ont porté plainte contre l'animateur de télévision Cyril Hanouna. Elles l'accusent d'avoir qualifié les transitions de genre de « conneries » lors d'un débat diffusé sur W9 cet automne.",
+  "corps": "## Les faits reprochés\nLors d'une émission de débat diffusée sur la chaîne W9, l'animateur Cyril Hanouna a utilisé le terme « conneries » pour qualifier les transitions de genre. Les propos ont été prononcés dans le cadre d'un plateau intitulé « Tout beau, tout n9uf », diffusé à l'automne. Trois associations actives dans la défense des droits LGBT+, à savoir Mousse, Stop Homophobie et Familles LGBT, ont estimé que ces remarques constituaient une injure publique fondée sur l'identité de genre.\n\n## Action judiciaire des associations\nLes trois organisations ont déposé une plainte pour transphobie, invoquant la législation française qui sanctionne les propos discriminatoires à l'égard de l'identité de genre. Elles considèrent que le vocabulaire employé par l'animateur porte atteinte à la dignité des personnes trans et transgenres et qu'il s'agit d'une forme de discours haineux. La plainte vise à obtenir une enquête et, le cas échéant, des sanctions pénales contre l'animateur.\n\n## Cadre juridique et enjeux sociétaux\nEn France, la loi pénale réprime les injures ou menaces publiques à caractère discriminatoire, y compris celles fondées sur l'orientation sexuelle ou l'identité de genre. Les propos tenus dans un contexte médiatique sont soumis à un contrôle particulier, du fait de leur portée potentielle sur l'opinion publique. Les associations soulignent que la liberté d'expression ne doit pas servir de prétexte à la diffusion de stéréotypes ou de dénigrements à l'encontre de groupes protégés.\n\n## Réactions attendues\nAucun commentaire officiel n'a encore été publié par la chaîne W9 ou par Cyril Hanouna. La plainte introduite par les associations pourrait entraîner une instruction judiciaire, dont les conclusions dépendront de l'appréciation des faits par les autorités compétentes. Le dossier s'inscrit dans un débat plus large sur la visibilité des questions transgenres dans les médias et sur les limites de la liberté d'expression face aux discours jugés discriminatoires.",
+  "mots_cles": [
+    "Cyril Hanouna",
+    "transphobie",
+    "associations LGBT",
+    "plaintes",
+    "liberté d'expression"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-24T11:03:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cyril_Hanouna_2010.jpg/1280px-Cyril_Hanouna_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Siren-Com",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cyril_Hanouna_2010.jpg",
+    "legende": "Cyril Hanouna, animateur radio/télévision, le 2 mars 2010 lors d'un plateau radio de RTL au Salon de l'agriculture à Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cyril Hanouna 2010.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Trois associations LGBTQ+ déposent plainte contre Cyril Hanouna pour transphobie",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/24/trois-associations-lgbtq-deposent-plainte-contre-cyril-hanouna-pour-transphobie_6825066_3224.html"
+    },
+    {
+      "media": "franceinfo- Société",
+      "titre": "Trois associations LGBT+ portent plainte contre Cyril Hanouna pour transphobie",
+      "url": "https://www.franceinfo.fr/culture/tv/cyril-hanouna/trois-associations-lgbt-portent-plainte-contre-cyril-hanouna-pour-transphobie_8342522.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
