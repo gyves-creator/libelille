@@ -547,5 +547,23 @@
     "titres_sources": [
       "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste"
     ]
+  },
+  {
+    "titre": "Transfert de données simplifié entre iPhone et Android",
+    "texte": "Il est désormais possible de transférer toutes ses données lorsqu’on change de smartphone, que ce soit d’un iPhone vers Android, d’Android vers iPhone ou au sein du même système. Le processus a été simplifié, facilitant la migration après l’obtention d’un nouveau téléphone.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T18:43:12+00:00",
+    "titres_sources": [
+      "Comment transférer ses données vers un nouvel iPhone ou smartphone Android ?"
+    ]
+  },
+  {
+    "titre": "Explosion d'une voiture à Damas fait trois morts et sept blessés",
+    "texte": "Une explosion d’une voiture a fait trois morts et sept blessés à Damas, en Syrie. L’incident s’inscrit dans la série d’attaques qui touchent régulièrement civils et forces de sécurité depuis la chute du régime.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T18:43:12+00:00",
+    "titres_sources": [
+      "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés"
+    ]
   }
 ]
