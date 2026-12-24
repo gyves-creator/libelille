@@ -638,5 +638,23 @@
     "titres_sources": [
       "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs"
     ]
+  },
+  {
+    "titre": "Le Noël philippin s'étend de septembre à janvier",
+    "texte": "Les célébrations de Noël aux Philippines commenceraient en septembre et pourraient se prolonger jusqu'en janvier dans certaines régions, incluant rites religieux, parcs d'attractions et musée du Père Noël. Cela ferait de la saison la plus longue au monde.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T20:33:37+00:00",
+    "titres_sources": [
+      "\"Quatre mois, c'est trop court\" : aux Philippines, le Noël le plus long du monde commence en septembre"
+    ]
+  },
+  {
+    "titre": "Médecin breton condamné à 15 ans arrêté à Lille",
+    "texte": "Un ancien médecin breton, condamné à 15 ans pour plusieurs viols, aurait été appréhendé à Lille après avoir fui les autorités depuis 2024. Il aurait disparu quelques jours avant son procès à Quimper, entraînant un mandat d'arrêt européen et une notice rouge d'Interpol.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T20:33:37+00:00",
+    "titres_sources": [
+      "Un médecin breton condamné à 15 ans de prison pour viols, en cavale depuis 2024, arrêté à Lille"
+    ]
   }
 ]
