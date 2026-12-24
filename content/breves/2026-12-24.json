@@ -34,5 +34,23 @@
     "titres_sources": [
       "Des animaux 100 % créoles menacés d’abandon en Guadeloupe"
     ]
+  },
+  {
+    "titre": "J.K. Rowling suscite la division chez les fans de Harry Potter",
+    "texte": "Il semblerait que la romancière, engagée dans une campagne transphobe, divise les adeptes de la saga à l'approche d'une nouvelle série, certains envisagent même de financer davantage son travail.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T06:03:41+00:00",
+    "titres_sources": [
+      "\"Elle a fait de Harry Potter une figure clivante\" : l'encombrante J.K. Rowling va-t-elle gâcher la formule magique de la série ?"
+    ]
+  },
+  {
+    "titre": "Combat Jake Paul – Cédric Doumbé : diffusion en direct annoncée",
+    "texte": "Il est indiqué que le duel sera diffusé en direct, avec les détails de la chaîne et de l'heure de diffusion précisés pour les spectateurs.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-24T06:03:41+00:00",
+    "titres_sources": [
+      "Jake Paul - Cédric Doumbé : Sur quelle chaîne et à quelle heure voir le combat en direct ?"
+    ]
   }
 ]

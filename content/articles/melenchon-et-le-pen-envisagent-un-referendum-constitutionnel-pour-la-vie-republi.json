@@ -1,0 +1,33 @@
+{
+  "slug": "melenchon-et-le-pen-envisagent-un-referendum-constitutionnel-pour-la-vie-republi",
+  "titre": "Mélenchon et Le Pen envisagent un référendum constitutionnel pour la VIe République",
+  "chapeau": "Jean‑Luc Mélenchon affirme vouloir dépasser l’avis du Conseil constitutionnel afin d’instaurer une VIe République. Marine Le Pen, quant à elle, propose également un référendum prévu à l’article 11 de la Constitution.",
+  "corps": "## Un projet de réforme institutionnelle partagé\n\nDans le cadre de la campagne présidentielle de 2027, deux candidats majeurs, Jean‑Luc Mélenchon et Marine Le Pen, ont exprimé la volonté d’utiliser l’article 11 de la Constitution pour organiser un référendum. Cette procédure permet, selon le texte constitutionnel, de soumettre directement aux électeurs une question d’importance nationale, sans passer par le vote du Parlement. Les deux programmes évoquent ainsi la possibilité d’une transformation profonde du cadre institutionnel français.\n\n## Mélenchon veut dépasser l’avis du Conseil constitutionnel\n\nJean‑Luc Mélenchon a déclaré qu’il était prêt à « passer outre l’avis du Conseil constitutionnel » pour faire aboutir son projet de VIe République. Cette position implique de ne pas tenir compte d’une éventuelle décision du haut‑juridiction chargé de contrôler la conformité des lois à la Constitution. Le candidat a présenté cette démarche comme un moyen d’accélérer le passage à une nouvelle forme républicaine, sans détailler les modalités précises de mise en œuvre.\n\n## Le Pen et le même recours référendaire\n\nMarine Le Pen, de son côté, a également indiqué son intention de recourir à un référendum prévu par l’article 11. Bien que les contenus des référendums proposés par les deux candidats ne soient pas précisés, ils partagent l’idée d’une voie institutionnelle directe, contournant les procédures législatives classiques.\n\n## Contexte institutionnel\n\nL’article 11 de la Constitution de la Ve République, introduit en 2008, autorise le président de la République, sur proposition du gouvernement ou du Parlement, à soumettre un projet de loi à référendum. Le recours à cet article pour modifier le régime républicain soulève des questions juridiques, notamment quant au rôle du Conseil constitutionnel, qui, en principe, doit vérifier la conformité de tout texte soumis au peuple. Le dépassement de cet contrôle, comme le suggère Mélenchon, constitue une rupture avec la pratique constitutionnelle établie.\n\nCes positions illustrent une tendance chez certains candidats à proposer des solutions institutionnelles fortes pour répondre aux attentes électorales, tout en suscitant des débats sur le respect des procédures constitutionnelles et la légitimité d’un tel recours.",
+  "mots_cles": [
+    "Présidentielle 2027",
+    "référendum article 11",
+    "Mélenchon",
+    "Marine Le Pen",
+    "Constitution"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-24T06:03:38+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jean-Luc_M%C3%A9lenchon_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Thomas Bresson",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Luc_M%C3%A9lenchon_2022_(cropped).jpg",
+    "legende": "Dans le cadre de l'élection présidentielle des 10 &amp; 24 avril 2022 : Réunion publique de Jean-Luc Mélenchon, au Palais de la Musique et des Congrès de Strasbourg, le 19 janvier 2022.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Jean-Luc Mélenchon 2022 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
