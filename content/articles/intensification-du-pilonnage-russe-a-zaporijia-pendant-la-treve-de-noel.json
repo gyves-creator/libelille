@@ -1,0 +1,38 @@
+{
+  "slug": "intensification-du-pilonnage-russe-a-zaporijia-pendant-la-treve-de-noel",
+  "titre": "Intensification du pilonnage russe à Zaporijia pendant la trêve de Noël",
+  "chapeau": "Alors que la trêve de Noël entre la Russie et l’Ukraine était censée débuter, la ville de Zaporijia a connu une hausse des frappes aériennes russes. Les observateurs européens restent prudents quant au respect du cessez‑le‑feu de deux jours annoncé.",
+  "corps": "## Une escalade militaire sous couvert de trêve\nAu lendemain de la première journée de bombardements, les forces russes ont intensifié leurs attaques sur Zaporijia, ville située sur les rives du Dniepr. Les frappes aériennes ont visé les ouvrages qui traversent le fleuve, les rendant inopérants. Des drones ont également été déployés, les autorités russes évoquant la menace d’un « safari humain » contre la population civile, dans le but de rendre la zone inhabitable et d’entraver les avancées de leurs propres troupes.\n\n## Le cadre de la trêve de Noël\nLa trêve, annoncée comme un cessez‑le‑feu de deux jours à l’occasion des fêtes de fin d’année, devait prendre effet après la dernière journée de bombardements. Cependant, les observateurs internationaux, notamment européens, ont exprimé des réserves quant à la capacité de la Russie à respecter cet engagement. Aucun dispositif de vérification indépendant n’a été mis en place, ce qui alimente le scepticisme des instances européennes.\n\n## Conséquences pour la population et le front\nLa destruction des infrastructures franchissant le Dniepr complique les déplacements civils et militaires dans la région. La population de Zaporijia se retrouve confrontée à des risques accrus de pertes humaines et à la perte d’accès aux services essentiels. Sur le plan militaire, la stratégie russe semble viser à contraindre les forces ukrainiennes à se replier ou à ralentir leur progression, en rendant la ville difficilement défendable.\n\n## Perspectives d’évolution du cessez‑le‑feu\nDans l’attente d’une éventuelle confirmation du respect du cessez‑le‑feu, les acteurs humanitaires restent en alerte. La situation reste volatile, et toute violation supplémentaire pourrait compromettre les négociations de désescalade en cours. Le suivi des opérations aériennes et des mouvements de drones sera crucial pour évaluer la sincérité de la trêve annoncée.",
+  "mots_cles": [
+    "Zaporijia",
+    "pilonnage russe",
+    "trêve de Noël",
+    "conflit Ukraine-Russie",
+    "drones"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-24T05:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9_%D0%AF%D1%80.png/1280px-%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9_%D0%AF%D1%80.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ростислав Александрович Луценко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9_%D0%AF%D1%80.png",
+    "legende": "Фото Зелёного Яра сделанное с квадрокоптера весной в 2021 году",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Зелёный Яр.png"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "enquetes-americaines-la-famille-trump-sous-le-feu-des-critiques-de-conflits-d-in",
+  "titre": "Enquêtes américaines : la famille Trump sous le feu des critiques de conflits d’intérêts",
+  "chapeau": "Des investigations publiées dans la presse américaine décrivent la manière dont la frontière entre le rôle présidentiel et les activités commerciales de Donald Trump reste floue. Elles soulignent que cette ambiguïté profiterait au président et à son entourage proche.",
+  "corps": "## Une confusion entretenue entre fonctions publiques et intérêts privés\nDes enquêtes récentes, menées par différents médias aux États-Unis, mettent en lumière la persistance d’une confusion entre la fonction de chef d’État et les activités commerciales de Donald Trump. Selon ces travaux, la double identité du président – à la fois dirigeant de la nation et magnat de l’immobilier et du divertissement – serait délibérément conservée afin de maximiser les retombées économiques pour le chef de l’exécutif et les membres de sa famille.\n\n## Risques de conflits d’intérêts et enrichissement personnel\nLes analyses soulignent que le maintien de cette ambiguïté crée des conditions propices aux conflits d’intérêts. Les enquêtes indiquent que les structures commerciales du président et de ses proches continueraient à bénéficier de décisions politiques, de contrats ou de privilèges susceptibles d’influencer le marché. Bien que les rapports ne donnent pas de chiffres précis, ils évoquent des mécanismes de transfert de bénéfices qui seraient difficiles à distinguer des activités légitimes d’un chef d’État.\n\n## Le débat public et les attentes de transparence\nCes révélations s’inscrivent dans un débat plus large sur la nécessité d’une stricte séparation entre les fonctions publiques et les intérêts privés. Les observateurs soulignent que, dans le système américain, le président est tenu de se conformer à des règles de déontologie visant à éviter tout enrichissement personnel lié à son mandat. Les enquêtes suggèrent que la famille Trump aurait exploité des zones d’ombre réglementaires pour préserver ou accroître son patrimoine, ce qui alimente les appels à une surveillance accrue.\n\n## Perspectives et suites possibles\nAucun des rapports ne précise de mesures judiciaires ou administratives en cours. Toutefois, ils indiquent que la situation pourrait entraîner des pressions supplémentaires sur les institutions chargées de contrôler les conflits d’intérêts, notamment le Bureau d’éthique gouvernementale. Le climat de méfiance suscité par ces investigations pourrait également influencer le discours politique à l’approche des échéances électorales.\n\nEn l’absence de données chiffrées ou de citations directes, les enquêtes restent limitées à une description générale du phénomène. Elles convergent néanmoins sur le fait que la dualité de rôle de Donald Trump continue de susciter des interrogations quant à la loyauté de l’officier public envers les intérêts nationaux, par rapport à ceux de son cercle familial.",
+  "mots_cles": [
+    "Trump",
+    "conflits d'intérêts",
+    "enquêtes presse",
+    "famille",
+    "transparence"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-24T05:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shealeah Craighead",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(cropped).jpg",
+    "legende": "President Donald Trump poses for his official portrait at The White House, in Washington, D.C., on Friday, October 6, 2017. (Official White House Photo by Shealah Craighead)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Donald Trump official portrait (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Mélange des genres, conflit d’intérêts, enrichissement personnel : les bonnes affaires de la famille Trump sous surveillance à la veille de Noël",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
