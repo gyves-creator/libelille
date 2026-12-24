@@ -255,5 +255,23 @@
     "titres_sources": [
       "La bague de champion NBA, la tradition du basket américain qui mêle prestige, démesure et émotion"
     ]
+  },
+  {
+    "titre": "Corée du Sud accorde le droit d’auteur aux chansons IA dès 4 janvier",
+    "texte": "Le gouvernement sud‑coréen prévoit d’accorder la protection du droit d’auteur aux morceaux composés par intelligence artificielle à compter du 4 janvier. Cette mesure suit plusieurs mois de discussions et le succès d’un titre interprété par un personnage virtuel.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T11:34:54+00:00",
+    "titres_sources": [
+      "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA"
+    ]
+  },
+  {
+    "titre": "Un suspect du piratage carte de presse jugé, enquête en cours",
+    "texte": "Le premier suspect identifié dans le piratage des données de la commission délivrant la carte de presse sera jugé, tandis que l’enquête se poursuit sur les diffuseurs. Au moins deux personnes sont visées, dont le principal accusé d’avoir volé et diffusé les fichiers.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T11:34:54+00:00",
+    "titres_sources": [
+      "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées"
+    ]
   }
 ]
