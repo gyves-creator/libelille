@@ -656,5 +656,23 @@
     "titres_sources": [
       "Un médecin breton condamné à 15 ans de prison pour viols, en cavale depuis 2024, arrêté à Lille"
     ]
+  },
+  {
+    "titre": "Cugnaux : justice accorde plus d'un million pour parking inondé",
+    "texte": "Des copropriétaires de Cugnaux, en Haute‑Garonne, ont obtenu une indemnisation de plus d'un million d’euros pour financer les travaux de réhabilitation d’un parking souterrain régulièrement inondé. La décision met fin à une procédure judiciaire qui durait dix ans.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T21:03:54+00:00",
+    "titres_sources": [
+      "Haute-Garonne : une bataille judiciaire longue de dix ans pour des copropriétaires"
+    ]
+  },
+  {
+    "titre": "Pirate affirme avoir volé près de trois millions de contraventions sur le site de paiement d'amendes",
+    "texte": "Un hacker a revendiqué le vol de près de trois millions de contraventions françaises ainsi que des données bancaires liées aux paiements en ligne, lors d’une cyberattaque ciblant le service de paiement des amendes. L’incident expose les usagers à un risque de fraude financière.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T21:03:54+00:00",
+    "titres_sources": [
+      "Le site français de paiement des amendes piraté : quelles sont les données dérobées par les hackers ?"
+    ]
   }
 ]
