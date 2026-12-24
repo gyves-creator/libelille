@@ -365,5 +365,23 @@
     "titres_sources": [
       "RER B : le trafic entre Antony et Le Guichet interrompu jusqu'à la fin de la semaine"
     ]
+  },
+  {
+    "titre": "Michael Mann prépare la suite de Heat, tournage 2027",
+    "texte": "Le réalisateur Michael Mann aurait publié une photo de repérage à Los Angeles le 23 décembre, annonçant la préparation de Heat 2. Le tournage, prévu pour janvier 2027, verrait notamment Leonardo DiCaprio dans le casting.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T14:03:42+00:00",
+    "titres_sources": [
+      "Leonardo DiCaprio, Christian Bale, Adam Driver : Heat 2 a une bonne nouvelle pour vous"
+    ]
+  },
+  {
+    "titre": "Lugano, capitale européenne du bitcoin, lance une crypto locale",
+    "texte": "Lugano, qualifiée de capitale européenne du bitcoin, aurait été touchée par la crise des cryptomonnaies, n’ayant pas généralisé les paiements en bitcoin. La ville aurait toutefois attiré de nombreuses entreprises blockchain et lancé une monnaie locale pour soutenir les petits commerçants, suscitant l’intérêt d’autres villes.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T14:03:42+00:00",
+    "titres_sources": [
+      "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies"
+    ]
   }
 ]
