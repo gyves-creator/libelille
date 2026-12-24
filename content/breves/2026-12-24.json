@@ -528,5 +528,24 @@
     "titres_sources": [
       "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »"
     ]
+  },
+  {
+    "titre": "Accès accéléré au Rasonque pour le cancer du pancréas en France",
+    "texte": "Le gouvernement français a conclu un accord avec le laboratoire américain Revolution Medicines pour permettre un accès accéléré au médicament Rasonque, destiné au traitement du cancer du pancréas. Cette mesure intervient après qu'une patiente a saisi la Cour de justice de la République pour non‑assistance.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-24T18:33:34+00:00",
+    "titres_sources": [
+      "Cancer du pancréas : le labo Revolution Medicines s'engage à un \"accès accéléré\" au médicament Rasonque",
+      "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France"
+    ]
+  },
+  {
+    "titre": "Étude estime 34 800 morts pour le double séisme de juin au Venezuela",
+    "texte": "Une étude probabiliste estime à 34 800 le nombre de victimes du double séisme survenu en juin au Venezuela, bien au‑delà du bilan officiel de 6 500 décès. Le décompte officiel signale également de nombreux disparus.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T18:33:34+00:00",
+    "titres_sources": [
+      "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste"
+    ]
   }
 ]
