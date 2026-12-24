@@ -328,5 +328,24 @@
     "titres_sources": [
       "Un pétrolier frappé par un «projectile d’origine inconnue» près d’Oman, «de multiples victimes» signalées"
     ]
+  },
+  {
+    "titre": "Attentat-suicide au Pakistan fait 27 morts dans le Khyber Pakhtunkhwa",
+    "texte": "Un attentat-suicide a tué au moins 27 personnes lors d’une prière funéraire dans le nord‑est du Pakistan, dans la province du Khyber Pakhtunkhwa, placée en état d’urgence depuis le mois dernier. Le ministre de l’Intérieur a dénoncé l’acte comme barbare.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T13:03:36+00:00",
+    "titres_sources": [
+      "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+      "Un attentat-suicide fait au moins 27 morts dans le nord-ouest du Pakistan"
+    ]
+  },
+  {
+    "titre": "Quatre membres d’une ONG arrêtés en Espagne pour financement présumé du Hamas",
+    "texte": "La police espagnole a appréhendé quatre personnes liées à une ONG soupçonnée de financer le Hamas. L’organisation a affirmé que ses activités poursuivaient uniquement des objectifs humanitaires.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T13:03:36+00:00",
+    "titres_sources": [
+      "La police espagnole a arrêté quatre membres d'une ONG soupçonnée de financer le Hamas"
+    ]
   }
 ]
