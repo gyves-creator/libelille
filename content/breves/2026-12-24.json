@@ -419,5 +419,24 @@
     "titres_sources": [
       "Euroligue : troisième de chute pour Paris"
     ]
+  },
+  {
+    "titre": "Tempête de neige paralysant le nord des États-Unis avant Noël",
+    "texte": "Une violente tempête hivernale a frappé le nord du pays, perturbant fortement les transports, notamment les vols. Les autorités ont signalé près de 50 000 vols prévus le mercredi 2, risquant d’être retardés ou annulés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T15:33:37+00:00",
+    "titres_sources": [
+      "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+      "Une puissante tempête hivernale frappe le nord des États-Unis et perturbe les transports"
+    ]
+  },
+  {
+    "titre": "Sortie du film d’horreur médiéval Werwulf aux États-Unis le 25 déc",
+    "texte": "Le film Werwulf, présenté comme un thriller médiéval très cru, est sorti dans les salles américaines le vendredi 25 décembre. Le réalisateur Robert Eggers a indiqué que le financement par Focus Features était surprenant après le succès de Nosferatu.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T15:33:37+00:00",
+    "titres_sources": [
+      "« C’était juste un chasseur qui faisait caca » : Werwulf est déjà l’un des films les plus trash de 2027"
+    ]
   }
 ]
