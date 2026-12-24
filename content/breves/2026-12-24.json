@@ -199,5 +199,24 @@
     "titres_sources": [
       "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure"
     ]
+  },
+  {
+    "titre": "Suspension temporaire des manifestations du Hezbollah pour Noël",
+    "texte": "Le Hezbollah indiquerait qu’il suspendra ses manifestations les 24 et 25 décembre, invoquant le respect des fêtes de Noël. Le mouvement aurait toutefois précisé que les mobilisations reprendront après ces journées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T10:33:47+00:00",
+    "titres_sources": [
+      "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+      "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël"
+    ]
+  },
+  {
+    "titre": "Sam Altman réclame une régulation étatique des IA",
+    "texte": "Le PDG d’OpenAI déclarerait vouloir que le gouvernement américain limite les capacités des intelligences artificelles, estimant qu’elles sont déjà supérieures aux humains sur certains aspects. Il affirmerait avoir ralenti les progrès de ses propres modèles pour éviter une perte de contrôle.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T10:33:47+00:00",
+    "titres_sources": [
+      "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir"
+    ]
   }
 ]
