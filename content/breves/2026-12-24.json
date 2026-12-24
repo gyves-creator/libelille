@@ -492,5 +492,23 @@
     "titres_sources": [
       "Cadeaux de Noël : 40% des Français attendent le dernier moment pour finaliser leurs achats"
     ]
+  },
+  {
+    "titre": "Investisseurs américains visent un retour dans les mines congolaises",
+    "texte": "Les investisseurs américains chercheraient à renouer avec le secteur minier de la République démocratique du Congo, riche en cuivre et cobalt. Ce retour viserait à concurrencer la présence chinoise dans ces gisements stratégiques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T17:33:34+00:00",
+    "titres_sources": [
+      "Dans les mines de la République démocratique du Congo, les Américains tentent leur retour face à la Chine"
+    ]
+  },
+  {
+    "titre": "Houthistes s'emparent du mont Al‑Arous, isolant Taëz",
+    "texte": "Les forces houthistes auraient capturé le mont Al‑Arous, dominant la ville de Taëz au Yémen. Cette prise renforce le siège du groupe autour de Taëz, isolant la ville d’Aden, capitale du gouvernement depuis 2014.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T17:33:34+00:00",
+    "titres_sources": [
+      "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz"
+    ]
   }
 ]
