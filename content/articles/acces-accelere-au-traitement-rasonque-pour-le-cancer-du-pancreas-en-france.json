@@ -1,0 +1,38 @@
+{
+  "slug": "acces-accelere-au-traitement-rasonque-pour-le-cancer-du-pancreas-en-france",
+  "titre": "Accès accéléré au traitement Rasonque pour le cancer du pancréas en France",
+  "chapeau": "Le gouvernement a obtenu un accès accéléré au médicament Rasonque, destiné au traitement du cancer du pancréas. Cette décision intervient après la pression exercée sur le laboratoire américain et une action juridique d’une patiente française.",
+  "corps": "## Un accord obtenu après des pressions gouvernementales\nLe Premier ministre a annoncé que le laboratoire américain producteur du traitement à base de daraxonrasib a accepté de mettre le médicament Rasonque à disposition en France dans le cadre d’un accès accéléré. Cette mesure vise à permettre aux patients atteints de cancer du pancréas d’accéder rapidement à un traitement innovant, alors que le médicament était déjà autorisé dans l’ensemble de l’Union européenne depuis la mi-novembre, mais pas encore sur le territoire français.\n\n## Action judiciaire d’une patiente\nLe 22 décembre, une patiente française a saisi la Cour de justice de la République, invoquant le principe de non‑assistance à personne en péril, pour dénoncer l’absence d’accès au traitement dans le pays. Cette procédure judiciaire a renforcé la pression sur les autorités sanitaires et le laboratoire concerné, contribuant à la conclusion de l’accord.\n\n## Perspectives à court terme\nLe gouvernement a indiqué que toutes les conditions nécessaires seraient réunies pour que le traitement devienne disponible dès le mois de janvier. Cette échéance laisse entrevoir une mise en œuvre rapide, bien que les modalités précises d’approvisionnement et de prescription restent à préciser par les autorités de santé.\n\n## Contexte thérapeutique\nLe cancer du pancréas est l’une des formes les plus mortelles de cancer, avec un pronostic souvent sombre et peu d’options thérapeutiques efficaces. L’arrivée d’un médicament ciblant spécifiquement la maladie représente donc un espoir significatif pour les patients et leurs familles, d’autant plus que l’accès accéléré permet de contourner les délais habituels d’évaluation et d’autorisation nationale.",
+  "mots_cles": [
+    "cancer du pancréas",
+    "Rasonque",
+    "accès accéléré",
+    "daraxonrasib",
+    "justice"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-24T19:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Journ%C3%A9e_du_Livre_Politique_%284553701433%29.jpg/1280px-Journ%C3%A9e_du_Livre_Politique_%284553701433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fondapol - Fondation pour l'innovation politique",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_du_Livre_Politique_(4553701433).jpg",
+    "legende": "IMG_2599",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Journée du Livre Politique (4553701433).jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

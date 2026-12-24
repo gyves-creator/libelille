@@ -565,5 +565,23 @@
     "titres_sources": [
       "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés"
     ]
+  },
+  {
+    "titre": "Deux cyberattaques visent le ministère de l'Intérieur",
+    "texte": "Le ministère de l’Intérieur a subi deux piratages, dont l’un aurait servi les intérêts d’une puissance étrangère. La DGSI, saisie par la section cyber du parquet de Paris, enquête sur les accès malveillants au système de téléphonie mobile des agents administratifs.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T19:04:00+00:00",
+    "titres_sources": [
+      "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »"
+    ]
+  },
+  {
+    "titre": "L'administration Trump propose 9 000 $ par enfant aux parents au foyer",
+    "texte": "L'administration Trump envisagerait de verser 9 000 dollars par an et par enfant à certains parents au foyer. Cette mesure, portée par le vice‑président JD Vance, viserait à lutter contre la dénatalité.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T19:04:00+00:00",
+    "titres_sources": [
+      "«C’est aussi du travail» : l’administration Trump veut rémunérer les parents au foyer à hauteur de 9000 dollars par enfant"
+    ]
   }
 ]
