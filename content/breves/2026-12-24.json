@@ -162,5 +162,24 @@
       "Les autorités russes rappellent leur \"confiance\" dans le respect de la trêve avec l'Ukraine, qui a commencé cette nuit",
       "En Ukraine, malgré la nuit calme, les doutes persistent sur le respect de la trêve"
     ]
+  },
+  {
+    "titre": "Suspension des virements bancaires classiques du 25 déc. au 3 jan",
+    "texte": "Les virements classiques entre banques seront interrompus du 25 au 27 décembre 2026 puis du 1er au 3 janvier 2027 inclus. Cette suspension résulte de la fermeture des systèmes européens de règlement des paiements, utilisés pour les transferts en temps réel.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T09:33:46+00:00",
+    "titres_sources": [
+      "Les virements bancaires classiques interrompus pendant les fêtes",
+      "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont du 25 au 27 décembre"
+    ]
+  },
+  {
+    "titre": "Dix députés du Centre suédois contre l’alliance avec l’extrême droite",
+    "texte": "Dix des vingt‑cinq députés du Parti du centre, dont l’ancien responsable économique Martin Adahl, refusent la participation à un gouvernement minoritaire soutenu par les Démocrates de Suède. Ils forment une fronde interne contre la décision de leur parti de collaborer avec l’extrême droite.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-24T09:33:46+00:00",
+    "titres_sources": [
+      "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite"
+    ]
   }
 ]
