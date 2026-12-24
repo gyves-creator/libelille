@@ -124,5 +124,23 @@
     "titres_sources": [
       "Trois associations LGBT+ portent plainte contre Cyril Hanouna pour transphobie"
     ]
+  },
+  {
+    "titre": "Imperial Brands envisage rachat par Altria et Japan Tobacco",
+    "texte": "Imperial Brands indique que son conseil serait prêt à recommander les conditions d’une acquisition de 30,2 milliards de livres proposée par Altria et Japan Tobacco. Cette proposition ne deviendra effective que si une offre ferme est présentée.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T08:33:59+00:00",
+    "titres_sources": [
+      "Tabac : Imperial Brands, derrière les Gauloises, ouvre la porte à un rachat à 30,2 milliards de livres par Altria et Japan Tobacco"
+    ]
+  },
+  {
+    "titre": "Fédération japonaise de keirin annule les courses après cyberattaque",
+    "texte": "La fédération japonaise de keirin a annulé jeudi toutes les épreuves du keirin dans tout le pays après une cyberattaque qui aurait pu entraîner une fuite de données clients. Cette mesure vise à protéger les participants et à sécuriser les systèmes informatiques.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-24T08:33:59+00:00",
+    "titres_sources": [
+      "Cyclisme : victime d'une cyberattaque, la fédération japonaise de keirin annule ses épreuves"
+    ]
   }
 ]
