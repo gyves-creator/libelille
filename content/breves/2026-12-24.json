@@ -510,5 +510,23 @@
     "titres_sources": [
       "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz"
     ]
+  },
+  {
+    "titre": "Noël, fête en constante évolution, selon un historien",
+    "texte": "Il semblerait que Noël n'ait jamais été une fête apaisée, selon l'historien Alain Cabantous. Il ajoute que les rites, d'abord religieux, se sont transformés en célébrations folkloriques et sociétales, influencées par des imaginaires régionaux et nationaux au cours des siècles.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-24T18:03:38+00:00",
+    "titres_sources": [
+      "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »"
+    ]
+  },
+  {
+    "titre": "Nouveaux débats sur les risques de l'IA après un rapport Anthropic et une démission DeepMind",
+    "texte": "Un rapport d’Anthropic et la démission d’un cadre de Google DeepMind ont relancé les craintes sur la maîtrise de l’IA. Les spécialistes estiment que la vitesse d’évolution de l’IA dépasse les dispositifs de contrôle, ravivant le débat sur les risques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T18:03:38+00:00",
+    "titres_sources": [
+      "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »"
+    ]
   }
 ]
