@@ -1,0 +1,37 @@
+{
+  "slug": "jugement-du-suspect-de-la-cyberattaque-de-la-commission-de-la-carte-de-presse",
+  "titre": "Jugement du suspect de la cyberattaque de la commission de la carte de presse",
+  "chapeau": "Le parquet de Paris a indiqué que le principal suspect, âgé de 19 ans, sera jugé en février 2027. L’enquête sur la fuite de 150 000 lignes de données journalistiques se poursuit.",
+  "corps": "## Un piratage ciblant la presse professionnelle\nLa commission de la carte de presse, organisme chargé de délivrer les cartes d’identité professionnelle aux journalistes, a été victime d’une intrusion informatique dont les conséquences ont été rendues publiques le 21 décembre. Les données compromises concernent environ 150 000 enregistrements relatifs à des journalistes, révélant ainsi l’ampleur de la violation.\n\n## Deux personnes suspectées, un seul jugement prévu\nLes investigations ont identifié au moins deux individus impliqués dans l’affaire. Le premier, considéré comme l’auteur de l’intrusion, est le seul à être actuellement poursuivi. Un second aurait exploité le compte utilisé pour diffuser les fichiers volés sur un forum fréquenté par des cybercriminels, selon des informations publiées par le quotidien Le Monde. Le parquet de Paris a confirmé que le principal suspect, âgé de 19 ans, comparait devant la justice en février 2027.\n\n## Poursuite de l’enquête et enjeux de la cybersécurité\nSi le procès du principal suspect est programmé, les autorités n’ont pas encore précisé le sort juridique du second individu. L’enquête se poursuit afin de déterminer l’ampleur de la diffusion des données et d’identifier d’éventuels complices supplémentaires. Cette affaire met en lumière les risques auxquels sont exposées les structures publiques et professionnelles lorsqu’elles détiennent des bases de données sensibles, notamment dans le secteur de l’information.\n\n## Réactions du secteur journalistique\nLe vol de ces informations a suscité l’inquiétude parmi les professionnels de la presse, qui craignent des répercussions sur la confidentialité de leurs sources et sur la sécurité de leurs identités professionnelles. Les instances de la commission de la carte de presse ont indiqué qu’elles renforçaient leurs mesures de protection et invitaient les journalistes à rester vigilants quant à l’utilisation de leurs données personnelles.",
+  "mots_cles": [
+    "cyberattaque",
+    "commission de la carte de presse",
+    "jugement",
+    "données journalistiques"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-24T16:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Preface_of_Nicolas_Gerbelius_to_Sophianos%E2%80%99s_Description_of_Greece_WDL374.png/1280px-Preface_of_Nicolas_Gerbelius_to_Sophianos%E2%80%99s_Description_of_Greece_WDL374.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gerbel, Nicolaus (Around 1485-1560)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Preface_of_Nicolas_Gerbelius_to_Sophianos%E2%80%99s_Description_of_Greece_WDL374.png",
+    "legende": "Nikolaos Sophianos was a 16th-century Greek priest, scholar, translator, and publisher. He was born on Corfu and sent to Rome at an early age, where he studied at the Greek school on the Quirinal. He ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Preface of Nicolas Gerbelius to Sophianos’s Description of Greece WDL374.png"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html"
+    },
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Le suspect de la cyberattaque de la commission de la carte de presse sera jugé en février 2027",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-suspect-de-la-cyberattaque-de-la-commission-de-la-carte-de-presse-sera-juge-en-fevrier-2027_8342738.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
