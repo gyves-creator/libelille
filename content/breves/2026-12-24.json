@@ -456,5 +456,23 @@
     "titres_sources": [
       "SpaceX reconnaît avoir volontairement restreint l'accès de l'armée ukrainienne à Starlink"
     ]
+  },
+  {
+    "titre": "Kretinsky prend le contrôle quasi total de Plesio, sortie Bourse 2027",
+    "texte": "Après un bras de fer avec ses créanciers, le milliardaire tchèque Daniel Kretinsky devient l’unique actionnaire de l’ancien Casino, rebaptisé Plesio. Le groupe devrait quitter la Bourse en 2027, avec un plan de relance.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T16:33:39+00:00",
+    "titres_sources": [
+      "Daniel Kretinsky s’apprête à prendre le contrôle quasi intégral de Plesio (ex-Casino), qui devrait quitter la Bourse en 2027"
+    ]
+  },
+  {
+    "titre": "Justice néerlandaise interdit la vente des lunettes connectées Meta",
+    "texte": "Un tribunal néerlandais a interdit la commercialisation des lunettes connectées de Meta, équipées d’une caméra. Cette décision constitue la mesure la plus stricte d’Europe visant à freiner l’usage de ces appareils pour filmer des personnes à leur insu.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T16:33:39+00:00",
+    "titres_sources": [
+      "Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta"
+    ]
   }
 ]
