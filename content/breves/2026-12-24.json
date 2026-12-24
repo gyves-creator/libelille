@@ -16,5 +16,23 @@
     "titres_sources": [
       "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres"
     ]
+  },
+  {
+    "titre": "Mélenchon et Le Pen envisagent un référendum pour une VIe République",
+    "texte": "Jean‑Luc Mélenchon affirmerait vouloir passer outre l’avis du Conseil constitutionnel afin d’instaurer une VIᵉ République. Marine Le Pen envisagerait, elle aussi, de recourir à un référendum prévu à l’article 11 pour le même objectif.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-24T05:33:35+00:00",
+    "titres_sources": [
+      "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel"
+    ]
+  },
+  {
+    "titre": "Des animaux d’élevage créoles menacés d’abandon en Guadeloupe",
+    "texte": "En Guadeloupe, des animaux d’élevage issus de races créoles seraient menacés d’abandon du fait de leur faible rentabilité pour les éleveurs. Ces espèces résistent toutefois mieux aux fortes chaleurs, ce qui leur confère un avantage écologique local.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T05:33:35+00:00",
+    "titres_sources": [
+      "Des animaux 100 % créoles menacés d’abandon en Guadeloupe"
+    ]
   }
 ]
