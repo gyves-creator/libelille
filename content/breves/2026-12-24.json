@@ -347,5 +347,23 @@
     "titres_sources": [
       "La police espagnole a arrêté quatre membres d'une ONG soupçonnée de financer le Hamas"
     ]
+  },
+  {
+    "titre": "Le roi Philippe s’inquiète de la crise politique en Belgique",
+    "texte": "Le roi Philippe aurait déploré vivement la crise politique ayant entraîné la chute du gouvernement de Bart De Wever. Il aurait ajouté que le pays ne peut se permettre une crise prolongée.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T13:33:36+00:00",
+    "titres_sources": [
+      "Le roi Philippe de Belgique \"déplore vivement\" la crise politique qui a conduit à la chute du gouvernement de Bart De Wever"
+    ]
+  },
+  {
+    "titre": "Incendie à Massy‑Palaiseau perturbe le RER B jusqu’à fin de semaine",
+    "texte": "Le trafic du RER B entre Antony et Le Guichet serait interrompu jusqu’à la fin de la semaine à la suite d’un incendie survenu samedi près des voies de Massy‑Palaiseau. La RATP aurait précisé que les dégâts seraient plus importants que les premiers diagnostics.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-24T13:33:36+00:00",
+    "titres_sources": [
+      "RER B : le trafic entre Antony et Le Guichet interrompu jusqu'à la fin de la semaine"
+    ]
   }
 ]
