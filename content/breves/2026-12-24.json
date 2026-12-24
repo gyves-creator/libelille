@@ -88,5 +88,23 @@
     "titres_sources": [
       "Aux États-Unis, le polyamour fait lentement son chemin"
     ]
+  },
+  {
+    "titre": "Rigueur budgétaire dans plusieurs pays d'Amérique latine",
+    "texte": "Des gouvernements d’Argentine, d’Équateur, de Colombie et du Brésil envisageraient de réduire leurs dépenses publiques. Cette mesure viserait à assainir les finances publiques, trois ans après l’arrivée au pouvoir du président argentin ultralibéral.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-24T07:34:42+00:00",
+    "titres_sources": [
+      "De l'Argentine au Brésil, l'Amérique latine à l'heure de la rigueur budgétaire"
+    ]
+  },
+  {
+    "titre": "Jimmy Lai hospitalisé, la Chine pointe des influences étrangères",
+    "texte": "Jimmy Lai, ancien magnat des médias incarcéré à Hong Kong, aurait été hospitalisé pour des raisons de santé. Pékin accuse des forces étrangères d’exploiter son affaire, ce qui compliquerait les relations diplomatiques avec la Chine.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T07:34:42+00:00",
+    "titres_sources": [
+      "Jimmy Lai, l'épine dans les relations diplomatiques de la Chine"
+    ]
   }
 ]

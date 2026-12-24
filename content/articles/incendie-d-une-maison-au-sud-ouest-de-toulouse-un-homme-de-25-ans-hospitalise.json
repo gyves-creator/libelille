@@ -1,0 +1,37 @@
+{
+  "slug": "incendie-d-une-maison-au-sud-ouest-de-toulouse-un-homme-de-25-ans-hospitalise",
+  "titre": "Incendie d'une maison au sud‑ouest de Toulouse, un homme de 25 ans hospitalisé",
+  "chapeau": "Un important feu a ravagé la toiture d’une maison de 150 m² située au sud‑ouest de Toulouse la veille de Noël. Un homme de 25 ans a été évacué puis hospitalisé après l’incident.",
+  "corps": "## Un sinistre qui touche le voisinage\nDans la soirée du 24 décembre, les services de secours sont intervenus sur un domicile d’environ cent‑cinquante mètres carrés, implanté dans la périphérie sud‑ouest de la métropole toulousaine. L’incendie a rapidement détruit la toiture, rendant la structure du bâtiment inhabitable. Les habitants du quartier ont été informés de la situation et ont pu observer les opérations de lutte contre les flammes depuis les voies adjacentes.\n\n## Conséquences pour les riverains\nL’homme présent dans la maison, âgé de 25 ans, a été évacué en pleine nuit puis transporté à l’hôpital. Son état de santé n’a pas été détaillé, mais il a reçu les soins nécessaires. Aucun autre occupant n’a été signalé. Les autorités locales n’ont pas indiqué de restrictions de circulation ou de coupures d’énergie, mais les riverains sont invités à rester vigilants et à suivre les consignes éventuelles des services de police ou de la mairie.\n\n## Enquête et prévention\nUne enquête a été ouverte afin de déterminer les causes exactes du feu. Les pompiers, qui ont maîtrisé l’incendie, ont rappelé l’importance de vérifier régulièrement les installations électriques et les systèmes de chauffage, notamment pendant la période des fêtes, où le risque d’incendie domestique augmente. Les habitants sont encouragés à disposer d’extincteurs fonctionnels et à connaître les numéros d’urgence.\n\n## Informations pratiques\nEn cas d’urgence, le numéro national d’appel aux services de secours reste le 112. Les résidents souhaitant obtenir des informations complémentaires sur les mesures de sécurité ou les éventuelles consignes de déplacement peuvent consulter le site officiel de la mairie de Toulouse ou contacter le centre de prévention des risques domestiques. Les autorités locales continueront à suivre l’évolution de la situation et à informer la population si des mesures supplémentaires s’avèrent nécessaires.",
+  "mots_cles": [
+    "incendie",
+    "Toulouse",
+    "maison",
+    "secours"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-24T07:33:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Diet_of_Aquitaine_in_Toulouse%2C_790.png/1280px-Diet_of_Aquitaine_in_Toulouse%2C_790.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Charles-Nicolas Cochin the Elder",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Diet_of_Aquitaine_in_Toulouse,_790.png",
+    "legende": "Diet of Aquitaine in Toulouse, 790",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Diet of Aquitaine in Toulouse, 790.png"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Un important incendie se déclare dans une maison de 150 m2, près de Toulouse : un homme évacué",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQck9md2c2Z2F2UnlmQllJdVRTUm1jdFQ0YkdRNGFZUFNhMzN4eUlDQy0zbnlvWTl3YTJ3RF8ybjdSVUYtQ0t5cm5BQ1pZdWRHZGJqUmZrR0x1eEJNVG9NamV1YmMxN1NSYUVHWEhnb3BnY1JrSHdmbUFINzRPTm5SRFVYZmRTZUNVQnNUTnFrQlpTdm0xMHJkVkNmbWg0ckhmSGxxUWVaa1FzbmxTRi1qMzZBZG5Zanc4VHlIbDZsVXgtNEdJWWdfVEE0TmMwSVo5Q2w1SnBMWEpxZ0p3RjRubFZ4aEVSdDJMY0VCXw?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Un incendie détruit la toiture d’une maison au sud-ouest de Toulouse, un homme de 25 ans hospitalisé à la veille de Noël",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMDB5bkprdVFSeTA1b3NiRkN1NFB4cE5ubC1laHRfRTF3clJYWHJZZ0NpRENnbEpiVnc4YlBkRU9DaS1WdjIzVk43WkpGb2htZm9pUlJaOGNldW1oZVNTcGpXM0ZHMmN2eVNlY0dBVC0zRkk3Y3doVmVUTzNqTEgxS0lPVVBJeHZFc2hUQ18wRm1jdTdudFYtdXd0TEdYOS1EdHc5eUw3ZzRSOWNJekRDM2pWaG5iY1NINTNtR0dQRnlKWVc4VDlLTXpFQndLX0ZGUEticE9vX0dsZnZ4SXZqRDFWYnRSQ3p0WENuTElfM0lIZzBXYUo0MDRKVQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
