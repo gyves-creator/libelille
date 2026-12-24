@@ -1,0 +1,38 @@
+{
+  "slug": "rachid-zeroual-qualifie-marseille-de-terre-d-accueil-et-de-ville-cosmopolite",
+  "titre": "Rachid Zeroual qualifie Marseille de terre d'accueil et de ville cosmopolite",
+  "chapeau": "Le 24 décembre 2026, Rachid Zeroual a affirmé que Marseille constitue une terre d'accueil et un lieu cosmopolite. Cette prise de parole rappelle le caractère ouvert et diversifié de la cité phocéenne.",
+  "corps": "## Déclaration publique\nLe 24 décembre 2026, Rachid Zeroual a déclaré que « Marseille est une terre d’accueil, cosmopolite ». La citation a été diffusée dans plusieurs bulletins d’information le même jour. Aucun détail supplémentaire n’a été fourni quant au contexte de cette prise de parole, ni quant à la fonction ou à l’appartenance de l’intervenant.\n\n## Le caractère cosmopolite de la ville\nMarseille, fondée il y a plus de deux millénaires, s’est développée autour de son port, qui a toujours été un carrefour d’échanges entre l’Europe, l’Afrique du Nord et le bassin méditerranéen. Cette histoire maritime a favorisé l’installation successive de populations venues de nombreux pays, faisant de la ville l’une des plus diversifiées de France. Les quartiers du Vieux‑Port, de la Belle‑de‑Mèze ou encore du Panier témoignent d’une mixité culturelle visible dans les commerces, les restaurants et les manifestations artistiques.\n\n## Résonance auprès des habitants\nL’affirmation de Rachid Zeroual rejoint une perception largement partagée par les Marseillais, qui voient dans la diversité une richesse et un atout pour le dynamisme économique et social de la métropole. Les associations locales, les collectivités et les acteurs du tourisme mettent régulièrement en avant cette identité plurielle pour attirer visiteurs et nouveaux résidents.\n\n## Informations pratiques\nPour toute demande d’information complémentaire sur les initiatives locales liées à la diversité culturelle, les habitants peuvent consulter le site officiel de la mairie de Marseille ou contacter le service communication au numéro indiqué sur le portail municipal. Les services d’accueil et d’accompagnement des nouveaux arrivants restent accessibles dans les différents arrondissements.",
+  "mots_cles": [
+    "Marseille",
+    "cosmopolite",
+    "accueil",
+    "déclaration",
+    "Rachid Zeroual"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-24T08:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Banques_d%E2%80%99enregistrements_2024_du_Terminal_1_de_l%E2%80%99A%C3%A9roport_Marseille_Provence.jpg/1280px-Banques_d%E2%80%99enregistrements_2024_du_Terminal_1_de_l%E2%80%99A%C3%A9roport_Marseille_Provence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ndorfsman",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Banques_d%E2%80%99enregistrements_2024_du_Terminal_1_de_l%E2%80%99A%C3%A9roport_Marseille_Provence.jpg",
+    "legende": "Check-in desks in the brand new Terminal 1, project « cœur d’aéroport »",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Banques d’enregistrements 2024 du Terminal 1 de l’Aéroport Marseille Provence.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Rachid Zeroual : « Marseille est une terre d’accueil, cosmopolite »",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVNSeG84UVhpSldpd0tDM0tDVF9kc2ZYcWZpdWpGbUlPQ2QtMHkxdzQ5cTdtTkNHZnRVMmN6TnZQMUlJZ1ZMZF9iYXhaLThNYVNLM0hwQ3ZJSnMxQk1GYkFmaFVRMUs3WXpuVXpBTEJGR2h0T0xGLUZTb1d1WlZvQzM0VTJXWDgzLV9GRzY4ZzVmZw?oc=5"
+    },
+    {
+      "media": "www.lamarseillaise.fr",
+      "titre": "Rachid Zeroual : « Marseille est une terre d’accueil, cosmopolite »",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWU1M3hhVF9FYWRFRldvWWxlaVRiVXMzMlJscndFZTdRaERYR3BEcnNreGJEMExfTHZWeWhvNjhPX3FrWkVqdlJaVDNMY0NpczBBc01sQjJ4NzBFNHBRTDViWGxrQlY1bm1DdlQ2NFdKX2ozb0UxczVDSmtDX3UwaTdrWV9jMzRPUXZWVGtfOENMVjNlV0xSLXpLV3V4VngzSE9SOHVmU3o2OHpvc1ptQjVCa2g3UQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

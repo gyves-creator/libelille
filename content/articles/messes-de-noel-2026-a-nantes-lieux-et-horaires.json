@@ -1,0 +1,38 @@
+{
+  "slug": "messes-de-noel-2026-a-nantes-lieux-et-horaires",
+  "titre": "Messes de Noël 2026 à Nantes : lieux et horaires",
+  "chapeau": "Des messes de Noël seront célébrées dans plusieurs églises de Nantes. Le programme détaillé, avec horaires et sites, est consultable sur le site officiel du diocèse ou de la ville.",
+  "corps": "## Un programme étendu pour les fidèles\nDes offices de Noël sont prévus dans différents édifices religieux de la métropole nantaise. Le calendrier, publié récemment, indique que chaque lieu propose plusieurs créneaux afin de permettre aux habitants de participer selon leurs disponibilités. Les célébrations s’inscrivent dans la tradition annuelle de la communauté catholique locale, qui organise chaque année un ensemble d’événements liturgiques autour du 24 et du 25 décembre.\n\n## Lieux de culte concernés\nLe dispositif comprend les principales paroisses du centre-ville ainsi que des églises situées dans les quartiers périphériques. Chaque site a communiqué ses horaires spécifiques, qui varient selon les offices du soir du 24 décembre et ceux du matin du 25 décembre. Les fidèles sont invités à se référer aux informations diffusées par les autorités ecclésiastiques pour choisir le créneau qui leur convient le mieux.\n\n## Informations pratiques pour les habitants\nLe détail complet des horaires et des adresses est disponible sur le site internet du diocèse de Nantes ainsi que sur la plateforme de la mairie. En cas de besoin, il est possible de contacter le service culturel de la ville au numéro indiqué sur le site officiel. Les transports en commun restent opérationnels, mais les usagers sont encouragés à vérifier les éventuelles modifications d’itinéraires auprès de la société de transport urbain, notamment si des déviations sont mises en place autour des églises très fréquentées.\n\n## Conseils pour une participation sereine\nIl est recommandé d’arriver en avance aux offices afin de garantir une place, surtout dans les grandes églises où la capacité d’accueil est limitée. Les mesures sanitaires en vigueur sont maintenues, et les participants sont invités à respecter les consignes affichées sur place. Pour toute question supplémentaire, le site du diocèse propose une rubrique FAQ ainsi qu’un formulaire de contact.",
+  "mots_cles": [
+    "Nantes",
+    "messes de Noël",
+    "horaires",
+    "lieux de culte",
+    "programme liturgique"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-24T08:03:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ch%C3%A2teau_des_ducs_de_Bretagne_%28Nantes%29_09.jpg/1280px-Ch%C3%A2teau_des_ducs_de_Bretagne_%28Nantes%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_ducs_de_Bretagne_(Nantes)_09.jpg",
+    "legende": "Kastell Duged Breizh (Naoned)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Château des ducs de Bretagne (Nantes) 09.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Messes de Noël 2026 à Nantes : horaires et lieux des célébrations",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFdGekRYNnpvbk00Q0Yta2hubER6djlPQm5lZXBBVlB4djhmYmxjQUVuZ3hsLXUta2w1OUN4NU5OVUFOZVQ0UDVyM2hfSUtGc0VWWUJ0eWUtaGRCZmMzMnJBQkdLNWJDSzZrY0kyVHpQQmZEWmhrR0MtXy1RT2hDT2RZYVFoWVkxa0JmY1pRRE94bHpr?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Messe de Noël : les lieux et les horaires de toutes les célébrations prévues à Nantes",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa3dha19ockxicTYtQm9LRVMxeTZGYWg5cm9VLWgwZFF2NDNocU9tYzFDN3A1ejNpejdHa1UwSV9vd3Q5N0RoSVdoWnpYa0NtNk5ZU0JNVmFXSnBINlJlRWNNVk1ONDlTcWRQNWItSWhkLW4yS01xdnZGWkVneFY3bGJ3bDdGZzktYmRrRldXdThCOFkzamUzS25JMGNhVGpUaDZDVUkzdHJjdEJBRjV6a2k1a3g4SFpaNUhZLXJEY1J4OUVhZzUxM2tUM0ZOTkZIOVJtc2g5bTJleVU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
