@@ -383,5 +383,23 @@
     "titres_sources": [
       "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies"
     ]
+  },
+  {
+    "titre": "Jean Petaux invité pour discuter de l'organisation des élections 2027",
+    "texte": "Jean Petaux, politologue du Spirales Institut à Bordeaux, participe à une émission consacrée à l'organisation des élections présidentielles de 2027.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-24T14:33:35+00:00",
+    "titres_sources": [
+      "Elections présidentielles françaises en 2027 : comment s'organiser ?"
+    ]
+  },
+  {
+    "titre": "Google propose des mini‑jeux de Noël via la recherche",
+    "texte": "En saisissant le terme « Noël » sur le moteur, un cadeau apparaît et donne accès à une page contenant plusieurs mini‑jeux ainsi qu’un suivi en direct du tour du père Noël.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-24T14:33:35+00:00",
+    "titres_sources": [
+      "Tapez « Noël » dans Google : il y a plein de mini-jeux cachés"
+    ]
   }
 ]
