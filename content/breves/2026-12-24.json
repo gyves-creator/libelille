@@ -601,5 +601,24 @@
     "titres_sources": [
       "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir"
     ]
+  },
+  {
+    "titre": "Trump envisage une possible intervention militaire contre Cuba",
+    "texte": "Donald Trump aurait indiqué qu’il décidera d’une intervention militaire contre Cuba dans les prochaines semaines, annonçant un événement « très spectaculaire et positif » d’ici deux ans, voire plus tôt. L’annonce suit la capture de Nicolas Maduro début 2026 et renforcement pression américaine sur La Havane.",
+    "rubrique": "international",
+    "publie_le": "2026-12-24T19:45:58+00:00",
+    "titres_sources": [
+      "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+      "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba"
+    ]
+  },
+  {
+    "titre": "Ousmane Dembélé en pèlerinage à La Mecque avant son retour au PSG",
+    "texte": "L’attaquant du Paris Saint‑Germain Ousmane Dembélé a effectué un pèlerinage à La Mecque avec sa famille pendant ses vacances. Il doit retrouver le club le 30 décembre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-24T19:45:58+00:00",
+    "titres_sources": [
+      "Foot : Ousmane Dembélé profite de ses vacances pour effectuer un pèlerinage à La Mecque"
+    ]
   }
 ]
