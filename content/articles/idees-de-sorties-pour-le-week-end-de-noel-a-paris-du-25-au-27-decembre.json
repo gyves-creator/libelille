@@ -1,0 +1,38 @@
+{
+  "slug": "idees-de-sorties-pour-le-week-end-de-noel-a-paris-du-25-au-27-decembre",
+  "titre": "Idées de sorties pour le week‑end de Noël à Paris du 25 au 27 décembre",
+  "chapeau": "Des propositions d’activités sont diffusées pour le week‑end de Noël, du 25 au 27 décembre 2026, dans la capitale et sa région. Elles couvrent marchés, attractions temporaires et sorties familiales.",
+  "corps": "## Des suggestions pour le vendredi 25 décembre\nDes listes de dix activités recommandent aux Parisiens de profiter du jour de Noël en ville. Parmi les options, on retrouve la visite de marchés décorés, des balades le long des quais et des moments de détente dans les espaces verts ouverts au public. L’accent est mis sur des sorties accessibles à tous, sans préciser d’horaires ou de lieux exacts.\n\n## Quatorze idées pour le week‑end du 25 au 27 décembre\nUn autre recueil propose quatorze suggestions couvrant le samedi et le dimanche de la période festive. Les activités mentionnées incluent la découverte de marchés illuminés, la pratique de la luge sur des pistes temporaires installées dans la ville, la montée à la grande roue installée sur un site parisien, ainsi qu’une visite à Disneyland Paris. Aucun détail supplémentaire n’est fourni sur l’emplacement des attractions ni sur les modalités d’accès.\n\n## Les marchés de Noël les plus remarquables\nUn guide dédié aux marchés de Noël indique que plusieurs d’entre eux méritent une visite obligatoire dans Paris et en Île‑de‑France. Le texte souligne la richesse de l’offre, mais ne nomme pas de marchés spécifiques ni leurs dates d’ouverture. Il rappelle simplement que ces lieux offrent des produits artisanaux, des spécialités culinaires et une ambiance féérique typique de la saison.\n\n## Informations pratiques pour les habitants\nLes résidents sont invités à consulter les sites officiels de la ville ou de la région afin d’obtenir les horaires exacts, les conditions d’accès et les éventuelles consignes de sécurité liées aux installations temporaires, comme la luge ou la grande roue. Les transports en commun restent généralement opérationnels pendant les jours fériés, mais il est recommandé de vérifier les éventuelles modifications d’horaires sur les plateformes habituelles.\n\nCes différentes publications offrent un panorama d’options pour profiter du week‑end de Noël à Paris, en insistant sur la diversité des activités proposées, des marchés traditionnels aux attractions modernes, afin que chacun puisse choisir selon ses envies et ses possibilités.",
+  "mots_cles": [
+    "Noël",
+    "Paris",
+    "marchés de Noël",
+    "activités",
+    "week-end"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-24T07:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Paris_14_Boulevard_peripherique_105_IMG_20221024_1129.jpg/1280px-Paris_14_Boulevard_peripherique_105_IMG_20221024_1129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Karlunun",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_14_Boulevard_peripherique_105_IMG_20221024_1129.jpg",
+    "legende": "Paris, 14th arr.: Boulevard périphérique south of Parc Cité internationale universitaire de Paris, looking east to Gentilly; in October 2022",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris 14 Boulevard peripherique 105 IMG 20221024 1129.jpg"
+  },
+  "sources": [
+    {
+      "media": "jds.fr",
+      "titre": "Voici 14 idées pour réussir votre week-end de Noël à Paris du 25 au 27 décembre 2026, entre marchés illuminés, luge, grande roue et Disneyland",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXNLR2IyLUtaLXVIOVMwVFZmXzBjcG9VLVgzbi1TcEE0bGNEWV9hSjBlMnN3cEhuMDRmLXdHV1FyUWNMal94SHQ5anUwd2RTc2xYYk5rOVlVZXlfTzBOWmVXWDB2TExzaGxnTnhvY2pDSG9zQk9ua3FNZHVWNFdBYmRCazhueTdvZ2VnOU9XZW9TUXFrMUFYakpoemFBemcxSFFZekFvWnFxQVEtSzllRXZyRVhkWTRQ?oc=5"
+    },
+    {
+      "media": "Sortir à Paris",
+      "titre": "Que faire ce vendredi 25 décembre 2026 férié à Paris ? 10 belles idées de sorties en ce jour de Noël",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZmE0X0I1R05oS0lVZlBZRWN4dVNHSnV6Y0FsdnN0UVFKMlZOYlgwcGI3ODdTekI1cGJ5S0FEUjhkSkxfMnItTW9yS3ZBWVdIcFM0WXZ5dUVKVGdmN183RjdlNVMtbVJvcERqRUdKVzBpSGVjeVVHTUxkR1pUdVNxVUt5VHp5OVQ0U0swaFNTZW5WQXVaNk5scmRwMmp3VG9oazhhOFZFWHAxQXVIWHVjdzBaVWpuMmJDLS1UMUNrZzJySnlUaGFfVkF0Z2JWX21jZ05QdjJVMDhKSFRZNG9kbzV3V2h6RmpKZ1hBYmhlNUl4Qzh2enh0V1Rn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
