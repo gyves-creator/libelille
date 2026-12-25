@@ -398,5 +398,23 @@
     "titres_sources": [
       "Scandale du périscolaire : un animateur accusé de viol libéré sous bracelet électronique"
     ]
+  },
+  {
+    "titre": "La TV linéaire doit se réinventer face à la VOD et aux réseaux sociaux",
+    "texte": "L'annonce du rachat d'une chaîne majeure par un autre groupe, prévue début décembre, souligne la pression de la vidéo à la demande et des réseaux sociaux sur la télévision linéaire. Cette mutation contraint le secteur à revoir son modèle économique et pose des questions de régulation.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-25T15:03:49+00:00",
+    "titres_sources": [
+      "La télévision contrainte de se transformer pour éviter de disparaître"
+    ]
+  },
+  {
+    "titre": "Murat (Cantal) obtient le label tourisme de l'ONU",
+    "texte": "Le village de Murat, dans le Cantal, a reçu le label tourisme décerné par l'ONU. Cette distinction internationale devrait renforcer son attractivité auprès des visiteurs étrangers.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T15:03:49+00:00",
+    "titres_sources": [
+      "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU"
+    ]
   }
 ]

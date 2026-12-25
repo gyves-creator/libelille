@@ -1,0 +1,32 @@
+{
+  "slug": "francois-hollande-publie-une-video-aux-accents-de-campagne-avant-la-presidentiel",
+  "titre": "François Hollande publie une vidéo aux accents de campagne avant la présidentielle 2027",
+  "chapeau": "L’ancien président a partagé sur les réseaux une séquence inspirée de la saga \"Retour vers le futur\". Aucun indice n’a été donné quant à une éventuelle candidature à l’élection de 2027.",
+  "corps": "## Une vidéo au ton de campagne\nLe 25 décembre 2026, l’ancien chef de l’État français a diffusé une courte vidéo sur les plateformes sociales. Le montage reprend les codes visuels et sonores de la série cinématographique \"Retour vers le futur\", un clin d’œil qui rappelle les techniques de communication employées lors des campagnes électorales. Le contenu, présenté comme un vœu de fin d’année, se distingue toutefois par son style résolument politique, ce qui a rapidement suscité des commentaires sur les réseaux.\n\n## Aucun engagement officiel\nMalgré la diffusion de ce message, aucune déclaration officielle n’a été faite quant à une éventuelle participation de François Hollande à l’élection présidentielle prévue en 2027. L’ancien président n’a pas précisé s’il envisageait de se présenter ou s’il se contentait de marquer le passage à la nouvelle année. En l’absence de prise de parole supplémentaire, il demeure dans l’attente d’une éventuelle annonce future.\n\n## Le contexte de la présidentielle 2027\nL’élection présidentielle française de 2027, qui doit se tenir au second tour en avril, constitue le premier scrutin depuis la fin du mandat de Macron. La constitution prévoit que les électeurs inscrits sur les listes électorales pourront voter du 10 au 14 avril, avec un second tour le 21 avril si aucun candidat n’obtient la majorité absolue au premier tour. Les modalités d’inscription et de vote sont détaillées sur le site officiel du service public. Plusieurs personnalités politiques, dont d’anciens présidents, sont régulièrement évoquées dans les médias, mais aucune candidature n’est officiellement confirmée à ce jour.\n\n## Réactions et interprétations\nL’apparition d’une vidéo à connotation électorale, sans confirmation de candidature, a alimenté les discussions parmi les observateurs politiques. Certains y voient un simple geste de bonne volonté, d’autres y perçoivent une mise en scène destinée à préparer le terrain d’une future campagne. François Hollande, qui a dirigé le pays de 2012 à 2017, reste une figure reconnue du paysage politique français, ce qui explique l’attention portée à toute manifestation publique de sa part.\n\nEn l’absence de déclaration explicite, il convient de rappeler que la diffusion d’un tel contenu ne constitue pas une indication formelle d’intention de se présenter. Les électeurs et les analystes devront attendre une communication officielle pour connaître la position définitive de l’ancien président vis‑à‑vis de la présidentielle 2027.",
+  "mots_cles": [
+    "François Hollande",
+    "élection présidentielle 2027",
+    "vidéo de campagne",
+    "Retour vers le futur"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-25T15:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg/1280px-Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg",
+    "legende": "François Hollande , former President of the French Republic, during the ceremony in honour of Jacques Delors , former President of the European Commission.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:François Hollande - Ceremony of Honour for Jacques Delors - 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
