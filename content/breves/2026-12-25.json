@@ -455,5 +455,23 @@
     "titres_sources": [
       "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts"
     ]
+  },
+  {
+    "titre": "Le judoka Dayyan Boulemtafes et son frère sauvent deux skieurs en Savoie",
+    "texte": "Le champion européen et mondial -73 kg, accompagné de son petit frère, a localisé et extrait deux hommes ensevelis sous la neige près de la station de Saint‑François‑Longchamp, jeudi. Ils ont d’abord dégagé leurs voies respiratoires.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T16:33:29+00:00",
+    "titres_sources": [
+      "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche"
+    ]
+  },
+  {
+    "titre": "Une députée LFI affirme qu’un Français sur cinq est mal inscrit sur les listes électorales",
+    "texte": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq serait mal ou ne serait pas inscrit sur les listes électorales. Cette situation, si elle se confirme, toucherait une proportion importante d’électeurs.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-25T16:33:29+00:00",
+    "titres_sources": [
+      "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?"
+    ]
   }
 ]
