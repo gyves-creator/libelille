@@ -527,5 +527,23 @@
     "titres_sources": [
       "« La plus grande grâce de l’histoire » : au Venezuela, Delcy Rodriguez annonce la libération en masse de prisonniers politiques"
     ]
+  },
+  {
+    "titre": "Missile russe intercepté en Finlande, réactions de l'OTAN et de la France",
+    "texte": "Il semblerait qu'un missile russe aurait été intercepté dans l'espace aérien finlandais, suscitant des dénonciations prudentes de l'OTAN et de l'Union européenne. La France aurait condamné fermement la violation, tandis que le président Alexander Stubb aurait affirmé que la Finlande n'était pas menacée militairement.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T18:33:31+00:00",
+    "titres_sources": [
+      "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence"
+    ]
+  },
+  {
+    "titre": "Bercy charge quatre économistes d'étudier la réduction du déficit avant 2027",
+    "texte": "Il semblerait que le ministère de l'Économie ait mandaté quatre économistes pour proposer des mesures de réduction du déficit public. Les ministres des comptes publics et de l'économie voudraient placer la question des finances au centre du débat présidentiel 2027, la jugeant négligée.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-25T18:33:31+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit"
+    ]
   }
 ]
