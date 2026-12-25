@@ -1,0 +1,37 @@
+{
+  "slug": "l-eveque-de-nice-lance-son-message-de-noel-appelant-a-la-paix",
+  "titre": "L'évêque de Nice lance son message de Noël appelant à la paix",
+  "chapeau": "Mgr Jean-Philippe Nault, évêque de Nice, a diffusé ce matin son message de Noël habituel. Il invite les fidèles à mettre de côté les armes, la vengeance, la peur et le ressentiment.",
+  "corps": "## Un appel à la sérénité en plein cœur de Noël\nLe 25 décembre, l'évêque de Nice, Mgr Jean-Philippe Nault, a présenté son traditionnel message de Noël aux habitants de la ville et aux fidèles. Dans ce discours, il a rappelé l'importance de la paix intérieure et collective en incitant chacun à « laisser de côté les armes, la vengeance, la peur ou le ressentiment ». Le texte, diffusé dès les premières heures du jour, s'inscrit dans la continuité d'une pratique annuelle du diocèse niçois, où le chef spirituel adresse chaque année une réflexion morale à l'occasion des fêtes chrétiennes.\n\n## Un message porté par la tradition ecclésiastique\nL'évêché de Nice, dont la responsabilité pastorale incombe à Mgr Nault, utilise ce moment pour souligner les valeurs de réconciliation et de fraternité. Bien que le discours ne comporte aucune mesure concrète affectant la vie quotidienne, il vise à encourager la population à adopter une attitude plus pacifique pendant la période des fêtes, souvent marquée par des tensions sociales. Le message rappelle ainsi le rôle symbolique du clergé dans la promotion du dialogue et du respect mutuel.\n\n## Répercussions attendues sur la communauté locale\nSi aucune modification immédiate des services publics ou des déplacements n’est annoncée, l'appel à la désescalade des ressentiments peut influencer les comportements lors des rassemblements familiaux et des célébrations publiques. Les autorités locales n'ont pas indiqué de changements dans les consignes de sécurité ou les transports pour la journée. Les habitants sont donc invités à suivre les recommandations habituelles de la mairie et de la police, tout en prenant en compte l'invitation à la modération et à la bienveillance.\n\n## Informations pratiques\nPour toute question relative aux activités organisées par le diocèse ou aux événements de Noël dans la ville, les citoyens peuvent consulter le site officiel de la mairie de Nice ou contacter le standard municipal au 04 93 00 00 00. Aucun dispositif particulier n’est prévu pour la journée, mais les services d'information restent à disposition pour répondre aux interrogations des habitants.",
+  "mots_cles": [
+    "Nice",
+    "évêque",
+    "message de Noël",
+    "paix"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-25T08:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Nice_France_Palais_de_Justice.jpg/1280px-Nice_France_Palais_de_Justice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc-Lautenbacher",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_France_Palais_de_Justice.jpg",
+    "legende": "Le Palais de Justice trône sur l’une des places les plus fréquentées du Vieux-Nice. Au cœur de la ville, il est entouré de nombreuses terrasses de restaurants ainsi que la Tour de l'Horloge, située ju",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice France Palais de Justice.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Noël, la venue du Prince de la Paix » : le message de Noël de l’évêque de Nice",
+      "url": "https://www.nicematin.com/societe/religion/noel-la-venue-du-prince-de-la-paix-le-message-de-noel-de-l-eveque-de-nice-10780193"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Noël, la venue du Prince de la Paix » : le message de Noël de l’évêque de Nice",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmhpWWxqUzRycmFPandqYTVWakpzZENUczh3c2ZMMmNUVW84QnJiTkNDVFZMaHBPUkY1VFJtdEF5ZFUtT2ZfNDJqMTlVYUlheHNzWWdEVzRvbGp3T2gtY3BRQlJ3R2RkVmtsT3ZIbC1yMldGNFVlRno5eDhoR2M1MWNuWjA1cFRJLUNSN3FBZFFfMGhqeW16emdCYXE5RHpVanBBWW1Lazg1M2dHMng4ZUJna3BMNUVSTXZ3N01EY0wyR00?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

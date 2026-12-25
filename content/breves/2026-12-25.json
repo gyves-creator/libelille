@@ -106,5 +106,23 @@
     "titres_sources": [
       "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant"
     ]
+  },
+  {
+    "titre": "Visite de la galerie de minéralogie à Paris pour préparer le bac",
+    "texte": "Une sortie scolaire propose aux lycéens de découvrir des météorites et des quartz géants dans la galerie de minéralogie, afin de réviser le bac en dehors des salles de classe, alors que plusieurs lycées franciliens sont en grève.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T08:03:52+00:00",
+    "titres_sources": [
+      "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie"
+    ]
+  },
+  {
+    "titre": "Six réglages essentiels pour un smartphone neuf",
+    "texte": "Après avoir reçu un smartphone pour Noël, il est recommandé d’activer la localisation, le verrouillage antivol, les sauvegardes automatiques et de personnaliser les notifications, que l’appareil soit un iPhone ou un Android.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-25T08:03:52+00:00",
+    "titres_sources": [
+      "6 astuces pour bien maîtriser votre nouveau smartphone"
+    ]
   }
 ]

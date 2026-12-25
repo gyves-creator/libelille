@@ -1,0 +1,38 @@
+{
+  "slug": "programmations-theatrales-a-paris-pour-2027-folies-bergere-laurette-et-theatre-b",
+  "titre": "Programmations théâtrales à Paris pour 2027 : Folies Bergère, Laurette et Théâtre BO",
+  "chapeau": "Plusieurs salles parisiennes annoncent des spectacles pour l'année 2027, dont une représentation au Folies Bergère le 26 novembre. Les informations disponibles restent limitées à la dénomination des pièces et aux lieux de diffusion.",
+  "corps": "## Des titres annoncés pour l'automne 2027\nLe Théâtre des Folies Bergère a indiqué qu’il accueillera la production intitulée *MESDAMES EN VRAIES !* le 26 novembre 2027. Aucun détail supplémentaire n’a été communiqué concernant le genre du spectacle, le nombre de représentations ou les modalités de billetterie.\n\n## Autres projets en cours de programmation\nLe Laurette Théâtre, situé dans le 11ᵉ arrondissement, figure également parmi les établissements qui prévoient un événement en 2027 sous le titre *Peanuts Party*. La description du spectacle et le calendrier exact ne sont pas précisés.\n\nLe Théâtre BO, quant à lui, propose une *pantomime pour les aveugles* prévue pour la même année. Le libellé suggère une mise en scène adaptée aux personnes malvoyantes, mais aucune information supplémentaire n’est fournie quant à la durée ou aux dates précises.\n\n## Un événement en périphérie lié à la programmation parisienne\nPar ailleurs, un titre nommé *Abdelkader Secteur* apparaît dans les listes de spectacles pour 2027, avec la localisation indiquée à Mantes‑la‑Ville. Le lien avec la scène parisienne n’est pas explicitement détaillé, et les conditions de diffusion restent à confirmer.\n\n## Conséquences pour les habitants et les visiteurs\nEn l’absence d’indications sur les horaires, les tarifs ou les impacts éventuels sur la circulation, les habitants et les usagers des transports publics ne disposent pas d’éléments concrets pour anticiper des modifications de leur quotidien. Les sites internet des établissements concernés restent les sources les plus fiables pour obtenir des informations complémentaires dès qu’elles seront publiées.\n\nPour toute question relative à l’accès aux salles ou aux éventuelles restrictions de stationnement, il est recommandé de consulter directement les pages officielles des théâtres ou de contacter les services d’information de la mairie de Paris.",
+  "mots_cles": [
+    "théâtre",
+    "Paris",
+    "programmation 2027",
+    "Folies Bergère",
+    "spectacle"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-25T08:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Th%C3%A9%C3%A2tre_des_Folies_Berg%C3%A8re.jpg/1280px-Th%C3%A9%C3%A2tre_des_Folies_Berg%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DESMARAIS",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_des_Folies_Berg%C3%A8re.jpg",
+    "legende": "Théâtre des Folies Bergère - Paris début XXe Siècle. Carte postale ancienne.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Théâtre des Folies Bergère.jpg"
+  },
+  "sources": [
+    {
+      "media": "Unidivers",
+      "titre": "MESDAMES EN VRAIES !, Théâtre des Folies Bergère, Paris – 26 novembre 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEFZT2djSmV2RHEwM3gwLTYzUXNEdGtxWUVDYnk2Q1htZW9YN1VoY3Z1M25OSDBQOHVTbllzaWQ5SERtMW5lbFN1UnZudi1KWjVub1lHVG5ucWpLdGhvd01iN3IwMVZnQUlnR1NCS0xmTnUyc1AzRFZhV0VCRnpqamIySk5xSkIxQlNpSEl0YS1ITWczcDF1dE1BdUd5eGowUVJ3?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Peanuts Party au Laurette Théâtre de Paris 2027 | billets",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEloNXB0MjJRdmFCVWZBcGZnTkhXTE9laEtiLTJldUR0ZWdtSURBVVRWZUQ1aFNDZGFCWXRBd3FWSDZvNHFjQjNiWlNIM2thLWMxOEY1Mi1HeWFzcFBwQmJpVkoyTWVCeGxhbnAtN0Fwd0FGVmpFRmI1OE1xXzFuUjZqaFBBWHFhQU1WM2RWQzQ0U0k?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
