@@ -1,0 +1,33 @@
+{
+  "slug": "les-origines-du-christianisme-selon-pierre-maraval",
+  "titre": "Les origines du christianisme selon Pierre Maraval",
+  "chapeau": "Le premier volet d’une série de trois articles propose de revisiter les débuts du christianisme. L’historien Pierre Maraval, décédé en 2021, décrit la transition du message de Jésus à une religion autonome distincte du judaïsme.",
+  "corps": "## Une innovation au sein du judaïsme\n\nDans le premier article de la trilogie, l’historien Pierre Maraval analyse la naissance du christianisme comme une tendance novatrice au sein de la tradition juive. Le mouvement apparaît d’abord comme une interprétation particulière du message attribué à Jésus, partagée par des communautés juives qui cherchaient à enrichir leurs pratiques religieuses. Cette phase initiale se caractérise par une continuité avec les rites, les textes et les attentes messianiques déjà présents dans le judaïsme.\n\n## Vers l’émancipation et la formation d’une foi distincte\n\nAu fil du temps, le culte du Christ se différencie progressivement des courants juifs. Maraval souligne que cette évolution résulte d’une série de facteurs théologiques, sociaux et organisationnels qui ont conduit à la construction d’une identité propre. La reconnaissance de Jésus comme figure centrale, la rédaction de textes spécifiques et l’établissement de structures communautaires autonomes ont favorisé la séparation progressive du judaïsme. Le processus aboutit à la formation d’une religion universelle, distincte des racines juives, tout en conservant des éléments de son héritage.\n\n## Un éclairage historique contemporain\n\nLa série d’articles, publiée sous la rubrique « Le Monde des religions », invite le lecteur à redécouvrir les origines du christianisme à travers le prisme d’un historien reconnu. En présentant le parcours du christianisme depuis ses racines juives jusqu’à son affirmation comme religion autonome, Maraval offre une perspective qui s’appuie sur des sources historiques et des analyses critiques. Cette approche permet de mieux comprendre les dynamiques qui ont conduit à l’émergence d’une foi aujourd’hui pratiquée par des milliards de personnes à travers le monde.",
+  "mots_cles": [
+    "christianisme",
+    "origine",
+    "judaïsme",
+    "Pierre Maraval",
+    "histoire religieuse"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-25T05:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Handling_serpents_at_the_Pentecostal_Church_of_God._%28Kentucky%29_by_Russell_Lee._-_NARA_-_541335.jpg/1280px-Handling_serpents_at_the_Pentecostal_Church_of_God._%28Kentucky%29_by_Russell_Lee._-_NARA_-_541335.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Russell Lee / Adam Cuerden",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Handling_serpents_at_the_Pentecostal_Church_of_God._(Kentucky)_by_Russell_Lee._-_NARA_-_541335.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Handling serpents at the Pentecostal Church of God. (Kentucky) by Russell Lee. - NARA - 541335.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
+      "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

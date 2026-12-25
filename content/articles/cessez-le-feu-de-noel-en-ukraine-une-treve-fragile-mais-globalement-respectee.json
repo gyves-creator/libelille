@@ -1,0 +1,38 @@
+{
+  "slug": "cessez-le-feu-de-noel-en-ukraine-une-treve-fragile-mais-globalement-respectee",
+  "titre": "Cessez-le-feu de Noël en Ukraine : une trêve fragile mais globalement respectée",
+  "chapeau": "Depuis le 23 décembre, un cessez-le-feu a été instauré entre l'Ukraine et la Russie à l'occasion de Noël. Les deux dirigeants affirment que l'accord est globalement respecté, malgré quelques violations signalées.",
+  "corps": "## Une trêve de Noël fragile mais respectée\nLe 23 décembre, les combats sur le front ukrainien se sont officiellement arrêtés pour permettre une pause pendant les fêtes. Cette suspension des hostilités, qualifiée de \"trêve de Noël\", a été décrite comme \"globalement respectée\" par les autorités russes, qui ont toutefois reconnu l'existence de \"violations mineures\". Du côté ukrainien, le président a souligné que la Russie ne pourra pas \"voler Noël aux Ukrainiens\" et a indiqué que la situation était \"calme\" dans l'ensemble, tout en mentionnant des \"violations\" de la part de Moscou.\n\n## Déclarations des dirigeants\nLe chef de l'État ukrainien a exprimé que la trêve apportait un souffle d'espoir aux populations touchées par le conflit, insistant sur le fait que les combats ne pouvaient pas empêcher les célébrations de Noël. De son côté, le président russe a déclaré que l'accord était \"respecté par les deux parties\", tout en admettant que des incidents isolés pouvaient survenir. Aucun des deux gouvernements n'a fourni de chiffres précis sur les infractions constatées.\n\n## Impact sur le moral des troupes\nLes forces armées ukrainiennes ont signalé que la pause de combat contribuait à améliorer le moral des soldats, offrant un répit rare dans un contexte de guerre prolongée. Selon les informations disponibles, cette amélioration du moral pourrait se traduire par une meilleure cohésion des unités une fois les hostilités reprises. Aucun détail supplémentaire n'a été communiqué sur les conditions de vie des combattants pendant la trêve.\n\n## Contexte du conflit\nLe conflit entre la Russie et l'Ukraine, qui a débuté en 2022, a entraîné d'importantes pertes humaines et matérielles. Des cessez-le-feu temporaires ont été tentés à plusieurs reprises, mais la plupart ont été de courte durée. La trêve de Noël représente ainsi une tentative rare de suspendre les combats pendant les fêtes, même si sa durabilité reste incertaine.\n\nDans l'attente d'éventuelles évolutions, les deux parties semblent maintenir une position officielle de respect de l'accord, tout en reconnaissant la fragilité du dispositif et la persistance de quelques incidents.",
+  "mots_cles": [
+    "Ukraine",
+    "Noël",
+    "cessez-le-feu",
+    "guerre",
+    "morale"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-25T05:03:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Globe_terrestre_-_par_Gerard_et_Leonard_Valk_-_btv1b100606197_%2810_of_10%29.jpg/1280px-Globe_terrestre_-_par_Gerard_et_Leonard_Valk_-_btv1b100606197_%2810_of_10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Valk, Gerhard (165.-1726). Cartographe Valk, Leonard (16..-17..). Cartographe",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Globe_terrestre_-_par_Gerard_et_Leonard_Valk_-_btv1b100606197_(10_of_10).jpg",
+    "legende": "Sujet : Monde Appartient à l’ensemble documentaire : GlobFr Couverture : Monde Langue : latin",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Globe terrestre - par Gerard et Leonard Valk - btv1b100606197 (10 of 10).jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Guerre en Ukraine : un Noël particulier sur le front",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
