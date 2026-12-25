@@ -491,5 +491,23 @@
     "titres_sources": [
       "\"C'est tellement éloigné de la vérité\" : le loup d'Intermarché agace les éleveurs"
     ]
+  },
+  {
+    "titre": "Inondations au Paraguay : au moins 28 morts, 45 000 familles touchées",
+    "texte": "Il y aurait eu au moins 28 décès dans le cadre d’inondations provoquées par le phénomène El Niño au Paraguay. Plus de 45 000 familles seraient affectées par des pluies intenses qui devraient se poursuivre jusqu’à la fin de l’année.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T17:33:36+00:00",
+    "titres_sources": [
+      "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño"
+    ]
+  },
+  {
+    "titre": "Rappeur Maes de nouveau interpellé au Maroc, soupçons d’assassinats",
+    "texte": "Le rappeur Maes aurait été de nouveau interpellé au Maroc, un mois après sa libération. Il était déjà incarcéré pour tentative d’enlèvement et de séquestration, et fait l’objet de soupçons en France d’être commanditaire de trois attaques ayant causé deux morts.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T17:33:36+00:00",
+    "titres_sources": [
+      "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison"
+    ]
   }
 ]
