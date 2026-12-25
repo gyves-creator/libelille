@@ -379,5 +379,24 @@
     "titres_sources": [
       "Tennis : Fonseca, blessé, incertain pour l’Open d’Australie"
     ]
+  },
+  {
+    "titre": "Finlande convoque l'ambassadeur russe après violation aérienne",
+    "texte": "Finland's foreign minister Elina Valtonen summoned the Russian ambassador on Friday after a flying object, likely a Russian cruise missile with explosives, was shot down in Finnish airspace. NATO and EU diplomats condemned the incident as a dangerous provocation.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T14:33:41+00:00",
+    "titres_sources": [
+      "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+      "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\""
+    ]
+  },
+  {
+    "titre": "Animateur du périscolaire libéré sous bracelet électronique",
+    "texte": "Un animateur de 50 ans, visé par onze plaintes pour viol, a été remis en liberté sous surveillance électronique. La décision maintient son placement en liberté conditionnelle malgré la gravité des accusations.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T14:33:41+00:00",
+    "titres_sources": [
+      "Scandale du périscolaire : un animateur accusé de viol libéré sous bracelet électronique"
+    ]
   }
 ]
