@@ -635,5 +635,23 @@
     "titres_sources": [
       "Avoir 30 ans il y a 30 ans et aujourd'hui"
     ]
+  },
+  {
+    "titre": "Les Spurs de San Antonio battent les Knicks 93-91",
+    "texte": "Les Spurs de San Antonio, avec Victor Wembanyama, ont battu les New York Knicks 93-91 lors du « match de Noël » comptant pour la saison régulière vendredi. Cette victoire survient plus de six mois après la défaite en finale.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T20:33:33+00:00",
+    "titres_sources": [
+      "Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA"
+    ]
+  },
+  {
+    "titre": "Henry Chavancy évoque la décennie du Racing 92 à l’Arena",
+    "texte": "L’ancien capitaine Henry Chavancy revient sur les dix années du Racing 92 à l’Arena, qu’il décrit comme une véritable parenthèse enchantée. Le club quittera la salle de Nanterre dimanche lors du derby contre le Stade Français.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T20:33:33+00:00",
+    "titres_sources": [
+      "« Une parenthèse vraiment enchantée » : Henry Chavancy revient sur la décennie du Racing 92 à l’Arena"
+    ]
   }
 ]
