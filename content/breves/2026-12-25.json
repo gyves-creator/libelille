@@ -253,5 +253,23 @@
     "titres_sources": [
       "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »"
     ]
+  },
+  {
+    "titre": "Clasico pressenti comme affiche de la finale de la Ligue des champions 2027",
+    "texte": "Selon les données d'Opta, le Clasico entre Barcelone et le Real Madrid serait la principale affiche envisagée pour la finale de la Ligue des champions prévue en juin 2027. Cette prédiction place le duel espagnol au cœur des attentes pour le trophée européen.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T11:45:15+00:00",
+    "titres_sources": [
+      "Ligue des Champions : Barcelone-Real Madrid, la finale au sommet des prédictions"
+    ]
+  },
+  {
+    "titre": "Noël à Bethléem : messe dominée par la guerre, peu de pèlerins étrangers",
+    "texte": "À Bethléem, la messe de Noël a rassemblé majoritairement des Palestiniens, les pèlerins étrangers étant rares en raison du conflit. Le patriarche latin de Jérusalem a souligné la guerre dans son homélie devant l'assemblée.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T11:45:15+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Les gens ont peur de venir\" : à Bethléem, la messe de Noël reste fortement marquée par la guerre"
+    ]
   }
 ]
