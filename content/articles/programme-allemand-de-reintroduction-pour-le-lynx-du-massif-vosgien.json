@@ -1,0 +1,38 @@
+{
+  "slug": "programme-allemand-de-reintroduction-pour-le-lynx-du-massif-vosgien",
+  "titre": "Programme allemand de réintroduction pour le lynx du massif vosgien",
+  "chapeau": "Un programme allemand de réintroduction va apporter du sang neuf à la population de lynx boréal du massif vosgien, offrant un nouvel espoir pour l’espèce en Alsace. Cette initiative s’inscrit dans le cadre des actions de conservation menées dans la région.",
+  "corps": "## Un nouveau souffle pour le lynx boréal\nLe lynx boréal, prédateur protégé depuis plusieurs décennies, a vu sa présence en Alsace diminuer à cause de la fragmentation des habitats et de la mortalité liée aux collisions routières. En 2026, un programme de réintroduction mené par les autorités allemandes prévoit d’introduire de nouveaux individus dans le massif vosgien, ce qui devrait renforcer la diversité génétique de la population locale.\n\n## Impacts et perspectives locales\nL’arrivée d’individus issus du programme allemand est attendue comme un facteur de stabilisation pour le lynx du massif vosgien. Les gestionnaires de la faune soulignent que cet apport génétique pourrait améliorer la résilience de la population face aux pressions environnementales. Aucun changement immédiat n’est prévu pour les usagers du territoire, mais les autorités de protection de la nature restent vigilantes quant aux interactions entre le lynx et les activités humaines, notamment la circulation routière.\n\n## Informations pratiques\nPour toute question relative à la réintroduction ou aux mesures de suivi, les habitants peuvent contacter l’Office Français de la Biodiversité (OFB) via le site officiel de la préfecture du Bas-Rhin ou le numéro dédié à la biodiversité régionale. Des panneaux d’information seront éventuellement installés dans les zones concernées afin de sensibiliser le public aux enjeux de la conservation du lynx.",
+  "mots_cles": [
+    "lynx boréal",
+    "massif vosgien",
+    "réintroduction",
+    "conservation",
+    "Alsace"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-25T09:03:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lynx_lynx2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "mpiet ( http://www.mindbox.at/gallery/ )",
+    "licence": "CC BY-SA 2.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lynx_lynx2.jpg",
+    "legende": "Vigilant lynx, Schönbrunn Zoo, Vienna.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lynx lynx2.jpg"
+  },
+  "sources": [
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Rétrospective 2026. Sciences, environnement, santé : que retenir de l'année en Alsace ?",
+      "url": "https://www.dna.fr/environnement/2026/12/24/sciences-environnement-sante-que-retenir-de-l-annee-en-alsace"
+    },
+    {
+      "media": "Rue89 Strasbourg",
+      "titre": "Rétrospective 2026 : les dossiers et séries qui ont marqué l’année en Alsace",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkpXbWQydEo2QS01NGs2ZWFFTW42Y2Vhenl0UGRxR19rWW9vN1VpWWg5THVYblozYjFrcW9XZUhpeXRGYWc3bDVIeVRwUWZHWXFyUzM0dGdHek5CVjRncXpzQzdGeHNfVmp5elpQaUlSclg2eVItbmNUWXI3eTN5TkY3SnZYQWg4eF8yZGNhSdIBlAFBVV95cUxQWGVCRUF4WU5vYm1mNjZ3UkRsNmp1czJvekhGRjZBN2NRZS0tOGdwbGxlUDdyU1dvMEhuaTVDYUctSGJSSXVmVmw4b2tJalFqNG5BTGhtODlCdGR6VmZZQ01kaDhjWnlJU181VTBtMXg4MjhtcFE2RlltZGRLY2s0eXp6Q2w0OXNxN2V2T2F1YXFnUUxD?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

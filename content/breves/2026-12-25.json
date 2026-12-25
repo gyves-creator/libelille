@@ -142,5 +142,23 @@
     "titres_sources": [
       "«Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires"
     ]
+  },
+  {
+    "titre": "Grand Theft Auto : ventes record et première mention officielle",
+    "texte": "Le sixième opus de Grand Theft Auto, sorti le 19 novembre, a enregistré des ventes record et reçu les éloges de la presse. Son nom complet a été publié le 14 janvier 1998 dans la rubrique Société, alors que la police française exprimait des réserves.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-25T09:03:42+00:00",
+    "titres_sources": [
+      "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture"
+    ]
+  },
+  {
+    "titre": "Maire d’Aude refuse la prime d’État, rejoint par d’autres élus",
+    "texte": "Le maire d’Aude, Arnaud Magloire, a refusé la prime de 500 € accordée aux maires, dénonçant les coupes budgétaires. Cette décision s’inscrit dans une contestation partagée par de nombreux élus à travers le pays.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-25T09:03:42+00:00",
+    "titres_sources": [
+      "Colère des maires : plusieurs élus refusent la prime versée par l’État"
+    ]
   }
 ]
