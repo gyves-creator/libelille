@@ -216,5 +216,24 @@
       "Un tour du monde en images des célébrations de Noël",
       "Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde"
     ]
+  },
+  {
+    "titre": "Trêve de Noël de 48 heures respectée en Ukraine malgré quelques violations",
+    "texte": "Selon les autorités, la trêve de Noël de 48 heures entre la Russie et l’Ukraine serait globalement respectée, offrant aux civils un bref répit. Des violations seraient toutefois signalées de part et d’autre, mais le cessez‑le‑feu tiendrait.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T11:03:46+00:00",
+    "titres_sources": [
+      "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+      "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre"
+    ]
+  },
+  {
+    "titre": "Démantèlement d’un réseau de prostitution à Lyon, quatre détenus",
+    "texte": "La police lyonnaise aurait démantelé un réseau de prostitution, interpellant cinq personnes dont quatre placées en détention provisoire. Elles seraient poursuivies pour proxénétisme aggravé, blanchiment, détention d’armes et participation à une association de malfaiteurs.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T11:03:46+00:00",
+    "titres_sources": [
+      "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées"
+    ]
   }
 ]

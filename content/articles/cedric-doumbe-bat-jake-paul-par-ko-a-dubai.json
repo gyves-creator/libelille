@@ -1,0 +1,33 @@
+{
+  "slug": "cedric-doumbe-bat-jake-paul-par-ko-a-dubai",
+  "titre": "Cédric Doumbé bat Jake Paul par KO à Dubaï",
+  "chapeau": "Le combattant français Cédric Doumbé a remporté une victoire par KO contre Jake Paul lors d’un affrontement de boxe anglaise à Dubaï. La rencontre, diffusée en simultané sur Prime et Dazn, illustre la tendance actuelle du sport de combat à privilégier le spectacle.",
+  "corps": "## Un duel très médiatisé\nLe combat s’est déroulé le jeudi 24 décembre à Dubaï, opposant le spécialiste du MMA français Cédric Doumbé à l’influenceur américain Jake Paul, déjà connu pour ses incursions dans la boxe. Bien que les deux athlètes évoluent habituellement dans des disciplines différentes, ils se sont rencontrés dans le cadre d’une boxe anglaise traditionnelle. La diffusion en mondovision, assurée conjointement par les plateformes Prime et Dazn, a permis à un large public international de suivre l’événement en direct.\n\n## Une victoire décisive\nAu cours du combat, Doumbé a imposé son style et sa puissance, aboutissant à un arrêt brutal de l’affrontement par un coup de poing qui a envoyé Paul au tapis. Le verdict du KO a été confirmé par les arbitres, scellant ainsi la victoire du Français. Après le match, Doumbé a exprimé ses impressions, soulignant la satisfaction d’avoir remporté ce défi et l’importance de la préparation physique et mentale, sans toutefois entrer dans des détails supplémentaires.\n\n## Le spectacle au cœur de la boxe moderne\nL’organisation de ce combat s’inscrit dans une évolution du paysage pugilistique où le divertissement occupe une place prépondérante. La présence d’un personnage médiatique comme Jake Paul, combinée à la diffusion sur des services de streaming grand public, reflète une stratégie visant à attirer un public plus large que celui habituellement dédié aux compétitions sportives classiques. Cette orientation n’est pas nouvelle, mais le succès de la diffusion et l’engouement suscité autour du duel renforcent la perception d’une boxe de plus en plus orientée vers le spectacle.\n\n## Perspectives pour les prochains affrontements\nLa victoire de Doumbé pourrait ouvrir la voie à de nouvelles rencontres entre athlètes issus de milieux variés, notamment d’autres spécialistes du MMA ou de la lutte qui souhaitent tester leurs compétences en boxe. De son côté, Jake Paul, habitué à rebondir après chaque défaite, pourrait envisager de nouveaux défis, tandis que les organisateurs pourraient poursuivre le modèle de diffusion multiplateforme pour maximiser l’audience. Le résultat de ce combat montre ainsi que la combinaison de compétences techniques et de visibilité médiatique continue de façonner l’avenir du sport de combat.",
+  "mots_cles": [
+    "Cédric Doumbé",
+    "Jake Paul",
+    "boxe",
+    "KO",
+    "Dubaï"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-25T11:03:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Cedric-Doumbe-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Paulblank http://www.postproduktie.nl",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cedric-Doumbe-2017.jpg",
+    "legende": "Cedric Doumbe",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cedric-Doumbe-2017.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Boxe : le spécialiste du MMA, Cédric Doumbé, inflige à Jake Paul une défaite par KO",
+      "url": "https://www.lefigaro.fr/sports/boxe/boxe-le-specialiste-du-mma-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko-20261225"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
