@@ -1,0 +1,33 @@
+{
+  "slug": "debut-de-la-serie-harry-potter-sur-hbo-max-ce-25-decembre",
+  "titre": "Début de la série Harry Potter sur HBO Max ce 25 décembre",
+  "chapeau": "La série événement adaptée de la saga Harry Potter débute aujourd'hui sur HBO Max. Les deux premiers épisodes sont accessibles dès 9 h ce vendredi 25 décembre.",
+  "corps": "## Un lancement festif\nLe lancement coïncide avec le jour de Noël, offrant aux abonnés une première séance matinale. La plateforme de streaming a indiqué que les deux premiers épisodes seront mis en ligne à 9 h, heure locale, permettant aux familles de les regarder dès le petit‑déjeuner. Aucun détail supplémentaire n’a été communiqué sur la programmation des épisodes suivants.\n\n## Une série attendue par les fans\nHarry Potter, franchise née des romans de J.K. Rowling, a déjà connu plusieurs adaptations cinématographiques à succès et un vaste univers dérivé. Cette nouvelle déclinaison télévisuelle, produite en collaboration avec HBO, se veut un événement majeur pour les amateurs du monde magique. Le choix de diffuser les épisodes le jour de Noël s’inscrit dans une stratégie de visibilité maximale, profitant de l’audience accrue pendant les fêtes.\n\nLe service de streaming HBO Max, qui propose un catalogue varié de séries et de films, mise sur ce titre pour renforcer son attractivité auprès d’un public large, allant des enfants aux adultes qui ont grandi avec les livres et les films. Aucun communiqué officiel n’a précisé le nombre total d’épisodes ni la durée de la saison, mais la mise à disposition initiale de deux épisodes laisse entrevoir une diffusion progressive.\n\n## Contexte de la diffusion\nLe lancement intervient à un moment où la concurrence entre les plateformes de streaming s’intensifie, chaque acteur cherchant à proposer des contenus exclusifs. La diffusion simultanée en France et dans d’autres territoires n’a pas été confirmée, et il convient de vérifier les disponibilités locales sur la plateforme. Les abonnés de HBO Max pourront ainsi accéder immédiatement à la série, tandis que les non‑abonnés devront souscrire un abonnement pour la visionner.\n\nEn l’absence d’informations supplémentaires, il reste à suivre les annonces officielles concernant le calendrier complet de diffusion et les éventuelles éditions spéciales liées à la période des fêtes.",
+  "mots_cles": [
+    "Harry Potter",
+    "HBO Max",
+    "série télévisée",
+    "diffusion",
+    "Noël"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-25T06:03:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wizarding_World_of_Harry_Potter_Castle.jpg/1280px-Wizarding_World_of_Harry_Potter_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Carlos Cruz",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_Castle.jpg",
+    "legende": "Hogwarts Castle in the Wizarding World of Harry Potter, an island of Islands Of Adventure in the Universal Orlando Resort",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Wizarding World of Harry Potter Castle.jpg"
+  },
+  "sources": [
+    {
+      "media": "Numerama",
+      "titre": "Harry Potter : à quelle heure voir les premiers épisodes de la série HBO ?",
+      "url": "https://www.numerama.com/pop-culture/2407987-harry-potter-a-quelle-heure-voir-les-premiers-episodes-de-la-serie-hbo.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

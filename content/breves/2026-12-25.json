@@ -34,5 +34,23 @@
     "titres_sources": [
       "Achat en ligne ou en magasin, produits spécifiques… Pouvez-vous toujours faire rembourser un cadeau ?"
     ]
+  },
+  {
+    "titre": "Conseils pour sécuriser les objets connectés à Noël",
+    "texte": "Des experts ont rappelé les bonnes pratiques pour protéger les objets connectés offerts à Noël, notamment le changement régulier de mots de passe et l'activation de la double authentification. Ces mesures visent à réduire le risque de piratage des nouveaux appareils.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-25T06:03:42+00:00",
+    "titres_sources": [
+      "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques"
+    ]
+  },
+  {
+    "titre": "Tommy Robinson mobilise d’importantes foules à Londres",
+    "texte": "Tommy Robinson, figure de l'extrême droite britannique, aurait mobilisé de nombreuses personnes dans les rues de Londres. Cette manifestation reflète la capacité de l'activiste à susciter des rassemblements malgré ses précédentes condamnations.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T06:03:42+00:00",
+    "titres_sources": [
+      "Tommy Robinson, la figure de l'extrême droite radicale britannique"
+    ]
   }
 ]
