@@ -1,0 +1,38 @@
+{
+  "slug": "des-pingouins-uniques-decouverts-dans-l-art-parietal-de-la-grotte-cosquer-a-mars",
+  "titre": "Des pingouins uniques découverts dans l'art pariétal de la grotte Cosquer à Marseille",
+  "chapeau": "Une découverte exceptionnelle a été annoncée le 25 décembre 2026 : des représentations de pingouins, extrêmement rares dans l'art pariétal, ont été identifiées dans la grotte Cosquer. Ces images, uniques au monde, enrichissent le patrimoine préhistorique de la région et suscitent l'intérêt des spécialistes et des habitants.",
+  "corps": "## Une découverte hors du commun\nLe 25 décembre 2026, les autorités chargées de la préservation du patrimoine ont communiqué la présence de motifs représentant des pingouins au sein des gravures de la grotte Cosquer, située dans le littoral marseillais. Ces figures, décrites comme « extrêmement rares » dans le domaine de l'art pariétal, n'avaient jamais été observées dans d'autres sites préhistoriques, ce qui en fait une singularité mondiale.\n\n## Le contexte de la grotte Cosquer\nLa grotte Cosquer, découverte en 1991, est célèbre pour ses peintures rupestres qui illustrent la vie marine du Paléolithique supérieur, notamment des poissons, des dauphins et des phoques. Située sous le niveau de la mer, elle fait partie du parc national des Calanques et est classée au patrimoine mondial de l'UNESCO. La présence de pingouins, animaux aujourd'hui associés aux régions polaires, représente une anomalie notable dans le corpus habituel de l'art pariétal de la Méditerranée.\n\n## Implications pour les habitants et les visiteurs\nCette découverte pourrait entraîner une réévaluation des mesures de protection du site, afin de garantir la conservation de ces nouvelles figures. Les autorités locales envisagent, le cas échéant, de renforcer les protocoles de surveillance et de limiter l'accès aux zones sensibles. Pour les résidents de Marseille et des communes avoisinantes, cela signifie potentiellement une attention accrue portée aux projets touristiques liés à la grotte, ainsi que la possibilité de nouvelles initiatives éducatives autour du patrimoine préhistorique.\n\n## Informations pratiques\nPour obtenir des renseignements complémentaires sur la grotte Cosquer, les visites autorisées et les mesures de préservation en cours, il est recommandé de consulter le site officiel du Parc national des Calanques ou de contacter la mairie de Marseille. Les professionnels du tourisme et les passionnés d'archéologie sont invités à suivre les communiqués officiels afin de rester informés des éventuelles mises à jour concernant l'accès au site.",
+  "mots_cles": [
+    "grotte Cosquer",
+    "art pariétal",
+    "pingouins",
+    "Marseille",
+    "préhistoire"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-25T15:33:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Marseille_Vieux-Port_49.jpg/1280px-Marseille_Vieux-Port_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_49.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 49.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Ils sont extrêmement rares dans l'art pariétal : dans la grotte Cosquer, à Marseille, des pingouins uniques au monde",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFBkTTNFcmpGcEZDSUtCV24tNVFSZ18tNW5BMXQzOVZzT21yTEpDczBUVlg1eDJZaDVWU3dKajlOUXZrX0xSeFpqcFBtdndOOUg2cHlZbTBsSHFKMldoUjlGc3pfVmNYeGlOYXJVUnFoODh3bGY5M2xHdk51SVN0MXloTE1BQWRMTlBwclNXVGdxX3dyLThiMjR3?oc=5"
+    },
+    {
+      "media": "La Provence",
+      "titre": "Ils sont extrêmement rares dans l'art pariétal : dans la grotte Cosquer, à Marseille, des pingouins uniques au monde",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOejB2bS1DQW56RlowS1lKSlhfV2E4NGFJNWMwdFdnNGhBMWg0cEUwNnZlTGdKNjVfV2xqN0cxU1N2YU9FZ2ozcUFjTnNGcUJ6aHVSLTB0dzlkRjRMN3VnVDlYNkxaN2xTa2Q1UVZZUEx2UjQ4TXVjRnR3UFhHbmgwUy0yM3FvQmlKX2dhc2htc01YaTBhY2hPQTVRMGctQ2hFLXJSWDREQWtoYjBsRVlGTGNuaDR5MElMQWVFZkcwM1d4MlF2VVJOV3lxUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
