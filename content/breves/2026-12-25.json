@@ -160,5 +160,23 @@
     "titres_sources": [
       "Colère des maires : plusieurs élus refusent la prime versée par l’État"
     ]
+  },
+  {
+    "titre": "Exposition parisienne du patriarcat financée par la mairie",
+    "texte": "Une exposition subventionnée par la mairie de Paris, présentée comme un musée du patriarcat, proposerait un parcours jusqu’en 2135 illustrant des vestiges de la domination masculine. Elle évoquerait les temps d’attente aux toilettes publiques, mais ne mentionnerait pas la situation des femmes afghanes et iraniennes.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T09:33:35+00:00",
+    "titres_sources": [
+      "Hijab, «ACAB», «adieu les hommes», chaussettes sales et «Free Palestine» : à Paris, le grand gloubi-boulga du musée du patriarcat"
+    ]
+  },
+  {
+    "titre": "Lakers-76ers : LeBron James et le star des 76ers incertains",
+    "texte": "Le match Lakers‑76ers pourrait se dérouler sans LeBron James, dont la blessure le tiendrait éloigné. Le stratège slovène de Los Angeles serait absent, et la participation du joueur des 76ers, souffrant du dos, resterait incertaine.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T09:33:35+00:00",
+    "titres_sources": [
+      "NBA : Lakers-76ers sans Doncic ni LeBron James ?"
+    ]
   }
 ]
