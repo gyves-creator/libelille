@@ -509,5 +509,23 @@
     "titres_sources": [
       "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison"
     ]
+  },
+  {
+    "titre": "Le maire de Chartres appelle à renforcer l'action publique",
+    "texte": "Ladislas Vergne, maire de Chartres, estime que la dégradation du niveau de vie fragmente la société et propose de repenser l'action publique pour rétablir la cohésion nationale. Il affirme qu'une politique forte est indispensable pour contrer les effets du marché.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-25T18:03:43+00:00",
+    "titres_sources": [
+      "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »"
+    ]
+  },
+  {
+    "titre": "Venezuela : libération massive de prisonniers politiques annoncée",
+    "texte": "Delcy Rodriguez, présidente par intérim du Venezuela, aurait annoncé la libération de 1 200 prisonniers politiques, dont 249 seraient déjà confirmés. Cette mesure viserait à afficher une détente dans le pays.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T18:03:43+00:00",
+    "titres_sources": [
+      "« La plus grande grâce de l’histoire » : au Venezuela, Delcy Rodriguez annonce la libération en masse de prisonniers politiques"
+    ]
   }
 ]
