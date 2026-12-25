@@ -307,5 +307,23 @@
     "titres_sources": [
       "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba"
     ]
+  },
+  {
+    "titre": "JouéClub : le porte-parole affirme que le Père Noël ignore la crise",
+    "texte": "Lors de la matinale du 25 décembre, le porte‑parole de JouéClub, Franck Mathais, aurait indiqué que le Père Noël ne serait pas affecté par la crise économique. Il a présenté les jouets les plus vendus en cette période.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-25T12:41:39+00:00",
+    "titres_sources": [
+      "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub"
+    ]
+  },
+  {
+    "titre": "Finlande : le président Stubb évoque un missile russe abattu",
+    "texte": "Le président finlandais Alexander Stubb a déclaré que l’engin abattu mercredi était probablement un missile russe chargé d’explosifs. Il a ajouté qu’aucune preuve ne laissait penser à une attaque délibérée contre la Finlande.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T12:41:39+00:00",
+    "titres_sources": [
+      "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs"
+    ]
   }
 ]
