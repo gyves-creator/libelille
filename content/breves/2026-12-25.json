@@ -473,5 +473,23 @@
     "titres_sources": [
       "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?"
     ]
+  },
+  {
+    "titre": "Shaoshan verrouillée pour prévenir manifestations maoïstes le 26 déc",
+    "texte": "Les autorités ont bouclé la ville natale de Mao Tsé-toung le 26 décembre afin d’empêcher toute manifestation en l’honneur de son anniversaire. Cette mesure intervient alors que la crise économique suscite un regain d’intérêt chez certains jeunes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T17:03:37+00:00",
+    "titres_sources": [
+      "« À bas le capitalisme » : à Shaoshan, au cœur de la Chine, l’anniversaire de Mao Tsé-toung sous haute surveillance"
+    ]
+  },
+  {
+    "titre": "Le loup d'Intermarché revient végétarien avec un louveteau, les éleveurs sceptiques",
+    "texte": "Intermarché a présenté ce mois‑ci son mascotte, un loup devenu végétarien et accompagné d’un louveteau, dans le but de gagner la sympathie des éleveurs. Ces derniers restent critiques, estimant que la campagne ne reflète pas leurs difficultés face aux attaques de loups.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-25T17:03:37+00:00",
+    "titres_sources": [
+      "\"C'est tellement éloigné de la vérité\" : le loup d'Intermarché agace les éleveurs"
+    ]
   }
 ]
