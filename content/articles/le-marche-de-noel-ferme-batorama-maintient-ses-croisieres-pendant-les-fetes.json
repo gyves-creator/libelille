@@ -1,0 +1,43 @@
+{
+  "slug": "le-marche-de-noel-ferme-batorama-maintient-ses-croisieres-pendant-les-fetes",
+  "titre": "Le marché de Noël fermé, Batorama maintient ses croisières pendant les fêtes",
+  "chapeau": "Le traditionnel marché de Noël de Strasbourg a terminé sa saison, laissant les rues du centre sans les stands habituels. Les balades en bateau proposées par Batorama restent, offrant aux habitants et aux visiteurs une activité sur l'Ill pendant les vacances.",
+  "corps": "## Fermeture du marché de Noël\nLe marché de Noël, installé chaque année dans le centre de Strasbourg, a clôturé ses activités à l'approche de la fin de l'année. Cette fermeture signifie la disparition des chalets d'artisanat, des stands de gastronomie et de l'animation qui attirent des milliers de visiteurs chaque soir. Les habitants du quartier devront désormais se passer de ces animations et des commerces temporaires qui occupaient les places habituelles.\n\n## Batorama poursuit ses balades sur l'eau\nParallèlement à la fin du marché, la société Batorama continue d'assurer ses croisières quotidiennes sur l'Ill. Ces promenades en bateau, qui offrent une vue panoramique sur les monuments éclairés de la ville, restent accessibles pendant toute la période des fêtes. Elles constituent une alternative pour ceux qui souhaitent profiter de l'ambiance festive depuis le fleuve, sans se rendre sur le site du marché.\n\n## Impact pour les habitants et les touristes\nLa fermeture du marché de Noël entraîne la suppression d'une zone de commerce et de convivialité, ce qui peut affecter les commerçants saisonniers et les visiteurs recherchant des produits typiques. En revanche, les croisières de Batorama permettent de maintenir une offre touristique et culturelle, notamment pour les familles et les couples cherchant une activité différente. Les horaires restent inchangés, et les embarquements se font depuis les quais habituels le long de l'Ill.\n\n## Informations pratiques\nLes navettes de Batorama continuent de circuler tous les jours, avec des départs réguliers depuis le quai situé près du centre-ville. Les tarifs restent les mêmes que pendant la période précédente. Pour toute question concernant les horaires ou les réservations, il est possible de consulter le site internet de Batorama ou de contacter le service clientèle. Les autorités municipales rappellent que les mesures de sécurité sanitaire restent en vigueur à bord des bateaux.",
+  "mots_cles": [
+    "marché de Noël",
+    "Batorama",
+    "Strasbourg",
+    "croisières",
+    "vacances"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-25T07:34:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Strasbourg%2C_Batorama%2C_billet%2C_1.png/1280px-Strasbourg%2C_Batorama%2C_billet%2C_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "batorama.com",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg,_Batorama,_billet,_1.png",
+    "legende": "Straßburg (FR), Karte für Schiffsrundfahrt, Vorderseite (20 Jahrhunderte, 8 Kilometer)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg, Batorama, billet, 1.png"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Le marché de Noël a fermé, mais Batorama poursuit ses balades sur l’eau pendant les fêtes",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjJVVkVSMXZRbklkeVVNWk0zeXZDeDJ1S3J1THdlZnZNNzc0XzhoVEhjbGpFd2pnZVdsSTBIZFU2X3FGSVNqZkxlMkFPVEpXVHZ4SWwzRnVGeVdUSVJfZU8xVTUzX1haWHFLZmUyYUlDQnd6TzIwTktaRm15Rnd5LXVRUmZnOF9JQU00ZC1HVlBwVHhyTklYRm9wMGRsTFBPWU13YmF3?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Le marché de Noël a fermé, mais Batorama poursuit ses balades sur l’eau pendant les fêtes",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/25/batorama-poursuit-ses-balades-sur-l-eau-pendant-les-fetes"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Le marché de Noël de Strasbourg ferme ses portes : voici ce dont vous pourrez encore profiter pendant les vacances",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQU9YRE5yYUs5Um5XNG5ENG5KeHltNGhTN0Z0WS1jekhnejhsenBZdVJaZ2d2MGdYNWZlX0JxSlhfaS1xQndYVG5hTVZZeGZSSHVnNUZQWTBBQ2hjNktYUkx4UlAyWGpVZ2hrY3lkSHdLZGtOUUNmWkxYT0dQVURLYWRKZEtVeVZOZHBWdmxYTjlOaC1RVmVvZ05ENjJ3NXZEb0s1NFlVVTY5ZGZWZWMzRFgtLTI4S0Jad1JaVVBEMnhVa25qNlNSOThNOWpUR2FiMXdaQ3BwczJvemxFR0daWW1aZm5Ec19JRk1nRmk4T3AzRVI4YXVRNVZENDVjQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

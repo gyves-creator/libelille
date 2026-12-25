@@ -1,0 +1,32 @@
+{
+  "slug": "accident-a-montpellier-conducteur-sous-l-effet-de-protoxyde-d-azote",
+  "titre": "Accident à Montpellier : conducteur sous l'effet de protoxyde d'azote",
+  "chapeau": "Un accident survenu à Montpellier a donné lieu à un délit de fuite. Le conducteur a été retrouvé inconscient dans son véhicule, après avoir consommé du protoxyde d'azote.",
+  "corps": "## Un accident et un délit de fuite\nDans la ville de Montpellier, un véhicule impliqué dans un accident a quitté les lieux sans attendre les secours. Les forces de l'ordre ont rapidement localisé le véhicule abandonné et y ont découvert le conducteur, allongé à l'intérieur, manifestement inerte. Les premiers constats indiquent que le conducteur aurait consommé du protoxyde d'azote, substance souvent détournée à des fins récréatives, avant l'incident.\n\n## Enquête et mesures prises\nLa police a ouvert une enquête pour délit de fuite et pour mise en danger de la vie d'autrui. Le conducteur, toujours sous le coup de l'effet du protoxyde d'azote, a été pris en charge par les services médicaux d'urgence et transporté à l'hôpital le plus proche pour observation. Aucun autre usager de la route n’a été signalé comme blessé, mais les autorités n’ont pas encore confirmé le nombre exact de victimes éventuelles.\n\n## Impact sur la circulation\nL'accident a eu lieu dans une zone urbaine dont le nom exact n’a pas été communiqué. En l'absence d'information précise, les services de la voirie ont indiqué que des déviations temporaires pourraient être mises en place si les investigations nécessitent l'occupation prolongée de la voie. Les automobilistes sont invités à rester vigilants, à suivre les panneaux de signalisation et à consulter les sites officiels de la ville pour connaître les éventuelles perturbations du trafic.\n\n## Consignes aux habitants\nLes résidents de Montpellier sont priés de signaler toute information susceptible d’aider l’enquête en contactant le commissariat de police le plus proche. En cas d’urgence, le numéro national d’appel d’urgence reste le 112. Pour suivre l’évolution de la situation, il est recommandé de consulter le site internet de la mairie ou les réseaux sociaux officiels de la préfecture, où seront publiées les consignes de sécurité et les éventuelles modifications d’itinéraires.",
+  "mots_cles": [
+    "accident",
+    "Montpellier",
+    "protoxyde d'azote",
+    "délit de fuite"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-25T07:33:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Montpellier_-_Parc_d%27Arm%C3%A9nie_%282%29.jpg/1280px-Montpellier_-_Parc_d%27Arm%C3%A9nie_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Combrian",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Parc_d%27Arm%C3%A9nie_(2).jpg",
+    "legende": "Parc d'Arménie à Montpellier (Hérault).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier - Parc d'Arménie (2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Délit de fuite après un accident à Montpellier : le conducteur retrouvé inerte dans sa voiture après avoir consommé du protoxyde d’azote",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeUZYNHhmUDAyZ1gzSlVISkItWlAwbEJnSWp6b3FaQWwwRlBxVUNQVGw0SlpIT2ltcHVjWl8teWlaZ09ZUHJIeU1tV21qazRiaDFhM0dwNnRmQVpDc09sY2h3QXJhQ3ExYzZmRmN6M2FsQk1XV3JWSWh1UWoydXBScl9JLTB4M1VLRWcwenJzN3FtcXFXX3J3cGh1Xy1aQUg5dmgxUzNTVndLUVhGSjVpNnZia2NndEZ6dVpoRVJBY3VqbmlKR3lPY2FFOHc3ZUhjWUhBUjRVWU9ScUZXeDZma0JkNHhIaDU1bmdrdVB4NnNRVmxnMTg5RlFmY09Wc2FpbjNFbnFJMGxzem00SkpV?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

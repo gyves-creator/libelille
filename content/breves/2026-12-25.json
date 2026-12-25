@@ -88,5 +88,23 @@
     "titres_sources": [
       "Les chrétiens de plus en plus minoritaires au Proche-Orient"
     ]
+  },
+  {
+    "titre": "Programme d’œufs lyophilisés contre la malnutrition en Ouganda",
+    "texte": "Le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé dans la région de Toro un programme de distribution d’œufs lyophilisés. Cette initiative vise à combattre la malnutrition qui affecte deux millions d’enfants en retard de croissance en Ouganda.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T07:34:07+00:00",
+    "titres_sources": [
+      "En Ouganda, des œufs en poudre pour lutter contre la malnutrition"
+    ]
+  },
+  {
+    "titre": "Les parcs d’attractions restent très fréquentés pendant les fêtes",
+    "texte": "Les parcs d’attractions tels que Disney, Astérix et le Puy du Fou continuent d’attirer un grand nombre de visiteurs. Les ventes de billets restent élevées, même durant la période de Noël, confirmant l’engouement du public.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-25T07:34:07+00:00",
+    "titres_sources": [
+      "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant"
+    ]
   }
 ]
