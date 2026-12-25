@@ -581,5 +581,23 @@
     "titres_sources": [
       "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne"
     ]
+  },
+  {
+    "titre": "Test de la conduite assistée de Volkswagen sur trois modèles en Chine",
+    "texte": "Lors d’un essai à Xiamen, le conducteur a laissé la conduite assistée prendre le contrôle sur les modèles ID. AURA T6, ID. UNYX 08 et ID. ERA 5X. Le bilan indique un démarrage parfois capricieux mais une performance soutenue sur le reste du parcours.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-25T19:03:48+00:00",
+    "titres_sources": [
+      "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local"
+    ]
+  },
+  {
+    "titre": "Racing 92 clôture son dernier match à l’Arena de Nanterre",
+    "texte": "Ce dimanche, le Racing 92 joue son dernier match à l’Arena de Nanterre, 119e rencontre depuis le 22 décembre 2017. Au cours de la décennie, le club a enregistré le meilleur marqueur, des records d’affluence et le volume de bières vendues le plus élevé.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-25T19:03:48+00:00",
+    "titres_sources": [
+      "Meilleur marqueur, records de spectateurs, nombre de bières vendues… Les chiffres de la décennie du Racing 92 à l’Arena"
+    ]
   }
 ]

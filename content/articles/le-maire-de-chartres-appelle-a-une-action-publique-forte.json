@@ -1,0 +1,32 @@
+{
+  "slug": "le-maire-de-chartres-appelle-a-une-action-publique-forte",
+  "titre": "Le maire de Chartres appelle à une action publique forte",
+  "chapeau": "L’érosion du niveau de vie en France alimente une fracture sociale et territoriale, selon le maire de Chartres. Il propose de repenser l’action publique afin de contrebalancer la loi du marché.",
+  "corps": "## Une fracture sociale et territoriale en aggravation\nLadislas Vergne, élu à la tête de la ville de Chartres dans l’Eure-et-Loir, a publié une tribune dans le quotidien *Le Monde*. Il y décrit comment la baisse du pouvoir d’achat touche l’ensemble de la population française, accentuant les écarts entre les territoires. Cette situation, d’après lui, menace la cohésion nationale en créant des divisions à la fois économiques et géographiques.\n\n## Vers une refondation de l’action publique\nPour répondre à ce phénomène, le maire avance plusieurs pistes de refondation de l’action publique. Il estime que seule une politique étatique ambitieuse peut constituer un contrepoids efficace à la logique du marché, qui, à son sens, tend à privilégier la rentabilité au détriment du bien‑être collectif. Parmi les mesures évoquées figurent le renforcement des services publics de proximité, une meilleure redistribution des ressources fiscales et le soutien aux projets locaux capables de générer de l’emploi durable.\n\n## Un appel à la mobilisation des collectivités\nVergne souligne également le rôle clé des collectivités locales dans la mise en œuvre de ces réformes. Selon lui, les mairies, les conseils départementaux et régionaux doivent coopérer pour élaborer des stratégies communes, afin d’assurer une réponse coordonnée aux inégalités croissantes. Il invite les partenaires institutionnels à s’engager dans un dialogue constructif, afin d’élaborer des solutions adaptées aux spécificités de chaque territoire.\n\n## Perspectives et enjeux\nSi les propositions du maire de Chartres restent à l’état de projet, elles s’inscrivent dans un débat plus large sur la capacité de l’État à intervenir face aux dérives du libéralisme économique. Le texte publié dans *Le Monde* ne précise pas de calendrier ni de modalités concrètes de mise en œuvre, laissant la question ouverte quant à la faisabilité des réformes avancées. Néanmoins, l’appel à une action publique forte constitue un point de départ pour les discussions à venir entre les acteurs politiques nationaux et locaux.",
+  "mots_cles": [
+    "Ladislas Vergne",
+    "Chartres",
+    "action publique",
+    "fracture sociale"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-25T19:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chartres_-_Vue_ville_et_cath%C3%A9trale.jpg/1280px-Chartres_-_Vue_ville_et_cath%C3%A9trale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean-Christophe BENOIST",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chartres_-_Vue_ville_et_cath%C3%A9trale.jpg",
+    "legende": "Chartres - Vue ville et cathétrale",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Chartres - Vue ville et cathétrale.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
