@@ -437,5 +437,23 @@
     "titres_sources": [
       "Mgr Laurent Ulrich, l’archevêque à la foi « paisible et ferme » qui a pacifié le diocèse de Paris, se prépare à devenir cardinal"
     ]
+  },
+  {
+    "titre": "Chine prédit chaos, US resserrent restrictions sur les puces",
+    "texte": "La Chine a averti qu'un \"chaos\" pourrait découler des restrictions américaines sur les puces et a annoncé des contre‑mesures. Le Congrès a voté à une écrasante majorité une loi restreignant davantage l'accès de la Chine aux puces et à d'autres technologies stratégiques.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-25T16:03:38+00:00",
+    "titres_sources": [
+      "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\""
+    ]
+  },
+  {
+    "titre": "Soudan : l'armée accuse des paramilitaires éthiopiens, trois morts",
+    "texte": "L'armée soudanaise accuse des paramilitaires éthiopiens d'avoir lancé une attaque depuis l'Éthiopie, faisant trois morts. Ces affrontements ont lieu le jour après qu'Abiy Ahmed, Premier ministre, a déclaré que son gouvernement avait ordonné aux combattants des FSR de rester à l'écart de la frontière soudano‑éthiopienne.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T16:03:38+00:00",
+    "titres_sources": [
+      "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts"
+    ]
   }
 ]

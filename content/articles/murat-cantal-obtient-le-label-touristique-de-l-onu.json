@@ -1,0 +1,33 @@
+{
+  "slug": "murat-cantal-obtient-le-label-touristique-de-l-onu",
+  "titre": "Murat (Cantal) obtient le label touristique de l'ONU",
+  "chapeau": "Le village de Murat, situé dans le Cantal, a reçu ce mois‑ci le label touristique décerné par l'Organisation des Nations Unies pour le tourisme. Cette distinction, partagée avec deux autres communes françaises, est perçue comme une opportunité d’accroître la fréquentation étrangère.",
+  "corps": "## Un label international pour un petit village\nMurat, commune du département du Cantal en région Auvergne‑Rhône‑Alpes, a été sélectionnée parmi les trois villages français distingués par l'Organisation des Nations Unies pour le tourisme (UNWTO) lors de la campagne annuelle de labellisation. Le label, attribué aux destinations présentant des atouts culturels, naturels ou patrimoniaux remarquables, vise à promouvoir des formes de tourisme durable et à renforcer la visibilité à l’échelle mondiale.\n\n## Attentes de la collectivité locale\nLes élus de Murat ont exprimé l'espoir que cette reconnaissance internationale permette d'attirer un nombre plus important de visiteurs étrangers. La commune envisage de mettre en avant son patrimoine architectural, ses paysages montagnards et ses activités de plein air afin de répondre à la demande de touristes recherchant des expériences authentiques et respectueuses de l’environnement.\n\n## Le contexte de la labellisation\nLe label de l'UNWTO est attribué chaque année à un nombre limité de destinations dans le monde, en fonction de critères tels que la préservation du patrimoine, la qualité des services d’accueil et l’engagement en faveur du développement durable. En France, trois villages ont été sélectionnés cette année, ce qui souligne la diversité des territoires reconnus pour leurs atouts touristiques. La distinction ne comporte pas de financement direct, mais elle offre une visibilité accrue dans les réseaux de promotion touristique internationaux.\n\n## Perspectives pour le tourisme rural\nL’obtention du label pourrait contribuer à diversifier l’offre touristique du Cantal, traditionnellement associée à la gastronomie et aux sports de montagne. En renforçant son attractivité, Murat pourrait bénéficier d’un afflux de visiteurs souhaitant découvrir des villages authentiques, tout en stimulant l’économie locale grâce à l’hébergement, la restauration et les activités de loisirs. La collectivité prévoit d’accompagner cette dynamique par des actions de communication ciblées et le renforcement des infrastructures d’accueil.\n\nCette reconnaissance s’inscrit dans une stratégie plus large de valorisation des territoires ruraux, où la mise en avant du patrimoine naturel et culturel devient un levier essentiel pour soutenir le développement économique local.",
+  "mots_cles": [
+    "Murat",
+    "label touristique",
+    "ONU tourisme",
+    "tourisme rural",
+    "Cantal"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-25T16:03:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Eglise_de_Murat.JPG/1280px-Eglise_de_Murat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY-SA 2.0 fr",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_de_Murat.JPG",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eglise de Murat.JPG"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
+      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
