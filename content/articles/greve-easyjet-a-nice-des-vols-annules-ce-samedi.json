@@ -1,0 +1,33 @@
+{
+  "slug": "greve-easyjet-a-nice-des-vols-annules-ce-samedi",
+  "titre": "Grève EasyJet à Nice : des vols annulés ce samedi",
+  "chapeau": "Une grève des hôtesses et des stewards d’EasyJet entraînerait l’annulation de plusieurs vols au départ de l’aéroport de Nice ce samedi. Les passagers sont invités à vérifier leurs réservations et à suivre les consignes des compagnies aériennes.",
+  "corps": "## Une mobilisation qui perturbe le trafic aérien\nDes membres du personnel navigant commercial d’EasyJet, hôtesses et stewards, seraient en grève ce samedi, entraînant la suspension de certains services au départ de l’aéroport Nice Côte d’Azur. L’action revendicative, qui concerne le personnel de cabine, se traduirait par l’annulation de plusieurs liaisons, sans précision du nombre exact de vols concernés.\n\n## Conséquences pour les voyageurs\nLes usagers d’EasyJet prévus pour le samedi sont priés de consulter leurs billets, de se rendre sur le site internet de la compagnie ou de contacter le service clientèle afin de confirmer l’état de leur vol. En cas d’annulation, les passagers pourraient être rebookés sur d’autres vols, se voir proposer un remboursement ou bénéficier d’un geste commercial, conformément aux pratiques habituelles des transporteurs aériens. Les comptoirs de l’aéroport pourraient connaître un afflux de voyageurs cherchant des informations, ce qui pourrait allonger les temps d’attente.\n\n## Recommandations pratiques\nIl est recommandé aux personnes concernées de vérifier régulièrement les mises à jour diffusées par EasyJet et l’aéroport, notamment via les applications mobiles ou les panneaux d’information. En cas de doute, le numéro du service client d’EasyJet reste le canal le plus direct pour obtenir des précisions. Les autorités aéroportuaires conseillent également de prévoir une marge de temps supplémentaire pour les formalités d’enregistrement et de sécurité, et d’envisager des solutions alternatives de transport si les déplacements sont urgents.\n\n## Contexte du secteur aérien\nLes grèves du personnel de cabine sont un phénomène récurrent dans le secteur aérien, souvent liés à des revendications salariales ou à des conditions de travail. Elles peuvent entraîner des perturbations temporaires, notamment sur les liaisons à fort trafic comme celles desservies par Nice, qui constitue une porte d’entrée majeure vers la Côte d’Azur. Les compagnies aériennes, lorsqu’elles sont confrontées à ce type de mouvement social, cherchent généralement à limiter l’impact sur les passagers en réorganisant les équipages disponibles et en proposant des solutions de rechange.\n\nLes voyageurs affectés par cette grève sont invités à se tenir informés via les canaux officiels d’EasyJet et de l’aéroport Nice Côte d’Azur, et à prendre contact avec les services d’assistance en cas de besoin.",
+  "mots_cles": [
+    "grève",
+    "EasyJet",
+    "Nice",
+    "annulations",
+    "vols"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-25T07:04:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Nice%2C_FRANCE_-_panoramio.jpg/1280px-Nice%2C_FRANCE_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "bynyalcin",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice,_FRANCE_-_panoramio.jpg",
+    "legende": "Nice, FRANCE",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice, FRANCE - panoramio.jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Grève des hôtesses et stewards EasyJet : annulations de vols à Nice ce samedi",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzY29iT2dFTTdrMWJOSUVaNXhlNjBBN3lkNi1EcmRXTXVLZFFER0dlMzVuNW1mZzl3SDk1ZGpTZGc4ZlVqcTN1OHQ2a0ZvcVZpczYyVlM5c2RyWFZ6c2FHTWxxcHhrMmhQaGNFRlduQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

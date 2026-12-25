@@ -1,0 +1,32 @@
+{
+  "slug": "panne-meteorologique-a-l-aeroport-marseille-provence-vols-annules-et-retardes",
+  "titre": "Panne météorologique à l'aéroport Marseille‑Provence : vols annulés et retardés",
+  "chapeau": "Une perturbation d'origine météorologique a entraîné l'annulation et le retard de plusieurs vols à l'aéroport Marseille‑Provence. Les voyageurs sont invités à vérifier leurs réservations et à suivre les consignes des compagnies aériennes.",
+  "corps": "## Perturbation et conséquences immédiates\r\nDes problèmes liés aux conditions météorologiques ont affecté le fonctionnement de l'aéroport Marseille‑Provence, provoquant l'annulation de certains vols et le retard d'autres. Aucun détail supplémentaire n'a été fourni quant à la nature exacte du phénomène ni au nombre de vols concernés. Les passagers concernés ont été informés sur place et via les canaux habituels des compagnies aériennes.\r\n\r\n## Réactions des usagers et recommandations\r\nFace à la situation, les autorités aéroportuaires ont rappelé aux voyageurs de consulter régulièrement le statut de leur vol sur les sites ou applications des transporteurs. Il est également conseillé de se rendre aux comptoirs d'information de l'aéroport pour obtenir des précisions et, le cas échéant, de se préparer à des changements d'itinéraire. Les personnes disposant de correspondances ou de billets à destination d'autres aéroports sont invitées à prendre contact avec leurs compagnies afin d'organiser d'éventuels réacheminements.\r\n\r\n## Impact sur les déplacements locaux\r\nL'aéroport de Marseille‑Provence constitue un hub majeur pour la région Provence‑Alpes‑Côte d'Azur, desservant des liaisons nationales et internationales. Une interruption partielle du trafic aérien peut entraîner des effets en cascade sur les transports en commun et les services de navette reliant le terminal au centre-ville. Les usagers des lignes de bus et de tramway sont invités à vérifier les horaires et à prévoir d'éventuels détours.\r\n\r\n## Informations pratiques\r\nPour toute question relative aux réservations, les passagers peuvent contacter le service client de leur compagnie aérienne ou se rendre au point d'information de l'aéroport. Les sites internet officiels de l'aéroport et des compagnies offrent des mises à jour en temps réel. En cas de besoin urgent, le numéro d'assistance téléphonique de l'aéroport reste disponible.",
+  "mots_cles": [
+    "aéroport Marseille Provence",
+    "vols annulés",
+    "retards",
+    "météo"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-25T07:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Marseille_le_Prado.jpg/1280px-Marseille_le_Prado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cascafico",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_le_Prado.jpg",
+    "legende": "Le Prado depicted in unknown date",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille le Prado.jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Panne météorologique à l'aéroport Marseille Provence : vols annulés et retardés",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TQXlhQlVNV1EzaEpDZGZVclZRMFpxR1VlNUF5cDVzc3d3S2pZLXhzaWNKbXBrb3BiLXlXdVYxN0wwWVRvUEM3NklFWm45TDNjcWs4a3JJZVctcEl6Qm0tZExiS0FGYk1RRV9IRkxJZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

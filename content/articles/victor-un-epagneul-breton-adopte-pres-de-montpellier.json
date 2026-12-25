@@ -1,0 +1,37 @@
+{
+  "slug": "victor-un-epagneul-breton-adopte-pres-de-montpellier",
+  "titre": "Victor, un épagneul breton adopté près de Montpellier",
+  "chapeau": "Un chien autrefois jugé trop craintif a trouvé une famille dans la périphérie de Montpellier et a été rebaptisé Victor. Cette adoption met en lumière les actions des refuges locaux pour placer les animaux réservés.",
+  "corps": "## Un passé difficile\nVador, un épagneul breton, était considéré comme trop craintif pour être adopté. Le tempérament réservé de la race, souvent associée à une grande sensibilité, peut rendre certains individus moins attractifs aux yeux des adoptants potentiels. Dans les refuges, les chiens présentant ce type de comportement sont généralement suivis de près par le personnel, qui travaille à les socialiser et à réduire leurs appréhensions.\n\n## Une adoption réussie\nRécemment, le chien a été confié à une nouvelle famille qui a décidé de le renommer Victor. Le changement de nom s’accompagne d’une nouvelle étape dans la vie de l’animal, marquant son intégration dans un environnement stable et bienveillant. Cette adoption montre que, malgré des réticences initiales, il est possible de trouver des foyers adaptés aux besoins spécifiques de chaque chien.\n\n## Vers une cohabitation sereine\nL’histoire de Victor illustre les efforts continus des structures d’accueil animalières de la région montpelliéraine. Elles encouragent les futurs adoptants à considérer des animaux qui demandent davantage de patience et d’accompagnement, afin de favoriser des adoptions durables. Les habitants intéressés par l’adoption d’un animal de compagnie sont invités à se rapprocher des refuges locaux ou à consulter les informations disponibles sur le site de la mairie de Montpellier, qui recense les démarches à suivre et les conditions d’accueil.\n\nEn cas de besoin d’informations complémentaires sur les procédures d’adoption, les services municipaux restent le point de contact principal pour orienter les citoyens vers les structures compétentes.",
+  "mots_cles": [
+    "épagneul breton",
+    "adoption animale",
+    "refuge Montpellier",
+    "chien adopté"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-25T07:04:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Brittany_Spaniel_standing.jpg/1280px-Brittany_Spaniel_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pharaoh Hound",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brittany_Spaniel_standing.jpg",
+    "legende": "An eleven-month-old male Brittany Spaniel dog, named \"Kinwashkly That's Mr. Jagger To You\" (nickname \"Mick\").",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Brittany Spaniel standing.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Vador l'épagneul breton devient Victor, un chien heureux près de Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWg5TGZVOGJQTHlrQUZyeGpqbmxlTnRaUmV1M045cDZ2WWZTYkItclFQNThwS0lEdWxyTW4tck1NSk9MVVZhN19BRVlzamxXWFduUXlHZlJXeVprenB5WW94azdPNGdDb0FLTEdQSmZVUU0yUmItRGNRZlA3enR0aVh5NGQ0NnJpTUtWZkNacmtoczdMSDVhTUJJUQ?oc=5"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Trop craintif pour être adopté : Vador, l’épagneul breton trouve enfin sa famille et devient Victor, un chien heureux près de Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSzJJTHU4X2d1cG1ZeEt6RUhtLWtmZzJIc2QyQ2tsSDhVV3c3eUk0WWpRS1VZajZRSVF2YjlEXzRUeWY2M19aNEJ4a1FGNWxjSVJiNTFwT2VpYWFESEVub2t6Z3UwLU5tOTNwNkthbV9EVVZUcE9LM2pkNERuRDhJbTlSRzBBbzEzRFNNU3BoSnB1WWJkOXpaZWoyNUVONkxERHJlRUoweUdBTkwwSWE5NkVHWUs3MHdHZWtsT2pJMkVZY2tUaFR6dnBjU2pKZXRZUS1hYjEzRVBjTFp5a1pMSF9aaVpUUTRZcjFjamptSlhMbmZPQkN6c1dnYTdBX0p2QlQ3aGFtLTk5cmdvRGc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

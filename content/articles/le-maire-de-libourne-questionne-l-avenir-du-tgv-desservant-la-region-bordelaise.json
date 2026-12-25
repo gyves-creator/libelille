@@ -1,0 +1,33 @@
+{
+  "slug": "le-maire-de-libourne-questionne-l-avenir-du-tgv-desservant-la-region-bordelaise",
+  "titre": "Le maire de Libourne questionne l’avenir du TGV desservant la région bordelaise",
+  "chapeau": "Le maire de Libourne a lancé un appel aux communes situées entre Bordeaux et Paris pour débattre du futur du service TGV qui les dessert. Cette initiative intervient dans un contexte de réorganisation du réseau ferroviaire à grande vitesse.",
+  "corps": "## Un appel du chef d’établissement local\nLe maire de Libourne a exprimé, lors d’une réunion municipale, son inquiétude quant à la pérennité du service TGV qui dessert la ville et les collectivités environnantes. Il a sollicité les mairies des communes intermédiaires pour qu’elles se mobilisent conjointement afin d’évaluer les conséquences d’éventuels changements de fréquence ou de desserte. L’objectif, selon les propos tenus, est de garantir la continuité d’un service considéré comme essentiel pour les déplacements professionnels et personnels des habitants.\n\n## Le rôle du TGV dans la mobilité régionale\nLe TGV, qui relie Bordeaux à Paris en moins de trois heures, constitue un axe stratégique pour la région Nouvelle‑Aquitaine. Il assure la liaison entre les pôles économiques bordelais et la capitale, tout en offrant aux résidents des villes comme Libourne un accès rapide aux grandes métropoles. La desserte de ces localités participe à la dynamisation du territoire, à la réduction du trafic routier et à la promotion du développement durable grâce à un mode de transport à faible empreinte carbone.\n\n## Enjeux pour les communes concernées\nLes collectivités intercalaires entre Bordeaux et Paris dépendent du TGV pour attirer des entreprises, soutenir le tourisme et offrir à leurs habitants des options de déplacement compétitives. Toute modification du service pourrait impacter les projets d’aménagement urbain, les offres d’emploi et les flux de visiteurs. Le maire de Libourne a donc souligné la nécessité d’une concertation régionale afin d’anticiper les effets éventuels et d’élaborer des réponses adaptées, notamment en matière d’horaires, de fréquence et d’infrastructures locales.\n\n## Perspectives et démarches à venir\nLes autorités locales envisagent d’organiser une série de réunions de travail avec les représentants des communes concernées et les services du ministère chargé des transports. L’objectif est de recueillir les attentes, d’analyser les données d’usage du TGV et de formuler des propositions concrètes à destination des décideurs nationaux. En attendant les conclusions de ces échanges, les usagers sont invités à consulter les sites officiels du réseau ferroviaire pour suivre les éventuelles modifications d’horaires.\n\nPour toute information complémentaire, les habitants peuvent contacter le service de la mairie de Libourne ou se rendre sur le site internet de la région Nouvelle‑Aquitaine, qui propose des mises à jour régulières sur les services de transport.",
+  "mots_cles": [
+    "TGV",
+    "Libourne",
+    "mobilité régionale",
+    "communes",
+    "transport"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-25T07:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Libourne_Pont_de_Pierre.jpg/1280px-Libourne_Pont_de_Pierre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marcel Roblin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Libourne_Pont_de_Pierre.jpg",
+    "legende": "Vue sur le pont de pierre et le clocher de Libourne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Libourne Pont de Pierre.jpg"
+  },
+  "sources": [
+    {
+      "media": "LeResistant",
+      "titre": "Quel avenir pour le TGV à Libourne ? Le maire interpelle les communes desservies entre Bordeaux et Paris",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmJ5TmhiaTIxd3EzMDBINVZJN2RMYXdQemg4SlQ1MlRCOVpURE5sNUY4QV9BU0Jqcm1fU3lBYV91OVZfeDlyUmJpUnMyUHlzb0ZPakdmN2NKY0ZaRGdSTms0U3F2ME8ycnNlQl9WRWJwY2JvNnllcGVUZmJObFYzQUpJREhKNkZkOWI0dncxa0plZkZKc1N6VFZNc1phUWdQMG9BT2NRSmcwZTlLb3BOUUFScko1WERkZ2dxdkFkZVhnQWdVUE5VNVlzZGZoMWVZVHFockZYN2swbHlRajVnbGV3WlZVd1J4?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

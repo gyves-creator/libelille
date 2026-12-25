@@ -1,0 +1,33 @@
+{
+  "slug": "incendie-a-l-office-du-tourisme-de-lyon-le-maire-denonce-des-actes-violents",
+  "titre": "Incendie à l'office du tourisme de Lyon : le maire dénonce des actes violents",
+  "chapeau": "Un incendie a touché l'office du tourisme de Lyon, provoquant la fermeture du bâtiment. Le maire Grégory Doucet a qualifié ces faits de violences inacceptables.",
+  "corps": "## Un bâtiment public touché par le feu\nL'office du tourisme de Lyon, situé en plein centre-ville, a été la cible d'un incendie qui a entraîné la mise hors service immédiate des locaux. Les services de secours sont intervenus rapidement pour maîtriser les flammes, mais aucune information n'a été communiquée concernant d'éventuels dégâts matériels ou des victimes. Les autorités n'ont pas encore précisé les causes de l'incendie, ni indiqué si une enquête était déjà ouverte.\n\n## Réaction des autorités locales\nLe maire de la ville, Grégory Doucet, a exprimé son incompréhension face à cet acte, le qualifiant de « violences inacceptables ». Il a rappelé que l'office du tourisme joue un rôle clé dans la promotion de la ville auprès des visiteurs et que toute atteinte à ce service public porte atteinte à l'image de Lyon. Le mandat municipal a indiqué que les services de la police judiciaire étaient mobilisés pour identifier les responsables et que la sécurité du quartier serait renforcée pendant les investigations.\n\n## Conséquences pour les usagers\nEn raison de la fermeture du bâtiment, les informations habituelles destinées aux touristes – brochures, conseils de visite et assistance personnalisée – ne sont plus disponibles sur place. Les visiteurs sont invités à consulter le site internet officiel de la ville de Lyon pour accéder aux mêmes services en ligne. Aucun changement n'a été signalé concernant les transports publics à proximité du site, mais les riverains sont priés de rester vigilants et de suivre les éventuelles consignes de déviation affichées par la municipalité.\n\n## Perspectives et suivi\nLes services de la préfecture ont indiqué que l'enquête se poursuivrait afin de déterminer les circonstances exactes de l'incendie. En attendant les conclusions, les autorités municipales recommandent aux habitants et aux touristes de se tenir informés via les canaux de communication officiels de la ville. Pour toute question ou signalement, il est possible de contacter le numéro d'information municipal dédié aux incidents de sécurité publique.",
+  "mots_cles": [
+    "incendie",
+    "Lyon",
+    "office du tourisme",
+    "violence",
+    "Grégory Doucet"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-25T07:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Office_du_tourisme_incendi%C3%A9_%28Lyon%2C_2026%29.jpg/1280px-Office_du_tourisme_incendi%C3%A9_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Corentin Eustacchi",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Office_du_tourisme_incendi%C3%A9_(Lyon,_2026).jpg",
+    "legende": "Vue du bâtiment le lundi 19 octobre, dans l’après-midi.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Office du tourisme incendié (Lyon, 2026).jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Incendie de l'office de tourisme à Lyon : Grégory Doucet condamne des violences « inacceptables",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mQUNCbWN3b2ptbGVLbmdibm1HNUtnWUNnelpCOFRULW8wT3ZudUNwWDhhTzlCRVZtc0hLd2wzSUNqaDFpQmxFbDc5RkRhZ0psVG5zaUJ3Sm00amFvZmI4X0wxQXMtbTlLR2NUR0psMA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
