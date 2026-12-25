@@ -196,5 +196,25 @@
     "titres_sources": [
       "L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang"
     ]
+  },
+  {
+    "titre": "Kinshasa : 115 morts et 12 disparus après de fortes pluies",
+    "texte": "Le gouverneur Daniel Bumba a indiqué que des pluies diluviennes ont fait au moins 115 morts et 12 disparus à Kinshasa, avec 34 décès la première nuit et 81 la suivante. L'engorgement des canaux d'évacuation par des déchets a aggravé la crise.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T10:33:34+00:00",
+    "titres_sources": [
+      "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes"
+    ]
+  },
+  {
+    "titre": "Noël célébré en images à travers le monde",
+    "texte": "Des fidèles ont célébré Noël le 24 décembre, de Bethléem en Cisjordanie à Lviv en Ukraine, en passant par La Guaira au Venezuela. Des images montrent des sapins géants, des messes et des illuminations, de Chili à Indonésie, aux États-Unis.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T10:33:34+00:00",
+    "titres_sources": [
+      "Un tour du monde en images des célébrations de Noël",
+      "Du Chili à l’Indonésie en passant par les États-Unis, les célébrations de Noël à travers le monde"
+    ]
   }
 ]
