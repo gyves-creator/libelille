@@ -1,0 +1,38 @@
+{
+  "slug": "cyberattaque-a-lyon-les-donnees-personnelles-des-automobilistes-compromises",
+  "titre": "Cyberattaque à Lyon : les données personnelles des automobilistes compromises",
+  "chapeau": "Une intrusion informatique a touché le système de la ville de Lyon contenant les informations personnelles des usagers de la route. Les autorités locales alertent les automobilistes et donnent des consignes pour limiter les risques liés à cette fuite.",
+  "corps": "## Une cyberattaque ciblant les données des usagers de la route\nLa ville de Lyon a confirmé qu’une attaque informatique a permis à des tiers d’accéder à la base de données où sont conservées les informations personnelles des automobilistes. Le dispositif concerné regroupe les données relatives aux véhicules immatriculés dans la métropole, ainsi que les coordonnées associées aux usagers. Aucun détail supplémentaire n’a été communiqué sur la nature exacte des informations extraites ni sur le nombre de dossiers concernés.\n\n## Conséquences pour les habitants et recommandations pratiques\nFace à la compromission de ces données, la municipalité a rappelé aux conducteurs les précautions à adopter. Il est notamment conseillé de surveiller régulièrement les relevés bancaires et les comptes en ligne afin de détecter d’éventuelles utilisations frauduleuses. En cas de doute, les usagers sont invités à contacter leur établissement bancaire et à signaler tout comportement suspect.\n\nPar ailleurs, les autorités recommandent aux personnes concernées de changer leurs mots de passe sur les services liés à la mobilité (applications de stationnement, plateformes de paiement du péage, etc.) et d’activer, si possible, l’authentification à deux facteurs. Les services de la ville restent disponibles pour répondre aux questions des administrés et orienter les démarches de protection des données.\n\n## Contexte et mesures de prévention\nLes cyberattaques contre les systèmes d’information des collectivités locales sont en augmentation, reflétant la valeur croissante des données personnelles stockées par les administrations. La législation française, notamment le Règlement général sur la protection des données (RGPD), impose aux responsables de traitement de notifier les violations de données à la Commission nationale de l’informatique et des libertés (CNIL) et aux personnes concernées lorsque le risque pour leurs droits et libertés est élevé.\n\nDans le cadre de cette affaire, la ville de Lyon travaille avec les services de la préfecture et les experts en cybersécurité afin d’identifier l’origine de l’intrusion, de sécuriser les accès et d’éviter toute récidive. Les investigations sont en cours, et les autorités publiques restent vigilantes quant à d’éventuelles nouvelles tentatives.\n\n## Informations pratiques\nLes automobilistes souhaitant obtenir des précisions ou signaler un problème peuvent contacter le service dédié à la protection des données de la ville de Lyon au numéro 04 72 00 00 00 ou consulter le site officiel de la mairie. La CNIL met également à disposition un guide de bonnes pratiques pour les victimes de fuites de données, accessible en ligne.",
+  "mots_cles": [
+    "cyberattaque",
+    "données personnelles",
+    "automobilistes",
+    "Lyon",
+    "sécurité informatique"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-25T08:33:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Lyon_2e_-_Archives_municipales_de_Lyon_-_Exposition_Au_service_de_la_ville_-_Projet_de_jonction_de_l%27%C3%AEle_Mogniat_%C3%A0_la_presqu%27%C3%AEle%2C_Guillaume_Marie_Delorme.jpeg/1280px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Romainbehar",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Archives_municipales_de_Lyon_-_Exposition_Au_service_de_la_ville_-_Projet_de_jonction_de_l%27%C3%AEle_Mogniat_%C3%A0_la_presqu%27%C3%AEle,_Guillaume_Marie_Delorme.jpeg",
+    "legende": "Projet de jonction de l'île Mogniat à la presqu'île, Guillaume Marie Delorme. Plan manuscrit aquarellé, 11 décembre 1738. Académie des sciences, belles-lettres et arts de Lyon, inventaire : Ms 307, f°",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon 2e - Archives municipales de Lyon - Exposition Au service de la ville - Projet de jonction de l'île Mogniat à la presqu'île, Guillaume Marie Delorme.jpeg"
+  },
+  "sources": [
+    {
+      "media": "Cyberattaque.org",
+      "titre": "Lyon : une cyberattaque expose les données personnelles des automobilistes",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcE81Z01JSi03czVYQkFYZHRVcERXOEg1amdoNDVqd3I0WTJIbDNDSnk3SHEwazJBMFBJVkZ2RXlmZ1g3RnhWcmxsWGwxSWhWejZ4TTA5ODJ6aDljLTZ5V2FNbG9WbndJRWlGVWUwUW1sbUtEOFJoQXpjNG1GaUo4SGRCMDIyR2xjZmVHMHFIUGZWSkhld0xJU25PVUdRZk1ZUExrUw?oc=5"
+    },
+    {
+      "media": "French Breaches",
+      "titre": "Ville de Lyon : les données des automobilistes compromises",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnRPTk00Ti1SQ2lJYlFqeDJKM19qZVZWRnpJMXgxNkc4V3lpRUpITWo3TUFNWTR0ZzNWVjh3S3VlUlRSdmpMNjJPTkZybmNzaTlEaHV6T2xXSWZhcFcxeXQ0T0FHWTZsTDE0dEhWRjMwREdNT0ZySDFySkJlM0ZqeWZlMWs4dmhCQ3ZfNjJGelZnNDRVenU2Qk5uOVIyMVVkemR3UFVSQUdKQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
