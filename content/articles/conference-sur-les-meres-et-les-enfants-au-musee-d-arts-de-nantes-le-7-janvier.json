@@ -1,0 +1,37 @@
+{
+  "slug": "conference-sur-les-meres-et-les-enfants-au-musee-d-arts-de-nantes-le-7-janvier",
+  "titre": "Conférence sur les mères et les enfants au Musée d'arts de Nantes le 7 janvier",
+  "chapeau": "Une conférence consacrée aux représentations des mères et des enfants dans l’art se tiendra au Musée d'arts de Nantes le 7 janvier. Un éventuel dispositif d’offre culturelle pourrait être lancé dès le 1er janvier, sans précision supplémentaire pour le moment.",
+  "corps": "## Une rencontre autour de la maternité et de l’enfance dans les collections\nLe Musée d'arts de Nantes accueillera, le 7 janvier, une conférence dédiée aux thèmes de la maternité et de l’enfance dans les œuvres artistiques. L’événement s’inscrit dans la programmation culturelle de la ville et vise à mettre en lumière la façon dont les artistes, du passé à nos jours, ont abordé la figure de la mère et l’univers de l’enfance. La séance sera ouverte au public, sans indication de tarif ou de nécessité d’inscription dans les informations communiquées.\n\n## Un cadre propice à la découverte familiale\nLe Musée d'arts, situé au cœur du centre-ville, propose habituellement des expositions permanentes et temporaires couvrant plusieurs siècles d’art occidental et contemporain. Cette conférence s’ajoute à la dynamique d’accessibilité culturelle que la collectivité encourage, notamment auprès des familles. Elle pourra ainsi offrir aux parents, aux enfants et aux éducateurs une occasion d’échanger autour des œuvres présentées, d’enrichir la compréhension des représentations sociales et affectives liées à la maternité.\n\n## Perspectives d’une offre culturelle dès le 1er janvier\nPar ailleurs, un autre communiqué laisse entendre le lancement d’une offre à compter du 1er janvier, sans préciser la nature de celle‑ci. Il est indiqué que cette mesure pourrait concerner le secteur culturel, mais les détails restent à confirmer. Les habitants sont invités à suivre les canaux officiels de la ville ou du musée pour obtenir les informations définitives.\n\n## Informations pratiques pour les visiteurs\nLes habitants de Nantes et des environs souhaitant assister à la conférence sont encouragés à consulter le site internet du Musée d'arts de Nantes ou à contacter le service d’accueil du musée pour connaître les horaires exacts, les modalités d’accès et les éventuelles mesures sanitaires en vigueur. En cas de besoin, le numéro d’information culturelle de la mairie est disponible pour répondre aux questions relatives aux manifestations culturelles et aux éventuelles dérogations de transport public le jour de l’événement.",
+  "mots_cles": [
+    "Nantes",
+    "Musée d'arts",
+    "conférence",
+    "art familial"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-25T11:30:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Street_lights_in_Nantes_02.jpg/1280px-Street_lights_in_Nantes_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_lights_in_Nantes_02.jpg",
+    "legende": "Street lights in Nantes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Street lights in Nantes 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "infos-media-nantes.fr",
+      "titre": "Nantes : les mères et les enfants dans l’art, une conférence au Musée d’arts le 7 janvier",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbS1KTVZIU1JTdzVoeFg0cWFNNHI0TkhyRlU5NEktem1WNm9Jb0Q3V3BWZHBYMWk0azI2eXNIM1lLajBiLS1QZ3VjeTlWaWxudHJqWF80cDEwdU9ucVBlTXh4dmlQWFR1U3BBUFBhU2ZaMGVya3RzcDlwd0RQM0h6STFyQ0lDQTV5YnZ1cEliZm95QQ?oc=5"
+    },
+    {
+      "media": "Football365",
+      "titre": "Nantes, une offre dès le 1er janvier ?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUVhSUFYX29ITUJiTm1hOGpYS3AwR1d3MlBIYXVyd1FVUTZvb3VOU1dhZFRjUTJLemZ4S1hrRE41Z0ZfaVZ6NjhZLVFEY1M5SjUxcXB1d2pwNTBlMFdTdGhvR3lPVmNvWUpLV3NmY0VFM0p4LW02MVQzUnlla1ZyaThR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

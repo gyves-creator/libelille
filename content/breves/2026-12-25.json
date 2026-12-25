@@ -235,5 +235,23 @@
     "titres_sources": [
       "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées"
     ]
+  },
+  {
+    "titre": "Des agriculteurs demandent à Intermarché de retirer sa mascotte du loup",
+    "texte": "Dans une lettre ouverte, des agriculteurs demanderaient à Intermarché de cesser d’utiliser sa mascotte représentant un loup, qu’ils jugent source d’idées erronées. Ils souhaitent que l’enseigne retire ce symbole.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-25T11:30:52+00:00",
+    "titres_sources": [
+      "«C’est sur des idées qui sont complètement fausses»: des agriculteurs s’élèvent contre le loup d’Intermarché"
+    ]
+  },
+  {
+    "titre": "Le pape lance un appel à la conscience pour les enfants en Ukraine",
+    "texte": "Depuis le balcon de la basilique Saint‑Pierre, le pape aurait dénoncé l’obscurité et le froid qui frappent les enfants en Ukraine, rappelant la hausse des victimes civiles. Il a lancé un appel à un réveil des consciences.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T11:30:52+00:00",
+    "titres_sources": [
+      "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »"
+    ]
   }
 ]
