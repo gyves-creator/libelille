@@ -653,5 +653,23 @@
     "titres_sources": [
       "« Une parenthèse vraiment enchantée » : Henry Chavancy revient sur la décennie du Racing 92 à l’Arena"
     ]
+  },
+  {
+    "titre": "Marseille : la cité de la Paternelle retrouve le calme, chantier lancé",
+    "texte": "Après d'importantes opérations policières, la cité de la Paternelle, dans le 14e arrondissement de Marseille, retrouve le calme après des années de trafic de drogue et de guerre de gangs. Un chantier de réhabilitation vient de démarrer, les habitants commençant à se réapproprier le quartier.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-25T21:03:35+00:00",
+    "titres_sources": [
+      "\"On a l'impression de revivre\" : à Marseille, la cité de la Paternelle renaît après des années de trafic de drogue"
+    ]
+  },
+  {
+    "titre": "Charles III enregistre son message de Noël à Highgrove, alerte sur l'IA",
+    "texte": "Le roi Charles III a enregistré son message de Noël à sa résidence privée de Highgrove, diffusé le 25 décembre, rompant la coutume. Il a mis en garde contre les dangers de l'intelligence artificielle, appelant à préserver la lumière d'humanité qui réside en chacun.",
+    "rubrique": "international",
+    "publie_le": "2026-12-25T21:03:35+00:00",
+    "titres_sources": [
+      "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle"
+    ]
   }
 ]
