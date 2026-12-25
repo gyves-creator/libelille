@@ -1,0 +1,33 @@
+{
+  "slug": "revente-de-cadeaux-de-noel-une-reponse-a-la-pression-economique",
+  "titre": "Revente de cadeaux de Noël : une réponse à la pression économique",
+  "chapeau": "Face à une conjoncture économique difficile, un nombre croissant de Français choisissent de revendre les cadeaux reçus pour Noël. Cette pratique, motivée par le désir de soutenir leur pouvoir d’achat, se développe notamment via les plateformes de seconde main.",
+  "corps": "## Un contexte de tension financière\nL’inflation persistante et la hausse du coût de la vie ont placé de nombreux ménages français sous une pression budgétaire accrue. Dans ce climat, les dépenses liées aux fêtes de fin d’année sont souvent revues à la baisse, et certains foyers cherchent à récupérer une partie de la valeur des présents qu’ils ont reçus. Cette dynamique s’inscrit dans une tendance plus large de consommation responsable et de recherche d’opportunités pour améliorer le pouvoir d’achat.\n\n## La revente comme stratégie d’ajustement\n« Je joue la comédie et je le cède en cachette », a déclaré un participant à ce phénomène, illustrant le caractère parfois discret de l’opération. Les Français qui décident de revendre leurs cadeaux le font non seulement pour profiter d’un gain ponctuel, mais également pour alléger leurs dépenses futures. En transformant un présent en liquidité, ils peuvent financer d’autres achats jugés plus indispensables ou compenser la hausse des prix dans d’autres postes de dépenses.\n\n## Les canaux privilégiés\nLes plateformes de seconde main, qu’il s’agisse de sites généralistes ou d’applications spécialisées, constituent le principal moyen de mise en relation entre vendeurs et acheteurs. Ces services offrent une visibilité rapide et permettent de fixer des prix selon la demande du marché. L’absence de données chiffrées précises rend difficile l’évaluation de l’ampleur exacte du phénomène, mais les observations indiquent une progression notable par rapport aux années précédentes.\n\n## Perspectives et enjeux\nSi la revente de cadeaux apparaît comme une réponse individuelle à la contraction du pouvoir d’achat, elle soulève également des questions sur la durabilité de ce comportement. Certains observateurs suggèrent que la pratique pourrait se généraliser si les conditions économiques restent défavorables, tandis que d’autres soulignent le rôle des politiques de soutien au revenu qui pourraient atténuer le besoin de recourir à ce type de solutions. En l’absence de mesures officielles, le suivi de cette tendance reposera sur les analyses des plateformes de commerce en ligne et les enquêtes de consommation.",
+  "mots_cles": [
+    "revente",
+    "cadeaux",
+    "pouvoir d'achat",
+    "économie",
+    "consommation"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-25T10:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg/1280px-Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pierre Blaché from Paris, France",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_from_the_Arc_de_Triomphe,_17_October_2019.jpg",
+    "legende": "Paris from the Arc de Triomphe",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris from the Arc de Triomphe, 17 October 2019.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "«Je joue la comédie et je le cède en cachette» : la revente de cadeaux de Noël séduit toujours plus de Français",
+      "url": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

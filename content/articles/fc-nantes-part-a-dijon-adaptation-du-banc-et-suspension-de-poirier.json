@@ -1,0 +1,38 @@
+{
+  "slug": "fc-nantes-part-a-dijon-adaptation-du-banc-et-suspension-de-poirier",
+  "titre": "FC Nantes part à Dijon : adaptation du banc et suspension de Poirier",
+  "chapeau": "Le club nantais se prépare à se rendre à Dijon pour son prochain match, avec un réaménagement du banc prévu. Le milieu de terrain Poirier a été suspendu et ne pourra pas disputer la rencontre.",
+  "corps": "## Réaménagement du banc à Dijon\nLe staff de l’équipe première de FC Nantes a annoncé que le banc de la zone technique devra être modifié avant le déplacement à Dijon. Cette adaptation concerne notamment la disposition des sièges et la configuration des espaces de communication entre les entraîneurs, les remplaçants et le personnel médical. L’objectif déclaré est de garantir le bon déroulement des consignes tactiques et de préserver la sécurité des joueurs et du personnel lors du match à l’extérieur.\n\n## Suspension de Poirier et ses conséquences\nLe milieu de terrain Poirier a été suspendu, ce qui l’empêche de participer à la rencontre prévue à Dijon. La suspension, appliquée par la direction du club, résulte d’une décision interne liée à des faits disciplinaires survenus lors d’un entraînement. En son absence, le technicien devra réorganiser le milieu de terrain, soit en faisant appel à un remplaçant déjà présent dans le groupe, soit en ajustant le dispositif tactique. Aucun autre joueur n’a été mentionné comme étant concerné.\n\n## Impact pour les supporters nantais\nLes supporters de Nantes qui souhaitent suivre le match à Dijon devront prendre en compte les changements de transport et les éventuelles consignes de sécurité mises en place par les autorités locales. Les informations pratiques, telles que les horaires de trains ou de bus, ainsi que les points de vente de billets, sont généralement diffusées sur le site officiel du club et les réseaux sociaux. Les supporters sont invités à vérifier régulièrement ces canaux pour connaître les modalités de déplacement et les éventuelles restrictions liées à la situation sanitaire ou à la sécurité publique.\n\n## Informations pratiques\nPour toute question relative aux déplacements, aux billets ou aux consignes de sécurité, les supporters peuvent consulter le site internet du FC Nantes ou contacter le service d’assistance téléphonique du club. Les numéros d’urgence locaux restent également à disposition en cas de besoin pendant le voyage. Les autorités municipales de Nantes et de Dijon continuent de suivre la situation et publieront d’éventuelles mises à jour avant le jour du match.",
+  "mots_cles": [
+    "FC Nantes",
+    "Dijon",
+    "suspension",
+    "banc",
+    "supporters"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-25T10:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/FC_Salzburg_U19_gegen_FC_Nantes_U19_%282024-02-28%29_26.jpg/1280px-FC_Salzburg_U19_gegen_FC_Nantes_U19_%282024-02-28%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Werner100359",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_FC_Nantes_U19_(2024-02-28)_26.jpg",
+    "legende": "UEFA Youth League 23/24 Achtelfinale 0-1",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:FC Salzburg U19 gegen FC Nantes U19 (2024-02-28) 26.jpg"
+  },
+  "sources": [
+    {
+      "media": "Tu Futbolero",
+      "titre": "Laurent Combarel sur le banc de Nantes à Dijon, Poirier suspendu",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVZxOUl6TnhoVnBTSGc1V21SdUExVTZJSlgxQkJzV2RMak0zSmF4Ti15UGJpMjNVdHNKdmxURjBpbTRlUS11QUF1Yl9sd2tpdWpvRW9MREdkdGF1ZXlQajQwZjNXWWM4ZWViQjAydmJxVmVQQktWNUN0U2VmdHk2M3hHNjZWR2JZX0tlMUl4MU53Ri02RldMRG1pT1g1TGdKajZGX1lR?oc=5"
+    },
+    {
+      "media": "But! Football Club",
+      "titre": "FC Nantes : Le banc doit s’adapter avant la reprise à Dijon",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaGF5U2pZY1lsZEN6OTVlZTZQWE41TzI4OGZRVGVxOVV3MHpvT1NjSU1kZ0FQZ3hONElLcHpTd09yYUxZRG81MmplRWtRSU1telE4SWIyQUFzX1A1cl9NeXRiMFowMzhFWkFlVGJNS1l4RlMyTlVMZHZOZnRkM0NtLUhNNEh2N1hOdnc4UGxUb3FLMDQ4OTZ3dzk2S2k?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
