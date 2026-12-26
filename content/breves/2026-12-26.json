@@ -142,5 +142,23 @@
     "titres_sources": [
       "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie"
     ]
+  },
+  {
+    "titre": "Google pourrait renforcer ses investissements en IA, au risque de son modèle publicitaire",
+    "texte": "Selon des informations, Google envisagerait d’accroître fortement ses dépenses dans l’intelligence artificielle, ce qui pourrait fragiliser son modèle économique basé sur la publicité. La société resterait présente sur l’ensemble de la chaîne de valeur, des puces aux assistants IA.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T09:03:57+00:00",
+    "titres_sources": [
+      "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité"
+    ]
+  },
+  {
+    "titre": "Philippe Bernard évoque les controverses politiques des repas de fin d'année",
+    "texte": "Le chroniqueur Philippe Bernard aurait indiqué que les débats politiques animés lors des repas de Noël et du Nouvel An ne constituent pas une nouveauté, même à l’ère des algorithmes. Il a souligné que ces controverses restent un sujet récurrent pendant les fêtes.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T09:03:57+00:00",
+    "titres_sources": [
+      "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »"
+    ]
   }
 ]
