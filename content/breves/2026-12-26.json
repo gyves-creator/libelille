@@ -592,5 +592,23 @@
     "titres_sources": [
       "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée"
     ]
+  },
+  {
+    "titre": "Disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
+    "texte": "Une adolescente de 15 ans, Joy Valentin, a été portée disparue jeudi matin en Meurthe-et-Moselle ; sa trottinette, sa cigarette électronique et son téléphone ont été localisés. Les recherches se poursuivront dimanche.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T19:33:51+00:00",
+    "titres_sources": [
+      "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche"
+    ]
+  },
+  {
+    "titre": "Charles Barkley critique Karl‑Anthony Towns lors du match Spurs‑Knicks",
+    "texte": "Charles Barkley aurait reproché à Karl‑Anthony Towns d'avoir eu un comportement qu'il juge déloyal envers Victor Wembanyama lors de la victoire des Spurs contre les Knicks à Noël. Il aurait déclaré que Towns aurait pu blesser le Français.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T19:33:51+00:00",
+    "titres_sources": [
+      "NBA : «Il aurait pu blesser Wembanyama», pourquoi un joueur de New York est très critiqué après avoir affronté le Français"
+    ]
   }
 ]
