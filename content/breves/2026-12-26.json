@@ -340,5 +340,23 @@
     "titres_sources": [
       "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours"
     ]
+  },
+  {
+    "titre": "Thierno Barry mise sur ChatGPT pour nourrir ses ambitions",
+    "texte": "L'attaquant d'Everton, 24 ans, a indiqué qu'il utilise l'intelligence artificielle pour alimenter ses objectifs, après avoir inscrit 13 buts en 20 rencontres cette saison.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T13:33:45+00:00",
+    "titres_sources": [
+      "Premier League : «J’aime bien interroger ChatGPT», la drôle de méthode de Thierno Barry, qui rêve des Bleus"
+    ]
+  },
+  {
+    "titre": "« 123456 » redevient le mot de passe le plus utilisé en France",
+    "texte": "Le code « 123456 » retrouve la première place parmi les mots de passe français, tandis qu'une remise supplémentaire de 15 % sur NordPass Premium est valable jusqu'au 4 janvier 2027.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T13:33:45+00:00",
+    "titres_sources": [
+      "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose"
+    ]
   }
 ]
