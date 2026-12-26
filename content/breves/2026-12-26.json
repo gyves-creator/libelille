@@ -682,5 +682,23 @@
     "titres_sources": [
       "Premier League : Brighton étrille Fulham et s’empare de la place de dauphin du championnat"
     ]
+  },
+  {
+    "titre": "Le pont de Crimée, enjeu stratégique majeur du conflit ukrainien",
+    "texte": "Le pont reliant la Russie à la Crimée, annexée par Moscou en 2014, constitue un point névralgique du conflit, et les autorités ukrainiennes le placent en priorité parmi leurs cibles.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T21:33:40+00:00",
+    "titres_sources": [
+      "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?"
+    ]
+  },
+  {
+    "titre": "Mattéo Lutun réalise une traversée de 1 km dans l'eau glaciale à 3 250 m",
+    "texte": "Le nageur français de 22 ans, Mattéo Lutun, a parcouru 1 km dans une eau à –0,7 °C sur le glacier d’Hintertux, en Autriche, à 3 250 m d’altitude, le 16 décembre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T21:33:40+00:00",
+    "titres_sources": [
+      "Il nage dans une eau à -0,7 degré à 3250m d'altitude"
+    ]
   }
 ]
