@@ -1,0 +1,33 @@
+{
+  "slug": "l-ia-influence-les-metiers-du-numerique-sans-les-eliminer-completement",
+  "titre": "L'IA influence les métiers du numérique sans les éliminer complètement",
+  "chapeau": "L'intelligence artificielle modifie déjà les pratiques dans le secteur du numérique. Toutefois, aucune disparition massive des professions liées n'est attendue dans les années à venir.",
+  "corps": "## Une transformation progressive des activités\nL'arrivée de l'intelligence artificielle a introduit de nouveaux outils capables d'automatiser certaines tâches techniques, comme le tri de données, la génération de code basique ou l'analyse de performances. Ces évolutions sont perceptibles dans de nombreuses entreprises où les processus sont révisés pour intégrer des algorithmes d'apprentissage automatique. Cependant, les changements observés ne se traduisent pas par une suppression totale des postes existants, mais plutôt par une adaptation des compétences requises.\n\n## Des compétences humaines toujours indispensables\nLes métiers du numérique reposent largement sur la créativité, la conception d'architectures complexes et la prise de décision stratégique. Même si les systèmes d'IA peuvent assister dans la rédaction de spécifications ou proposer des solutions optimisées, la validation, l'interprétation des résultats et l'orientation des projets restent sous la responsabilité d'experts humains. Cette complémentarité implique que les professionnels devront renforcer leurs connaissances en IA, sans pour autant voir leurs fonctions disparaître.\n\n## Perspectives d'évolution du marché de l'emploi\nLes observations indiquent que l'impact de l'IA se fait sentir, mais aucune affirmation ne permet de conclure à une extinction généralisée des postes du numérique dans les années à venir. Les organisations envisagent davantage de requalification et de formation continue pour accompagner la transition technologique. Ainsi, le secteur pourrait connaître une redéfinition des profils recherchés, avec une demande accrue pour des spécialistes capables de gérer, d'expliquer et d'améliorer les systèmes d'IA.\n\n## Un cadre réglementaire en cours d'élaboration\nLes autorités publiques et les instances professionnelles sont en train d'étudier des cadres législatifs visant à encadrer l'usage de l'IA dans le travail. Ces initiatives visent à garantir la transparence des algorithmes, la protection des données et le maintien de conditions d'emploi équitables. Elles constituent un facteur supplémentaire qui limite les risques de suppression brutale des emplois, en favorisant une mise en œuvre responsable de la technologie.",
+  "mots_cles": [
+    "intelligence artificielle",
+    "métiers du numérique",
+    "automatisation",
+    "emploi tech",
+    "avenir professionnel"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-26T16:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Centre_de_donn%C3%A9es_PA2-3-9-10_d%27Equinix_%C3%A0_Saint-Denis%2893%29%2C_France.png/1280px-Centre_de_donn%C3%A9es_PA2-3-9-10_d%27Equinix_%C3%A0_Saint-Denis%2893%29%2C_France.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Institut national de l'information géographique et forestière",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_de_donn%C3%A9es_PA2-3-9-10_d%27Equinix_%C3%A0_Saint-Denis(93),_France.png",
+    "legende": "Photographie aérienne du Centre de données PA2-3-9-10 d'Equinix à Saint-Denis(93), France, prise le 27/08/2024 par l'IGN",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre de données PA2-3-9-10 d'Equinix à Saint-Denis(93), France.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

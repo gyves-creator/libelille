@@ -430,5 +430,23 @@
     "titres_sources": [
       "\"C'est la plus belle récompense\" : avant d'animer la soirée du 31 décembre, Stéphane Bern dévoile son réveillon du Nouvel An idéal"
     ]
+  },
+  {
+    "titre": "Missile intercepté à Riyad : 2 morts, 24 blessés",
+    "texte": "Un missile lancé par les Houthis a été intercepté au-dessus de Riyad, causant deux décès et 24 blessés. C’est la première attaque mortelle dans la capitale depuis la frappe d’octobre qui avait fait quatorze victimes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T16:03:39+00:00",
+    "titres_sources": [
+      "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste"
+    ]
+  },
+  {
+    "titre": "Élection présidentielle serbe menacée par explosions meurtrières",
+    "texte": "Les Serbes voteront dimanche pour élire leur président, le scrutin devant confirmer la Liste étudiante, majoritaire au Parlement depuis octobre. Cette élection intervient après les explosions du 12 décembre dans une usine d’armement qui ont fait au moins vingt morts.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T16:03:39+00:00",
+    "titres_sources": [
+      "Serbie : une présidentielle sous le choc des explosions meurtrières"
+    ]
   }
 ]
