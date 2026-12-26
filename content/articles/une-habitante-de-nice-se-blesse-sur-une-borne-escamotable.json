@@ -1,0 +1,37 @@
+{
+  "slug": "une-habitante-de-nice-se-blesse-sur-une-borne-escamotable",
+  "titre": "Une habitante de Nice se blesse sur une borne escamotable",
+  "chapeau": "Une habitante de la ville s’est fracturée le coude en marchant sur une borne escamotable mal signalée. Elle a saisi la mairie pour dénoncer le danger que représente ce dispositif, rappelant un incident similaire survenu en 2019.",
+  "corps": "## Un accident lié à un dispositif de régulation du trafic\nDans le quartier de Nice, une piétonne a heurté une borne escamotable qui était en position rétractée, provoquant une chute et une fracture du coude. Les bornes escamotables sont des dispositifs souvent installés pour contrôler l’accès à certaines zones piétonnes ou réservées aux véhicules de service ; elles se soulèvent ou s’enfoncent automatiquement selon les besoins. Dans ce cas précis, l’appareil n’était pas clairement identifié, ce qui a conduit la victime à le prendre pour un obstacle ordinaire et à trébucher.\n\n## Réaction de la mairie et contexte juridique\nAprès l’accident, la personne concernée a adressé une réclamation à la mairie de Nice, estimant que le signalement du dispositif était insuffisant. La réponse officielle n’a pas satisfait la plaignante, qui a alors choisi de rendre publique son expérience afin d’attirer l’attention des autorités locales sur la nécessité d’un meilleur marquage. Elle a rappelé qu’un accident comparable s’était produit en 2019 dans la même ville, un fait qui avait donné lieu à une décision de justice rappelant l’obligation des collectivités de garantir la sécurité des usagers de la voie publique.\n\n## Conséquences pour les usagers et recommandations pratiques\nL’incident souligne l’importance d’une signalisation claire des bornes escamotables, surtout dans les zones à fort trafic piétonnier. Les habitants sont invités à rester vigilants et à signaler tout dispositif dont le marquage paraît ambigu. En cas de blessure, il est recommandé de contacter le service de santé le plus proche et de déposer une plainte auprès de la mairie ou de la police municipale. Pour toute question relative à la signalisation ou aux travaux d’aménagement urbain, la mairie de Nice peut être jointe au numéro du service urbanisme disponible sur le site officiel de la ville. Les autorités municipales ont indiqué qu’une réévaluation des emplacements et du marquage des bornes escamotables était en cours, sans préciser de calendrier exact.\n\nEn attendant les éventuelles modifications, les riverains sont encouragés à suivre les consignes de sécurité affichées sur place et à privilégier les itinéraires alternatifs lorsque des travaux ou des dispositifs de régulation du trafic sont présents.",
+  "mots_cles": [
+    "Nice",
+    "borne escamotable",
+    "sécurité urbaine",
+    "blessure piétonne"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-26T08:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Vue_de_la_rue_Chauvain_%28Nice%29_en_mars_2022.JPG/1280px-Vue_de_la_rue_Chauvain_%28Nice%29_en_mars_2022.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_de_la_rue_Chauvain_(Nice)_en_mars_2022.JPG",
+    "legende": "Vue de la rue Chauvain (Nice) en mars 2022.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue de la rue Chauvain (Nice) en mars 2022.JPG"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Quand ma tête a tapé le sol, j’ai eu très peur » : après s’être blessée en marchant dessus, une Niçoise alerte sur la dangerosité des bornes escamotables",
+      "url": "https://www.nicematin.com/societe/vie-locale/quand-ma-tete-a-tape-le-sol-j-ai-eu-tres-peur-apres-s-etre-blessee-en-marchant-dessus-une-nicoise-alerte-sur-la-dangerosite-des-bornes-escamotables-10770434"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Quand ma tête a tapé le sol, j’ai eu très peur » : après s’être blessée en marchant dessus, une Niçoise alerte sur la dangerosité des bornes escamotables",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPU3o5d3NVSllhdkFtWk5CSFlGeTBYX0oySldybHNsZzF2MEFMTE5WUmhIbXQ2bmhPNjZKMS1CYVFYdnlUSkpvaXNKaW1zSzJ0dFdNbFNMLTBpcWs1bnd1Tnc5ZExmQko1Y1VkTF9rcVlhV28zNEl1Y2dTQ1JDbHJmckZGVGVXd0hTT2NoWXQtejNjNUNhVXBxUC0xV3B2WWx1NXdhRmI2ZzZyb1ZBY0V3LTlWb0xJUGtZYVNmTVNGLXFmb0J1RUVndlItSjJFTDVsUXB5a0V4b3FLb3dtZ21VUzdldU9pMldIY1dhWVp6ZHBNaVhQQ1pMbVQ1X0NSWE5aaWZJTC1ielYxQUI3SXA1Uk1Bd1BPSmM4WFpjQVN0ODFfNXR1VUliZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

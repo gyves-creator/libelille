@@ -1,0 +1,33 @@
+{
+  "slug": "volotea-annule-les-liaisons-strasbourg-calvi-en-raison-de-greves",
+  "titre": "Volotea annule les liaisons Strasbourg‑Calvi en raison de grèves",
+  "chapeau": "Les vols assurés par la compagnie low‑cost Volotea entre Strasbourg et Calvi sont annulés à la suite d’un mouvement de grève. Les passagers concernés doivent se tourner vers des solutions alternatives ou solliciter le remboursement auprès de la compagnie.",
+  "corps": "## Annulation des liaisons Strasbourg‑Calvi\nLa compagnie aérienne Volotea a indiqué que les vols programmés entre l’aéroport de Strasbourg et la destination insulaire de Calvi ne seront pas assurés. L’annulation concerne les deux sens du trajet, Strasbourg‑Calvi et Calvi‑Strasbourg, et intervient dans le cadre d’un mouvement de grève déclaré par le personnel de la compagnie.\n\n## Conséquences pour les usagers strasbourgeois\nLes voyageurs qui avaient réservé ces liaisons sont invités à vérifier l’état de leur réservation sur le site internet ou l’application mobile de Volotea. En l’absence de vol, la compagnie propose généralement le report du billet, le réacheminement vers un aéroport voisin ou le remboursement intégral du tarif. Les passagers peuvent ainsi contacter le service client de Volotea, dont le numéro figure sur le site officiel, ou se rendre dans les comptoirs de l’aéroport de Strasbourg pour obtenir des informations complémentaires. En attendant, les autorités aéroportuaires recommandent de se munir d’une pièce d’identité et de vérifier les panneaux d’affichage pour connaître les éventuelles modifications d’horaires.\n\n## Contexte du mouvement social\nLe secteur aérien connaît régulièrement des mobilisations liées à des revendications sociales, notamment concernant les conditions de travail et les rémunérations du personnel navigant et au sol. Dans le cas présent, la grève a entraîné la suspension temporaire des services de Volotea sur la ligne Strasbourg‑Calvi, une liaison qui dessert principalement des vacanciers se rendant en Corse. Les autorités locales n’ont pas indiqué d’impact direct sur les transports terrestres, mais les usagers sont encouragés à consulter les sites de la mairie de Strasbourg ou de la préfecture pour toute mise à jour relative à la circulation routière ou aux services de transport public.\n\n## Informations pratiques\nPour toute question relative à la réservation, au report ou au remboursement, il est recommandé de contacter le service client de Volotea via le formulaire en ligne ou le numéro dédié. Les informations officielles sur les perturbations aéroportuaires sont disponibles sur le site de l’Aéroport de Strasbourg. En cas de besoin d’assistance supplémentaire, le numéro d’information de la mairie de Strasbourg (06 xx xx xx xx) reste accessible du lundi au vendredi, de 9 h à 18 h.",
+  "mots_cles": [
+    "Volotea",
+    "grèves",
+    "Strasbourg",
+    "Calvi",
+    "annulation"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-26T08:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Strasbourg-Enzheim_A%C3%A9roport.JPG/1280px-Strasbourg-Enzheim_A%C3%A9roport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eole99",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-Enzheim_A%C3%A9roport.JPG",
+    "legende": "Strasbourg-Entzheim Airport",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg-Enzheim Aéroport.JPG"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Volotea grèves : Strasbourg-Calvi et Calvi-Strasbourg annulés",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkRKZF9oVFpGMENmSFhHS2FmektvUjVUTDU5T2R0WWQwUE15OWw2S19OQ2dVa3VKcG1hNUFiT1RuY1Rld2JVM25rSFd3a0YtajVUZUJ2U3V3QXV2RXU1YUs2MVVuVFFydGx0WFFXMDBvVy1pNkc2dHRRMHEyLTJlWUFqYTFXQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

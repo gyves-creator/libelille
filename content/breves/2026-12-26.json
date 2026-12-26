@@ -106,5 +106,23 @@
     "titres_sources": [
       "L’improbable succès du double français au Masters, le revers à une main en voie d’extinction... Les coups de cœur et les coups de griffe de l’année tennis"
     ]
+  },
+  {
+    "titre": "Visite du Musée des Illusions pour réviser le bac à Paris",
+    "texte": "Le musée des Illusions à Paris proposerait des ateliers dédiés à Descartes et Platon pour aider les lycéens à préparer le baccalauréat, offrant une alternative aux cours en présentiel. Cette initiative intervient alors que plusieurs lycées d’Île‑de‑France connaissent des perturbations.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T08:03:55+00:00",
+    "titres_sources": [
+      "Un jour, une visite pour préparer le bac : décrypter Descartes et Platon au Musée des illusions"
+    ]
+  },
+  {
+    "titre": "Podcast « Au micro » traite santé mentale des Afrodescendants",
+    "texte": "Dans le nouvel épisode de « Au micro » du podcast Pas 2 Quartier, Ségolène Malterre aborderait la santé mentale des personnes afrodescendantes, en évoquant la transmission intergénérationnelle des traumatismes, le racisme et l’héritage colonial, avec l’infirmier Madou Soumare.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-26T08:03:55+00:00",
+    "titres_sources": [
+      "Santé mentale noire : briser les tabous"
+    ]
   }
 ]

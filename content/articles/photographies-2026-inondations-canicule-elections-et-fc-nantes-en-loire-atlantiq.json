@@ -1,0 +1,33 @@
+{
+  "slug": "photographies-2026-inondations-canicule-elections-et-fc-nantes-en-loire-atlantiq",
+  "titre": "Photographies 2026 : inondations, canicule, élections et FC Nantes en Loire-Atlantique",
+  "chapeau": "Une série de clichés a été publiée, illustrant les inondations, la canicule, les élections municipales et le FC Nantes durant l'année 2026. Les images, réalisées par des photographes de Ouest‑France, offrent un aperçu visuel des principaux événements qui ont marqué le département.",
+  "corps": "## Un panorama visuel de l'année 2026\nDes photographes locaux ont rassemblé un ensemble d'images représentant plusieurs faits marquants de 2026 en Loire‑Atlantique. Le reportage couvre des scènes d'inondations, les effets de la canicule, les campagnes électorales municipales ainsi que des moments liés au FC Nantes. Chaque catégorie est illustrée par des prises de vue qui mettent en évidence les enjeux environnementaux, politiques et sportifs de la région.\n\n## Inondations et canicule : le climat au cœur des préoccupations\nLes photographies d'inondations montrent des cours d'eau débordant, des routes submergées et des habitants mobilisés pour protéger leurs biens. Les clichés de la canicule, quant à eux, révèlent des rues désertes, des panneaux d'alerte et des mesures prises pour protéger les populations vulnérables. Ces images soulignent l'importance croissante des phénomènes climatiques dans le quotidien des Nantais et des habitants de la Loire‑Atlantique.\n\n## Les élections municipales sous l'objectif\nLe volet consacré aux élections municipales présente des scènes de porte-à-porte, des affiches de campagne et des bureaux de vote animés. Les photographies illustrent le processus démocratique qui se déroule chaque six ans dans les communes du département, rappelant le rôle des collectivités locales dans la gestion des services publics et des projets d'aménagement.\n\n## Le FC Nantes à l'honneur\nEnfin, la série inclut des images du FC Nantes, montrant le stade, les supporters et les joueurs en action. Ces clichés témoignent de l'importance du club dans la vie culturelle et sportive de la région, ainsi que de l'engouement des habitants pour le football.\n\nCette collection photographique, diffusée par le quotidien régional, constitue un témoignage visuel des événements qui ont ponctué l'année 2026 en Loire‑Atlantique. Elle permet aux habitants de se remémorer les moments forts et de prendre conscience des défis auxquels la région est confrontée, qu'ils soient climatiques, politiques ou sportifs.",
+  "mots_cles": [
+    "inondations",
+    "canicule",
+    "élections municipales",
+    "FC Nantes",
+    "photographie"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-26T08:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Visualizzazioni_siti_web_quotidiani_Italia_mondo_-_Views_websites_daily_newspapers_Italy_world.png/1280px-Visualizzazioni_siti_web_quotidiani_Italia_mondo_-_Views_websites_daily_newspapers_Italy_world.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LucaLindholm",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Visualizzazioni_siti_web_quotidiani_Italia_mondo_-_Views_websites_daily_newspapers_Italy_world.png",
+    "legende": "Monthly views of websites of the daily newspapers in Italy and in the world (2023) All data from Similarweb.com: avarage among data from June, July and August 2023;",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Visualizzazioni siti web quotidiani Italia mondo - Views websites daily newspapers Italy world.png"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "EN IMAGES. Inondations, canicule, élections municipales, FC Nantes… : 2026 dans l’œil des photographes de Ouest-France en Loire-Atlantique",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPSjZxakEwekxvS0MzdWZaV2Y3WS15Yms1SUN1bjRza1EwQWFsQ3BYZkg0MURDbHU3T1E5bk1jRTlBblJIVEROallWRUJzU05mN2VfemlaZXRIa3NhOTFYMFU2cktKWDZ3V2xRYnVtTU5TU2l4bUE4eEFUMk9VNTJ4eXVvUmdYRHB5YjJMR2FhNEFhMlVyUGpaeFk2TGpjeXdSYUV0RVg1Q3lwVjZ3bW1mbFA4UngxMTR3X1Q4Y01WYjRLZjlzMmRzR3VURFBSZDhXVElHa1lSUHRLZDdMdGgtNGZDNENNVjNtVU5QY2duT3dCNlBBa2ZpRGo0ZWt1LUxZUVc5eVhKTV9hYzFrdUVsQzMyY2cwQ0FtVmNLbXJ2R2xUQThjT1lKb3JPTDZMc3hIWkNsN1hlLUdsSWF4Ujc0eXdUeWhieE0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
