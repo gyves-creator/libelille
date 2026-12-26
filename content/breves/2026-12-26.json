@@ -448,5 +448,23 @@
     "titres_sources": [
       "Serbie : une présidentielle sous le choc des explosions meurtrières"
     ]
+  },
+  {
+    "titre": "Suspension du PDCI après annulation de l’élection du chef",
+    "texte": "Le tribunal de première instance d’Abidjan aurait annulé l’élection de Tidjane Thiam à la tête du PDCI, entraînant la suspension provisoire des activités du parti d’opposition. Un chef intérimaire devrait être désigné conformément à la décision judiciaire.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T16:33:36+00:00",
+    "titres_sources": [
+      "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition"
+    ]
+  },
+  {
+    "titre": "Plus d’appels au 3114 à Tours, hausse des hospitalisations jeunes",
+    "texte": "À Tours, l’équipe du 3114 aurait noté une hausse des appels à la ligne d’écoute anti‑suicide. Le dispositif national, composé de 18 centres d’appels, verrait croître les sollicitations, tandis que les hospitalisations de jeunes pour tentatives de suicide et automutilations augmenteraient en 2025.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T16:33:36+00:00",
+    "titres_sources": [
+      "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides"
+    ]
   }
 ]
