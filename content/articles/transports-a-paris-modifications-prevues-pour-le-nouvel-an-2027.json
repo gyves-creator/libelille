@@ -1,0 +1,33 @@
+{
+  "slug": "transports-a-paris-modifications-prevues-pour-le-nouvel-an-2027",
+  "titre": "Transports à Paris : modifications prévues pour le Nouvel An 2027",
+  "chapeau": "Des ajustements du réseau de transport public sont annoncés pour la nuit du 31 décembre au 1er janvier 2027 à Paris. Plusieurs lignes de métro et de RER ainsi que certaines stations seront concernées, ce qui implique des perturbations pour les usagers.",
+  "corps": "## Modifications des lignes et stations\nDes travaux d'organisation et de sécurité sont prévus sur le réseau de transport parisien pendant la période du Nouvel An. Des lignes de métro et de RER verront leurs horaires modifiés, et un nombre de stations sera temporairement fermé aux usagers. Les fermetures concernent principalement les stations situées à proximité des sites de célébrations publiques, afin de faciliter la gestion des flux de piétons et d'assurer la sécurité.\n\n## Conséquences pour les usagers\nLes changements annoncés entraînent des perturbations susceptibles d'affecter les déplacements quotidiens des habitants et des visiteurs. Les usagers devront anticiper des temps d'attente plus longs, des correspondances alternatives et, dans certains cas, recourir à des lignes de bus de substitution. Les services de transport en commun resteront opérationnels, mais avec des fréquences réduites et des itinéraires adaptés.\n\n## Conseils pratiques\nIl est recommandé de consulter les informations actualisées sur les sites officiels du réseau de transport ou via les applications mobiles avant de se déplacer. Les usagers sont invités à privilégier les déplacements en dehors des heures de pointe et à envisager des modes de transport alternatifs, tels que le vélo ou le covoiturage, lorsque cela est possible. En cas de besoin, le service d'information clientèle du réseau reste joignable par téléphone et par messagerie en ligne. Les autorités rappellent que les déviations temporaires seront signalées sur place et que des panneaux d'information seront installés dans les stations concernées.\n\nPour plus de détails sur les fermetures spécifiques et les horaires ajustés, les usagers peuvent consulter le site internet du réseau de transport parisien ou appeler le numéro d'information dédié aux perturbations de service.",
+  "mots_cles": [
+    "Nouvel An",
+    "Paris",
+    "transports",
+    "stations fermées",
+    "RATP"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-26T07:33:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Paris_M%C3%A9tro_Station_Exit_Sign.jpg/1280px-Paris_M%C3%A9tro_Station_Exit_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DiscoA340",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_M%C3%A9tro_Station_Exit_Sign.jpg",
+    "legende": "Paris Métro Station Exit Sign in Paris, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Métro Station Exit Sign.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sortir à Paris",
+      "titre": "Nouvel An 2027 à Paris : ce qu’il faut savoir sur les transports et les stations fermées",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3p2NlEweE85QkhsVWdvMmFpTm5iT0ppMHdMT2dEZkhCcUx5WndqOXdmbzJpd2NYMFVFMUJHZl8yeFBtUVF3OTY5aXEwWmg4UndsNXg1QWtzeUJLMzc4NWpuR3d4SEJINGs3OWF6d0ZMenZVYTNhVTRsb256c0xDeFlIUUFlRDlyb1BRZWsxZjFET2lwSkdQcW1oZXJhajl5TkcwVGY1Y2ZlMC1MMDUxWndtcTdtdndCZUswU3lkM0hBVHpPQTFURElVSEpPcEpwbmR5NkZVbWxJZS1zd2lfdTNYNHU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

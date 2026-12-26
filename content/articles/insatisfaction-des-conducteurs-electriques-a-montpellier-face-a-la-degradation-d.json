@@ -1,0 +1,43 @@
+{
+  "slug": "insatisfaction-des-conducteurs-electriques-a-montpellier-face-a-la-degradation-d",
+  "titre": "Insatisfaction des conducteurs électriques à Montpellier face à la dégradation du service e‑Totem",
+  "chapeau": "Les usagers de véhicules électriques de la métropole de Montpellier dénoncent une baisse de qualité du réseau de recharge géré par e‑Totem, actuellement en redressement judiciaire. Cette situation pourrait compliquer l’usage quotidien des bornes de recharge pour les habitants.",
+  "corps": "## Des usagers mécontents\nDes conducteurs de voitures électriques ont exprimé leur mécontentement concernant le service de recharge public assuré à Montpellier. Selon les signalements recueillis, la qualité du réseau, autrefois jugée satisfaisante, se serait détériorée. Les automobilistes soulignent notamment des dysfonctionnements récurrents et une disponibilité réduite des stations, ce qui affecte leurs déplacements quotidiens.\n\n## Un opérateur en redressement judiciaire\nLe prestataire responsable du déploiement et de la gestion des bornes de recharge, la société e‑Totem, se trouve actuellement en procédure de redressement judiciaire. Cette situation juridique implique une réorganisation de l’entreprise et peut expliquer les difficultés rencontrées dans la maintenance et le suivi du réseau. Aucun détail supplémentaire n’a été fourni sur les mesures prises par e‑Totem pour remédier aux problèmes signalés.\n\n## Impacts pour les résidents et solutions envisagées\nPour les habitants de Montpellier, la dégradation du service de recharge peut se traduire par des temps d’attente plus longs, des déplacements supplémentaires pour trouver une borne fonctionnelle, voire l’obligation de recourir à des alternatives privées. Les usagers sont invités à vérifier la disponibilité des stations via les applications mobiles habituelles avant leurs trajets. En cas de problème persistant, il est recommandé de contacter le service client d’e‑Totem ou la mairie de Montpellier, qui assure la coordination des infrastructures de mobilité durable.\n\n## Informations pratiques\nEn cas de besoin, les conducteurs peuvent se référer au site internet de la ville de Montpellier pour obtenir la liste à jour des points de recharge publics et les éventuelles déviations ou travaux en cours. Le numéro du service d’assistance d’e‑Totem est également disponible sur les panneaux d’information des stations. Les autorités locales restent attentives à la situation et suivront l’évolution du redressement judiciaire afin d’assurer la continuité du service pour les usagers.",
+  "mots_cles": [
+    "véhicules électriques",
+    "Montpellier",
+    "e‑Totem",
+    "bornes de recharge",
+    "redressement judiciaire"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-26T07:34:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Montpellier_rue_Foch.JPG/1280px-Montpellier_rue_Foch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vpe",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_rue_Foch.JPG",
+    "legende": "La rue Foch à Montpellier (France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier rue Foch.JPG"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "'Ça marchait mieux avant e-Totem' : les conducteurs de véhicules électriques mécontents du service à Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODBKV1RTTUpwUVVXM1VISWh5MElYWGVCSktjUVhQRXBxaXBCY3kyN0JGZFdUbkhacEl1RlpCVEtGR3pEeUJUS3NOa05UMVpBazBnYmZlb2UzUVZJVzFab1dOTnpIRnI0RzF2dmpzTGc1TU8zcmV2ZjItOWs1a28wV190aWZRMTlHNXV0TDdDZlFJZldx?oc=5"
+    },
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"Ça marchait mieux avant e-Totem\" : les conducteurs de véhicules électriques mécontents du service à Montpellier",
+      "url": "https://www.midilibre.fr/2026/12/26/ca-marchait-mieux-avant-e-totem-les-conducteurs-de-vehicules-electriques-mecontents-du-service-a-montpellier-13714126.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "\"Ça marchait mieux avant e-Totem\" : les conducteurs de véhicules électriques mécontents du service à Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzk1ekFjN3JzMng0U2lHZDFEOGdJQXNSYkpUNk5rWkJVb0JLQTlaU19GUWJVRW9hZG1jUTE2MzJpYXJkRHFHdEpDanlrNnVHRUNXNGlOeHg1ZkdQUm9QNUM3SUVNRDZKWWJlTmR4a29PeUhWQUYxN1pqUVA1VEhCcjI4YlQ0a2hLdENYT2RoelV3dlEzZkRDZENRV1JHaktXTUdMLUpvUDFIME16RUpHM0xieXoxSm1vcjdYclJ6WmdsNE82VmxTZHBZWENlZUlDZWdGTXBDOW9uR1JEUFF3dVRhTTJjNHZkNHNrZmp3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

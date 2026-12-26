@@ -1,0 +1,37 @@
+{
+  "slug": "un-abonne-du-cinepass-gold-de-pathe-a-toulouse-denonce-un-refus-de-billet",
+  "titre": "Un abonné du CinéPass Gold de Pathé à Toulouse dénonce un refus de billet",
+  "chapeau": "Un retraité, ancien juriste, anonyme, a signalé à la direction de Pathé un problème survenu le 20 novembre dernier, alors qu'il se voyait refuser l'accès à une séance malgré le paiement d'un abonnement annuel de 623 euros. Le litige porte sur l'offre \"CinéPass Gold\" proposée par la chaîne de cinémas dans la ville de Toulouse.",
+  "corps": "## Un abonnement coûteux et un refus de service\nLe 20 novembre, un habitant de Toulouse, retraité et ancien juriste, s'est rendu au cinéma Pathé Wilson avec son abonnement \"CinéPass Gold\", un forfait annuel d'une valeur de 623 euros censé donner un accès illimité aux séances. Selon son témoignage, il s'est vu refuser l'entrée à la séance prévue, alors même que son abonnement était en règle. L'usager a choisi de rester anonyme et a exprimé son mécontentement quant à la gestion de son abonnement, estimant que les conditions de l'offre n'avaient pas été respectées.\n\n## Le CinéPass Gold, une offre en place depuis plusieurs années\nLe \"CinéPass Gold\" est une formule d'abonnement commercialisée par la chaîne de cinémas Pathé, permettant aux abonnés de profiter d'un nombre illimité de projections dans les salles équipées du dispositif. Le tarif annuel de 623 euros figure parmi les plus élevés du marché, justifié par la promesse d'un accès sans restriction aux films diffusés. Cette offre est disponible dans plusieurs établissements de la chaîne, dont le cinéma situé sur la place Wilson, à Toulouse.\n\n## Réactions et perspectives\nAucun représentant de Pathé n'a encore commenté publiquement le cas présenté. L'usager, qui a fait part de son expérience à la direction du cinéma, a indiqué qu'il envisageait de déposer une réclamation officielle afin d'obtenir des explications et, le cas échéant, une compensation. Aucun autre témoignage similaire n'a été signalé à ce jour, et aucune enquête officielle n'a été annoncée.\n\n## Conseils aux abonnés\nLes détenteurs du CinéPass Gold sont invités à vérifier régulièrement la validité de leur abonnement et à conserver leurs justificatifs de paiement. En cas de difficulté d'accès à une séance, il est recommandé de se rapprocher du service clientèle du cinéma concerné pour obtenir une résolution rapide. Les coordonnées du service client de Pathé sont généralement disponibles sur le site internet de la chaîne ou directement dans les établissements.\n\nPour toute question relative à un abonnement ou à un problème de billetterie, les abonnés peuvent contacter le service client de Pathé au numéro indiqué sur leur contrat ou consulter la rubrique d'aide en ligne.",
+  "mots_cles": [
+    "Pathé",
+    "CinéPass Gold",
+    "Toulouse",
+    "abonnement cinéma"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-26T07:33:55+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Path%C3%A9_de_Kuip_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Someone Not Awful",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Path%C3%A9_de_Kuip_2009.jpg",
+    "legende": "Pathé de Kuip Juni 2009",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pathé de Kuip 2009.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "TÉMOIGNAGE. \"Payer 623 euros par an pour du cinéma en illimité et se voir refuser un billet...\" Ce cinéphile dénonce les pratiques commerciales de Pathé à Toulouse",
+      "url": "https://www.ladepeche.fr/2026/12/26/temoignage-payer-pres-de-623-euros-par-an-pour-du-cinema-en-illimite-et-se-voir-refuser-un-billet-au-pathe-wilson-le-desespoir-dun-cinephile-13719763.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "TÉMOIGNAGE. \"Payer près de 623 euros par an pour du cinéma en illimité et se voir refuser un billet au Pathé Wilson\", le désespoir d'un cinéphile toulousain qui dénonce des pratiques commerciales",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOQ1pCMlJwanNhRWd1SjZwVnFwT1FUbEI5alJvbmxlWms5dC04aV9XSmJPMnBRcGdNdUVVb1RtZVVSMGEwd0hHeU5KN1ROOFo0NGdlUkphY2xZZ21sLUJ5Y3ZUVVBsM2NJTkF5VGVrR25TNjFmWmF2UXJYUi1xR1FtUzdQTmdmazR5TXMzMEplSmJyczJIQUoza0k0Nl9QZzVnMHhBSVk2djB6UnY3aUF0dXlyV012dEpnZnRLRkNPM1FkVm5EWnlxRmRRWkczWjlhYzNiZDNSelVTb3lMZ0tNYmJ1QnNTWHNJTHlmVHh1UkhKUGhva3BrMU1DX3dyZGxMRzIzblg4TkVjUWdPREJHajlSNU1ycUxx?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
