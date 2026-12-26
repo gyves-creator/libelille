@@ -1,0 +1,33 @@
+{
+  "slug": "operation-bolero-paprika-deportations-d-espagnols-vers-l-est-en-1950",
+  "titre": "Opération Boléro‑Paprika : déportations d’Espagnols vers l’Est en 1950",
+  "chapeau": "En septembre 1950, la police française a lancé l’opération « Boléro‑Paprika », arrêtant plusieurs centaines de réfugiés espagnols aux convictions communistes. La plupart de ces anciens combattants, installés légalement en France, ont ensuite été contraints de se rendre dans des pays d’Europe de l’Est.",
+  "corps": "## Contexte post‑guerre civile\nAprès la défaite des républicains dans la guerre civile espagnole (1936‑1939), un grand nombre d’entre eux ont trouvé refuge en France. Installés dans des camps ou dans le tissu urbain, ils ont bénéficié d’un statut légal qui leur permettait de travailler et de s’intégrer. Le déclenchement de la guerre froide a rapidement teinté les perceptions françaises de ces ex‑combattants, perçus comme de potentiels agents de l’Union soviétique du fait de leurs idéaux communistes.\n\n## L’opération « Boléro‑Paprika »\nEn septembre 1950, les forces de l’ordre françaises ont mis en œuvre une série d’arrestations ciblant principalement des républicains espagnols d’obédience communiste. Les dossiers de police indiquent que plusieurs centaines d’individus ont été appréhendés sous le prétexte d’activités subversives au profit de l’URSS. Après leur détention, les autorités ont organisé leur transfert, contre leur gré, vers des pays d’Europe de l’Est, sans que les procédures d’extradition classiques ne soient respectées. Les destinations exactes ne sont pas précisées, mais il s’agit de nations alors alignées sur le bloc soviétique.\n\n## Conséquences pour la communauté espagnole\nCes déportations ont profondément affecté la diaspora espagnole en France, créant un climat de méfiance et de peur au sein des réseaux d’exilés. Les familles restées en France se sont retrouvées privées de leurs proches, souvent sans information sur leur sort. Sur le plan juridique, l’opération a suscité des interrogations quant au respect du droit d’asile et des garanties procédurales, mais aucune procédure officielle de recours n’a été documentée à l’époque.\n\n## Révélation historique\nL’existence de l’opération « Boléro‑Paprika » n’a été rendue publique que récemment, grâce à la déclassification d’archives policières et à des recherches universitaires. Les travaux en cours visent à identifier les personnes concernées et à éclaircir les mécanismes administratifs qui ont permis ces transferts. Cette affaire illustre la manière dont les tensions de la guerre froide ont pu influencer les politiques migratoires et sécuritaires d’un pays européen, au détriment de populations vulnérables.",
+  "mots_cles": [
+    "Espagne",
+    "Guerre froide",
+    "déportation",
+    "France",
+    "communisme"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-26T05:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Journ%C3%A9e_dul_Livre_Politique_%284553699569%29.jpg/1280px-Journ%C3%A9e_dul_Livre_Politique_%284553699569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fondapol - Fondation pour l'innovation politique",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_dul_Livre_Politique_(4553699569).jpg",
+    "legende": "IMG_4786",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Journée dul Livre Politique (4553699569).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers l’URSS en pleine guerre froide",
+      "url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

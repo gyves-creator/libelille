@@ -1,0 +1,33 @@
+{
+  "slug": "marche-syrien-des-pieces-de-l-etat-islamique-vendues-a-prix-d-or",
+  "titre": "Marché syrien des pièces de l'État islamique, vendues à prix d'or",
+  "chapeau": "Deux ans après la fin du régime Al‑Assad, un marché s’est développé en Syrie autour des pièces frappées par l’État islamique pendant son califat. Ces monnaies, autrefois le seul moyen de transaction autorisé dans les zones contrôlées, sont aujourd’hui proposées aux collectionneurs comme des vestiges métalliques précieux, dépourvus d’interdiction légale.",
+  "corps": "## Un passé monétaire unique\nDurant la période du califat (2014‑2019), l’organisation djihadiste a créé sa propre monnaie, utilisée comme unique moyen d’échange dans les territoires qu’elle contrôlait. Cette monnaie, frappée en métal, était alors le symbole d’une autorité économique distincte du reste du pays.\n\n## Un engouement de collectionneurs\nAujourd’hui, les pièces émises par l’État islamique attirent l’intérêt d’amateurs d’histoire et de numismates. Elles sont commercialisées comme des objets de collection, présentées comme des reliques métalliques de grande valeur. Le prix auquel elles sont proposées s’apparente à celui de l’or, reflétant à la fois le coût du métal et la rareté perçue de ces artefacts.\n\n## Absence de cadre juridique restrictif\nLes pièces, autrefois soumises à des interdictions légales en raison de leur lien avec une organisation terroriste, ne sont plus visées par une telle réglementation. Elles circulent donc librement sur le marché secondaire, sans restriction officielle, ce qui facilite leur acquisition par les collectionneurs.\n\n## Contexte plus large\nLe phénomène s’inscrit dans une tendance plus générale où des objets liés à des groupes armés ou à des régimes déchus deviennent des objets de curiosité et de spéculation. La transformation d’un instrument de légitimation économique en produit de collection illustre la manière dont les vestiges du conflit peuvent être revalorisés dans un contexte civil.",
+  "mots_cles": [
+    "Syrie",
+    "État islamique",
+    "pièces de monnaie",
+    "collection",
+    "marché"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-26T05:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tocumen_International_Airport_alt.jpg/1280px-Tocumen_International_Airport_alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Tocumen_International_Airport_alt.jpg",
+    "legende": "Tocumen International Airport",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Tocumen International Airport alt.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
