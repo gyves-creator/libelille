@@ -358,5 +358,23 @@
     "titres_sources": [
       "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose"
     ]
+  },
+  {
+    "titre": "Hezbollah bloquerait l'aéroport de Beyrouth après la trêve de Noël",
+    "texte": "Le Hezbollah aurait repris sa mobilisation, bloquant les accès à l’aéroport de Beyrouth après la trêve de Noël. Les manifestations, débutées début décembre, suivaient la décision du gouvernement de porter l’affaire de la saisie d’une demi‑tonne d’explosifs devant la plus haute juridiction pénale du pays.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T14:03:34+00:00",
+    "titres_sources": [
+      "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël"
+    ]
+  },
+  {
+    "titre": "Le Canada refuserait des visas aux joueurs russes pour le mondial junior de hockey",
+    "texte": "Le Canada refuserait de délivrer des visas aux athlètes russes pour le championnat du monde junior de hockey sur glace. Cette décision intervient alors que la Russie a réintégré le giron du hockey international.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T14:03:34+00:00",
+    "titres_sources": [
+      "Le Canada refuse de délivrer des visas aux athlètes russes pour le championnat du monde junior de hockey sur glace"
+    ]
   }
 ]
