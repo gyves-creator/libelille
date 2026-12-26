@@ -286,5 +286,23 @@
     "titres_sources": [
       "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français"
     ]
+  },
+  {
+    "titre": "Inondations meurtrières à Kinshasa font au moins 115 victimes",
+    "texte": "Des pluies torrentielles ont frappé Kinshasa mercredi soir, provoquant inondations et éboulements qui ont fait au moins 115 morts. Les autorités appellent à la vigilance, rappelant la menace de nouvelles précipitations extrêmes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T12:03:48+00:00",
+    "titres_sources": [
+      "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières"
+    ]
+  },
+  {
+    "titre": "Google dévoile 70 astuces, dont 9 pour sécuriser vos comptes",
+    "texte": "Google a publié une liste de 70 conseils d’utilisation, parmi lesquels neuf portent sur la sécurité des comptes. Appliquer ces recommandations, parfois en quelques minutes, permettrait de renforcer la protection des données.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T12:03:48+00:00",
+    "titres_sources": [
+      "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte"
+    ]
   }
 ]
