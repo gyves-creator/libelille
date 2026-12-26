@@ -1,0 +1,33 @@
+{
+  "slug": "les-etf-synthetiques-eligibles-au-pea-offrent-performances-et-frais-proches-des",
+  "titre": "Les ETF synthétiques éligibles au PEA offrent performances et frais proches des fonds classiques",
+  "chapeau": "Les fonds indiciels cotés dits synthétiques permettent aux épargnants français d’accéder aux grandes capitalisations américaines ou mondiales tout en profitant de la fiscalité du Plan d’Épargne en Actions. Leurs coûts de gestion et leurs rendements se situent au même niveau que ceux des fonds traditionnels.",
+  "corps": "## Les ETF synthétiques et le PEA\nLe Plan d’Épargne en Actions (PEA) est un dispositif d’épargne dédié aux titres de sociétés européennes, bénéficiant d’une exonération d’impôt sur les plus-values après cinq ans de détention, sous réserve du respect d’un plafond de versements. Depuis quelques années, les autorités de régulation ont autorisé l’inclusion d’ETF (fonds négociés en bourse) synthétiques dans le périmètre du PEA, à condition que les actifs sous-jacents respectent les critères d’éligibilité. Ces ETF reproduisent la performance d’indices de référence – notamment les grands indices américains ou mondiaux – grâce à des accords de réplication synthétique, sans détention physique des titres.\n\n## Performances et frais comparés aux fonds classiques\nLes ETF synthétiques se distinguent par des frais de gestion généralement inférieurs à ceux des fonds communs de placement traditionnels, du fait de leur mode de réplication qui évite les coûts liés à la gestion active et à la transaction des actifs sous-jacents. Les performances affichées, après prise en compte des frais, sont ainsi très proches de celles des fonds classiques investissant dans les mêmes catégories d’actions. Cette proximité de rendement confirme que les ETF synthétiques tiennent les promesses faites aux épargnants souhaitant diversifier leurs placements à l’international tout en conservant les avantages fiscaux du PEA.\n\n## Implications pour les épargnants français\nL’accès aux grandes valeurs américaines ou aux indices mondiaux via des ETF synthétiques élargit le champ de diversification possible pour les portefeuilles français, traditionnellement centrés sur les actions européennes. En conservant la structure du PEA, les investisseurs bénéficient d’une fiscalité avantageuse sur les plus-values et les dividendes, ce qui peut améliorer le rendement net à long terme. Les frais réduits des ETF contribuent également à limiter l’érosion du capital, un facteur crucial dans la construction d’un patrimoine durable.\n\n## Perspectives d’évolution\nL’acceptation croissante des ETF synthétiques au sein du PEA pourrait encourager davantage de gestionnaires à proposer des produits similaires, renforçant ainsi la concurrence sur les frais et la variété des options d’investissement. Cette dynamique devrait permettre aux épargnants de disposer d’une gamme plus large d’instruments financiers adaptés à leurs objectifs de rendement et de diversification, tout en restant dans le cadre fiscal favorable du PEA.",
+  "mots_cles": [
+    "ETF",
+    "PEA",
+    "fonds synthétiques",
+    "investissement",
+    "fiscalité"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-26T06:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis%2C_II.jpg/1280px-Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis%2C_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexandre-Théodore Brongniart",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Brongniart_-_Plans_du_Palais_de_la_Bourse_de_Paris_et_du_cimeti%C3%A8re_Mont-Louis,_II.jpg",
+    "legende": "Plans du Palais de la Bourse de Paris et du cimetière Mont-Louis en six planches. Précédés d'une notice sur ces plans et sur quelques autres travaux du même artiste. Planche II",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Brongniart - Plans du Palais de la Bourse de Paris et du cimetière Mont-Louis, II.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

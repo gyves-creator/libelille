@@ -34,5 +34,23 @@
     "titres_sources": [
       "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie"
     ]
+  },
+  {
+    "titre": "Ukraine réalise son premier tir opérationnel du missile balistique FP-7",
+    "texte": "Le président Volodymyr Zelensky a indiqué que l'armée ukrainienne avait réalisé son premier tir opérationnel du missile balistique FP-7, conçu et produit sur le sol national. Cette capacité devrait renforcer l'autonomie militaire de Kiev et permettre d'atteindre des cibles russes situées loin du front.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T06:03:44+00:00",
+    "titres_sources": [
+      "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie"
+    ]
+  },
+  {
+    "titre": "Valentina Tanni : le numérique devient incontournable dans nos vies",
+    "texte": "Valentina Tanni, historienne de l’art, explique que le passage permanent entre le monde physique et le numérique s’est imposé comme norme de notre existence. Selon elle, même les personnes qui choisissent de rester hors ligne finissent par dépendre du numérique.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T06:03:44+00:00",
+    "titres_sources": [
+      "Valentina Tanni, historienne de l’art : « Cet aller-retour constant entre l’espace physique et le numérique est devenu notre façon ordinaire d’être au monde »"
+    ]
   }
 ]
