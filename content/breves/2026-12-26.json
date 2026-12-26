@@ -520,5 +520,23 @@
     "titres_sources": [
       "Top 14 : Dupont et Ramos associés à la charnière, Willis et Fickou capitaines… Les compositions du choc Toulouse-Toulon"
     ]
+  },
+  {
+    "titre": "Cyberattaque contre Suez : 27 sites d'eau hors ligne en France",
+    "texte": "Une cyberattaque a rendu inaccessibles plus de vingt‑sept sites internet de services d'eau exploités par Suez en France, touchant des clients à Toulouse, Orléans, Dunkerque, Valenciennes et Avignon. L’incident perturbe l’accès en ligne aux informations et services du gestionnaire.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T17:51:02+00:00",
+    "titres_sources": [
+      "Suez visé par une cyberattaque, plusieurs sites du gestionnaire d'eau indisponibles en France"
+    ]
+  },
+  {
+    "titre": "Mathieu van der Poel remporte son 27e succès consécutif à Gavere",
+    "texte": "Mathieu van der Poel a remporté la sixième manche de la Coupe du monde de cyclo‑cross à Gavere, s’imposant face à Lars Nys et Wout Van Aert. Cette victoire constitue son 27e succès d’affilée.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T17:51:02+00:00",
+    "titres_sources": [
+      "Cyclo-cross : 27e succès consécutif pour Mathieu van der Poel, qui domine Nys et Van Aert à Gavere"
+    ]
   }
 ]
