@@ -664,5 +664,23 @@
     "titres_sources": [
       "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant"
     ]
+  },
+  {
+    "titre": "Affiches IA du Six Kings Slam font le buzz en ligne",
+    "texte": "Les visuels promotionnels de l'exhibition saoudienne Six Kings Slam, créés par intelligence artificielle, ont suscité de nombreuses réactions sur internet à la veille du tournoi.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T21:03:55+00:00",
+    "titres_sources": [
+      "Tennis : Medvedev gaucher, Musetti à deux mains… La double faute du Six Kings Slam avec l’intelligence artificielle"
+    ]
+  },
+  {
+    "titre": "Brighton grimpe à la deuxième place après une victoire 4-0",
+    "texte": "En battant Fulham 4-0, Brighton s’installe provisoirement en deuxième position du championnat, derrière Arsenal.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T21:03:55+00:00",
+    "titres_sources": [
+      "Premier League : Brighton étrille Fulham et s’empare de la place de dauphin du championnat"
+    ]
   }
 ]
