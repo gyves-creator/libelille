@@ -628,5 +628,23 @@
     "titres_sources": [
       "Premier League : Liverpool cale à Hull et manque de déloger Manchester City du podium"
     ]
+  },
+  {
+    "titre": "Surveillance renforcée des commerçants face aux vols de fêtes",
+    "texte": "Les commerçants constatent une hausse des vols de produits coûteux, notamment champagne, foie gras et chocolat, pendant la période des fêtes. Pour y répondre, plusieurs d’entre eux ont renforcé la surveillance, dont certains ont recours à l’intelligence artificielle.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-26T20:33:34+00:00",
+    "titres_sources": [
+      "Champagne, foie gras, chocolat… Les commerçants renforcent la surveillance face aux vols durant les fêtes"
+    ]
+  },
+  {
+    "titre": "Législation américaine inquiète les fromagers français",
+    "texte": "Une mesure annoncée par l’administration Trump viserait à autoriser la commercialisation de fromages similaires au brie et au camembert produits aux États‑Unis. Cette perspective alarme les producteurs français, qui redoutent une dilution des appellations traditionnelles.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T20:33:34+00:00",
+    "titres_sources": [
+      "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ?"
+    ]
   }
 ]
