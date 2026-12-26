@@ -16,5 +16,23 @@
     "titres_sources": [
       "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »"
     ]
+  },
+  {
+    "titre": "Reprise des frappes russes en Ukraine, 11 blessés à Kiev",
+    "texte": "La Russie a repris ses frappes sur l’Ukraine après l’expiration de la première trêve, faisant 11 blessés selon l’administration militaire de Kiev. Le maire Vitali Klitschko a indiqué qu’une infrastructure a été touchée, entraînant des coupures d’eau dans une grande partie de la ville.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T05:33:32+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l’Ukraine, après l’expiration de la première des trois trêves négociées"
+    ]
+  },
+  {
+    "titre": "Alpine suspend la circulation des A390 pour risque d’incendie",
+    "texte": "Alpine aurait demandé l’arrêt immédiat de ses scooters A390, invoquant un risque d’incendie lié à un possible défaut de l’onduleur arrière. La société aurait alerté les propriétaires le 24 décembre, jour du réveillon, pour qu’ils cessent de rouler.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T05:33:32+00:00",
+    "titres_sources": [
+      "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie"
+    ]
   }
 ]
