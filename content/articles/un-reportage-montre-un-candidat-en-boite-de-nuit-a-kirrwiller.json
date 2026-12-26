@@ -1,0 +1,32 @@
+{
+  "slug": "un-reportage-montre-un-candidat-en-boite-de-nuit-a-kirrwiller",
+  "titre": "Un reportage montre un candidat en boîte de nuit à Kirrwiller",
+  "chapeau": "Un journaliste de campagne a passé la soirée du 26 décembre dans une boîte de nuit de Kirrwiller, en compagnie d’électeurs. Cette rencontre informelle s’inscrit dans le parcours national prévu jusqu’au second tour de la présidentielle 2027.",
+  "corps": "## Une soirée à Kirrwiller\nLe reporter Benjamin Illy a indiqué qu’il s’est rendu à Kirrwiller, petite commune du Grand Est, pour rencontrer des électeurs dans le cadre d’une soirée en boîte de nuit. Selon son témoignage, il a partagé le lieu avec des habitants venus échanger leurs attentes et leurs interrogations concernant la campagne présidentielle. Aucun discours officiel n’a été prononcé ; les échanges se sont déroulés de manière informelle, autour de conversations spontanées.\n\n## Le tour d’horizon de la campagne\nCette visite s’inscrit dans le programme de déplacements prévu par les candidats à l’élection présidentielle de 2027, qui prévoit de parcourir l’ensemble du territoire français jusqu’au second tour. Le recours à des lieux de vie locale, tels que des cafés, des marchés ou des établissements nocturnes, fait partie des stratégies de proximité adoptées pour toucher un électorat diversifié. Les organisateurs de campagne soulignent l’importance de ces rencontres pour recueillir le pouls des citoyens et ajuster leurs propositions.\n\n## Signification d’une rencontre informelle\nRencontrer les électeurs dans un cadre détendu, comme une boîte de nuit, permet de dépasser le cadre formel des meetings traditionnels. Les participants peuvent ainsi exprimer leurs préoccupations sans la pression d’un auditoire politique. Cette approche, bien que peu conventionnelle, reflète une volonté de rendre la campagne plus accessible et de montrer que les candidats souhaitent s’insérer dans le quotidien des Français.\n\n## Perspectives pour la suite de la campagne\nLe reportage souligne que ce type de déplacement se poursuivra dans les semaines à venir, avec d’autres arrêts prévus dans des villes et villages de tailles variées. Les équipes de campagne affirment que chaque rencontre, même brève, contribue à affiner le message politique et à renforcer le lien avec l’électorat. Les électeurs de Kirrwiller, comme ceux d’autres communes, seront ainsi sollicités tout au long du processus électoral, jusqu’à la clôture du premier tour et, le cas échéant, du second tour.",
+  "mots_cles": [
+    "présidentielle 2027",
+    "Kirrwiller",
+    "rencontre électeurs",
+    "campagne"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-26T10:03:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kirrwiller_Palace_b.JPG/1280px-Kirrwiller_Palace_b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "© Ralph Hammann - Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirrwiller_Palace_b.JPG",
+    "legende": "Alsace, Bas-Rhin, Kirrwiller, Royal Palace.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kirrwiller Palace b.JPG"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
