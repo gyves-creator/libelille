@@ -304,5 +304,23 @@
     "titres_sources": [
       "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte"
     ]
+  },
+  {
+    "titre": "LeBron James affronte son fils sur le parquet NBA",
+    "texte": "Selon les images diffusées, LeBron James aurait affronté son fils lors d’un match, marquant la première fois qu’un père et son enfant s’opposent sur un parquet de la NBA. Aucun autre détail n’a été fourni.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T12:33:31+00:00",
+    "titres_sources": [
+      "NBA : en vidéo, ce moment d’histoire où LeBron James défie son fils sur le parquet"
+    ]
+  },
+  {
+    "titre": "Marche anti‑racisme Marseille‑Trappes s’achève à Trappes",
+    "texte": "Après plus de 800 km de déplacement, la marche « Il faut qu’on s’aime » devrait conclure son parcours dimanche à Trappes, après avoir débuté il y a plus d’un mois à Marseille. Elle a été lancée suite à l’attentat raciste des Yvelines.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T12:33:31+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin"
+    ]
   }
 ]
