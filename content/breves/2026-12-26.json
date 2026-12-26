@@ -466,5 +466,23 @@
     "titres_sources": [
       "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides"
     ]
+  },
+  {
+    "titre": "Bousculade lors d’une distribution de cadeaux fait 21 morts au Nigeria",
+    "texte": "Une foule s’est bousculée lors d’un hommage de Noël 2026 organisé par la communauté chrétienne dans l’État de Bauchi, au nord du Nigeria, faisant au moins 21 morts, selon le gouvernorat. Les autorités enquêtent sur les causes de la tragédie.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T16:51:07+00:00",
+    "titres_sources": [
+      "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts"
+    ]
+  },
+  {
+    "titre": "Incident technique empêche l’accès au suivi de consommation EDF",
+    "texte": "Depuis jeudi, les clients abonnés à l’application EDF&Moi ne peuvent plus consulter leurs données de consommation en raison d’un incident technique, la piste d’une cyberattaque étant écartée. EDF travaille à rétablir le service dans les meilleurs délais.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T16:51:07+00:00",
+    "titres_sources": [
+      "Un \"incident technique\" empêche les clients EDF d'accéder à leur suivi de consommation, la \"piste de la cyberattaque n'est pas privilégiée\""
+    ]
   }
 ]
