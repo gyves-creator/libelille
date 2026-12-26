@@ -1,0 +1,33 @@
+{
+  "slug": "un-judoka-savoyard-et-son-frere-sauvent-deux-skieurs-apres-une-avalanche",
+  "titre": "Un judoka savoyard et son frère sauvent deux skieurs après une avalanche",
+  "chapeau": "Le judoka de 21 ans, Dayyan Boulemtafes, et son frère cadet Shain ont retrouvé deux skieurs ensevelis près de Saint‑François‑Longchamp. Leur intervention rapide a permis de dégager les voies respiratoires des victimes.",
+  "corps": "## Une avalanche hors‑piste le 24 décembre\nLe jeudi 24 décembre, une avalanche s’est déclenchée dans le domaine skiable de Saint‑François‑Longchamp, en Savoie, alors que deux pratiquants de hors‑piste étaient en pleine descente. Les deux skieurs ont été rapidement ensevelis sous la neige, déclenchant l’alerte des secours.\n\n## L’intervention d’un judoka et de son frère\nDayyan Boulemtafes, judoka français de 21 ans, se trouvait dans les environs avec son frère cadet, Shain. Dès qu’ils ont entendu l’avalanche, ils ont engagé les recherches. « On a directement trouvé la tête », a déclaré Dayyan, précisant que les premiers repères avaient été repérés immédiatement. En creusant, ils ont pu dégager les voies respiratoires des deux victimes, ce qui a été déterminant pour leur survie.\n\n## Le rôle des secouristes et la suite des opérations\nLes secours ont été alertés dès que les deux jeunes hommes ont localisé les skieurs. Les équipes de montagne ont pris le relais, assurant le suivi médical des blessés et leur évacuation vers les services d’urgence. Aucun détail supplémentaire n’a été communiqué sur l’état de santé des skieurs après leur prise en charge.\n\n## Un rappel sur les risques d’avalanche en Savoie\nLes montagnes savoyardes, très fréquentées pendant la période des fêtes, sont régulièrement exposées aux avalanches, notamment lors de conditions de neige instables. Les autorités locales recommandent aux pratiquants du hors‑piste d’être équipés de matériel de sécurité (ARVA, pelle, sonde) et de consulter les bulletins d’avalanche avant de s’aventurer hors des pistes balisées. Cette intervention souligne l’importance de la vigilance collective et du secours immédiat en montagne.",
+  "mots_cles": [
+    "avalanche",
+    "Savoie",
+    "judoka",
+    "secours en montagne",
+    "hors-piste"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-26T11:03:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Saint-Fran%C3%A7ois-Longchamp_en_%C3%A9t%C3%A9.JPG/1280px-Saint-Fran%C3%A7ois-Longchamp_en_%C3%A9t%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "~Pyb",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Fran%C3%A7ois-Longchamp_en_%C3%A9t%C3%A9.JPG",
+    "legende": "Saint-François-Longchamp en été",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Saint-François-Longchamp en été.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Savoie : le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs pris dans une avalanche",
+      "url": "https://www.lefigaro.fr/sports/savoie-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-pris-dans-une-avalanche-20261226"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

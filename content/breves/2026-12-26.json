@@ -232,5 +232,23 @@
     "titres_sources": [
       "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil"
     ]
+  },
+  {
+    "titre": "Locataires quittent leurs logements, se tournent vers hébergements temporaires",
+    "texte": "Des locataires quitteraient leur logement par crainte d’expulsion et se retrouveraient sans solution durable. Sous la pression de propriétaires hors procédure, ils se tourneraient vers des hébergements provisoires, que les associations peinent parfois à suivre.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T11:03:36+00:00",
+    "titres_sources": [
+      "Quand des locataires quittent leur logement de peur d’une expulsion et se retrouvent sans solution durable"
+    ]
+  },
+  {
+    "titre": "Kiev visée par des missiles russes dès la fin de la trêve",
+    "texte": "Kiev serait frappée par des missiles balistiques russes dès la fin de la trêve de Noël. Le maire de la capitale l’a indiqué sur Telegram vendredi soir.",
+    "rubrique": "international",
+    "publie_le": "2026-12-26T11:03:36+00:00",
+    "titres_sources": [
+      "Kiev frappée par des missiles russes dès la fin de la trêve de Noël"
+    ]
   }
 ]
