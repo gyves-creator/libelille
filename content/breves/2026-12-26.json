@@ -484,5 +484,23 @@
     "titres_sources": [
       "Un \"incident technique\" empêche les clients EDF d'accéder à leur suivi de consommation, la \"piste de la cyberattaque n'est pas privilégiée\""
     ]
+  },
+  {
+    "titre": "Radicalisation personnalisée : appel à adapter les politiques",
+    "texte": "Laurence Bindner, experte en communication des groupes extrémistes, signale l'apparition d'une radicalisation « composite » où chaque individu élabore une idéologie ultra‑personnalisée, aux côtés des menaces terroristes classiques. Elle appelle les autorités à réviser leurs politiques de prévention.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T17:04:13+00:00",
+    "titres_sources": [
+      "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »"
+    ]
+  },
+  {
+    "titre": "Objets connectés : un marché en expansion pour les animaux",
+    "texte": "Les entreprises technologiques développent des colliers GPS, distributeurs de croquettes intelligents et d’autres gadgets pour animaux de compagnie, créant un secteur en pleine croissance mêlant utilité, abonnement et nouvelles formes de consommation.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T17:04:13+00:00",
+    "titres_sources": [
+      "Colliers GPS, distributeurs de croquettes intelligents... les objets connectés à la conquête de nos animaux de compagnie"
+    ]
   }
 ]
