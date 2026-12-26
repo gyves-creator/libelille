@@ -1,0 +1,43 @@
+{
+  "slug": "derby-de-l-est-la-sig-strasbourg-affronte-un-sluc-nancy-en-difficulte",
+  "titre": "Derby de l'Est : la SIG Strasbourg affronte un SLUC Nancy en difficulté",
+  "chapeau": "La SIG Strasbourg se prépare à recevoir le SLUC Nancy lors du prochain derby de l'Est. Le club nancéen traverse une période compliquée, son entraîneur évoquant une saison \"terriblement frustrante\".",
+  "corps": "## Un affrontement attendu dans l'Est de la France\nLe prochain rendez‑vous de la SIG Strasbourg se déroulera sur son parquet, face au SLUC Nancy. Ce duel, qualifié de \"derby de l'Est\", réunit deux équipes historiques du championnat français de basket‑ball. Pour les supporters strasbourgeois, il s’agit d’une occasion de voir leur équipe évoluer contre un adversaire régional, dans un contexte de compétition où chaque match compte pour le classement final.\n\n## Un SLUC Nancy en pleine remise en question\nLe SLUC Nancy vit une saison que son entraîneur, Sylvain Lautié, décrit comme \"une saison terriblement frustrante\". Malgré la possibilité de figurer dans le top 8 aux côtés de la SIG, le club a vu ses espoirs s’éroder, ayant perdu six rencontres d’une différence de sept points ou moins depuis le début du championnat. Cette série de revers serrés alimente le sentiment d’une équipe trop fébrile dans les moments décisifs, souvent appelés le \"money‑time\". L’entraîneur a exprimé sa fatigue face à ces performances qui, selon lui, sabotent le potentiel de son effectif.\n\n## Implications pour les supporters strasbourgeois\nPour les habitants de Strasbourg, la rencontre ne se limite pas à un simple match de basket‑ball. Elle implique notamment une affluence accrue autour du stade, avec des mesures de sécurité renforcées et un service de transport en commun susceptible d’être ajusté. Les supporters sont invités à consulter les sites officiels du club et de la ville pour connaître les éventuelles modifications d’horaires de bus ou de tramway le jour du match. En cas de besoin, le numéro d’information de la mairie reste disponible pour toute question logistique.\n\n## Perspectives pour la suite du championnat\nLe résultat de ce derby pourrait influencer la dynamique des deux équipes dans la course au classement. Une victoire de la SIG Strasbourg consoliderait sa position parmi les premiers du tableau, tandis que le SLUC Nancy chercherait à inverser la tendance de ses défaites serrées. Les prochains matchs seront décisifs pour les deux clubs, qui visent à sécuriser leur place dans les phases finales du championnat.\n\nPour plus de détails sur les horaires, les billets et les éventuelles consignes de déplacement, les habitants peuvent se rendre sur le site officiel de la SIG Strasbourg ou contacter le service d’information de la mairie.",
+  "mots_cles": [
+    "basket-ball",
+    "derby de l'Est",
+    "SIG Strasbourg",
+    "SLUC Nancy",
+    "championnat"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-26T07:04:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+    "legende": "The Hemicycle of the European Parliament in Strasbourg during a plenary session in 2014.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:European Parliament Strasbourg Hemicycle - Diliff.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "« Une saison terriblement frustrante » : prochain adversaire de la SIG Strasbourg, Nancy traîne sa poisse",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGktbktvTndQU2QxdUxiOVQ0dGFYVFlhZWpSM01saktuamFUQzVPTXBieWtFcGJ5bm1PN19ZVmc5SUtrd3ZWbjkySF9CUllKUVZ6Z2l6aUxYc0JvM1FCRVUxTnlUM0l6V3cyNlhmaU5zLXUzUlZqQ01VVmVBTUFkbmRkT2pGOGRBUVUtdDJ6OUlPTEt0STlmbG1jdk12OS1kNEMtUk9yLU5aOXQ4S2RZS0hkc2FWQll4M2VBR3E0WHEta0NiTlE?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Basket-ball. « Une saison terriblement frustrante » : prochain adversaire de la SIG Strasbourg, Nancy traîne sa poisse",
+      "url": "https://www.dna.fr/sport/2026/12/26/une-saison-terriblement-frustrante-nancy-traine-sa-poisse-avant-de-defier-la-sig-strasbourg"
+    },
+    {
+      "media": "L'Est Républicain",
+      "titre": "Basket. Le SLUC Nancy à l'assaut de Strasbourg dans le derby de l'Est",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEFvRDNUVVBqR3NVYy1OOUlLQ01BeVZVYlN0RkoxNkdiRzZKcHo5Q3FMMmtJSjE1dzR1LXltYmtPRk1jQmtWQjE3ZWV6NFpkQkFvd3dITFc5U2FaYnY4SGVyT05pUUwyTk9obTRIb19fOGp4UXE1U0pmVzJBaHJac291UThhMzZiVmttTGpyVFBKNG84VUZjTjN1NWxmdkRHMDBQcHlCT01UZmM0dVJtZg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

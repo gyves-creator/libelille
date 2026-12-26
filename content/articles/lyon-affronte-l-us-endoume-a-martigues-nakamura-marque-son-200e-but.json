@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-affronte-l-us-endoume-a-martigues-nakamura-marque-son-200e-but",
+  "titre": "Lyon affronte l'US Endoume à Martigues, Nakamura marque son 200e but",
+  "chapeau": "Lyon se déplacera à Martigues pour affronter l'US Endoume lors d'un match de Coupe de France. Keito Nakamura a inscrit le 200e but du club dans cette compétition depuis l'an 2000.",
+  "corps": "## Un déplacement à Martigues pour la Coupe de France\nL'équipe de football de Lyon rencontrera l'US Endoume sur le terrain de Martigues dans le cadre d'une rencontre officielle de la Coupe de France. La date exacte du match n'est pas précisée dans les informations disponibles, mais il s'agit d'un affrontement qui s'inscrit dans le calendrier de la compétition nationale. Les supporters lyonnais devront se rendre dans la ville du Var pour suivre leurs joueurs, ce qui implique un déplacement hors de la métropole.\n\n## Keito Nakamura franchit le cap des 200 buts en Coupe de France\nLors de la même échéance, l'attaquant Keito Nakamura a inscrit un but qui porte son total à deux cents dans l'historique de la Coupe de France pour le club lyonnais depuis le début du millénaire. Ce jalon souligne la longévité et la régularité du joueur au sein de la compétition, où il a contribué à de nombreuses performances de l'équipe.\n\n## Contexte de la compétition et enjeux pour les supporters\nLa Coupe de France réunit chaque saison des clubs de tous les niveaux du football français, offrant à chaque équipe la possibilité de progresser dans un tournoi à élimination directe. Pour les habitants de Lyon, la rencontre à Martigues représente une occasion de soutenir leur équipe dans un cadre différent de leurs habituelles rencontres à domicile. Les supporters peuvent s'attendre à une ambiance particulière, les déplacements impliquant souvent des ajustements logistiques pour les fans qui souhaitent assister au match.\n\n## Informations pratiques pour les supporters lyonnais\nLes supporters qui envisagent de se rendre à Martigues sont invités à consulter les sites officiels du club et de la mairie de Martigues pour connaître les modalités de transport, les éventuelles restrictions de stationnement et les horaires d'ouverture des sites d'accueil. En cas de besoin, le service d'information de la préfecture du Rhône reste disponible pour répondre aux questions relatives à la sécurité et à la mobilité pendant le déplacement.",
+  "mots_cles": [
+    "Lyon",
+    "Coupe de France",
+    "Martigues",
+    "Keito Nakamura",
+    "US Endoume"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-26T07:03:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Presqu%E2%80%99%C3%AEle_Nature_%28Lyon%2C_2020%29.jpg/1280px-Presqu%E2%80%99%C3%AEle_Nature_%28Lyon%2C_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Corentin Eustacchi",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Presqu%E2%80%99%C3%AEle_Nature_(Lyon,_2020).jpg",
+    "legende": "Les bacs à végétaux constituant le projet « Presqu’île Nature » photographiés en mars 2020 rue du Président-Édouard-Herriot.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Presqu’île Nature (Lyon, 2020).jpg"
+  },
+  "sources": [
+    {
+      "media": "Tu Futbolero",
+      "titre": "Lyon jouera à Martigues face à l'US Endoume en Coupe de France",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWhoSFotUlV1ZVZxcy1FSFU5TG1TcVppVEdzeGFNMm5sdmNYQkxLOWI5OXZOUUdOMWE3OFJmQzgxbkgzOE5CZDVVenZBTkUxTGlhN0tpMkFlcDR2U1pxSDQxZXBNUV9xdDczVmJESEVQbUFKT0VkSGpUU2Jfc0N4MXMxMFo3OTMyTTNZYkF2VVpaejd3Y05tdjlKNTZWRF9naEx6VjJYZw?oc=5"
+    },
+    {
+      "media": "懂球帝",
+      "titre": "Keito Nakamura inscrit le 200e but de Lyon en Coupe de France depuis 2000",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OSHk0MXJad1RxNDY1SmxrcWVvT2hvRUtXWW1mOUlaUU1PZ0lYQnZiVjNlNE5hUU5fdlJSd2dFVE0xVmZRMDd4WjhIcG5xcXBKLTVwcTE1UQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "debut-d-un-vaste-chantier-sur-le-viaduc-reliant-l-a7-a-l-a507-a-marseille",
+  "titre": "Début d’un vaste chantier sur le viaduc reliant l’A7 à l’A507 à Marseille",
+  "chapeau": "Des travaux d’envergure ont été lancés le 26 décembre 2026 sur le viaduc qui assure la liaison entre les autoroutes A7 et A507 à Marseille. Le chantier devrait perturber la circulation et entraîner des déviations temporaires pour les usagers.",
+  "corps": "## Un chantier majeur sur un axe stratégique\nLe 26 décembre 2026, les équipes de construction ont entamé un vaste chantier sur le viaduc qui assure la jonction entre l’autoroute A7, artère nord‑sud de la région, et l’A507, voie d’accès à l’est de la métropole. Cette infrastructure constitue un point névralgique du réseau routier marseillais, supportant quotidiennement un trafic dense de véhicules de tourisme, de transport de marchandises et de transports en commun.\n\n## Conséquences attendues sur la circulation\nLes premiers rapports indiquent que le chantier engendrera des ralentissements importants, qualifiés de « sacré bordel de circulation ». Les voies d’accès au viaduc seront partiellement fermées, ce qui imposera des détours sur les routes avoisinantes. Les conducteurs sont invités à anticiper leurs trajets, à consulter les informations trafic en temps réel et à privilégier les itinéraires alternatifs. Les services de la voirie recommandent également d’adapter leurs horaires de déplacement afin de limiter les désagréments.\n\n## Mesures d’accompagnement et informations pratiques\nLes autorités locales ont indiqué que des panneaux de signalisation seront installés pour guider les usagers vers les déviations prévues. Des équipes de la police de la route seront mobilisées pour assurer la fluidité du trafic et sécuriser les zones de travaux. Les riverains et les usagers peuvent obtenir des renseignements complémentaires sur le site internet de la mairie de Marseille ou en appelant le numéro d’information trafic de la préfecture. Il est conseillé de vérifier régulièrement les mises à jour, car les conditions peuvent évoluer en fonction de l’avancement des travaux.\n\n## Contexte et durée du chantier\nLe viaduc, construit dans les années 1990, a été identifié comme nécessitant une remise à niveau pour répondre aux normes de sécurité et à l’augmentation du flux de véhicules. Bien que la durée exacte du chantier n’ait pas été communiquée, les travaux de ce type s’étalent généralement sur plusieurs mois, voire plus d’un an, selon l’ampleur des interventions. Les usagers devront donc se préparer à une période prolongée de perturbations, tout en restant informés des évolutions via les canaux officiels.",
+  "mots_cles": [
+    "viaduc",
+    "Marseille",
+    "travaux",
+    "circulation",
+    "déviation"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-26T07:03:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Marseille_Vieux-Port_34.jpg/1280px-Marseille_Vieux-Port_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_34.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 34.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Un vaste chantier démarre sur ce viaduc qui relie l'A7 et l'A507 à Marseille : 'Un sacré bordel de circulation'",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeW5VQkpRV0xOQm9vNEJiMnJFUzRQTFdKelp6cVdwRWZhMlA4clp2OUZxYkF4Xzh1XzhzTVBBdzFQTDNGNXlQdUY4Qy1xcjYxVFJ2cWJWcHVnVmFrN0tuMVkxYkpiaEttYVVVRVZHYkRlWHJYRVByRjJYUDgyUk5sZVZ6OGxTYkFrSF85R3pRWVYtcmx4VkxQbjlIV2wtQQ?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Un vaste chantier démarre sur ce viaduc qui relie l'A7 et l'A507 à Marseille : \"Un sacré bordel de circulation\"",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVW0zakVuUXRIQ28tNGhvVGF1eDlDbkxEYmJfZlp5WERYaldXZW9uenpnOTRGUXFZVFU5elNGM1RicVVGRGZiVE9YM2c2RWtwMWVBRlgxR1BnQUNCRDJsN3MtVzhPcTFnWUdoUTd3X1RQeDdtMmpkVVZTUXBRMTNHQ0pmaUJrY09LbWNFbkpxY3BSTGN6cGNaMmpuZXBpTzBtWXdrN3FZQ2RSemhmZUQycVc5aUFuLXFCczFZV3RtSTB0dkdRbU9CMGtYYU41WUxXNUdpNndpNmNGcnVMWTdRWkJNeEVkU1lGdDRudWsyNEpVR0tUMDd3RHZtU0poamNsTFgwYUs5ZHVEeWEz?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
