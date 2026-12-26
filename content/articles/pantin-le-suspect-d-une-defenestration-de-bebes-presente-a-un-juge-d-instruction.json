@@ -1,0 +1,38 @@
+{
+  "slug": "pantin-le-suspect-d-une-defenestration-de-bebes-presente-a-un-juge-d-instruction",
+  "titre": "Pantin : le suspect d'une défénestration de bébés présenté à un juge d'instruction",
+  "chapeau": "Un homme de 48 ans, ex‑conjoint de la mère, a été mis en examen pour meurtre et tentatives de meurtre après la défénestration de deux nourrissons à Pantin. Une des jumelles, âgée de trois mois, est décédée, tandis que l'autre reste en réanimation dans un état critique.",
+  "corps": "## Les faits\nDans la soirée du mercredi 23 décembre, deux nourrissons, des jumelles de trois mois, ont été projetées par la fenêtre d’un appartement situé à Pantin, en banlieue parisienne. L’un des bébés a succombé à ses blessures peu après, tandis que le second a été transporté en soins intensifs avec un pronostic vital engagé. Le père biologique des enfants n’est pas impliqué dans les faits. Le principal suspect, identifié comme étant Aboubacar G., âgé de 48 ans, était l’ex‑conjoint de la mère des enfants. Selon les autorités, il aurait d’abord tenté de projeter son ex‑compagne par la fenêtre avant de s’en prendre aux deux bébés.\n\n## Procédure judiciaire\nLe procureur a indiqué que les témoignages convergents le placent formellement en cause, bien que le suspect nie les faits. Il a été présenté ce samedi à un juge d’instruction en vue de sa mise en examen pour meurtre et tentatives de meurtre. La mise en examen ouvre la voie à une instruction judiciaire approfondie et expose le prévenu à une possible réclusion criminelle à perpétuité. La procédure se déroulera conformément aux règles du droit pénal français, incluant la collecte d’éléments de preuve et l’audition des parties.\n\n## Situation médicale des enfants\nL’une des jumelles a été déclarée décédée mercredi soir, selon les informations communiquées par les services de santé. Le second nourrisson, toujours hospitalisé en réanimation, bénéficie d’une prise en charge médicale intensive. Les médecins n’ont pas publié de détails supplémentaires sur son état, mais le pronostic reste engagé, soulignant la gravité des blessures subies.\n\n## Contexte local\nPantin, commune de la Seine‑Saint‑Denise, a été le théâtre de cet incident tragique qui a profondément choqué la communauté locale. Les autorités municipales ont exprimé leurs condoléances aux familles touchées et ont assuré la coopération avec les services de police et de justice pour faire toute la lumière sur les circonstances de cet acte. Les habitants attendent le déroulement de l’enquête et les suites judiciaires.",
+  "mots_cles": [
+    "Pantin",
+    "défenestration",
+    "mise en examen",
+    "bébés",
+    "procureur"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-26T15:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/H%C3%B4tel_Ville_-_Pantin_%28FR93%29_-_2022-07-12_-_1.jpg/1280px-H%C3%B4tel_Ville_-_Pantin_%28FR93%29_-_2022-07-12_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Pantin_(FR93)_-_2022-07-12_-_1.jpg",
+    "legende": "Hôtel de ville de Pantin.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel Ville - Pantin (FR93) - 2022-07-12 - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
+      "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
