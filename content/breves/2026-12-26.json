@@ -160,5 +160,23 @@
     "titres_sources": [
       "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »"
     ]
+  },
+  {
+    "titre": "Manifestation anti‑racisme à Lisieux le 7 janvier",
+    "texte": "Une manifestation contre le racisme se tiendra le 7 janvier à Lisieux, suite à une agression où un automobiliste aurait tenté de renverser trois enfants et proféré des insultes racistes. Le suspect de 33 ans doit comparaître en février.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-26T09:33:31+00:00",
+    "titres_sources": [
+      "Une manifestation contre le racisme organisée à Lisieux le 7 janvier après une agression raciste"
+    ]
+  },
+  {
+    "titre": "Le créateur de Claude Code partage ses astuces d’utilisation",
+    "texte": "Dans une série de douze messages publiés sur X, Boris Cherny aurait exposé comment il délègue presque toutes les tâches à Claude Code, privilégiant les Projects et le cloud au terminal. Il espère que ces conseils seront utiles.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T09:33:31+00:00",
+    "titres_sources": [
+      "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout"
+    ]
   }
 ]
