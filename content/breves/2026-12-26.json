@@ -574,5 +574,23 @@
     "titres_sources": [
       "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police"
     ]
+  },
+  {
+    "titre": "Ronaldo : Diogo Costa juge ses derniers jours 'pesants'",
+    "texte": "Le gardien portugais Diogo Costa a déclaré que les derniers jours de Cristiano Ronaldo en équipe nationale étaient pesants. Il a expliqué que ce sentiment découlait d’un conflit avec le sélectionneur Jorge Jesus.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-26T19:03:39+00:00",
+    "titres_sources": [
+      "Foot : les derniers jours de Cristiano Ronaldo avec le Portugal étaient «pesants» selon Diogo Costa"
+    ]
+  },
+  {
+    "titre": "RER B : la reprise du trafic repoussée à une date indéterminée",
+    "texte": "La RATP a annoncé que la remise en service du RER B, interrompu au sud de Paris après un incendie, est désormais reportée sans date précise. Les sept gares concernées, situées dans les Hauts-de-Seine et l’Essonne, restent non desservies.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-26T19:03:39+00:00",
+    "titres_sources": [
+      "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée"
+    ]
   }
 ]

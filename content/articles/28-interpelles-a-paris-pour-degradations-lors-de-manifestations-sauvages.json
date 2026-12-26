@@ -1,0 +1,32 @@
+{
+  "slug": "28-interpelles-a-paris-pour-degradations-lors-de-manifestations-sauvages",
+  "titre": "28 interpellés à Paris pour dégradations lors de manifestations sauvages",
+  "chapeau": "La préfecture de police a annoncé que 28 personnes ont été interpellées à Paris suite à des dégradations survenues lors de manifestations qualifiées de « sauvages ». Des appels à ces rassemblements, diffusés sur les réseaux sociaux, viseraient à troubler l’ordre public.",
+  "corps": "## Interpellations et déroulement\r\nLe 26 décembre 2026, la préfecture de police a indiqué que les forces de l’ordre avaient procédé à l’arrestation de vingt‑huit individus à Paris. Les faits reprochés concernent des dégradations commises pendant des rassemblements qualifiés de « manifestations sauvages ». Les interpellations ont été effectuées dans le cadre d’opérations visant à rétablir l’ordre public et à identifier les auteurs des actes de vandalisme. Aucun autre détail sur le lieu exact des faits ou sur les circonstances de l’arrestation n’a été communiqué.\r\n## Appels en ligne et contexte\r\nParallèlement, les autorités ont souligné la diffusion, sur les réseaux sociaux, d’appels à organiser des manifestations non autorisées, décrits comme destinés à « semer le désordre et à troubler l’ordre public ». Ce type de mobilisation, souvent appelé « manifestation sauvage », désigne un rassemblement spontané et non déclaré aux autorités, ce qui complique la mise en place de mesures de sécurité préventives. En France, la loi prévoit que toute manifestation doit être déclarée à la préfecture au moins trois jours à l’avance ; le non‑respect de cette procédure expose les organisateurs et les participants à des sanctions, notamment des interpellations et des poursuites pour trouble à l’ordre public. Les appels circulant en ligne illustrent la difficulté croissante pour les services de police de maîtriser la mobilisation rapide d’individus à travers les plateformes numériques, où l’anonymat et la viralité favorisent la propagation d’invitations à des actions non encadrées. Les autorités continuent de surveiller ces réseaux afin de prévenir de nouvelles perturbations et de garantir la sécurité des citoyens.\r\nDans ce contexte, les vingt‑huit personnes interpellées représentent la première réponse concrète des services de police à un phénomène qui, selon la préfecture, vise explicitement à déstabiliser le maintien de l’ordre public. Les suites judiciaires de ces interpellations restent à préciser, conformément aux procédures en vigueur.",
+  "mots_cles": [
+    "manifestations sauvages",
+    "interpellations",
+    "ordre public",
+    "réseaux sociaux"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-26T19:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Assembl%C3%A9e_nationale_bo%C3%AEtier_vote.jpg/1280px-Assembl%C3%A9e_nationale_bo%C3%AEtier_vote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Baidax",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_bo%C3%AEtier_vote.jpg",
+    "legende": "Boîtier avec boutons de vote sur les premiers rangs de l'Hémicycle de l'Assemblée nationale, au Palais Bourbon, à Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assemblée nationale boîtier vote.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
