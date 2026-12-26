@@ -556,5 +556,23 @@
     "titres_sources": [
       "Le football, miroir de la société : ce que les stades disent de notre époque"
     ]
+  },
+  {
+    "titre": "Cyberattaque contre le cabinet Darrois Villey Maillot Brochier",
+    "texte": "Le cabinet d'avocats Darrois Villey Maillot Brochier, qui représente notamment Nicolas Sarkozy, François Bayrou et Pavel Durov, a été ciblé par une cyberattaque. Le cabinet a déposé plainte et informé ses clients.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-26T18:33:36+00:00",
+    "titres_sources": [
+      "Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque"
+    ]
+  },
+  {
+    "titre": "28 interpellations à Paris après dégradations lors de manifestations",
+    "texte": "La préfecture de police a indiqué que 28 personnes ont été arrêtées à Paris suite à des dégradations liées à des manifestations qualifiées de sauvages. Elle précise que des appels à ces actions circulent depuis plusieurs jours sur les réseaux sociaux.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-26T18:33:36+00:00",
+    "titres_sources": [
+      "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police"
+    ]
   }
 ]
