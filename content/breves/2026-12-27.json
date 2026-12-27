@@ -215,5 +215,24 @@
     "titres_sources": [
       "Zidane et Marchand au sommet, Riner en chute libre : quels sportifs parmi les personnalités préférées des Français ?"
     ]
+  },
+  {
+    "titre": "Kevin Geniets agressé par un automobiliste lors d’un entraînement",
+    "texte": "Le coureur Kevin Geniets, 29 ans, a été agressé par un automobiliste lors d’une sortie d’entraînement le 26 décembre, le nez ensanglanté. Il a publié la photo et appelé au respect et à la patience des usagers de la route.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T11:03:38+00:00",
+    "titres_sources": [
+      "«Les cyclistes sont aussi des êtres humains» : le coureur professionnel Kevin Geniets victime d’une agression à l’entraînement",
+      "«Un peu de patience, de respect et de distance»: le cycliste professionnel Kevin Geniets agressé par un automobiliste lors de son entraînement"
+    ]
+  },
+  {
+    "titre": "Le projet de loi américain menace les indications géographiques",
+    "texte": "Le projet de loi agricole américain, promulgué avant Noël, prévoit un plan de financement de 1 400 milliards de dollars. Selon les autorités européennes, il menace les indications géographiques, notamment les fromages français et italiens, et constitue une concurrence déloyale.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-27T11:03:38+00:00",
+    "titres_sources": [
+      "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump"
+    ]
   }
 ]
