@@ -197,5 +197,23 @@
     "titres_sources": [
       "Le traditionnel bain de Noël glacé à Prague, pour les plus courageux"
     ]
+  },
+  {
+    "titre": "Élection présidentielle serbe dimanche après explosion à Belgrade",
+    "texte": "Les électeurs serbes se rendront aux urnes dimanche pour élire leur président, première consultation depuis l’explosion mortelle d’une usine d’explosifs près de Belgrade ce mois-ci. Le scrutin intervient dans un climat de tension sécuritaire.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T10:33:36+00:00",
+    "titres_sources": [
+      "Election présidentielle en Serbie après l'explosion près de Belgrade"
+    ]
+  },
+  {
+    "titre": "Sportifs en tête du classement des personnalités préférées en France",
+    "texte": "Un classement annuel des personnalités préférées des Français a placé plusieurs sportifs parmi les favoris, dont Zinedine Zidane, Antoine Marchand et Teddy Riner. Ce résultat reflète la popularité persistante du sport dans l’opinion publique.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T10:33:36+00:00",
+    "titres_sources": [
+      "Zidane et Marchand au sommet, Riner en chute libre : quels sportifs parmi les personnalités préférées des Français ?"
+    ]
   }
 ]
