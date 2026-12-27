@@ -434,5 +434,24 @@
     "titres_sources": [
       "Début des soldes, plongeon en costume et matchs de football : les Britanniques profitent pleinement de Boxing Day"
     ]
+  },
+  {
+    "titre": "Décès du triple champion ukrainien Viktor Solianov, 29 ans",
+    "texte": "Selon la Fédération ukrainienne d’athlétisme, l’hurdleur de 29 ans aurait été tué au combat sur le front. Triple champion national, il avait notamment concouru aux championnats d’Europe en salle en 2021.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T16:03:40+00:00",
+    "titres_sources": [
+      "L’athlète ukrainien Viktor Solianov, triple champion national d’athlétisme, tué sur le front à 29 ans",
+      "Athlétisme: l'hurdleur ukrainien Viktor Solianov tué sur le front de la guerre en Ukraine"
+    ]
+  },
+  {
+    "titre": "Dario Amodei désigné personnalité de l'année par une revue d'actualité",
+    "texte": "Un magazine d'information américain aurait désigné le chercheur en intelligence artificielle Dario Amodei comme personnalité de l'année. La reconnaissance s'inscrit dans un partenariat avec le périodique Sciences et Avenir.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-27T16:03:40+00:00",
+    "titres_sources": [
+      "Dario Amodei personnalité de l’année du magazine \"Time\""
+    ]
   }
 ]
