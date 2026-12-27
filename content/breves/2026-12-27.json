@@ -343,5 +343,23 @@
     "titres_sources": [
       "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen"
     ]
+  },
+  {
+    "titre": "Présidentielles serbes présentées comme nouvelle étape démocratique",
+    "texte": "Les présidentielles en Serbie sont décrites comme une nouvelle étape de la transition démocratique. Ana Otašević, journaliste et réalisatrice de documentaires, intervient comme invitée pour en parler.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T13:33:31+00:00",
+    "titres_sources": [
+      "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\""
+    ]
+  },
+  {
+    "titre": "Antoine Dupont, moins de la moitié des matchs Top 14 joués",
+    "texte": "Les statistiques montrent qu'Antoine Dupont a participé à moins de la moitié des rencontres du Top 14 auxquelles il aurait pu prendre part depuis son transfert au Stade Toulousain. Cette irrégularité soulève des interrogations sur sa disponibilité en championnat.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T13:33:31+00:00",
+    "titres_sources": [
+      "Top 14 : Antoine Dupont est-il trop absent en championnat ? La statistique étonnante sur le génie français"
+    ]
   }
 ]
