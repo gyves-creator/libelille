@@ -653,5 +653,23 @@
     "titres_sources": [
       "Basket : Gravelines et Nanterre dominants, Cholet déçu face au Mans"
     ]
+  },
+  {
+    "titre": "Victor Wembanyama forfait pour le match contre Atlanta",
+    "texte": "Les Spurs ont indiqué que Victor Wembanyama ne pourra pas jouer contre Atlanta, victime d’une blessure à la cheville. Le match, prévu ce soir, se déroulera sans la star française.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T21:03:34+00:00",
+    "titres_sources": [
+      "NBA : un temps incertain, Victor Wembanyama finalement forfait contre Atlanta"
+    ]
+  },
+  {
+    "titre": "Kaliningrad craint l'extension du conflit ukrainien à la Baltique",
+    "texte": "Les habitants de Kaliningrad redoutent que le conflit ukrainien ne s’étende à la Baltique, malgré leur scepticisme face à un éventuel blocus européen. Ils dénoncent les sanctions polonaises et baltes et craignent pour le transport maritime, pilier de l’économie locale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T21:03:34+00:00",
+    "titres_sources": [
+      "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique"
+    ]
   }
 ]
