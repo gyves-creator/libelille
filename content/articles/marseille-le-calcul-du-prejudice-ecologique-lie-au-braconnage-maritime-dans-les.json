@@ -1,0 +1,37 @@
+{
+  "slug": "marseille-le-calcul-du-prejudice-ecologique-lie-au-braconnage-maritime-dans-les",
+  "titre": "Marseille : le calcul du préjudice écologique lié au braconnage maritime dans les calanques",
+  "chapeau": "Le braconnage maritime dans la zone de Marseille et des calanques suscite une réflexion sur la manière d’évaluer les dommages environnementaux. Les autorités locales cherchent à définir les critères de calcul du préjudice écologique afin de mieux protéger ce patrimoine naturel.",
+  "corps": "## Un problème récurrent dans les eaux marseillaises\nLe phénomène de braconnage maritime, qui consiste à capturer illégalement des espèces marines, touche régulièrement les côtes de Marseille et les réserves naturelles des calanques. Cette pratique, souvent liée à la pêche clandestine ou à la collecte d’organismes protégés, entraîne une dégradation des habitats sous-marins et une perte de biodiversité. Face à ces constats, les services compétents s’interrogent sur les modalités de quantification du préjudice écologique.\n\n## Vers une méthodologie d’évaluation\nLes responsables de la protection de l’environnement envisagent d’élaborer un cadre d’évaluation fondé sur plusieurs paramètres. Parmi ceux‑ci, l’étendue des zones affectées, la sensibilité des espèces touchées et la capacité de régénération des milieux marins sont généralement pris en compte. L’objectif est de traduire ces éléments en une valeur chiffrée permettant d’estimer les coûts de restauration et les compensations éventuelles. Aucun dispositif définitif n’a encore été annoncé, mais les travaux de réflexion sont en cours.\n\n## Conséquences pour les usagers et la population locale\nEn attendant la mise en place d’un dispositif de calcul, les autorités rappellent aux pêcheurs, aux plaisanciers et aux usagers des calanques l’importance du respect des réglementations en vigueur. Des contrôles renforcés et des sanctions accrues sont prévus afin de dissuader les pratiques illicites. Les habitants de la région sont invités à signaler tout acte suspect aux services de la police maritime ou à la préfecture.\n\n## Informations pratiques\nPour obtenir davantage d’informations sur les mesures de protection du littoral marseillais, il est recommandé de consulter le site officiel de la mairie de Marseille ou de contacter le service d’environnement de la préfecture. Les démarches de signalement sont également détaillées sur ces plateformes, facilitant ainsi la participation citoyenne à la sauvegarde des écosystèmes côtiers.",
+  "mots_cles": [
+    "braconnage maritime",
+    "Marseille",
+    "calanques",
+    "préjudice écologique"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-27T08:33:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bouches-du-Rh%C3%B4ne_department_relief_location_map_2.jpg/1280px-Bouches-du-Rh%C3%B4ne_department_relief_location_map_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Flappiefh",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouches-du-Rh%C3%B4ne_department_relief_location_map_2.jpg",
+    "legende": "Blank physical map of the department of Bouches-du-Rhône , France , for geo-location purpose.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bouches-du-Rhône department relief location map 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Braconnage maritime à Marseille et dans les calanques : comment se calcule le préjudice écologique ?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWpQRTdHTndSVThJZVEyWHhsZ1Y1c0pKN2pkVDhfd1pkZnFEb0RuN3Bia1oyb2djOXJabl96UENSZlN4MEF2enEwZlhMdHFCNGsyYzh5Y05wUGZoQWFHQ2dMT01vbmVUTzVDRTZ3Vk54Um1fYTJMTUU2WjFyUEhvcnJXSHotOEFjR1laajNpOERydHd4b0hWeQ?oc=5"
+    },
+    {
+      "media": "La Provence",
+      "titre": "Braconnage maritime à Marseille et dans les calanques : comment se calcule le préjudice écologique ?",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRjNEd1JBTFRNVXdvMWhYcUoyOE8ySGxIMVV5NWJUMXpxb1IxRUItTlhLdFY5MFF6WWtrUl9hWjJjMTFpdHFvc2FSbDlRd1lfX0pITUdLWDdxVnFOVFRyVmJVcWJybWFESDdjeXFxSzk0ckxwTXBRNFBVWk9MeTZUTXplbGJ3LWhVZFZuSWg0R0lwaERYTUNXd3FjUGw0R21hZUpXYTJNT1JOUjNzbzRLMlItcEVBa09JYTNQdjdZb1ltRXU5SVI0ZDIwanJ5RTUxZUtRNF82RUFINzRfR1dmOUZPWEVkQzFPeVd6WERTZkNnRU9QS2hhczlOaW8?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

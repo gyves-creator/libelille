@@ -124,5 +124,23 @@
     "titres_sources": [
       "L'armée israélienne ordonne l'évacuation d'un secteur de l'est du Liban"
     ]
+  },
+  {
+    "titre": "Manifestation Tel‑Aviv : milliers de manifestants, 31 policiers blessés",
+    "texte": "Des milliers de personnes ont convergé à Tel‑Aviv suite à l’appel du Premier ministre, déclenchant des affrontements violents. La police, mobilisant plus de 2 000 agents, a déclaré 31 blessés parmi ses rangs, 29 arrestations et le rétablissement de l’ordre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T08:34:07+00:00",
+    "titres_sources": [
+      "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés"
+    ]
+  },
+  {
+    "titre": "Le BHV de Paris ferme définitivement après 170 ans d'activité",
+    "texte": "Le Bazar de l’Hôtel de Ville, ouvert en 1856, a annoncé sa fermeture définitive dimanche. Les employés et la clientèle ont pu dire leurs adieux, marquant la fin d’un magasin emblématique de la capitale.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-27T08:34:07+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"C'est la chute totale, on est tous tristes\" : après 170 ans d'existence, le BHV vit ses dernières heures"
+    ]
   }
 ]
