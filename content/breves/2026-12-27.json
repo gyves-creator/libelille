@@ -471,5 +471,23 @@
     "titres_sources": [
       "EN DIRECT - Racing 92-Stade Français : un derby pour clore l’aventure francilienne à l’Arena"
     ]
+  },
+  {
+    "titre": "Controverse autour d’une annonce en arabe dans un train SNCF",
+    "texte": "Le 17 décembre, une annonce de bienvenue en arabe affichée dans un train SNCF a déclenché une polémique. L’ancien ministre tunisien de la santé, Mohamed Salah Ben Ammar, estime que la présence de cette langue dans l’espace public suscite une interrogation, selon sa tribune.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-27T17:03:39+00:00",
+    "titres_sources": [
+      "« Il n’y a aucune raison de réserver à la langue arabe un régime particulier de suspicion »"
+    ]
+  },
+  {
+    "titre": "Raphaël Glucksmann alerte sur candidats favorables à la Russie",
+    "texte": "Le candidat Raphaël Glucksmann mettrait en garde contre les élus qui souhaiteraient soumettre la France à la politique de Vladimir Poutine après les violations de l’espace aérien finlandais. Il semblerait que ceux qui ignorent les attaques russes ne soient pas aptes à diriger la France.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-27T17:03:39+00:00",
+    "titres_sources": [
+      "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais"
+    ]
   }
 ]
