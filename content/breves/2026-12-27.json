@@ -361,5 +361,23 @@
     "titres_sources": [
       "Top 14 : Antoine Dupont est-il trop absent en championnat ? La statistique étonnante sur le génie français"
     ]
+  },
+  {
+    "titre": "Mayotte : le chantier de dessalement poursuivi malgré la crise",
+    "texte": "Le tribunal administratif aurait confirmé la poursuite des travaux de l’usine de dessalement d’Ironi Bé, prévue pour être opérationnelle en 2028, malgré une crise hydrique aiguë. La pollution au manganèse rendrait l’eau disponible impropre à la consommation dans 41 villages du département.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-27T14:03:34+00:00",
+    "titres_sources": [
+      "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences"
+    ]
+  },
+  {
+    "titre": "Pic de cambriolages : les villes rallument les éclairages nocturnes",
+    "texte": "Un accroissement des cambriolages aurait été constaté pendant les fêtes de fin d’année, incitant les autorités locales à renforcer la vigilance. Dans plusieurs communes, dont des localités des Bouches-du-Rhône, les éclairages publics seraient rallumés la nuit afin de dissuader les malfaiteurs.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-27T14:03:34+00:00",
+    "titres_sources": [
+      "Cambriolages : vigilance maximale pendant les fêtes"
+    ]
   }
 ]
