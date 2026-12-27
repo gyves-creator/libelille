@@ -1,0 +1,32 @@
+{
+  "slug": "macron-et-la-promesse-non-tenue-de-lutter-contre-le-determinisme-social",
+  "titre": "Macron et la promesse non tenue de lutter contre le déterminisme social",
+  "chapeau": "Élu en 2017 sur la promesse de rompre les mécanismes d’inégalités, Emmanuel Macron n’a pas mis fin à l’« assignation à résidence ». Les urgences sociales et le creusement des écarts restent au cœur du débat public.",
+  "corps": "## Promesses électorales et cadre idéologique\nLors de la campagne présidentielle de 2017, le candidat centriste a présenté la lutte contre le déterminisme social comme l’un de ses piliers. Il a affirmé vouloir mettre un terme à l’« assignation à résidence », expression employée pour désigner les mécanismes qui enferment les individus dans des trajectoires socio‑économiques limitées. Cette promesse s’inscrivait dans une vision où la réussite individuelle devait primer sur ce qu’il qualifiait de « rente », c’est‑à‑dire les avantages perçus comme non mérités.\n\n## Évolution de la situation sociale\nDepuis le début de son mandat, le chef de l’État a été confronté à une succession d’urgences sociales, notamment liées à la précarité et aux tensions dans plusieurs territoires. Les mesures adoptées ont visé à répondre à ces crises immédiates, sans toutefois parvenir à inverser la tendance à l’élargissement des inégalités. Les indicateurs de disparité économique continuent d’évoluer dans le sens d’un creusement, ce qui contraste avec l’objectif affiché de réduire les barrières structurelles.\n\n## Perspectives et constat\nL’écart entre les engagements de campagne et les actions menées a alimenté les critiques. Le texte de référence résume ce constat en ces termes : « Macron, histoire d’une révolution manquée ». Aucun dispositif législatif majeur n’a été présenté pour abolir l’« assignation à résidence » telle que définie lors du programme électoral, et les débats parlementaires restent marqués par des divergences d’interprétation sur les leviers à activer. Ainsi, la promesse de rompre le déterminisme social demeure inaboutie, tandis que le gouvernement poursuit son action sur les urgences quotidiennes.\n\n## Enjeux futurs\nLe défi pour l’exécutif consiste à concilier la gestion des crises immédiates avec la mise en œuvre d’une politique de long terme visant à réduire les inégalités structurelles. La capacité à articuler ces deux dimensions sera déterminante pour juger de la réalisation ou non de l’engagement initial. En attendant, le débat public continue de s’interroger sur les moyens d’allier justice sociale et efficacité économique dans le contexte français actuel.",
+  "mots_cles": [
+    "Macron",
+    "déterminisme social",
+    "inégalités",
+    "politique sociale"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-27T19:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Plaque_Assembl%C3%A9e_nationale_Geoges_Mandel.jpg/1280px-Plaque_Assembl%C3%A9e_nationale_Geoges_Mandel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lvallauth",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_Assembl%C3%A9e_nationale_Geoges_Mandel.jpg",
+    "legende": "Plaque commémorative apposée sur le siège n°3 de l'Assemblée nationale en l'honneur de Georges Mandel, posée en 1946.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Plaque Assemblée nationale Geoges Mandel.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

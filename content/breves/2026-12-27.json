@@ -580,5 +580,23 @@
     "titres_sources": [
       "Comptes en Suisse, cryptoactifs non déclarés… Pourquoi le fisc ressuscite sa cellule de régularisation"
     ]
+  },
+  {
+    "titre": "Racing 92 accueille Stade Français à l’Arena pour la 13e journée",
+    "texte": "Le Racing 92 accueillerait le Stade Français ce dimanche à l’Arena, dans le cadre de la 13e journée du Top 14. Les deux équipes s’affronteraient en quête d’essais successifs.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T19:03:43+00:00",
+    "titres_sources": [
+      "EN DIRECT - Racing 92-Stade Français : chassé-croisé totalement fou entre les deux équipes, qui se rendent essai pour essai"
+    ]
+  },
+  {
+    "titre": "Stade Toulousain affronte le RC Toulon au Stadium pour clore la 13e journée",
+    "texte": "Le Stade Toulousain accueillerait le RC Toulon ce dimanche au Stadium, à l’issue de la 13e journée du Top 14. Les deux formations chercheraient à imposer leur jeu avant la pause.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T19:03:43+00:00",
+    "titres_sources": [
+      "EN DIRECT - Toulouse-Toulon : Dupont et l’armada rouge et noir prêts à enflammer le Stadium"
+    ]
   }
 ]
