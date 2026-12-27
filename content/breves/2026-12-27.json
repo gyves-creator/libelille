@@ -234,5 +234,24 @@
     "titres_sources": [
       "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump"
     ]
+  },
+  {
+    "titre": "Des gardes du corps de Vladimir Poutine laissent leurs traces sur Strava",
+    "texte": "Des données sportives publiées par les gardes du corps du président russe ont localisé leurs déplacements près de villas luxueuses au nord de Saint-Pétersbourg pendant l’absence de Vladimir Poutine en août 2025. Cette révélation montre que les profils restent alimentés malgré restrictions liées à la guerre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T11:08:49+00:00",
+    "titres_sources": [
+      "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
+      "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine"
+    ]
+  },
+  {
+    "titre": "Moldavie détecte trois drones, fragments similaires à un Geran",
+    "texte": "Les autorités moldaves ont détecté trois drones, entraînant la fermeture temporaire d’une partie de l’espace aérien. Des fragments récupérés dimanche ressemblent à ceux d’un drone de type Geran, modèle d’attaque russe dérivé du Shahed iranien.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T11:08:49+00:00",
+    "titres_sources": [
+      "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé"
+    ]
   }
 ]
