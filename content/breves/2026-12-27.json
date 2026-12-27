@@ -161,5 +161,23 @@
     "titres_sources": [
       "NBA : le jeune Cooper Flagg porte Dallas contre les Suns"
     ]
+  },
+  {
+    "titre": "Mistral critique Anthropic, Claude publie 222 notes, OpenAI poétique",
+    "texte": "Le dirigeant de Mistral aurait dénoncé la décision d’Anthropic de restreindre le pré‑entraînement de Claude Opus, tandis que Claude a diffusé 222 notes de cryptographie que les spécialistes peinent à analyser. Des employés d’OpenAI se seraient présentés comme poètes, alimentant les tensions dans le secteur.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-27T09:33:34+00:00",
+    "titres_sources": [
+      "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre"
+    ]
+  },
+  {
+    "titre": "Frappes israéliennes au Liban, le président libanais dénonce escalade",
+    "texte": "L’État d’Israël a mené dimanche une frappe dans l’est du Liban après avoir demandé l’évacuation de la zone ciblée. Le président libanais a qualifié ces attaques de « dangereuse escalade » et a signalé d’autres frappes hors du secteur averti.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T09:33:34+00:00",
+    "titres_sources": [
+      "DIRECT. Frappes israéliennes au Liban : le président libanais dénonce une \"dangereuse escalade\""
+    ]
   }
 ]
