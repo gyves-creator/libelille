@@ -562,5 +562,23 @@
     "titres_sources": [
       "Patinage artistique : ancienne chorégraphe de Brian Joubert, la légendaire Tatiana Tarasova est décédée"
     ]
+  },
+  {
+    "titre": "Le marché du diamant de synthèse reprend de l'ampleur",
+    "texte": "La production de diamants de synthèse a fortement progressé au cours de la dernière décennie, atteignant un niveau comparable à celui des diamants naturels. Ces pierres, utilisées en joaillerie ou comme semi-conducteurs, offrent de nouvelles perspectives.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-27T18:33:36+00:00",
+    "titres_sources": [
+      "Du bijou à l’intelligence artificielle, le marché du diamant de synthèse prend sa revanche"
+    ]
+  },
+  {
+    "titre": "Le fisc relance sa cellule de régularisation pour cryptoactifs",
+    "texte": "L'administration fiscale a réactivé sa cellule de régularisation pour les comptes suisses et les cryptoactifs non déclarés, afin de permettre aux contribuables concernés de se mettre en conformité. Ils pourront ainsi régler leur situation en versant des pénalités réduites.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-27T18:33:36+00:00",
+    "titres_sources": [
+      "Comptes en Suisse, cryptoactifs non déclarés… Pourquoi le fisc ressuscite sa cellule de régularisation"
+    ]
   }
 ]
