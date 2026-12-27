@@ -616,5 +616,24 @@
     "titres_sources": [
       "Top 14 : Montpellier prolonge son demi de mêlée Alexis Bernardet"
     ]
+  },
+  {
+    "titre": "Un missile russe Kh-101 abattu au centre de la Finlande",
+    "texte": "Une enquête technique a confirmé que le projectile intercepté le 23 décembre était un missile russe Kh‑101. Après trente‑cinq minutes de suivi par des F/A‑18 Hornet, il a été abattu au-dessus de Pyhäjärvi, les autorités cherchant encore sa destination et la charge d’explosifs.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T20:03:46+00:00",
+    "titres_sources": [
+      "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+      "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique"
+    ]
+  },
+  {
+    "titre": "Coût croissant des terrains de football menace les communes rurales",
+    "texte": "Les communes rurales voient leurs budgets gonfler face à l’entretien et aux normes imposées aux terrains de football. Nombre d’entre eux sont menacés de disparition, certains étant déjà en sursis.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-27T20:03:46+00:00",
+    "titres_sources": [
+      "Entretien, normes… Dans les villages, ces terrains de football en sursis ou voués à disparaître"
+    ]
   }
 ]
