@@ -1,0 +1,38 @@
+{
+  "slug": "teddy-riner-lance-sa-campagne-presidentielle-a-abymes-devant-plus-de-400-partici",
+  "titre": "Teddy Riner lance sa campagne présidentielle à Abymes devant plus de 400 participants",
+  "chapeau": "Le champion olympique de judo a animé son premier meeting de campagne en Guadeloupe, rassemblant une foule de plus de 400 personnes. Il a profité de l’occasion pour défendre sa candidature et rappeler son attachement à l’ensemble du territoire français.",
+  "corps": "## Un premier meeting dans l’île natale du candidat\nSamedi, le futur présidentiel a pris la parole à Bouliqui, dans la commune des Abymes, en Guadeloupe, devant un public estimé à plus de quatre cents personnes. L’événement, présenté comme le lancement officiel de sa campagne, a rassemblé des militants locaux ainsi que des habitants venus écouter le champion olympique de judo, qui se présente à l’élection présidentielle de 2027.\n\n## Les thèmes abordés et la réponse aux critiques\nDurant son allocution, le candidat a dénoncé les remarques qu’il estime hostiles à son égard, tout en affirmant que son propos sur un monde « méchant » devait être compris dans le cadre d’une vision réaliste des enjeux contemporains. Il a ensuite rappelé son ambition de faire d’une France qui « n’oublie aucun de ses territoires », insistant sur la nécessité d’une politique inclusive pour les régions d’outre‑mer. Aucun détail précis de programme n’a été présenté, la prise de parole restant centrée sur des repères symboliques et un appel à l’unité nationale.\n\n## Le contexte de la campagne\nTeddy Riner, ancien champion olympique de judo, a annoncé sa candidature à la présidence en 2025. Malgré une visibilité médiatique importante, les premiers sondages le placent en position défavorable, ce qui rend ce premier meeting crucial pour mesurer l’impact de son message auprès des électeurs. La tenue de cet événement en Guadeloupe, son île natale, souligne la volonté du candidat de consolider son soutien dans les territoires ultramarins, souvent perçus comme sous‑représentés dans le débat national.\n\n## Réactions locales\nLes participants présents ont salué la présence du candidat, soulignant son attachement à la région. Aucun porte‑parole officiel n’a communiqué de réaction supplémentaire après le meeting. Le déroulement de la campagne reste à suivre, notamment les prochains rendez‑vous programmés dans d’autres circonscriptions françaises.",
+  "mots_cles": [
+    "Teddy Riner",
+    "Guadeloupe",
+    "présidentielle 2027",
+    "meeting",
+    "campagne"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-27T15:03:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Teddy_Riner_in_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Roberto Castro/Brasil2016.gov.br",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_in_Rio_2016.jpg",
+    "legende": "Обладатель золотой медали в дзюдо свыше 100 кг Тэдди Ринер из Франции",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Teddy Riner in Rio 2016.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+      "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+      "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

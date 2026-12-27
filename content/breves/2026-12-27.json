@@ -398,5 +398,23 @@
     "titres_sources": [
       "Mercato : le PSG prêt à frapper fort cet hiver pour arracher Kenan Yildiz à la Juventus ?"
     ]
+  },
+  {
+    "titre": "Top 14, 13e journée : La Rochelle, UBB au multiplex du Boxing Day",
+    "texte": "Quatre rencontres sont programmées pour la 13e journée du Top 14 ce Boxing Day, dont le duel de La Rochelle, qui cherche à lever le doute, et celui de l'UBB, visiblement contrariée. Le multiplex sera diffusé en direct.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T15:03:43+00:00",
+    "titres_sources": [
+      "EN DIRECT - Top 14 : La Rochelle veut chasser les doutes, l’UBB vexée… Suivez le multiplex du Boxing Day"
+    ]
+  },
+  {
+    "titre": "Turquie, 5 à 6 travailleurs meurent par jour, ONG dénoncent l’impunité",
+    "texte": "Les autorités turques font face à un taux de mortalité au travail très élevé, avec cinq à six décès quotidiens selon les sources, tandis que les inspections restent jugées superficielles. Des associations de la société civile se mobilisent pour dénoncer l’impunité des dirigeants.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T15:03:43+00:00",
+    "titres_sources": [
+      "En Turquie, malgré un taux de mortalité au travail très élevé, « les inspections restent superficielles »"
+    ]
   }
 ]

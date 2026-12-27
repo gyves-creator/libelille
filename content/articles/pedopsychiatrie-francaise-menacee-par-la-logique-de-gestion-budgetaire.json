@@ -1,0 +1,33 @@
+{
+  "slug": "pedopsychiatrie-francaise-menacee-par-la-logique-de-gestion-budgetaire",
+  "titre": "Pédopsychiatrie française menacée par la logique de gestion budgétaire",
+  "chapeau": "Un collectif composé de professionnels de santé, de directeurs d’institutions, de responsables d’associations et de parents a publié une tribune dans Le Monde. Il dénonce que la recherche d’économies budgétaires transforme la pédopsychiatrie en une médecine purement gestionnaire, au détriment de la qualité des soins.",
+  "corps": "## Des économies qui pèsent sur la qualité des soins\n\nDans une tribune diffusée dans la presse nationale, le collectif souligne que les récentes mesures d’austérité imposées aux établissements de santé ont entraîné une réduction des moyens alloués aux services de pédopsychiatrie. Selon les auteurs, les coupes budgétaires se traduisent par une multiplication des protocoles de contrôle de dépenses, la limitation du nombre de consultations et la priorisation d’indicateurs de performance au détriment de l’accompagnement individualisé des jeunes patients. Cette orientation vers une gestion purement économique, jugée incompatible avec la spécificité du trouble mental chez l’enfant, aurait pour conséquence directe une dégradation de la prise en charge et un allongement des délais d’attente.\n\n## Un appel à reconsidérer le modèle de prise en charge\n\nLes signataires de la tribune insistent sur le caractère indispensable d’une approche clinique centrée sur le patient, qui nécessite des ressources humaines et matérielles suffisantes. Ils rappellent que la pédopsychiatrie, discipline médicale dédiée à la santé mentale des enfants et des adolescents, repose sur des interventions précoces, souvent multidisciplinaires, et sur un suivi à long terme. La réduction des budgets, selon eux, compromet la capacité des équipes à assurer ces exigences, notamment dans les zones où les services sont déjà sous-dotés. Le collectif invite les autorités sanitaires à réexaminer les critères de financement, à garantir des effectifs adaptés et à placer la qualité des soins au cœur des décisions budgétaires.\n\n## Contexte plus large du secteur de la santé mentale\n\nCette mise en garde s’inscrit dans un débat plus vaste sur le financement de la santé mentale en France, où les besoins ont augmenté ces dernières années, notamment en raison de la prise de conscience des troubles psychiques chez les jeunes. Les politiques publiques ont, à plusieurs reprises, annoncé des plans d’investissement, mais les effets concrets restent mitigés face aux contraintes budgétaires générales. Le collectif souligne que la pédopsychiatrie ne peut être traitée comme un simple poste de dépense, mais doit être reconnue comme une composante essentielle de la prévention et du bien‑être des futures générations.\n\nEn l’absence de mesures correctives, les auteurs craignent que la tendance à la « médecine gestionnaire » ne devienne la norme, entraînant une perte de confiance des familles et une aggravation des pathologies non traitées. Ils appellent donc à un dialogue ouvert entre les décideurs, les professionnels et les usagers afin d’établir un cadre de financement compatible avec les exigences cliniques de la pédopsychiatrie.",
+  "mots_cles": [
+    "pédopsychiatrie",
+    "santé mentale",
+    "budget",
+    "gestion",
+    "soins"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-27T15:03:37+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pediatric_polysomnogram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Robert Lawton",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pediatric_polysomnogram.jpg",
+    "legende": "A pediatric patient prepared for a polysomnogram by a respiratory therapist , St. Louis Children's Hospital , St. Louis, Missouri , 2006.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pediatric polysomnogram.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Pédopsychiatrie : « Nous assistons à la mise en place d’une médecine purement gestionnaire »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/27/pedopsychiatrie-nous-assistons-a-la-mise-en-place-d-une-medecine-purement-gestionnaire_6825886_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
