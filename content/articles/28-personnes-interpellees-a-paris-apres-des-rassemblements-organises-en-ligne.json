@@ -1,0 +1,33 @@
+{
+  "slug": "28-personnes-interpellees-a-paris-apres-des-rassemblements-organises-en-ligne",
+  "titre": "28 personnes interpellées à Paris après des rassemblements organisés en ligne",
+  "chapeau": "La police parisienne a procédé à 28 interpellations suite à des rassemblements déclenchés sur les réseaux sociaux. Aucun détail sur les lieux exacts ni sur les perturbations éventuelles n’a été communiqué.",
+  "corps": "## Interpellations suite à des mobilisations numériques\nDes forces de l’ordre ont arrêté 28 individus à Paris après que des réunions publiques, annoncées et coordonnées via des plateformes sociales, ont eu lieu dans la capitale. Le dispositif d’intervention a été déclenché dès que les autorités ont constaté la tenue de ces rassemblements, jugés susceptibles de troubler l’ordre public. Aucun nom de suspect, de victime ou de mineur n’a été rendu public, conformément aux règles de présomption d’innocence.\n\n## Cadre juridique et procédure\nEn France, la tenue d’un rassemblement nécessite, dans la plupart des cas, une déclaration préalable à la préfecture ou à la mairie. Lorsque les autorités estiment qu’un événement peut présenter un risque pour la sécurité, elles peuvent demander la dissolution du rassemblement et procéder à des interpellations. Les personnes arrêtées sont ensuite placées en garde à vue, où leurs droits sont garantis par la loi. Les motifs exacts de ces arrestations n’ont pas été précisés, mais ils relèvent généralement d’infractions telles que le trouble à l’ordre public ou la non‑déclaration d’une manifestation.\n\n## Impact sur la vie quotidienne des Parisiens\nAucun renseignement n’a été fourni concernant d’éventuelles fermetures de voies, des perturbations de transports en commun ou des consignes de sécurité spécifiques. Les habitants sont donc invités à rester attentifs aux éventuelles annonces locales et à suivre les indications des services de police en cas de proximité avec les zones concernées.\n\n## Conseils pratiques et contacts utiles\nLes personnes souhaitant obtenir des informations complémentaires peuvent se rapprocher du commissariat de police le plus proche ou consulter le site officiel de la préfecture de police de Paris. En cas d’urgence, le numéro de secours national (112) reste le canal à privilégier. Pour signaler tout comportement suspect lié à des rassemblements non autorisés, il est recommandé de contacter le numéro de la police municipale.\n\nCette opération illustre la vigilance des autorités face aux mobilisations organisées via internet, rappelant l’importance de respecter les procédures légales de déclaration des manifestations afin d’éviter toute sanction.",
+  "mots_cles": [
+    "interpellations",
+    "Paris",
+    "rassemblements",
+    "réseaux sociaux",
+    "ordre public"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-27T09:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Seine_River_on_a_cloudy_day._Paris.jpg/1280px-The_Seine_River_on_a_cloudy_day._Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ввласенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Seine_River_on_a_cloudy_day._Paris.jpg",
+    "legende": "The Seine River on a cloudy day - Pavillon de Flore, Passerelle Léopold-Sédar-Senghor, Pont Royal, Musée d'Orsay. Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The Seine River on a cloudy day. Paris.jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue.fr",
+      "titre": "Paris : 28 interpellations après des rassemblements organisés sur les réseaux sociaux",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ05Uam5pYXF1TjYta0Z5dmlqTGZBRkE5MjMzSFYyTFFieWxLUG02MDhLMFZCNnlSQjdxY1FjOFRCdFg0cEpyY0tKa3dMd0piNzBTVzhtcXdtdHZuRkZzZ0FlRzFpVE5WbDlFSVlLcnRlaFBsSDJfUlJfdVZpbTVDSW1iS25oWkNrSzJkVERUaUswLXhRcHY3d2QzU1NTRlRNd0FWRG5iR2NKa1JqSjd0bQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
