@@ -52,5 +52,23 @@
     "titres_sources": [
       "« Je suis noir et gay, mon identité est politique » : Noam Sinseau, l’humour tête haute"
     ]
+  },
+  {
+    "titre": "Le lycée du bâtiment de Felletin attire des centaines d’élèves",
+    "texte": "Le lycée des métiers du bâtiment de Felletin, en Creuse, accueille plusieurs centaines d’élèves, dynamisant l’économie et la vie culturelle de la petite ville. Ce succès suscite des projets collectifs et place la commune parmi les avant‑postes du secteur.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-27T06:33:53+00:00",
+    "titres_sources": [
+      "Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »"
+    ]
+  },
+  {
+    "titre": "Un drone présumé russe s’écrase en Pologne, selon le ministre",
+    "texte": "Un drone, probablement russe, s’est écrasé samedi soir dans un champ du sud‑est de la Pologne, selon le ministre de la Défense, Wladyslaw Kosiniak‑Kamysz. L’incident survient le lendemain de l’expiration de la trêve entre Moscou et Kiev, après la reprise des combats par la Russie.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T06:33:53+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne"
+    ]
   }
 ]
