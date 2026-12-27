@@ -379,5 +379,24 @@
     "titres_sources": [
       "Cambriolages : vigilance maximale pendant les fêtes"
     ]
+  },
+  {
+    "titre": "Émeutes d’extrême‑droite à Tel‑Aviv, plusieurs arrestations",
+    "texte": "Des centaines de manifestants d’extrême‑droite ont provoqué des affrontements samedi soir à Tel‑Aviv, lors d’un rassemblement de l’opposition menée par Benjamin Netanyahou contre le gouvernement de Gadi Eisenkot. Une centaine de personnes ont été arrêtées.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T14:33:37+00:00",
+    "titres_sources": [
+      "Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv",
+      "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot"
+    ]
+  },
+  {
+    "titre": "Le PSG envisagerait de recruter Kenan Yildiz à la Juventus",
+    "texte": "Selon des informations, le Paris Saint‑Germain serait prêt à intervenir cet hiver pour s’attacher Kenan Yildiz, ciblé à la Juventus. Ce recrutement viserait à compenser les absences de Khvicha Kvaratskhelia et de Désiré Doué.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T14:33:37+00:00",
+    "titres_sources": [
+      "Mercato : le PSG prêt à frapper fort cet hiver pour arracher Kenan Yildiz à la Juventus ?"
+    ]
   }
 ]
