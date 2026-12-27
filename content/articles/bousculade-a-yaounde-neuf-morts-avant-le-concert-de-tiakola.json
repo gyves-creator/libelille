@@ -1,0 +1,38 @@
+{
+  "slug": "bousculade-a-yaounde-neuf-morts-avant-le-concert-de-tiakola",
+  "titre": "Bousculade à Yaoundé : neuf morts avant le concert de Tiakola",
+  "chapeau": "Une foule agitée a entraîné la mort d'au moins neuf personnes avant le concert du rappeur français Tiakola à Yaoundé. Le ministre de l'Administration territoriale a confirmé les faits lors d'un point presse nocturne.",
+  "corps": "## Une soirée tragique à Yaoundé\nLe samedi précédent, les portes d'une salle de concert de la capitale camerounaise ont été le théâtre d'une violente bousculade. Les premiers secours ont été appelés sur place, mais le nombre de victimes mortelles s'est élevé à neuf, selon les autorités. Les circonstances exactes restent à préciser, mais le mouvement de foule s'est produit à l'entrée du spectacle prévu pour le rappeur français Tiakola, déjà connu pour ses performances énergiques.\n\n## Réactions officielles\nLe ministre de l'Administration territoriale du Cameroun a tenu un point presse en pleine nuit, où il a évoqué « des bousculades à l'entrée » et qualifié l'incident d'« événements tristes ». Aucun autre détail n'a été fourni, et les autorités n'ont pas indiqué de mesures immédiates de sécurité ou d'enquête en cours.\n\n## Contexte du concert\nCe concert faisait suite à une précédente représentation à Abidjan, qui avait été interrompue une semaine plus tôt. Tiakola, artiste issu de la scène rap française, attire régulièrement de grandes foules, ce qui nécessite une organisation logistique importante. Les incidents de ce type rappellent les défis permanents liés à la gestion des accès et à la prévention des attroupements excessifs lors d'événements publics.\n\n## Enjeux de sécurité publique\nLes autorités camerounaises sont régulièrement confrontées à la nécessité de renforcer les dispositifs de contrôle d'accès et de coordination entre les forces de l'ordre, les organisateurs et les services de santé. Cette tragédie souligne l'importance d'une planification rigoureuse pour éviter la survenue de mouvements de foule incontrôlés, notamment dans des contextes où l'engouement du public est élevé.\n\nLes investigations se poursuivent pour déterminer les responsabilités et les éventuelles défaillances dans la gestion de l'événement. En attendant les conclusions officielles, la communauté locale et les fans du rappeur sont en deuil, tandis que les organisateurs sont appelés à revoir leurs protocoles de sécurité pour les prochains concerts.",
+  "mots_cles": [
+    "Tiakola",
+    "Yaoundé",
+    "bousculade",
+    "concert",
+    "Cameroun"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-27T10:03:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cath%C3%A9drale_notre_dame_de_victoire_de_Yaound%C3%A9_01.JPG/1280px-Cath%C3%A9drale_notre_dame_de_victoire_de_Yaound%C3%A9_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Z. NGNOGUE",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_notre_dame_de_victoire_de_Yaound%C3%A9_01.JPG",
+    "legende": "This is a photo of a monument in Cameroon identified by the ID",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cathédrale notre dame de victoire de Yaoundé 01.JPG"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Au moins neuf morts au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+      "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

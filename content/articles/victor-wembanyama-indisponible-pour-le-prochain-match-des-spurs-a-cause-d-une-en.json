@@ -1,0 +1,38 @@
+{
+  "slug": "victor-wembanyama-indisponible-pour-le-prochain-match-des-spurs-a-cause-d-une-en",
+  "titre": "Victor Wembanyama indisponible pour le prochain match des Spurs à cause d’une entorse à la cheville",
+  "chapeau": "Le pivot français des San Antonio Spurs a été blessé lors du match de Noël contre les New York Knicks. Une entorse de la cheville le place en incertitude pour la rencontre prévue contre Atlanta dimanche.",
+  "corps": "## Une blessure survenue lors du \"match de Noël\"\nLors du traditionnel affrontement de Noël entre les San Antonio Spurs et les New York Knicks, le joueur français a reçu plusieurs fautes qui ont conduit à une chute. Cette dernière a provoqué une entorse de la cheville, diagnostic confirmé par le staff médical du club. L’incident s’est produit en plein deuxième quart‑temps, alors que le pivot était impliqué dans une action de jeu sous le panier.\n\n## Conséquences pour le calendrier des Spurs\nLa franchise a communiqué que l’état de santé de Victor Wembanyama reste à l’étude. En raison de la nature de la blessure, les médecins n’ont pas encore déterminé la durée exacte de son indisponibilité. Le prochain défi des Spurs, prévu contre les Atlanta Hawks ce dimanche, se joue donc sans certitude quant à la présence du pivot. L’entraîneur a indiqué que la décision finale sera prise après une évaluation médicale approfondie dans les prochaines heures.\n\n## Impact sur l’équipe et le championnat\nVictor Wembanyama, considéré comme l’un des jeunes talents les plus prometteurs de la NBA, occupe un rôle central dans le dispositif offensif et défensif des Spurs. Son absence, même partielle, pourrait affecter la stratégie de jeu de l’équipe, notamment en ce qui concerne la protection du cercle et la création d’options de tir à mi‑distance. Les coéquipiers devront donc ajuster leurs rotations et compter davantage sur les joueurs déjà présents dans le banc.\n\n## Perspectives de récupération\nUne entorse de la cheville, selon les protocoles habituels en NBA, nécessite généralement une période de repos suivie de séances de rééducation. La durée de récupération varie en fonction de la gravité de la lésion et du suivi médical. Les Spurs restent prudents et privilégient une remise en condition progressive afin d’éviter tout risque de rechute. Les supporters sont invités à suivre les annonces officielles du club pour connaître l’évolution de la situation.\n\nEn attendant, le reste du groupe se prépare à affronter Atlanta, avec l’objectif de maintenir la compétitivité de l’équipe malgré l’éventuelle absence de son joueur phare.",
+  "mots_cles": [
+    "Victor Wembanyama",
+    "San Antonio Spurs",
+    "entorse cheville",
+    "NBA",
+    "match de Noël"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-27T10:03:50+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Daiei Onoguchi",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg",
+    "legende": "Victor Wembanyama at 2025 NBA Cup at T-Mobile Arena in Las Vegas, Nevada",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "NBA : victime de plusieurs fautes face à New York, Victor Wembanyama souffre d’une entorse de la cheville",
+      "url": "https://www.lefigaro.fr/sports/basket/nba/nba-victime-de-plusieurs-fautes-face-a-new-york-victor-wembanyama-souffre-d-une-entorse-d-une-cheville-20261227"
+    },
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Les Spurs annoncent que Victor Wembanyama souffre d'une entorse de la cheville",
+      "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-annoncent-que-victor-wembanyama-souffre-d-une-entorse-de-la-cheville_8345861.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

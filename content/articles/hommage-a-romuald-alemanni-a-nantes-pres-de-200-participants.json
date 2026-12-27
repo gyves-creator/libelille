@@ -1,0 +1,33 @@
+{
+  "slug": "hommage-a-romuald-alemanni-a-nantes-pres-de-200-participants",
+  "titre": "Hommage à Romuald Alemanni à Nantes, près de 200 participants",
+  "chapeau": "Une foule d'environ deux cents personnes s'est rassemblée dans les rues de Nantes pour rendre hommage à Romuald Alemanni, victime d'une mort violente. L'événement, organisé spontanément, a mobilisé les habitants du quartier autour d'un moment de recueillement.",
+  "corps": "## Un rassemblement populaire dans les rues de la ville\n\nVers le début de la soirée du 27 décembre, une quinzaine de mètres carrés d'espace public à Nantes a été occupée par une foule nombreuse, estimée à près de deux cents personnes. Les participants, munis de drapeaux, de fleurs et de messages écrits, se sont regroupés pour honorer la mémoire de Romuald Alemanni, décédé dans la rue quelques jours auparavant. Le ton était sobre, les discours brefs, et l'atmosphère empreinte de solidarité envers la famille et les proches de la victime.\n\n## Réactions et contexte local\n\nL'ampleur de la manifestation témoigne de la sensibilité du tissu social nantais face aux actes de violence. Aucun détail supplémentaire sur les circonstances de la mort de Romuald Alemanni n'a été communiqué lors de l'hommage, les autorités locales n'ayant pas encore rendu publiques les conclusions de leurs investigations. Cette retenue laisse place à une attente collective quant aux suites judiciaires et aux mesures de prévention que la municipalité pourrait envisager.\n\n## Conséquences pratiques pour les riverains\n\nLe rassemblement n'a entraîné aucune interruption majeure des services de transport ou de la circulation, les forces de l'ordre assurant une présence discrète afin de garantir la sécurité des participants. Les habitants souhaitant obtenir davantage d'informations ou signaler d'éventuels témoins sont invités à contacter le poste de police le plus proche ou à composer le numéro d’urgence national (17). Le site internet de la mairie de Nantes propose également une rubrique d'actualités locales où seront publiées les éventuelles mises à jour relatives à cette affaire.\n\nDans l'attente de nouvelles précisions, la communauté de Nantes continue de se mobiliser autour du souvenir de Romuald Alemanni, rappelant ainsi l'importance du lien social face aux drames urbains.",
+  "mots_cles": [
+    "Nantes",
+    "hommage",
+    "Romuald Alemanni",
+    "rassemblement",
+    "violence"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-27T10:03:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ch%C3%A2teau_des_ducs_de_Bretagne_%28Nantes%29_12.jpg/1280px-Ch%C3%A2teau_des_ducs_de_Bretagne_%28Nantes%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_ducs_de_Bretagne_(Nantes)_12.jpg",
+    "legende": "Château des ducs de Bretagne (Nantes)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Château des ducs de Bretagne (Nantes) 12.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "VIDEO. Près de 200 personnes se sont réunies pour rendre hommage à Romuald Alemanni, tué dans la rue à Nantes",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQelo4aEVsci1mOEhuT09nOEROUUdpQThzbWxobjk3RkQ5QWZpMUwyVTJnXzZ4akZ4bWFwU1VjV0RVbWJJSmlpendfM3VyMzZZc3BhLW9wQXpIOW5Dank0bENOWTF6Wi1vSS1HS2ZLTXNRczhxWTRpM2JyTFZFb25lOWd6amViSjZjQlI3R0c5S0VHdFhhWXoyVGhBUW5Vc2ptVHY5XzhaU3JSaFVFQzVSLXpiRkVpeW5jakpIV3VlelYwM242UG10R3lISm9yczh6b3U5SW5hNW1BRlR2V2d4X2pOWGRjaEY2ZEczd1VpcHZyTFZDbi1VMEFQd053dDdicjZYOTRiWl9DamJsd2ktTG5VQ2dXYll5QVZlM3Zn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
