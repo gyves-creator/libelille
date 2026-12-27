@@ -106,5 +106,23 @@
     "titres_sources": [
       "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique"
     ]
+  },
+  {
+    "titre": "Les réseaux sociaux replongent dans les thèmes de 2016",
+    "texte": "Les réseaux sociaux ont mis en avant le retour des sujets qui avaient marqué 2016. Les internautes ont exprimé le désir de faire un bond vers le passé.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-27T08:03:58+00:00",
+    "titres_sources": [
+      "Les sujets qui ont marqué l'année sur les réseaux sociaux : Le retour de 2016"
+    ]
+  },
+  {
+    "titre": "Évacuation d’un secteur de l’est du Liban ordonnée par l’armée israélienne",
+    "texte": "L'armée israélienne aurait ordonné l'évacuation d'un secteur de l'est du Liban, première mesure de ce type depuis septembre. Cette décision survient après l'annonce de la mort de Bilal Abou Issa, haut responsable du mouvement pro-iranien.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T08:03:58+00:00",
+    "titres_sources": [
+      "L'armée israélienne ordonne l'évacuation d'un secteur de l'est du Liban"
+    ]
   }
 ]

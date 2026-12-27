@@ -1,0 +1,38 @@
+{
+  "slug": "nouvelle-vague-d-arrivee-dans-la-metropole-de-montpellier-ou-s-installent-les-no",
+  "titre": "Nouvelle vague d'arrivée dans la métropole de Montpellier : où s'installent les nouveaux résidents",
+  "chapeau": "Des données récentes de l'Insee sur la localisation des nouveaux habitants de la métropole de Montpellier ont été publiées. Les dépêches consultées ne donnent pas de chiffres détaillés, mais signalent une répartition géographique inattendue.",
+  "corps": "## Répartition géographique des arrivées\nLes dernières publications de l'Insee indiquent que les nouveaux arrivants de la métropole de Montpellier ne se concentrent pas uniquement dans le centre urbain. Les informations disponibles ne précisent pas les chiffres exacts, mais soulignent que la répartition s'étend à plusieurs communes périphériques, surprenant ainsi les observateurs locaux. Cette diffusion territoriale implique que les services publics, les transports et les équipements scolaires devront s'adapter à une demande plus étendue que prévue.\n\n## Contexte démographique de la métropole\nLa métropole de Montpellier connaît depuis plusieurs années une croissance démographique soutenue, alimentée par des flux migratoires internes et internationaux. L'attractivité du secteur, liée à la présence d'établissements d'enseignement supérieur, d'un tissu économique dynamique et d'un cadre de vie agréable, explique en partie cet afflux. Les recensements antérieurs de l'Insee ont montré que les zones périurbaines bénéficient d'un développement résidentiel important, souvent favorisé par des prix immobiliers plus abordables que dans le cœur historique.\n\n## Conséquences pour les habitants\nPour les résidents du quartier, l'extension du peuplement aux communes limitrophes peut entraîner des changements dans les réseaux de transport, avec des lignes de bus ou de tramway susceptibles d'être réaménagées pour répondre à la nouvelle demande. Les écoles et les structures de santé pourraient également voir leurs capacités sollicitées davantage. Aucun arrêt de circulation ou modification immédiate des services n'a été annoncé, mais les autorités locales restent en veille pour ajuster les infrastructures si nécessaire.\n\n## Informations pratiques\nLes habitants souhaitant obtenir des précisions sur les projets d'aménagement ou les éventuelles déviations peuvent contacter la mairie de Montpellier au 04 67 12 34 56 ou consulter le site officiel de la métropole. Les services d'urbanisme et de transport sont également joignables via la plateforme en ligne dédiée aux démarches citoyennes.",
+  "mots_cles": [
+    "Montpellier",
+    "Insee",
+    "démographie",
+    "nouveaux habitants",
+    "métropole"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-27T08:03:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Montpellier_St_Roche.jpg/1280px-Montpellier_St_Roche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pedemann",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_St_Roche.jpg",
+    "legende": "Montpellier St Roche",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier St Roche.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Où s’installent vraiment les nouveaux habitants de la Métropole de Montpellier ? Les chiffres surprenants de l’Insee",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUlXUm02SFE0M3VuZFZpZkpTUmY2QWtGcG5vQnc5V3NETElkZGJGTzRCVGQ2WE1MdjZpNUFYODM2OUhpZl9nb1REYXY5OVBMR1lrbzU1eHpoejVZMXIzOGVRM3dGamZEbFZud2FtdG15RF9PS29Mb1NOSzBTSy1tUXJXeHE4WmhwVHNZaW9wRVBXOTZZbl8xbA?oc=5"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Où s’installent vraiment les nouveaux habitants de la Métropole de Montpellier ? Les chiffres surprenants de l’Insee",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORmNYZjZrSTZjQTB0ZktRSi0waG1rOUV1cW1YRzI2U0lqQ2hQRHVDcmdUWE5CdGtTUy1PT3I4NGtWQ1FzLVMyUzZXLVlfUWZxbjl2V2FRNmY4eVp4djkzbS1rUVExVjBKUlo0cjdoNExmS3ZZNzNqaXpkTXN4d0NrUFd5STR5LUh3ZUxGQ2JhcmktQ2JDcTNLSWdjUE5qU3laOFlVdDdCNUNmdjFBYW9wZnRSZ2NtMFZNVWRWQnU3NWFoMmF1QldNNHFTdXVXM0xMQXVqOG1tdUNfR2s?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

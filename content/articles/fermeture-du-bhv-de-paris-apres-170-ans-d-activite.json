@@ -1,0 +1,38 @@
+{
+  "slug": "fermeture-du-bhv-de-paris-apres-170-ans-d-activite",
+  "titre": "Fermeture du BHV de Paris après 170 ans d'activité",
+  "chapeau": "Le grand magasin BHV ferme définitivement ses portes ce dimanche soir, mettant fin à une présence de 170 ans dans le centre de Paris. La fermeture implique la fin des ventes en magasin et des services associés pour les habitants du quartier.",
+  "corps": "## Une icône parisienne qui s'éteint\nLe Bazar de l'Hôtel de Ville, implanté depuis plus d'un siècle et demi sur la rue de Rivoli, annonce la cessation de son activité commerciale. Le magasin, connu pour son offre diversifiée allant de la mode à la maison, cessera d'accueillir le public à partir du soir du dimanche 27 décembre 2026. Cette décision met un terme à une histoire qui a débuté en 1856, faisant du BHV l'un des établissements les plus anciens de la capitale.\n\n## Conséquences pour les riverains et les visiteurs\nLa fermeture du BHV implique la disparition d'un point de vente majeur du centre parisien. Les clients devront donc se tourner vers d'autres commerces du quartier pour leurs achats habituels. Les employés du magasin sont également concernés, bien que les modalités de leurs reclassements ne soient pas détaillées dans les informations disponibles. Aucun plan de réaffectation du bâtiment n'a été communiqué à ce jour, laissant la communauté dans l'attente d'éventuelles annonces futures.\n\n## Informations pratiques pour les usagers\nJusqu'à la clôture officielle, le magasin restera ouvert selon ses horaires habituels, permettant aux clients de finaliser leurs achats et de récupérer d'éventuelles commandes en cours. Aucun détail supplémentaire n'a été fourni concernant les modalités de retour ou de remboursement. Les personnes souhaitant obtenir davantage d'informations sont invitées à consulter le site internet du BHV ou à contacter le service client du magasin.\n\n## Un repère historique qui laisse place à l'incertitude\nLe BHV a longtemps occupé une place centrale dans le paysage commercial parisien, tant pour les Parisiens que pour les touristes. Sa disparition marque la fin d'une ère, mais les raisons précises de cette fermeture n'ont pas été précisées dans les communiqués officiels. Les autorités locales n'ont pas indiqué de mesures spécifiques pour compenser la perte de ce commerce dans le quartier.\n\nEn attendant les prochains développements, les habitants du 1ᵉʳ arrondissement sont encouragés à suivre les annonces officielles concernant le futur du bâtiment et les éventuelles alternatives de shopping qui pourraient être proposées.",
+  "mots_cles": [
+    "BHV",
+    "fermeture",
+    "Paris",
+    "commerce",
+    "centre-ville"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-27T08:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Eug%C3%A8ne_Og%C3%A9_-_Bazar_de_l%27H%C3%B4tel_de_ville_%28btv1b90130060_f1%29.jpg/1280px-Eug%C3%A8ne_Og%C3%A9_-_Bazar_de_l%27H%C3%B4tel_de_ville_%28btv1b90130060_f1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eugène Alcide Ogé (1861-1936) - (Upload DePlusJean ) .",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Og%C3%A9_-_Bazar_de_l%27H%C3%B4tel_de_ville_(btv1b90130060_f1).jpg",
+    "legende": "E. Ogé, affiche : Bazar de l'Hôtel de ville , Paris, étrennes jouets , 1899, imprimerie Pichot, 54 rue de Clichy , Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eugène Ogé - Bazar de l'Hôtel de ville (btv1b90130060 f1).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Liberté",
+      "titre": "France. Paris: le grand magasin BHV ferme après 170 ans d'existence",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUVDSGxJWTdnNkxnSUdXVGxPR01rbjhDNjJvUnljaEJDdHN0Qzlha3F3N1V2YW50TUQ1NW9yUHc0WWdnZG5aT3VvNzJxQWVweTVQQlRhVWJDT19oYmVMbDlnV1EtSnNfc094em9BdHBCc3hNa0tOcExlLTAxQ1VDZ3VvQkE1R3BFMkNTZHZnSEdHMkRGdDRKWVRwQ2NEUms4?oc=5"
+    },
+    {
+      "media": "BFM",
+      "titre": "Paris: le BHV ferme ses portes ce dimanche soir après 170 ans d'existence",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHdVN2d2Wko2aXJLWk5BSnV4OUNMWG4tSW5GSk9GajFEemZXRHN4SVRLa05QbTg1anMtQWtReTNXS0VBcnpfTnMtbFhpSWFHVndma0dyT3RFb1NTa1ByMFo4TFoxTjNmZVIybEhlemRGaDRmYl8tYnU2ejZoUG1ld2ZKUl93c2ZkTGEyVTd3YkFZa3FXM2NuZTM2SmNfUmdDMmlfckF2blM4UVJiZUNoNWozMFBqVFZSRzhJcnJtU1B1VmdGcTdjdg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
