@@ -42,6 +42,8 @@ breves:
   fenetre_heures: 4
 
 ia:
+  persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
+    Style d'un grand quotidien national de référence : écriture soignée et élégante, phrases construites mais toujours claires, vocabulaire riche sans pédanterie. Chapeau dense qui pose l'essentiel dès la première phrase. Ton posé, distancié et rigoureux ; mise en perspective par des faits établis (chiffres, contexte, chronologie) plutôt que par des adjectifs. Aucune familiarité, aucun effet d'annonce.
   fournisseurs:   # essayés dans l'ordre : Groq 120b, puis Gemini (payant), puis Groq qwen et 20b
     - nom: groq
       url: "https://api.groq.com/openai/v1/chat/completions"

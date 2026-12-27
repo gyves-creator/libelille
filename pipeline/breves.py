@@ -43,7 +43,7 @@ def _ia(evenements, cfg, journal):
         lignes.append(f"=== Événement {i} ===")
         for d in ev["depeches"][:5]:
             lignes.append(f"- {redaction.masquer_medias(d['titre'])}. {redaction.masquer_medias(d['resume'][:300])}")
-    messages = [{"role": "system", "content": CONSIGNES}, {"role": "user", "content": "\n".join(lignes)}]
+    messages = [{"role": "system", "content": redaction.avec_persona(CONSIGNES, cfg)}, {"role": "user", "content": "\n".join(lignes)}]
     if os.environ.get("LEFIL_SIMULATION") == "1":
         return [{"id": i, "titre": ev["titre"][:70], "texte": "Brève de démonstration."}
                 for i, ev in enumerate(evenements, 1)]
