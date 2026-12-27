@@ -544,5 +544,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche"
     ]
+  },
+  {
+    "titre": "Accident de manège : une fillette de 6 ans décédée à La Grande-Motte",
+    "texte": "Une fillette de 6 ans serait décédée dans un accident de manège à La Grande-Motte, dans l’Hérault, après être tombée d’une nacelle vers midi, selon une source de la gendarmerie. L’incident, survenu alors qu’elle était accompagnée de ses grands‑parents, déclenche une enquête de la gendarmerie.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-27T18:16:11+00:00",
+    "titres_sources": [
+      "Une fillette de 6 ans est morte dans un accident de manège dans l’Hérault"
+    ]
+  },
+  {
+    "titre": "Décès de Tatiana Tarasova, figure emblématique du patinage artistique",
+    "texte": "La légendaire chorégraphe de patinage artistique Tatiana Tarasova serait décédée à 79 ans des suites d’une grave maladie, a indiqué la fédération russe. Sa disparition marque la perte d’une figure majeure du patinage, reconnue internationalement.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T18:16:11+00:00",
+    "titres_sources": [
+      "Patinage artistique : ancienne chorégraphe de Brian Joubert, la légendaire Tatiana Tarasova est décédée"
+    ]
   }
 ]
