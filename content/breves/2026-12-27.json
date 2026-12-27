@@ -526,5 +526,23 @@
     "titres_sources": [
       "Face aux menaces de Vladimir Poutine sur Kaliningrad, les Européens refusent l’escalade"
     ]
+  },
+  {
+    "titre": "Macron n'aurait pas tenu sa promesse contre le déterminisme social",
+    "texte": "Élu en 2017 avec la promesse de mettre fin à l'« assignation à résidence », le président aurait depuis concentré ses efforts sur les urgences sociales, sans parvenir à freiner le creusement des inégalités, selon une analyse de son mandat.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-27T18:03:41+00:00",
+    "titres_sources": [
+      "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social"
+    ]
+  },
+  {
+    "titre": "Kiev affirme avoir abattu 127 drones russes sur 161 lancés",
+    "texte": "Kiev a déclaré avoir abattu 127 des 161 drones russes lancés dimanche, l'armée de l'air ukrainienne précisant que les frappes se poursuivaient. De son côté, la Russie a indiqué avoir intercepté 16 drones ukrainiens le même jour.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T18:03:41+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche"
+    ]
   }
 ]
