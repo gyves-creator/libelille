@@ -88,5 +88,23 @@
     "titres_sources": [
       "Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter"
     ]
+  },
+  {
+    "titre": "Au moins neuf morts lors d’une bousculade avant le concert de Tiakola",
+    "texte": "Au moins neuf personnes ont perdu la vie lors d’une bousculade à l’entrée du concert du rappeur Tiakola au Cameroun, selon le ministre de l’Administration territoriale. Le responsable a qualifié les faits de tragiques.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T07:34:22+00:00",
+    "titres_sources": [
+      "Au moins neuf morts au Cameroun dans une bousculade avant un concert du rappeur Tiakola"
+    ]
+  },
+  {
+    "titre": "Editorial de Watt Else critique le prix des voitures électriques",
+    "texte": "Dans son éditorial du 24 décembre 2026, la newsletter Watt Else a souligné que l’on accepte de payer 15 000 € pour une thermique du siècle dernier, mais que le même tarif pour une électrique neuve est jugé excessif. Le texte invite à relever l’incohérence.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-27T07:34:22+00:00",
+    "titres_sources": [
+      "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique"
+    ]
   }
 ]

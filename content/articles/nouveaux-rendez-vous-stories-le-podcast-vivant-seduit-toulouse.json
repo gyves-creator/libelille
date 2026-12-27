@@ -1,0 +1,38 @@
+{
+  "slug": "nouveaux-rendez-vous-stories-le-podcast-vivant-seduit-toulouse",
+  "titre": "Nouveaux rendez‑vous \"Stories\" : le podcast vivant séduit Toulouse",
+  "chapeau": "Deux jeunes Toulousains ont créé \"Stories\", une soirée hebdomadaire où les récits de podcasts sont joués en direct. La première édition a affiché complet en moins d’une heure, montrant un engouement local notable.",
+  "corps": "## Un concept inédit de narration live\n\"Stories\" propose de transformer les histoires habituellement diffusées sur les plateformes de podcasts en performances réelles, avec des invités parfois insolites. L’idée, portée par Noa et Noam, deux jeunes résidents de la ville, consiste à réunir un public autour d’une scène où des récits de crimes, d’espionnage ou de braquages sont racontés en direct, mêlant théâtre, improvisation et interaction. Ce format, présenté comme un « podcast dans la vraie vie », vise à offrir une expérience immersive différente de l’écoute traditionnelle.\n\n## Une première soirée très attendue\nLe lancement de \"Stories\" a eu lieu à Toulouse, sans précision du lieu exact, et a rapidement atteint le plein tarif. Les billets ont été écoulés en moins d’une heure, ce qui témoigne d’un intérêt fort de la part du public local pour ce type d’événement culturel. Aucun incident n’a été signalé, et l’organisation a indiqué que la soirée s’est déroulée conformément au programme prévu.\n\n## Organisation et perspectives\nL’événement est prévu chaque semaine, selon les informations communiquées par les créateurs. Les participants sont invités à se tenir informés des dates et des modalités d’inscription via les canaux de communication mis à disposition par Noa et Noam. Aucun détail n’a été fourni concernant les tarifs, les conditions d’accès ou les mesures de sécurité, les organisateurs rappelant que les informations pratiques seront actualisées sur leur site officiel ou leurs réseaux sociaux. Les habitants de Toulouse souhaitant assister aux prochaines soirées sont donc encouragés à consulter régulièrement ces sources pour connaître les horaires, les lieux exacts et les éventuelles consignes de déplacement.\n\n## Conseils pratiques pour les habitants\nEn l’absence de précisions sur les transports ou les déviations, il est recommandé aux futurs participants de vérifier les itinéraires de transport en commun ou de privilégier le stationnement à proximité du lieu indiqué dans les annonces officielles. En cas de besoin d’informations complémentaires, les organisateurs suggèrent de contacter le service d’assistance indiqué sur la plateforme de réservation ou de consulter la page dédiée à l’événement.",
+  "mots_cles": [
+    "Toulouse",
+    "Stories",
+    "podcast vivant",
+    "soirée culturelle",
+    "Noa Noam"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-27T07:33:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Toulouse_capitole_R.jpg/1280px-Toulouse_capitole_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Velvet",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse_capitole_R.jpg",
+    "legende": "Le Capitole de Toulouse.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse capitole R.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "\"La première soirée était complète en moins d'une heure\" : crimes, espionnage, braquage… c'est quoi ce nouveau concept de soirées \"podcast dans la vraie vie\" à Toulouse avec des invités insolites ?",
+      "url": "https://www.ladepeche.fr/2026/12/27/la-premiere-soiree-etait-complete-en-moins-dune-heure-crimes-espionnage-braquage-cest-quoi-ce-nouveau-concept-de-soirees-podcast-dans-la-vraie-vie-a-13678420.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "\"La première soirée était complète en moins d'une heure\" : crimes, espionnage, braquage… c'est quoi ce nouveau concept de soirées \"podcast dans la vraie vie\" à Toulouse avec des invités insolites",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSVgwMUg2WDhnNTBPMkszbE4zQlhBam1WN2U0Qk9oMHhFX3ByWkd6cFVIMjRIWHFZeEJnTEV6QkI1ZF9fLWExM2dWUU5OaXVvQmpDRTBNSE1WRWJmdWRDbmF5dnRWWVVsTTNiekZ1ZWV3V1RVS1luZ2NSSFI1cVphQmhLdE9fVllFMXQyQjFDXzFJcU8yUDZqTEkxcnlEdkV1Yng0emFidGFmbVRENC1fazJSa2RHNDZXeGRfcGc5WkgtSmJIWkExT3NfUFZvNjVJNmFsbW9LVHJMdGtqdHlBeTdsOS00SU5LbUxuRkVzRzJ3ZzI5a1Z1U19ydkt2ZFFOR19nUUI4MXNrOWhHaksxdFVWRkRVX1lGcTNaMXdwUF9kNjg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

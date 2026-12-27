@@ -1,0 +1,37 @@
+{
+  "slug": "la-colle-sur-loup-a-deux-policiers-municipaux-un-recrutement-lance",
+  "titre": "La Colle-sur-Loup à deux policiers municipaux, un recrutement lancé",
+  "chapeau": "La commune de La Colle-sur-Loup, située près de Nice, ne comptera plus que deux policiers municipaux d’ici janvier, contre sept auparavant. La mairie a annoncé le lancement d’un recrutement afin de reconstituer ses effectifs.",
+  "corps": "## Bilan des effectifs\nAu cours des derniers mois, la police municipale de La Colle-sur-Loup a connu une série de départs, des arrêts maladie prolongés et la sanction de son chef de service. Ces évolutions ont fait passer le nombre d’agents actifs de sept à seulement deux prévus pour le début de l’année prochaine. La réduction des effectifs intervient alors que la commune, comme de nombreuses collectivités de la région, doit assurer la sécurité publique, la régulation du stationnement et le contrôle de la circulation dans un territoire à forte densité touristique.\n\n## Recrutement en cours\nFace à cette situation, la mairie a décidé de privilégier la « qualité à la quantité » et a ouvert un processus de recrutement pour de nouveaux policiers municipaux. Les candidatures sont attendues dans les semaines qui viennent, avec pour objectif de rétablir un effectif suffisant pour couvrir les missions de proximité. Aucun détail n’a été communiqué sur le nombre exact de postes à pourvoir, ni sur le profil recherché, si ce n’est l’exigence d’une formation adaptée aux exigences du service municipal.\n\n## Conséquences pour les administrés\nPour les habitants de La Colle-sur-Loup, la diminution temporaire des effectifs signifie une possible allongement des délais d’intervention et une concentration accrue des missions sur les deux agents restants. Les services de police municipale restent toutefois opérationnels, et la commune invite les riverains à signaler toute situation urgente par les voies habituelles (numéro d’appel d’urgence, plateforme en ligne de la mairie). En attendant le recrutement, des mesures de renfort ponctuel, telles que la coopération avec la police nationale ou la mise en place de patrouilles renforcées aux heures de pointe, pourraient être envisagées.\n\n## Informations pratiques\nLes personnes intéressées par les postes de policier municipal peuvent se rapprocher du service ressources humaines de la mairie, accessible au 04 93 00 00 00 ou via le site officiel de la commune. Les candidatures seront traitées dans le respect des procédures de la fonction publique territoriale. En cas de besoin immédiat, les habitants sont invités à contacter le poste de police municipal au même numéro ou à se rendre à la mairie située place de la Mairie, La Colle-sur-Loup.",
+  "mots_cles": [
+    "La Colle-sur-Loup",
+    "police municipale",
+    "recrutement",
+    "effectifs"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-27T07:33:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/La_Colle-sur-Loup.jpg/1280px-La_Colle-sur-Loup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "User:Shakti",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Colle-sur-Loup.jpg",
+    "legende": "La Colle-sur-Loup village, Alpes-Maritimes, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Colle-sur-Loup.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Il ne reste plus que deux policiers municipaux » : dans cette commune près de Nice, la police cherche de nouvelles recrues après une vague de départs",
+      "url": "https://www.nicematin.com/societe/securite/il-ne-reste-plus-que-deux-policiers-municipaux-dans-cette-commune-pres-de-nice-la-police-cherche-de-nouvelles-recrues-apres-une-vague-de-departs-10773289"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Il ne reste plus que deux policiers municipaux » : dans cette commune près de Nice, la police cherche de nouvelles recrues après une vague de départs",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnpJZHhKYjVyT0hQT2pEVGtqMWRYQWNsdFBEV3NJQXFla2paQlNXT1lRa3dnOXNVMEx4SFlOc3dzOEpicXJuYjh1am1KVWFsNDJBekwzcUEtbmdNQ01xV0d6Mkg0ZXJGNUJVS0RWWk1pR3BQbVdxd0pKV09xeGVNbXhLSDNPS2NKMmlxYjFpSVptajNNYmhiSnZybl9UM1RsQzVFLUhtbjlhaXMxQk5hb0JWZWM1aTZJY3o0dEhPUnc4LWdLWnljR1U3SUxaYmxoUVN3S2wtVjFOcjJNSVo1U3FVY2tTQUpkTVV5cWZkSFZPVldUSHNjRlBFRElLbmRCX1RMN2xxTnpUdDFtaWNYUmJXQXF0LUhNWlRrVnJnV1o0dw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

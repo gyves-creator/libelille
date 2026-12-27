@@ -1,0 +1,38 @@
+{
+  "slug": "strasbourg-le-college-caroline-aigle-lance-un-projet-anti-masculinisme",
+  "titre": "Strasbourg : le collège Caroline‑Aigle lance un projet anti‑masculinisme",
+  "chapeau": "Le collège Caroline‑Aigle de Strasbourg a présenté un nouveau dispositif destiné à outiller les élèves contre les discours masculinistes diffusés sur les réseaux sociaux. Le projet, élaboré avec la Ville, le CIDFF et des financements européens, débute à la rentrée 2027.",
+  "corps": "## Un partenariat local et européen\nLe collège public Caroline‑Aigle, situé dans le quartier de la Meinau, a annoncé le 27 décembre 2026 la mise en place d’un programme éducatif visant à sensibiliser les jeunes aux dérives du masculinisme en ligne. Cette initiative s’appuie sur une coopération entre la municipalité de Strasbourg, le Centre d'information sur les droits des femmes et des familles (CIDFF) et des fonds provenant de programmes européens dédiés à la promotion de l’égalité entre les sexes. Aucun détail chiffré n’a été communiqué sur le montant des subventions, mais les partenaires ont souligné l’importance d’une approche collective pour répondre à une problématique jugée « croissante » sur les plateformes numériques.\n\n## Objectifs et moyens du projet\nLe dispositif prévoit la mise à disposition d’outils pédagogiques et d’ateliers interactifs destinés aux élèves du secondaire. L’objectif déclaré est de leur fournir les compétences nécessaires pour identifier, analyser et contrer les messages à caractère masculiniste, souvent véhiculés sous forme de blagues, de stéréotypes ou de revendications de domination. Le CIDFF, acteur reconnu dans la lutte pour les droits des femmes, intervient en tant que conseiller méthodologique, apportant son expertise sur les questions de genre et de communication digitale.\n\nPar ailleurs, la Ville de Strasbourg assure le suivi logistique et la diffusion du projet au sein du réseau éducatif local, tandis que les fonds européens permettent d’acquérir du matériel numérique et de financer la formation des enseignants. Le programme s’inscrit dans une dynamique plus large de prévention et d’éducation aux médias, déjà engagée dans plusieurs établissements de la région Grand‑Est.\n\n## Impact attendu pour les habitants\nPour les familles et les habitants du quartier, le projet se traduit par une offre supplémentaire d’activités éducatives au sein du collège, sans perturbation des services scolaires habituels. Aucun changement d’emploi du temps ou de transport n’est annoncé. Les parents souhaitant obtenir davantage d’informations peuvent se rendre sur le site officiel de la Ville de Strasbourg ou contacter le service vie scolaire du collège Caroline‑Aigle. Une adresse électronique dédiée aux questions relatives au projet a également été mise à disposition, facilitant ainsi les échanges entre les parents, les enseignants et les partenaires du dispositif.\n\nEn résumé, cette initiative collective vise à renforcer la résilience des jeunes face aux discours sexistes en ligne, en s’appuyant sur des ressources locales et européennes pour promouvoir un environnement numérique plus respectueux et égalitaire.",
+  "mots_cles": [
+    "Strasbourg",
+    "collège Caroline‑Aigle",
+    "masculinisme",
+    "égalité",
+    "éducation aux médias"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-27T07:34:17+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Strasbourg_cath%C3%A9drale_t%C3%AAte_d%27un_griffon.jpg/1280px-Strasbourg_cath%C3%A9drale_t%C3%AAte_d%27un_griffon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Palauenc05",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_cath%C3%A9drale_t%C3%AAte_d%27un_griffon.jpg",
+    "legende": "Head of a griffin , bronze sculpture at the western facade of Strasbourg Cathedral , France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg cathédrale tête d'un griffon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. À Strasbourg, le collège Caroline-Aigle s'engage pour contrer les discours masculinistes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2lSd3RGQU03OGgyRHB2dS1fb3VUMlBlSEc1VVpMYTFfNV8wdnA1WVBhRnphaDQ3TkJTckNvT2hNUFFXM1VPeERlUzl2MTVkU25yeTcyNEVoWmRhU0lleXFIX2F6TFdJQmNfUE9sS3VtU3dZSkU3YWVEVGF4dkVWTVdoak1ILTl4WnFKOEtmV2s0b3BPMF9LRTJmZUlHSWhNZ2h6eHM3c1dPdmUzVmVQclBMX29DMkxvZ21PVUhlM2VZLVE?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. À Strasbourg, le collège Caroline-Aigle s'engage pour contrer les discours masculinistes",
+      "url": "https://www.dna.fr/education/2026/12/27/a-strasbourg-le-college-caroline-aigle-engage-pour-contrer-les-discours-masculinistes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
