@@ -508,5 +508,23 @@
     "titres_sources": [
       "Premier League : pour éviter la colère des supporters, Manchester United arrive à Old Trafford quatre heures avant le coup d’envoi"
     ]
+  },
+  {
+    "titre": "Pau termine premier du Top 14, champion d’automne honorifique",
+    "texte": "Après une victoire 30‑26 contre Clermont, la Section paloise clôt la phase aller en première position. Ce résultat lui confère le titre honorifique de champion d’automne.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T17:33:50+00:00",
+    "titres_sources": [
+      "Top 14 : «On est très fiers du chemin parcouru», Pau savoure sa première place"
+    ]
+  },
+  {
+    "titre": "Poutine annonce des renforts à Kaliningrad, l’Europe refuse l’escalade",
+    "texte": "Le président russe Vladimir Poutine aurait déclaré vouloir protéger l’enclave de Kaliningrad en y envoyant des renforts militaires. Les responsables européens ont indiqué qu’ils ne souhaitaient pas intensifier les tensions.",
+    "rubrique": "international",
+    "publie_le": "2026-12-27T17:33:50+00:00",
+    "titres_sources": [
+      "Face aux menaces de Vladimir Poutine sur Kaliningrad, les Européens refusent l’escalade"
+    ]
   }
 ]
