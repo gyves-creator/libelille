@@ -1,0 +1,33 @@
+{
+  "slug": "l-assemblee-de-corse-prepare-le-remplacement-de-sa-derniere-stenotypiste-par-une",
+  "titre": "L'Assemblée de Corse prépare le remplacement de sa dernière sténotypiste par une IA",
+  "chapeau": "Depuis la fin des années 1980, une équipe de sténotypistes consigne intégralement les débats de l’institution corse. La dernière d’entre elles, détentrice d’un archivage complet des séances, devrait être remplacée dans trois ans par un logiciel d’intelligence artificielle.",
+  "corps": "## Un métier en fin de cycle\n\nDepuis plus de trois décennies, les sténotypistes de l’Assemblée de Corse, installée à Ajaccio, assurent la transcription fidèle de chaque prise de parole au sein de la collectivité. Leur travail, basé sur la saisie rapide au clavier de symboles spéciaux, a permis de constituer un corpus complet des débats politiques de l’île, depuis la fin des années 1980. Cette continuité a offert aux chercheurs, aux journalistes et aux administrateurs un accès direct aux discours officiels, facilitant la transparence et la mémoire institutionnelle.\n\n## Le passage à l’intelligence artificielle\n\nLes autorités de l’Assemblée ont annoncé qu’une solution logicielle d’intelligence artificielle sera mise en place d’ici trois ans pour assurer la transcription des séances. Le projet vise à automatiser la capture des débats, à réduire les coûts de personnel et à garantir une disponibilité immédiate des textes sous forme numérique. La dernière sténotypiste encore en poste, qui a archivé l’ensemble des débats depuis les années 1980, sera ainsi la première à voir son rôle remplacé par la technologie.\n\n## Enjeux et perspectives\n\nLe recours à l’IA soulève plusieurs questions. D’une part, la précision des transcriptions automatisées doit être comparable à celle obtenue par les spécialistes humains, notamment pour les termes techniques, les noms propres et les tournures dialectales propres à la Corse. D’autre part, la transition implique la conservation et la numérisation des archives existantes, afin d’assurer la continuité historique. Aucun chiffre précis n’a été communiqué concernant le budget du projet ni les critères de performance attendus.\n\n## Réactions et continuité du service public\n\nAucun représentant des sténotypistes n’a été cité dans les informations disponibles, et aucune opposition formelle n’a été signalée. La mise en œuvre du système d’IA s’inscrit dans une tendance plus large d’automatisation des services publics, où les technologies numériques sont déployées pour optimiser les processus administratifs. La continuité de l’accès aux débats parlementaires reste assurée, avec la promesse d’une diffusion plus rapide des textes grâce à la capacité de traitement en temps réel de l’intelligence artificielle.\n\nEn résumé, la dernière sténotypiste de l’Assemblée de Corse, gardienne d’un patrimoine discursif de plusieurs décennies, verra son poste remplacé par un logiciel d’IA dans les trois prochaines années, marquant la fin d’une pratique traditionnelle au profit d’une solution technologique.",
+  "mots_cles": [
+    "Assemblée de Corse",
+    "sténotypiste",
+    "intelligence artificielle",
+    "transcription",
+    "archives"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-27T05:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Journ%C3%A9e_du_livre_politique_%284554331762%29.jpg/1280px-Journ%C3%A9e_du_livre_politique_%284554331762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fondapol - Fondation pour l'innovation politique",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_du_livre_politique_(4554331762).jpg",
+    "legende": "IMG_4789",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Journée du livre politique (4554331762).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
