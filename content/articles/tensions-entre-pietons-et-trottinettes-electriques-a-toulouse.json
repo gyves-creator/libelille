@@ -1,0 +1,43 @@
+{
+  "slug": "tensions-entre-pietons-et-trottinettes-electriques-a-toulouse",
+  "titre": "Tensions entre piétons et trottinettes électriques à Toulouse",
+  "chapeau": "L’usage croissant des trottinettes électriques dans la ville de Toulouse suscite de plus en plus de plaintes de la part des piétons. L’association 2 pieds 2 roues alerte sur la lenteur des mesures d’aménagement de l’espace public.",
+  "corps": "## Une cohabitation difficile\nDepuis plusieurs mois, les rues de Toulouse voient se multiplier les déplacements en trottinette électrique. Les usagers apprécient la rapidité de ce mode de transport, mais les piétons dénoncent des vitesses excessives et la présence d’engins circulant sur les trottoirs. Cette situation crée des tensions dans les zones piétonnes, notamment dans les quartiers très fréquentés où les déplacements à pied sont fréquents.\n\n## L’avertissement de l’association 2 pieds 2 roues\nClaire De Besses, administratrice de l’association 2 pieds 2 roues, a déclaré que « Le partage de l’espace évolue trop lentement ». Selon elle, le nombre d’accidents impliquant des trottinettes électriques augmente, ce qui rend la cohabitation encore plus délicate. L’association réclame une adaptation plus rapide des aménagements urbains, notamment la création de voies dédiées et le renforcement du contrôle de la vitesse.\n\n## Conséquences pour les habitants\nLes piétons, confrontés à des usagers de trottinettes parfois trop rapides, sont invités à rester vigilants, surtout aux intersections et sur les trottoirs où la réglementation impose une vitesse maximale de 20 km/h. Les autorités locales n’ont pas encore annoncé de nouvelles mesures concrètes, mais la pression exercée par les usagers et les associations pourrait conduire à des ajustements du réseau cyclable ou à une meilleure signalisation.\n\n## Vers une meilleure organisation de l’espace public\nDans le cadre plus large de la mobilité douce, les villes françaises encouragent le recours aux trottinettes électriques, tout en rappelant les règles de circulation : interdiction de rouler sur les trottoirs à plus de 20 km/h et obligation de respecter les piétons. À Toulouse, les débats en cours portent sur la mise en place de pistes séparées ou de zones de vitesse réduite afin de limiter les conflits. En attendant, les habitants peuvent se tenir informés des éventuelles déviations ou consignes via le site de la mairie ou le numéro du service d’information citoyenne.",
+  "mots_cles": [
+    "trottinette électrique",
+    "Toulouse",
+    "piétons",
+    "association",
+    "sécurité"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-27T07:03:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toulouse_-_Matabi_Hotel_-_20240402_%281%29.jpg/1280px-Toulouse_-_Matabi_Hotel_-_20240402_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Olybrius",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Matabi_Hotel_-_20240402_(1).jpg",
+    "legende": "Toulouse (Haute-Garonne, France) - Cour du Matabi Hotel , 13 boulevard de Bonrepos.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse - Matabi Hotel - 20240402 (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Trottinettes électriques à Toulouse : habitants vivent au rythme de la cohabitation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1h3TDFXbjJXMVpnaUpfWVRwanN4UmNDckJzOURvbjZ4SzAyMTVnSHoxbWp0d0dJVHE0NXhqNGlQNnFla29HX3NyQWIzUHo5Vl82cjJwbXBIQkZLNE1jT0NoUXJEX3dqU19Eelo4dFVYT251R3BhbFdVWjExMU1GVDF5RThjU180bGpaTU5qMWxXUjJ1bExUVWs5WQ?oc=5"
+    },
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "Trottinettes électriques à Toulouse : \"Certains vont beaucoup trop vite\", comment la cohabitation met les piétons à rude épreuve",
+      "url": "https://www.ladepeche.fr/2026/12/27/trottinettes-electriques-a-toulouse-certains-vont-beaucoup-trop-vite-comment-la-cohabitation-met-les-pietons-a-rude-epreuve-13718844.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Trottinettes électriques à Toulouse : \"Certains vont beaucoup trop vite\", comment la cohabitation met les piétons à rude épreuve",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQkFpX241MWtVMGxBNzlWam1KeUMybXpnMWxzVlJHTi1QOVVqUVBVWDVGWlBHWW8xbGZIaEk2ZlFqMEVmU292Rlk0YmkzZFFadU0yU0JUWW8teXJsU0M3V19HR0I3VzB4OE1PbUNTWElNQTB5djI3dlgyQ0JHUk43Z2hYSUtKdDRpRllZSDdLYzNoQlFsVXdtOFZia0JzOVFPN0tadkgyU01YSzBBak1GWExRTjY0cjh1Y011NnBPVVRCaElTR1p2MGF4V3Bub3hFOFhqMGxJOFEyTWlYR3JERTdQUmgzM0cyVGVmZ0EyVXVyVHIzNVNxNmdvLXNFejVIREE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

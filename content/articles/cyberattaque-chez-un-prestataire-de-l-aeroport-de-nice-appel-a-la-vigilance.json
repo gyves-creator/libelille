@@ -1,0 +1,32 @@
+{
+  "slug": "cyberattaque-chez-un-prestataire-de-l-aeroport-de-nice-appel-a-la-vigilance",
+  "titre": "Cyberattaque chez un prestataire de l'aéroport de Nice : appel à la vigilance",
+  "chapeau": "Une cyberattaque a visé un prestataire de services de l'aéroport Nice Côte d'Azur, entraînant un appel à la vigilance pour les voyageurs. Les autorités de l'aéroport recommandent de vérifier les informations de vol via les canaux officiels et de signaler tout comportement suspect.",
+  "corps": "## Une intrusion informatique affecte un sous-traitant de l'aéroport\nUne intrusion informatique a récemment touché un prestataire chargé de services pour l'aéroport Nice Côte d'Azur. Aucun détail n’a été communiqué sur la nature exacte de l’incident ni sur les données potentiellement compromises. L’opération a conduit la direction de l’aéroport à diffuser un message d’avertissement aux usagers, les invitant à rester attentifs aux communications officielles.\n\n## Le contexte des menaces numériques dans le secteur aérien\nLes aéroports, en raison de la multiplicité de leurs systèmes (billetterie, gestion des bagages, contrôle d’accès), constituent des cibles fréquentes pour les cybercriminels. Les attaques peuvent viser la disponibilité des services ou la confidentialité des informations. Dans ce type de situation, les autorités privilégient la prévention en informant le public et en renforçant la surveillance des réseaux internes.\n\n## Mesures prises et consignes aux voyageurs\nFace à cet incident, les services de l’aéroport ont activé leurs protocoles de sécurité informatique et ont renforcé le suivi des flux de données. Les voyageurs sont invités à consulter les informations de vol sur le site officiel de l’aéroport ou via les applications mobiles reconnues, à éviter de répondre à des messages non sollicités et à signaler toute anomalie constatée aux agents présents sur place. Les contrôles de sécurité et les opérations de décollage et d’atterrissage restent assurés, aucune interruption de service n’a été annoncée.\n\n## Informations pratiques pour les usagers\nEn cas de doute ou de besoin d’assistance, les passagers peuvent contacter le centre d’information de l’aéroport au numéro dédié, disponible sur le site officiel. Les mises à jour relatives aux éventuels retards ou modifications d’itinéraires seront diffusées en temps réel sur les panneaux d’affichage et les canaux numériques de l’aéroport. Il est recommandé de prévoir un temps supplémentaire pour les formalités habituelles afin de compenser d’éventuels ralentissements liés à la vigilance accrue du personnel.",
+  "mots_cles": [
+    "cyberattaque",
+    "aéroport Nice",
+    "vigilance voyageurs",
+    "sécurité informatique"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-27T07:04:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Magasins_%C3%A0_l%27a%C3%A9roport_de_Nice_C%C3%B4te_d%27Azur.jpg/1280px-Magasins_%C3%A0_l%27a%C3%A9roport_de_Nice_C%C3%B4te_d%27Azur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anthony Baratier",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magasins_%C3%A0_l%27a%C3%A9roport_de_Nice_C%C3%B4te_d%27Azur.jpg",
+    "legende": "Magasins dans le terminal 2 de l'aéroport de Nice Côte d'Azur, un mois avant le premier confinement lié à la pandémie de Covid-19 en France. En arrière-plan, la ville de Nice.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Magasins à l'aéroport de Nice Côte d'Azur.jpg"
+  },
+  "sources": [
+    {
+      "media": "www.nicemag.fr",
+      "titre": "Aéroport de Nice : après une cyberattaque chez un prestataire, les clients appelés à la vigilance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnZDYXhkNjNiMmlkY2VCY1R5bGlsazNQWUVyWC1Xa21GbmVXcFpQSTJ5bzFRQUNLaWhmY2ZkNy1jZll2eWY2Z2szRVFEVlBVLWphU3prLWtUTV9wQXJ6SlZjY0hKX1RhQXl2bzlGQlV0Qk1mTDlWVzZYR1FMelVOWHYwSVB6dVI5THpiNEtlVXBWN19IN1ZZYTZLSEdDRFA5UUN3NUNBdXQ3dw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

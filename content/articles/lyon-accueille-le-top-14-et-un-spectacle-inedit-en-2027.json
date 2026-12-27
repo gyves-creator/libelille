@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-accueille-le-top-14-et-un-spectacle-inedit-en-2027",
+  "titre": "Lyon accueille le Top 14 et un spectacle inédit en 2027",
+  "chapeau": "Le club de rugby de Lyon affrontera Perpignan dans le cadre du Top 14 le 27 décembre 2026. Un spectacle intitulé « Le Con‑Voyeur » sera également programmé à Lyon pour 2027, avec des billets déjà en vente.",
+  "corps": "## Un affrontement sportif à ne pas manquer\nLe Top 14, championnat phare du rugby français, prévoit un duel entre les équipes de Perpignan et de Lyon le 27 décembre 2026. Le match, qui sera diffusé en direct, constitue l’une des rencontres majeures de la saison 2026‑2027. Les supporters lyonnais pourront suivre la rencontre depuis les lieux habituels où évolue le club, le stade de Gerland, qui accueille régulièrement les matchs de la ville.\n\n## Un événement culturel prévu pour l’an prochain\nParallèlement au calendrier sportif, la programmation culturelle de Lyon s’enrichit d’un nouveau spectacle intitulé « Le Con‑Voyeur ». Annoncé pour l’année 2027, ce spectacle a déjà fait l’objet d’une mise en vente de billets. Aucun détail supplémentaire n’a été communiqué sur le contenu artistique ou le lieu exact, mais la mise à disposition des billets indique que les organisateurs souhaitent attirer un public large.\n\n## Implications pour les habitants\nPour les résidents du quartier où se tiendra le match, aucune information précise n’a été fournie concernant d’éventuelles perturbations de la circulation ou des transports en commun. Il est conseillé de consulter les sites officiels de la ville ou de la préfecture en cas de modifications d’itinéraires. De même, les amateurs de spectacles souhaitant assister à « Le Con‑Voyeur » sont invités à vérifier les modalités d’achat et les éventuelles consignes de sécurité auprès du point de vente indiqué.\n\n## Informations pratiques\nLes billets pour le match de rugby ainsi que pour le spectacle sont accessibles via les plateformes de billetterie habituelles. En cas de besoin d’informations complémentaires, les habitants peuvent contacter le service d’accueil du stade de Gerland ou se rendre sur le site internet de la mairie de Lyon, où seront publiées les mises à jour relatives aux événements à venir.",
+  "mots_cles": [
+    "Top 14",
+    "Lyon",
+    "rugby",
+    "spectacle",
+    "billets"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-27T07:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Lyon_OU_-_Racing_Metro_2015.jpg/1280px-Lyon_OU_-_Racing_Metro_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vanbasten 23",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_OU_-_Racing_Metro_2015.jpg",
+    "legende": "Lyon OU - Racing Metro 2015",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon OU - Racing Metro 2015.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Équipe",
+      "titre": "Perpignan - Lyon, Top 14 2026-2027, match en direct le 27-12-2026",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ01lSFdZR1pxdUNyY1h1bXhGR1JyOW5wN2M1cU5pZHdIbnByTUwwSzBxUkFDajlzODRfaG1CRmZGSHpkSm4wTThfRnJlR2k4clJYSkpfQ3ZBbVo1RE50ZEo2Ql9xQ3U5bUUzNi1oMHpTdXVQcFZwam1WYWtFbjNqMjF1aVg1NTNzazU4SQ?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Le Con-voyeur à Lyon 2027 | Spectacle du Con-Voyeur : billets",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUVlY1ZfbnBveXNUZU9JSVVXdDNFQjhKbzNQZ2pUQzQ2Y2dQd0pldDJndXpFaW5XaDR0WDY4MGZBTkNKbjMwNFJXS2hPZkM0Z09EX1RTc1dfbUNfZ05uQ2k4enozak03YUJZTlhQbHRHN3RCbXppeWZXX1hBSnBsZ3lsdy14Rlljc2JyNFVsbFZwVE5fY0xHNU5TaksxQWUt?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

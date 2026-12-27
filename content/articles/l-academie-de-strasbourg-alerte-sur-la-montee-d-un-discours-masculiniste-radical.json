@@ -1,0 +1,38 @@
+{
+  "slug": "l-academie-de-strasbourg-alerte-sur-la-montee-d-un-discours-masculiniste-radical",
+  "titre": "L’académie de Strasbourg alerte sur la montée d’un discours masculiniste radical",
+  "chapeau": "L’académie de Strasbourg signale une augmentation des propos masculins hostiles aux femmes, notamment parmi certains jeunes. Les autorités éducatives appellent à une vigilance accrue et envisagent des actions de prévention.",
+  "corps": "## Une préoccupation officielle au sein de l’académie\nLe service de l’Éducation nationale de Strasbourg a exprimé son inquiétude face à ce qu’il qualifie d’« expression radicale qui monte » dans le domaine du masculinisme. Cette prise de parole officielle, publiée le 27 décembre 2026, met en avant le caractère potentiellement haineux de certains discours qui utilisent la misogynie comme étendard. L’accent est mis sur la fascination que ces idées peuvent susciter chez des jeunes, ce qui justifie une attention particulière de la part des responsables éducatifs.\n\n## Le contexte et les enjeux pour les établissements scolaires\nDans les établissements relevant de l’académie, les enseignants et les équipes pédagogiques sont invités à rester vigilants quant à la propagation de ces messages. Aucun incident précis n’est décrit, mais le constat d’une tendance à la radicalisation incite les services à renforcer la surveillance des contenus partagés dans les espaces numériques et à sensibiliser les élèves aux valeurs républicaines. L’objectif affiché est de prévenir toute forme de harcèlement ou de discrimination basée sur le genre.\n\n## Mesures envisagées et accompagnement\nL’académie indique qu’elle travaille à la mise en place de dispositifs d’accompagnement, sans préciser de programmes concrets. Il est suggéré que des actions de formation pour le personnel éducatif et des ateliers de sensibilisation pour les jeunes pourraient être déployés. Les autorités précisent que les initiatives seront coordonnées avec les services de protection de l’enfance et les associations locales spécialisées dans la lutte contre les discriminations.\n\n## Quels recours pour les familles et les élèves ?\nLes parents et les élèves sont invités à signaler tout comportement ou propos jugés inappropriés aux équipes éducatives. En cas de doute, il est recommandé de contacter le service de la vie scolaire de l’établissement concerné ou de se rendre sur le site internet de l’académie, où des informations détaillées et des coordonnées de contact sont disponibles. Aucun changement immédiat dans l’organisation scolaire n’est annoncé, mais la vigilance demeure de mise.\n\nEn résumé, l’académie de Strasbourg alerte la communauté éducative sur une montée des discours masculinistes hostiles aux femmes, surtout parmi les jeunes. Les services éducatifs envisagent des actions de prévention et appellent à la coopération de tous les acteurs locaux pour contrer cette évolution.",
+  "mots_cles": [
+    "masculinisme",
+    "académie de Strasbourg",
+    "discours haineux",
+    "jeunes",
+    "prévention"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-27T07:04:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Strasbourg_Cathedral_016_9736.jpg/1280px-Strasbourg_Cathedral_016_9736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ludvig14",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_016_9736.jpg",
+    "legende": "Gothic stained glass window of the Strasbourg Cathedral, Strasbourg, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg Cathedral 016 9736.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Alsace",
+      "titre": "Masculinisme : l’académie de Strasbourg inquiète d’une « expression radicale qui monte »",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWZ4R3lidkFaS2p2akN2OWMzY1pqSElybU02Y1RGejN3LU9lS2w2eFJIZzRrY3JzQmktbWMtdU56NzVpaEQ2OHlPVDdWTm83cE9qbUMzdFcteFdyV1c1VTlBeVZ4eXQ3dVhTVVdWQ1h1bW5RN0lfXzI0dlg5blRrdHB3d0owUmhrOHdyaTN1M2RzYnR3Z2FtLXFqZkp0VnFCV0VPdUVtWEVxUlNCNTEwTWhGSG9ITGhmeFBrSGxabnYtQQ?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. Masculinisme : l’académie de Strasbourg inquiète d’une « expression radicale qui monte »",
+      "url": "https://www.dna.fr/societe/2026/12/27/masculinisme-l-academie-de-strasbourg-inquiete-d-une-expression-radicale-qui-monte"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

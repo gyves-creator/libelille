@@ -1,0 +1,38 @@
+{
+  "slug": "marche-contre-le-racisme-de-marseille-a-trappes-prevue-ce-dimanche",
+  "titre": "Marche contre le racisme de Marseille à Trappes prévue ce dimanche",
+  "chapeau": "Une marche contre le racisme partira de Marseille ce dimanche pour se terminer ce soir à Trappes. L'événement, prévu pour le 27 décembre 2026, mobilise des participants le long du trajet entre les deux villes.",
+  "corps": "## Itinéraire et déroulement prévu\nLe cortège anti‑racisme débutera dans la ville de Marseille et poursuivra sa progression vers Trappes, où il devrait se conclure en soirée. Les organisateurs ont indiqué que le passage se ferait le dimanche 27 décembre, sans préciser d’horaire exact ni les points d’arrêt intermédiaires. Aucun détail n’a été communiqué concernant d’éventuelles perturbations de la circulation ou des transports en commun.\n\n## Contexte et objectifs de la manifestation\nCette marche s’inscrit dans le cadre d’une série d’actions citoyennes menées à l’échelle nationale pour dénoncer le racisme et promouvoir la tolérance. De nombreuses villes organisent chaque année des défilés, des rassemblements ou des campagnes de sensibilisation afin de rappeler les valeurs républicaines d’égalité et de fraternité. Le déplacement de Marseille à Trappes reflète la volonté d’étendre le message au-delà des frontières locales, en impliquant des communautés situées le long du trajet.\n\n## Réactions et informations pratiques\nLes autorités locales ont été informées de la tenue de la marche et sont susceptibles de coordonner les mesures de sécurité nécessaires. Les habitants sont invités à rester attentifs aux consignes éventuelles diffusées par la mairie ou la police, notamment en cas de modifications temporaires de la voirie. Pour obtenir des renseignements actualisés sur d’éventuels détours ou restrictions, il est recommandé de consulter les sites internet officiels de la mairie de Marseille et de la mairie de Trappes, ou de contacter les services de la préfecture.\n\nCette initiative, qui se déroulera ce dimanche, constitue une occasion pour les résidents de Marseille, de Trappes et des communes traversées de participer à un débat public sur le racisme, tout en rappelant l’importance de la cohésion sociale dans le quotidien des territoires.",
+  "mots_cles": [
+    "marche anti‑racisme",
+    "Marseille",
+    "Trappes",
+    "manifestation",
+    "solidarité"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-27T07:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Rue_consolat_marseille-photo_Bertrand_SOUBEYRAND.jpg/1280px-Rue_consolat_marseille-photo_Bertrand_SOUBEYRAND.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bertrand SOUBEYRAND",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_consolat_marseille-photo_Bertrand_SOUBEYRAND.jpg",
+    "legende": "Sunset over Rue Consolat in Marseille , France, on 03/12/2016 (unedited photo)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue consolat marseille-photo Bertrand SOUBEYRAND.jpg"
+  },
+  "sources": [
+    {
+      "media": "RMC",
+      "titre": "La marche contre le racisme partie de Marseille s'achève ce soir à Trappes",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYlNQZERUM1F6Q2tsZGc4RVVpTlM4NmxyYWpBc1M0SkVkdjZrcVYwWkVQOWhZNEVKLVBiUXlhczhyLWFocTFVSzFoWE9yR2g2ZFIxX0RsZTl4M1ctNzI4dVd0T2NkZWc2U050QmxPRjNEQ2EwbVhpRkF6Qlg4dC1vQWpvUktITVNwS0J3VWtFUTNrR1diOFY1S2dmM25uTHN6V19teDlHWEg2ZXVCUFBOd0JkQ3VDZzF1SmNUOWJ3dmd6VGRpMENRZ082UkRDTnVwRDJnQVNDY1poR0txS2U1YXVLdzYwd1RJZWNwVUdrNlVMd2M?oc=5"
+    },
+    {
+      "media": "Mediaterranee",
+      "titre": "De Marseille à Trappes, la marche contre le racisme arrive ce dimanche",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXdhcjlSWHNmOUF1UE1ITVU2RlhoeXNlSHlsdzFWRGdUcmF0WGktQ3pXeS1UaWVUcDdNMkk3X2tsTkFORnpCOHBMamtYYzFVOFJZc3FpaGRaTFRwdG1HcmZzZFg2V2lvUHQzQXFsaXFjczZqQmpkR0p6MUxYdjVFenpIVHRxZWlPU3F2RVk3NHh2R1lITWE5OWRGbVpNdFpCR1ptWEJxQUQ2LUtvLU40?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

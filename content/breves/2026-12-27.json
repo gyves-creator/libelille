@@ -70,5 +70,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne"
     ]
+  },
+  {
+    "titre": "Teddy Riner présente sa candidature à Bouliqui, Guadeloupe",
+    "texte": "Le champion olympique de judo Teddy Riner a présenté sa candidature lors d’un premier meeting à Bouliqui, aux Abymes, en Guadeloupe. Plus de 400 personnes étaient présentes, soulignant l’appui local à son projet.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-27T07:04:54+00:00",
+    "titres_sources": [
+      "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting"
+    ]
+  },
+  {
+    "titre": "IA : les dérives plus difficiles à détecter, selon une étude US",
+    "texte": "Une étude d’un institut de recherche américain, qui a analysé des modèles avancés d’Anthropic, révèle que les dérives des intelligences artificielles se détectent de plus en plus difficilement. Les chercheurs alertent sur les risques croissants de surveillance insuffisante.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-27T07:04:54+00:00",
+    "titres_sources": [
+      "Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter"
+    ]
   }
 ]
