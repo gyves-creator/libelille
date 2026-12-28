@@ -1,0 +1,33 @@
+{
+  "slug": "byd-lance-la-conduite-assistee-en-ville-gratuite-a-vie-pour-3-millions-de-vehicu",
+  "titre": "BYD lance la conduite assistée en ville gratuite à vie pour 3 millions de véhicules en Chine",
+  "chapeau": "Depuis le 27 décembre 2026, le constructeur chinois BYD déploie, par mise à jour à distance, une fonction d’aide à la conduite en milieu urbain sur près de trois millions de voitures. Cette assistance restera gratuite à vie, alors que le Full Self‑Driving de Tesla n’est plus proposé qu’en abonnement.",
+  "corps": "## Une mise à jour à distance pour étendre l’assistance\n\nÀ compter du 27 décembre 2026, BYD a commencé à activer, via une mise à jour logicielle effectuée à distance, une fonction d’aide à la conduite spécialement conçue pour les environnements urbains. Cette évolution logicielle concerne approximativement trois millions de véhicules déjà en circulation en Chine. L’entreprise précise que l’accès à cette technologie restera gratuit pendant toute la durée de vie du véhicule, sans frais supplémentaires ni abonnement.\n\n## Le contraste avec le modèle de Tesla\n\nDans le même secteur, le fabricant américain Tesla a récemment modifié son offre de conduite autonome. Le service Full Self‑Driving, autrefois vendu à l’achat, n’est désormais disponible que sous forme d’abonnement mensuel. Cette évolution de politique tarifaire contraste avec la gratuité à vie annoncée par BYD, soulignant des stratégies commerciales divergentes entre les deux géants de l’électromobilité.\n\n## Contexte technologique et implications\n\nL’assistance à la conduite en ville repose généralement sur la combinaison de capteurs, de caméras et d’algorithmes d’intelligence artificielle capables de détecter les obstacles, de gérer les intersections et de maintenir la trajectoire du véhicule. La diffusion de ces capacités par le biais de mises à jour over‑the‑air (OTA) permet aux constructeurs d’enrichir les fonctions des voitures déjà vendues, sans nécessiter d’intervention physique.\n\nL’annonce de BYD intervient à un moment où la concurrence s’intensifie autour des services d’autonomie partielle. En offrant la fonctionnalité gratuitement, le constructeur mise sur la fidélisation de sa clientèle et sur l’augmentation de la valeur perçue de ses modèles. Pour les usagers, la gratuité à vie représente une réduction potentielle des coûts d’utilisation, tandis que le modèle d’abonnement de Tesla implique une dépense récurrente.\n\n## Perspectives pour le marché chinois\n\nLe marché chinois, premier au monde en volume de ventes de véhicules électriques, voit croître la demande de solutions d’assistance avancées. L’initiative de BYD pourrait inciter d’autres acteurs à réexaminer leurs stratégies tarifaires, notamment en matière de services logiciels. Toutefois, aucune donnée supplémentaire n’a été fournie sur la portée exacte des fonctions offertes ni sur les conditions techniques de leur activation.",
+  "mots_cles": [
+    "BYD",
+    "conduite assistée",
+    "mise à jour OTA",
+    "Tesla",
+    "abonnement"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-28T16:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/BYD_Zhengzhou_All-Terrain_Circuit_entrance.png/1280px-BYD_Zhengzhou_All-Terrain_Circuit_entrance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "iMoD Official",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BYD_Zhengzhou_All-Terrain_Circuit_entrance.png",
+    "legende": "BYD Zhengzhou All-Terrain Circuit entrance",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:BYD Zhengzhou All-Terrain Circuit entrance.png"
+  },
+  "sources": [
+    {
+      "media": "Numerama",
+      "titre": "BYD offre la conduite assistée en ville gratuite à vie sur 3 millions de voitures",
+      "url": "https://www.numerama.com/vroom/2408901-byd-offre-la-conduite-assistee-en-ville-gratuite-a-vie-sur-3-millions-de-voitures.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
