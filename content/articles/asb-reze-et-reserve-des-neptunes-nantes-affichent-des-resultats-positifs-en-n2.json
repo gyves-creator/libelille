@@ -1,0 +1,38 @@
+{
+  "slug": "asb-reze-et-reserve-des-neptunes-nantes-affichent-des-resultats-positifs-en-n2",
+  "titre": "ASB Rezé et réserve des Neptunes Nantes affichent des résultats positifs en N2",
+  "chapeau": "Les clubs de volley-ball d'ASB Rezé et de la réserve des Neptunes Nantes ont enregistré des performances encourageantes au cours de la trêve de la Nationale 2. Ces résultats renforcent l'optimisme des supporters locaux pour la suite du championnat.",
+  "corps": "## Des performances encourageantes pendant la trêve\nLes deux équipes nantaises, l'ASB Rezé et la réserve des Neptunes Nantes, ont présenté des résultats jugés positifs dans le cadre de la Nationale 2 pendant la période de pause du championnat. Aucun détail chiffré n’a été communiqué, mais les retours indiquent une dynamique favorable pour les deux formations.\n\n## Impact sur les supporters et la vie locale\nCes performances revêtent une importance particulière pour les habitants de la métropole nantaise, où le volley-ball occupe une place notable dans l’offre sportive. Les supporters peuvent s’attendre à une ambiance renforcée lors des prochains matchs, ainsi qu’à une possible augmentation de la fréquentation des salles où évoluent les deux équipes. Aucun changement d’infrastructure ou de transport n’est annoncé à ce stade.\n\n## Perspectives pour la suite de la saison\nLes bonnes performances enregistrées pendant la trêve laissent entrevoir une continuation positive pour le reste de la campagne. Les clubs poursuivent leurs préparations en vue des prochaines rencontres, avec l’objectif de consolider leurs positions au classement. Les instances locales de volley-ball restent disponibles pour fournir des informations complémentaires aux pratiquants et aux spectateurs.\n\nPour toute question relative aux horaires des prochains matchs ou aux modalités d’accès aux salles, les habitants peuvent consulter le site officiel de la ville de Nantes ou contacter le service d’information sportive de la municipalité.",
+  "mots_cles": [
+    "volley-ball",
+    "Nationale 2",
+    "ASB Rezé",
+    "Neptunes Nantes",
+    "résultats"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-28T09:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/W1758-Nantes_Sand-Dumas_46013.JPG/1280px-W1758-Nantes_Sand-Dumas_46013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Llann Wé²",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:W1758-Nantes_Sand-Dumas_46013.JPG",
+    "legende": "Angle des rues Dumas et Sand , Fr-44- Nantes .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:W1758-Nantes Sand-Dumas 46013.JPG"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Volley-ball. N2 : des résultats encourageants pour l’ASB Rezé et la réserve des Neptunes Nantes, dans le bon wagon à la trêve",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT0lzOC1XQi1pOTQyOHhXWWdOeEp6d29lMlJFWk0wdWJYU2lyNEFiNVFmRlBFZnhxdFFLSUpQRHI4VjI5cW5VbXYtTmxWNTFsZ3ppMXFGaFVobnc5MWo0VDUtQVlOdkpJUzk5Q3VtUXdJYU0wdk9nWjZrZ2VDR2RveW9HRW1UWnBYb21lS2lud0tFVGFWOGZ1aHNkaXc1di1RTkR1elBfTDlxZ25XN0JELVJtdlhtTnhOYjBVaHhyc0xCQnZ4clJoWGp6eUpYRVRNNkpGOVVyM1pvVUJkRXA1YjB6MWVaalU2WUFhXzQ1THIxbmtraVphbi1tbGg5b2NLMDlRenM1VmdEUE0?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Volley-ball. N2 : des résultats encourageants pour l’ASB Rezé et la réserve des Neptunes Nantes, dans le bon wagon à la trêve",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOem5Ja25IMlVxUk1wYlNtQmdpenBLSmN6al9CN0xIQUpJT01JZmVYWHFxYWZmaC11Z3lHM0FOS1NCdVhwR09lRmg1YlN3aWI2bHo5S1lVb1RmQXlvOFdmSGc4dndnSlAxU1NnWHR1MjBFdFZZVzV3Z3hoNlRXeTlrbTJabHNaaTNielhiRWV0THhrMlVIM1M2NE1JMU9LaXoxalp4SVdsbWp0RG55S1FVdDItQkNBUU1FOGViRGdfRXJSWUxDZEVvbTZ0Z0pyVDZlaW14Y1pRVG05VFNSSml6RGFqOXNXTWRpcUNDMVdIM0tRWkRneWdOLVZpQlF3RTZ4cGs2N3ZUdTg2SGxPeDV5enlxOEZ4NEo2bUVqZW1aQWQ1TXY5Mk1UZnBtU2FYZzExN1E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

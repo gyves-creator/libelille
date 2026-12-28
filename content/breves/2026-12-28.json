@@ -144,5 +144,23 @@
     "titres_sources": [
       "En frappant le Hezbollah, Israël s’invite au cœur de la crise libanaise"
     ]
+  },
+  {
+    "titre": "David Lisnard veut copier le modèle canadien de quotas d'immigration",
+    "texte": "Il annoncerait vouloir instaurer un système de quotas visant à réduire de huit fois le nombre de titres de séjour délivrés, s'inspirant du modèle canadien. Cette mesure viserait, selon lui, à dynamiser l'économie française.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T09:03:57+00:00",
+    "titres_sources": [
+      "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?"
+    ]
+  },
+  {
+    "titre": "Matthias Brunn veut mesurer l'impact du logement sur la santé mentale",
+    "texte": "Il suggérerait de quantifier les effets des politiques de logement sur la santé mentale, rappelant les liens établis entre précarité résidentielle et dépression. Selon lui, peu de candidats à l'élection présidentielle aborderaient cette dimension sociale, ce qui limiterait les réponses publiques.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-28T09:03:57+00:00",
+    "titres_sources": [
+      "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »"
+    ]
   }
 ]

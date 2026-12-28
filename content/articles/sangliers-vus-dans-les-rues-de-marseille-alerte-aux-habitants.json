@@ -1,0 +1,38 @@
+{
+  "slug": "sangliers-vus-dans-les-rues-de-marseille-alerte-aux-habitants",
+  "titre": "Sangliers vus dans les rues de Marseille, alerte aux habitants",
+  "chapeau": "Des sangliers ont été aperçus dans les allées de la ville de Marseille, signalant une présence inhabituelle d'animaux sauvages en zone urbaine. Les résidents sont invités à rester vigilants et à éviter tout contact avec ces mammifères.",
+  "corps": "## Une présence inhabituelle en centre‑ville\nDes témoins ont signalé la présence de sangliers dans les allées de la métropole marseillaise. Ces observations, publiées le 28 décembre 2026, indiquent que les animaux se déplacent au‑delà des zones rurales habituelles et s’aventurent dans le tissu urbain, où ils sont parfois croisés par les piétons.\n\n## Contexte national et local\nLa multiplication des sangliers en milieu urbain n’est pas un phénomène isolé. Depuis plusieurs années, plusieurs collectivités françaises constatent une progression du nombre d’individus qui s’aventurent dans les villes, conséquence d’une hausse de la population de l’espèce dans les zones naturelles environnantes et d’une adaptation progressive à des environnements modifiés. Cette tendance s’accompagne d’une prise de conscience des autorités locales, qui mettent en place des dispositifs de suivi et de prévention afin de limiter les risques de collisions ou de dommages matériels.\n\n## Consignes pour les riverains\nBien que aucune mesure précise n’ait été annoncée dans les informations disponibles, il est généralement recommandé aux habitants de ne pas tenter d’interagir avec les sangliers, de ne pas les nourrir et de signaler toute observation aux services de police municipale. Le numéro d’urgence 17 demeure le canal de contact standard pour signaler la présence d’animaux sauvages en ville. En cas de rencontre, il convient de garder ses distances, de rester calme et d’attendre l’intervention des agents compétents.\n\n## Perspectives et suivi\nLes autorités municipales de Marseille sont susceptibles de suivre de près l’évolution de cette situation, en collaboration éventuelle avec les services de la préfecture et les associations de protection de la faune. Un suivi continu permettra d’évaluer la nécessité d’éventuelles opérations de capture ou de relocalisation, tout en informant régulièrement la population des bonnes pratiques à adopter. En attendant, la vigilance demeure le principal outil de prévention pour les habitants du quartier concerné.\n\nLes résidents peuvent consulter le site officiel de la mairie de Marseille pour obtenir des informations actualisées et des consignes spécifiques, le cas échéant.",
+  "mots_cles": [
+    "sangliers",
+    "Marseille",
+    "urbanisme",
+    "faune sauvage",
+    "sécurité"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-28T09:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Marseille_Vieux-Port_26.jpg/1280px-Marseille_Vieux-Port_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_26.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 26.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "«On les croise dans les allées» : à Marseille, les sangliers s'invitent en ville",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXZ5SlBocGNFWDNVYzRXd1FYWjJ5bE9QTDhmdnJWVUdUd3hkMXNwQVJrT2xqU2Vhd09SVVRjQ3JzNWJ1NjNSenc3VDFtUGFEbUJJZGxIbm5UbElNYmFyMnpOLURjb0JvcV9hVW9jOHJrZWl2OHFCLTZBVk15bTBBaGN1YVhFZ3NSak9weEt3?oc=5"
+    },
+    {
+      "media": "Europe 1",
+      "titre": "«On les croise dans les allées» : à Marseille, les sangliers s'invitent en ville",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOci1kRkMwTHl2SHhMNU1ZMEtzaFVPWXk5N3o3aFByeUh5eUJfUFZRdmNzM3lOOWVnODFad0xZVHItR3VweEFCc1BvX1ZvTEs1RFBMMnpESG5OQlhWeGtzbFJKaXVrRVk0UjZZRGZPeElMdkFiczRVS2dkX2FHcEtwRnhmLS1QaUFfV3g0RHBYTWJRUmpRb194V01JaFBaaU5IZlJQWHBNdFA5Z3ZIWFU3ZWhSNA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
