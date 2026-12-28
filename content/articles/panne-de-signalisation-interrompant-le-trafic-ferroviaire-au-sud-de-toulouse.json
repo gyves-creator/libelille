@@ -1,0 +1,38 @@
+{
+  "slug": "panne-de-signalisation-interrompant-le-trafic-ferroviaire-au-sud-de-toulouse",
+  "titre": "Panne de signalisation interrompant le trafic ferroviaire au sud de Toulouse",
+  "chapeau": "Une défaillance du système de signalisation a entraîné l’interruption du trafic sur une ligne de train au sud de la métropole toulousaine ce lundi matin. Les usagers sont invités à se tenir informés des perturbations et à consulter les canaux de communication habituels pour leurs déplacements.",
+  "corps": "## Une panne qui bloque la circulation ferroviaire\nUne anomalie technique affectant le dispositif de signalisation a conduit à la suspension du service sur une ligne de chemin de fer située au sud de Toulouse. Le problème, survenu dans la matinée de lundi, a immédiatement entraîné l’arrêt des circulations programmées, impactant ainsi les usagers habituels de ce tronçon.\n\n## Conséquences pour les voyageurs et mesures d’information\nEn raison de cette interruption, les trains prévus sur le segment concerné ne circulent pas, ce qui oblige les passagers à rechercher des alternatives. Les autorités ferroviaires, sans préciser de durée exacte, recommandent aux usagers de consulter les informations diffusées par la société d’exploitation, notamment via le site internet officiel, les applications mobiles et les panneaux d’affichage en gare. Les services d’assistance téléphonique restent également disponibles pour orienter les voyageurs vers des solutions de rechange, telles que les bus de substitution ou les correspondances disponibles sur d’autres lignes.\n\n## Contexte technique et prévention des incidents\nLe système de signalisation joue un rôle central dans la sécurisation et la fluidité du trafic ferroviaire. Une panne de ce type, bien que rare, peut résulter de défaillances électroniques, de problèmes d’alimentation ou d’incidents sur les équipements de voie. Les opérateurs disposent de procédures d’urgence visant à sécuriser le périmètre affecté, à diagnostiquer la cause et à rétablir le service dans les meilleurs délais. Dans l’attente de la remise en état, la priorité demeure la sécurité des usagers et du personnel.\n\n## Informations pratiques pour les usagers\nLes personnes impactées par cette interruption sont invitées à vérifier régulièrement l’état du trafic sur le site de la compagnie ferroviaire ou à appeler le numéro d’information dédié, disponible sur les panneaux d’affichage en gare. Les sites de la mairie de Toulouse et de l’Agence régionale de transport peuvent également fournir des indications sur les éventuelles déviations routières mises en place pour compenser la gêne occasionnée. En cas de besoin, les services de transport public urbain offrent des alternatives pour les déplacements intra‑urbains.",
+  "mots_cles": [
+    "Toulouse",
+    "train",
+    "signalisation",
+    "trafic",
+    "perturbation"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-28T07:33:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Photos_of_previous_French_Olympic_winners_on_the_banks_of_Garonne_river_in_Toulouse%2C_France.jpg/1280px-Photos_of_previous_French_Olympic_winners_on_the_banks_of_Garonne_river_in_Toulouse%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shishirdasika",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Photos_of_previous_French_Olympic_winners_on_the_banks_of_Garonne_river_in_Toulouse,_France.jpg",
+    "legende": "Photos of previous French Olympic winners on the banks of Garonne river in Toulouse, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Photos of previous French Olympic winners on the banks of Garonne river in Toulouse, France.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Trafic interrompu sur une ligne de train au sud de Toulouse : une panne de signalisation perturbe la circulation ce lundi matin, voici ce qu'il faut savoir",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUElNalNhQ19EaTJCN3RQVFZtNV9kcU5yMklEaXB1WjVXVXJOc0VHdVRGdUFITnhDODVRWnhBcENERjFyNnlVN2M2ZTV1X1E2SWhDNTBQVzNZWVhvVlZiT2tRTEV3VjcwUTN5eFpBT2hBUGdCcl8yelVnUHR6b054ajRkcV9iUUoxNGNTaGw1TXNGTGplb003QU5xNUJ0MDhw?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Trafic interrompu sur une ligne de train au sud de Toulouse : une panne de signalisation perturbe la circulation ce lundi matin, voici ce qu'il faut savoir",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMjc1RWY5RVFsVzNSeUVWeHVkZmhUSmdQUnREWkpBOEVTUG51ZW1zMFlHQXkwbVpsLUNNQXpDQVV3T3BWN0RDa0w0SlE5UzNDZWRBSm5Xel9mbjF5cjlvd216Y0M3NzE5OVpiakVkNjNwZ1RrSTlJZ0doTkFhVTUySnZXUEZWb0hvbmdKMEJ1Mk5qeURKR0REbnUxSDFfNUhLQnZSb3NGeXYtWkc4NnJaS1FhcUhJVl9Ja3B4QWVmSmFHeUlyYVdNNUVEOFNSM3Z2WTJPUkFhVHNob3RFTDdfaGJzZ1RRVHRBVlFwaEhQUWZOWkxJLXNHMnE5aDlocng4X25XU2JjbGpMNWZ3c1duU0RIRDVuQ0ktaDkwaEd3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

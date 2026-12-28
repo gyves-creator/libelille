@@ -1,0 +1,38 @@
+{
+  "slug": "neige-possible-dans-le-rhone-pour-le-reveillon-du-nouvel-an",
+  "titre": "Neige possible dans le Rhône pour le réveillon du Nouvel An",
+  "chapeau": "Les prévisions annoncent un net rafraîchissement du climat dans la région Rhône pour les derniers jours de l'année. Une chute de neige, surtout en altitude, pourrait survenir lors du réveillon du 31 décembre, entraînant d'éventuelles perturbations.",
+  "corps": "## Prévisions météorologiques\nLes bulletins météorologiques indiquent que la douceur caractéristique des deux premières semaines de vacances cède progressivement la place à des températures plus basses et à des conditions mitigées. Cette évolution thermique crée un contexte propice à l’apparition de la neige, principalement en zone d’altitude, à l’approche du réveillon du Nouvel An. Aucun chiffre précis n’est communiqué, mais la probabilité d’un épisode neigeux augmente à mesure que les masses d’air froides s’instaurent dans le bassin du Rhône.\n\n## Conséquences possibles pour les habitants\nSi la neige se matérialise, les services municipaux et les autorités départementales sont susceptibles d’activer des mesures de prévention. Les routes sinueuses des collines et les axes majeurs desservant les quartiers périphériques pourraient connaître des glissements de bande ou des ralentissements, notamment sur les voies de liaison entre la métropole lyonnaise et les communes de la vallée du Rhône. Les transports en commun, notamment les lignes de bus et de tramway qui empruntent des tronçons exposés, pourraient être soumis à des ajustements d’horaires ou à des déviations temporaires. Les habitants sont invités à rester attentifs aux informations diffusées par les services de la préfecture, la mairie et les opérateurs de transport, et à adapter leurs déplacements en conséquence.\n\n## Recommandations pratiques\nEn prévision de ces conditions, il est recommandé de consulter régulièrement les prévisions de Météo France et les alertes émises par la préfecture du Rhône. Les automobilistes doivent vérifier l’état des routes avant de prendre la route, équiper leurs véhicules de pneus adaptés et prévoir un temps de trajet supplémentaire. Les usagers des transports en commun sont encouragés à se rendre sur les sites officiels des réseaux de transport pour connaître les éventuelles modifications de service. En cas de besoin, le numéro d’urgence de la police municipale reste disponible pour signaler toute difficulté liée aux conditions météorologiques. La prudence demeure la meilleure alliée pour traverser ces premiers épisodes hivernaux en toute sécurité.",
+  "mots_cles": [
+    "neige",
+    "Rhône",
+    "Nouvel An",
+    "météo",
+    "Lyon"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-28T07:33:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/MERCI_ADELE_HAENEL.jpg/1280px-MERCI_ADELE_HAENEL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Touam (Hervé Agnoux)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MERCI_ADELE_HAENEL.jpg",
+    "legende": "A collage, in rue Sainte-Anne de Baraban, in favor of en:Adèle Haenel by the \"collages féministes de Lyon\".",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MERCI ADELE HAENEL.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Rhône. Au réveillon du Nouvel An, la neige pourrait jouer les invités surprises",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX2NnVHM2NlVwalUzRnB1b2JyWGdYV3VmcUlId0hqM29SQ09rcWNlaFpqbnQ3NDZoQ0xxVWg2dnRYb3ZMSHE0dVZNS0dlU0JRRnBEeTFyak00ckVoMlVHMmw4VHJKR2VlV0dhOFZTTkRpLU4wM3ZEMzdsQXBFbUpKY3ZtSVpUdHJRTHRDakVqQzJWVFNycmVWZUFQVnd1aEI4VENhdV9wX0V4R0hhX0ptakZ6MFdkSXVRUXJwd1l3?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Rhône. Au réveillon du Nouvel An, la neige pourrait jouer les invités surprises",
+      "url": "https://www.leprogres.fr/environnement/2026/12/28/au-reveillon-du-nouvel-an-la-neige-pourrait-jouer-les-invites-surprises"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

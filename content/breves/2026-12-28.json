@@ -88,5 +88,24 @@
     "titres_sources": [
       "L'entreprise Megaspeed inculpée d'infractions financières à Singapour"
     ]
+  },
+  {
+    "titre": "Trump annonce une frappe de précision américaine à La Havane",
+    "texte": "Le président Donald Trump aurait déclaré qu'une frappe de précision aurait touché le port de La Havane, détruisant une installation militaire et un chantier naval. Il aurait ajouté que toute riposte cubaine déclencherait une attaque américaine plus puissante.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T07:34:18+00:00",
+    "titres_sources": [
+      "EN DIRECT, Cuba : Donald Trump annonce que les Etats-Unis ont mené « une frappe de précision » dans le port de La Havane",
+      "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump"
+    ]
+  },
+  {
+    "titre": "Lego dévoile le sens du tissu sur le bras de Dr Doom",
+    "texte": "Une vidéo diffusée par Lego aurait expliqué la signification du morceau de tissu porté sur le bras gauche de Dr Doom dans le film Avengers : Doomsday. Le film ne précise pas cet élément, la vidéo apportant la première clarification officielle.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-28T07:34:18+00:00",
+    "titres_sources": [
+      "Avengers Doomsday : le secret derrière le morceau de tissu au bras de Dr Doom enfin révélé"
+    ]
   }
 ]

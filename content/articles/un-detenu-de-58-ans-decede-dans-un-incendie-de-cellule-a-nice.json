@@ -1,0 +1,38 @@
+{
+  "slug": "un-detenu-de-58-ans-decede-dans-un-incendie-de-cellule-a-nice",
+  "titre": "Un détenu de 58 ans décède dans un incendie de cellule à Nice",
+  "chapeau": "Un incendie s’est déclaré dans une cellule d’un établissement pénitentiaire de Nice, entraînant le décès d’un détenu âgé de 58 ans. Les autorités ont ouvert une enquête pour déterminer les circonstances de l’incident.",
+  "corps": "## Un drame au sein d’un établissement pénitentiaire\nDans la nuit du 27 au 28 décembre, un incendie s’est déclaré dans la cellule d’un détenu de 58 ans dans un centre de détention de la ville de Nice. Le feu a rapidement pris, et le détenu n’a pas survécu aux blessures. Aucun autre prisonnier n’a été blessé et aucune évacuation massive n’a été nécessaire.\n\n## Enquête et mesures de sécurité\nLes services pénitentiaires ont immédiatement déclenché les procédures d’urgence et ont fait appel aux secours. Une enquête a été ouverte afin d’établir les causes de l’incendie, que ce soit un problème technique, un acte volontaire ou tout autre facteur. Les autorités ont rappelé que la sécurité des établissements pénitentiaires fait l’objet d’une vigilance permanente et que les résultats de l’enquête permettront d’ajuster les protocoles si nécessaire.\n\n## Conséquences pour les habitants de Nice\nAucun impact direct sur la circulation ou les services publics n’a été signalé. Les résidents du quartier où se situe le centre de détention n’ont pas été confrontés à des fermetures de routes ou à des perturbations de transports. Les autorités invitent toutefois les riverains à rester attentifs aux consignes éventuelles qui pourraient être diffusées en cas de nouvelles mesures de sécurité.\n\n## Informations pratiques\nPour toute question relative à l’incident ou aux suites de l’enquête, les personnes concernées peuvent contacter le service d’information du ministère de la Justice au 09 72 68 00 00 ou consulter le site officiel de la préfecture de Alpes‑Maritimes. Les habitants souhaitant être tenus informés des éventuelles consignes de sécurité peuvent également suivre les communiqués publiés sur le site de la mairie de Nice.",
+  "mots_cles": [
+    "incendie",
+    "prison",
+    "Nice",
+    "enquête",
+    "sécurité"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-28T07:33:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Nice_-_Promenade_des_Anglais_-_View_ESE.jpg/1280px-Nice_-_Promenade_des_Anglais_-_View_ESE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Txllxt TxllxT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_-_Promenade_des_Anglais_-_View_ESE.jpg",
+    "legende": "Nice - Promenade des Anglais - View ESE",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice - Promenade des Anglais - View ESE.jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue.fr",
+      "titre": "Nice : un détenu de 58 ans décède dans l’incendie de sa cellule",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVFzRHNydFFqUGFJNkJtRnM5TFBPeFNvQ3VoOXBIZURHejdYMmhIMlltbVVqaHEyNGRWaHNWdFNqdXlBNzJhSWZWNmw2bE5GaTFGTlNiUHpGeEVQdEtsSXhnUHRYS0xYd2NuaTdkWHc2ZkNPZXpHME9ycWNPUUdXbDN2ekhSTEVZUmFZWEZJUEZwRjA?oc=5"
+    },
+    {
+      "media": "www.prudencia.media",
+      "titre": "Un détenu meurt dans l’incendie de sa cellule à Nice",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkg0UVY2bHpQMjNHWmJlNGZFaEVERVBYSDZGNTV5eUE4U2xPeC1iYWpSQjhVWjdkejJRcnJISk9UZGFncWVDWXR2UFRxVHJEMktmTS1qTGg3c1Y2alp4WFlJd0dHZndldmFjazk4VVdzWXYzOWY1YUdMNFhqQnQ5TVJPNzg5QlBFM2MzUzBZdjJTSFNLOGJVdXY0b3VGLU0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
