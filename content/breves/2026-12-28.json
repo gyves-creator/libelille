@@ -107,5 +107,24 @@
     "titres_sources": [
       "Avengers Doomsday : le secret derrière le morceau de tissu au bras de Dr Doom enfin révélé"
     ]
+  },
+  {
+    "titre": "Le Royaume‑Uni crée une génération sans tabac dès 2027",
+    "texte": "Le Royaume‑Uni interdire la vente de tabac aux personnes nées à partir du 1 janvier 2009 dès le 1 janvier 2027, entraînant une hausse annuelle de l’âge légal d’achat. L’association Contre‑Feu appelle la France à adopter le même dispositif.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T08:03:50+00:00",
+    "titres_sources": [
+      "REPORTAGE. Au Royaume-Uni, la création d'une première génération sans tabac en 2027 suscite des critiques",
+      "La France doit prendre exemple sur le Royaume-Uni pour créer une \"génération sans tabac\", plaide l'association Contre-Feu"
+    ]
+  },
+  {
+    "titre": "Des urgentistes américains demandent à Rockstar de limiter la violence hospitalière dans GTA 6",
+    "texte": "Une association de médecins urgentistes aux États‑Unis a adressé une lettre à Sam Houser, président de Rockstar Games, pour que le jeu Grand Theft Auto VI ne représente pas de scènes de violence dans les hôpitaux. Les praticiens dénoncent les risques de banalisation.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-28T08:03:50+00:00",
+    "titres_sources": [
+      "Des médecins s’insurgent contre la violence dans les hôpitaux de GTA 6"
+    ]
   }
 ]
