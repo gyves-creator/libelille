@@ -582,5 +582,23 @@
     "titres_sources": [
       "RER B : le trafic ne reprendra pas cette semaine, la date du retour à la normale reste inconnue"
     ]
+  },
+  {
+    "titre": "Cyberattaque du site cadastral, impots.gouv.fr non touché",
+    "texte": "Le site des données cadastrales a été victime d’une cyberattaque, selon la Direction générale des Finances publiques. Elle assure que les accès et le contenu du portail impots.gouv.fr, destiné aux particuliers et aux professionnels, restent intacts.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-28T20:03:39+00:00",
+    "titres_sources": [
+      "Le site des données cadastrales victime d'une cyberattaque"
+    ]
+  },
+  {
+    "titre": "Marco Rubio, consul d’Amérique latine, aspirant à présidence cubaine",
+    "texte": "Le portrait le décrit comme consul d’Amérique latine et rêveur de la présidence cubaine. Il précise que le secrétaire d’État américain, également conseiller à la sécurité nationale, façonne la politique de Washington dans la région.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T20:03:39+00:00",
+    "titres_sources": [
+      "Marco Rubio, le consul d’Amérique latine qui se rêvait président de Cuba"
+    ]
   }
 ]
