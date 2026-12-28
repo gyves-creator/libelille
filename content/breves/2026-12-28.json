@@ -162,5 +162,25 @@
     "titres_sources": [
       "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »"
     ]
+  },
+  {
+    "titre": "Effondrement d’un immeuble à Leverkusen : 11 disparus, un secouru",
+    "texte": "Un immeuble résidentiel s’est effondré ce matin à Leverkusen, laissant onze personnes portées disparues et une survivante extraite des décombres. Le bâtiment abritait quinze habitants, dont trois étaient déjà absents au moment de l’effondrement.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T09:33:39+00:00",
+    "titres_sources": [
+      "A Leverkusen en Allemagne, 11 personnes portées disparues après l’effondrement d’un immeuble",
+      "Un immeuble s'effondre en Allemagne, onze personnes portées disparues"
+    ]
+  },
+  {
+    "titre": "Sheikh Hasina affirme se voir refuser l’entrée au Bangladesh",
+    "texte": "L’ancienne première ministre du Bangladesh, Sheikh Hasina, 79 ans, affirme s’être vu refuser l’entrée alors qu’elle était en exil en Inde. Condamnée à mort par contumace pour crimes contre l’humanité, elle aurait tenté de franchir la frontière pour la première fois depuis 2024.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T09:33:39+00:00",
+    "titres_sources": [
+      "L'ex-Première ministre bangladaise dit s'être vue refuser l'entrée dans le pays",
+      "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays"
+    ]
   }
 ]
