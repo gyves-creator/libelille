@@ -1,0 +1,38 @@
+{
+  "slug": "effondrement-d-un-immeuble-a-leverkusen-un-mort-plusieurs-disparus",
+  "titre": "Effondrement d’un immeuble à Leverkusen : un mort, plusieurs disparus",
+  "chapeau": "Un immeuble s’est effondré tôt ce matin à Leverkusen, en Allemagne, faisant un mort et laissant plusieurs résidents portés disparus. Quinze occupants y vivaient, dont trois étaient déjà absents au moment de l’effondrement.",
+  "corps": "## Opérations de secours\nL’effondrement du bâtiment s’est produit aux premières heures de la matinée. Les équipes de secours, dépêchées rapidement sur les lieux, ont pu extraire une personne vivante des décombres. Le nombre exact de blessés n’a pas été communiqué, mais le bilan officiel indique un décès confirmé. Parmi les quinze habitants du bâtiment, une dizaine sont toujours portés disparus, les autorités poursuivant les recherches dans les décombres et les zones avoisinantes.\n\n## Enquête sur les causes\nLe maire de Leverkusen a déclaré que les services ne disposaient d’aucune information quant à l’origine de l’incident, précisant : « Nous ne pouvons absolument rien dire sur la cause ». Cette remarque laisse entendre que la cause de l’effondrement, évoquée comme une possible explosion dans certains médias, n’a pas encore été confirmée par les enquêteurs. Une enquête technique est donc ouverte afin de déterminer les facteurs structurels ou éventuels déclencheurs de l’effondrement.\n\nLeverkusen, ville industrielle de la région de la Ruhr, compte plusieurs milliers d’habitants et possède un tissu urbain dense. Les accidents de bâtiment, bien que rares, sont généralement suivis d’une mobilisation importante des services de secours et d’une enquête approfondie pour éviter toute récidive. Dans le cas présent, la présence d’une dizaine de personnes portées disparues souligne la difficulté des opérations de sauvetage lorsque les structures s’effondrent complètement.\n\nLes autorités locales ont appelé les proches des résidents à rester vigilants et à signaler toute information susceptible d’aider les recherches. Elles ont également rappelé l’importance de la conformité aux normes de sécurité dans la construction et l’entretien des immeubles, un sujet régulièrement abordé dans le cadre de la prévention des risques urbains.",
+  "mots_cles": [
+    "effondrement",
+    "Leverkusen",
+    "Allemagne",
+    "secours",
+    "maire"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T10:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/LEV_Rathaus_Galerie_2010.jpg/1280px-LEV_Rathaus_Galerie_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "A.Savin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LEV_Rathaus_Galerie_2010.jpg",
+    "legende": "Rathaus-Galerie in Leverkusen -Wiesdorf",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:LEV Rathaus Galerie 2010.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Un immeuble s'effondre en Allemagne, un mort et une dizaine de personnes portées disparues",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "A Leverkusen, en Allemagne, un mort et des dizaines de personnes portées disparues après l’effondrement d’un immeuble",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

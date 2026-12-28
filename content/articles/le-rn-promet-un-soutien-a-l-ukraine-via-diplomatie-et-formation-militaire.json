@@ -1,0 +1,33 @@
+{
+  "slug": "le-rn-promet-un-soutien-a-l-ukraine-via-diplomatie-et-formation-militaire",
+  "titre": "Le RN promet un soutien à l'Ukraine via diplomatie et formation militaire",
+  "chapeau": "Le porte-parole du Rassemblement National, Gaëtan Dussausaye, a déclaré que la France ne pourra plus maintenir ses aides financières à Kiev. En cas d’élection de Marine Le Pen, le parti propose de soutenir l’Ukraine par la diplomatie, la formation militaire et la logistique.",
+  "corps": "## Position du RN sur l’aide à l’Ukraine\nGaëtan Dussausaye, député des Vosges et porte-parole de la campagne du Rassemblement National, a affirmé que prétendre que la France pourrait continuer à financer l’Ukraine était mensonger. Il a indiqué que, si Marine Le Pen était élue présidente, la politique française envers Kiev s’articulerait autour de moyens autres que le financement direct.\n\n## Les alternatives proposées\nSelon les propos tenus lors d’une interview radiophonique, le parti envisage d’appuyer l’Ukraine par trois voies principales : d’abord, le recours à la diplomatie, afin de favoriser des négociations et des accords internationaux. Ensuite, le développement de programmes de formation militaire destinés aux forces ukrainiennes, afin de renforcer leurs capacités opérationnelles. Enfin, la mise à disposition de moyens logistiques, ce qui pourrait inclure le transport de matériel ou la gestion de chaînes d’approvisionnement.\n\nCes déclarations s’inscrivent dans le contexte plus large de l’aide française à l’Ukraine, qui depuis le déclenchement du conflit en 2022 a consisté en un soutien financier, humanitaire et militaire. Le Rassemblement National, tout en critiquant la continuité de ce financement, propose ainsi de réorienter l’assistance vers des formes jugées plus « efficaces » selon ses critères.\n\n## Réactions et perspectives\nAucun autre porte-parole officiel n’a commenté ces propositions au moment de la diffusion. La déclaration a été faite sur France Inter, le lundi qui a suivi la diffusion de la campagne électorale. La mise en œuvre éventuelle de ces mesures dépendra du résultat du scrutin présidentiel et des décisions prises par le futur gouvernement.\n\nDans l’attente des élections, le débat sur la nature et le mode de soutien à l’Ukraine reste un sujet sensible au sein du paysage politique français, opposant notamment les partisans d’un appui financier continu aux partisans d’une assistance reconfigurée selon les priorités stratégiques du pays.",
+  "mots_cles": [
+    "Rassemblement National",
+    "Ukraine",
+    "aide financière",
+    "Marine Le Pen",
+    "diplomatie"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-28T10:03:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Assembl%C3%A9e_nationale-2_%2846824158164%29.jpg/1280px-Assembl%C3%A9e_nationale-2_%2846824158164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacques Paquier",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale-2_(46824158164).jpg",
+    "legende": "Assemblée nationale-2",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assemblée nationale-2 (46824158164).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

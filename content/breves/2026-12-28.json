@@ -182,5 +182,23 @@
       "L'ex-Première ministre bangladaise dit s'être vue refuser l'entrée dans le pays",
       "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays"
     ]
+  },
+  {
+    "titre": "Kherson privée d'électricité, pannes dans six régions ukrainiennes",
+    "texte": "Kherson est privée d’électricité, et six autres régions subissent des pannes. Selon le premier vice‑ministre de l’Énergie, Artem Nekrassov, les installations ont été visées près d’une centaine de fois la semaine dernière, provoquant des coupures généralisées dans la plupart des 24 oblasts.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T10:04:13+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine"
+    ]
+  },
+  {
+    "titre": "Lyon doit interdire les stationnements à moins de 5 m des passages piétons",
+    "texte": "Depuis 2019, la loi impose aux communes de retirer les stationnements à moins de cinq mètres des passages piétons. À Lyon, seulement soixante pour cent de ces places ont été réaménagées en sept ans, laissant le reste en infraction.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-28T10:04:13+00:00",
+    "titres_sources": [
+      "\"C'est le piéton qui est victime\" : à Lyon, ces places de stationnement, trop proches des passages piétons, vont bientôt devenir illégales"
+    ]
   }
 ]

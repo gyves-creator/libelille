@@ -1,0 +1,33 @@
+{
+  "slug": "accident-sur-l-a4-pres-de-brumath-circulation-perturbee",
+  "titre": "Accident sur l'A4 près de Brumath : circulation perturbée",
+  "chapeau": "Un accident impliquant plusieurs véhicules, dont un poids lourd, s'est produit ce lundi 28 décembre aux alentours de 7 h sur l'autoroute A4, en direction de Strasbourg. La voie est partiellement bloquée et les usagers sont invités à suivre les consignes de déviation.",
+  "corps": "## Déroulement de l'accident\r\nAux alentours de 7 h12, un incident a été signalé sur l'axe Paris‑Strasbourg, avant l'aire de Brumath, dans le sens Paris‑Strasbourg. Les premiers constats font état d'une collision entre plusieurs véhicules, parmi lesquels un camion de grande taille. Les circonstances exactes de la collision n'ont pas encore été précisées, et une enquête a été ouverte afin de déterminer les responsabilités.\r\n\r\n## Conséquences sur la circulation\r\nL'accident a entraîné une interruption partielle de la circulation sur l'A4. Les véhicules circulant dans le même sens que l'accident ont été contraints de ralentir, voire de s'arrêter, ce qui a généré des embouteillages sur plusieurs kilomètres. Les services de secours sont intervenus rapidement pour sécuriser le site et évacuer les occupants des véhicules. Aucun détail n'a été communiqué concernant d'éventuelles blessures.\r\n\r\n## Mesures prises et recommandations\r\nLes autorités routières ont mis en place une signalisation de déviation afin de rétablir le flux normal du trafic. Les conducteurs sont priés de suivre les panneaux indicateurs et d'emprunter les itinéraires alternatifs proposés, notamment via la N4 ou les voies départementales avoisinantes. Les informations actualisées sont diffusées par le service d'information routière et peuvent être consultées sur le site internet de la préfecture du Bas‑Rhin ou via les applications mobiles dédiées.\r\n\r\n## Informations pratiques\r\nEn cas de besoin, les usagers peuvent joindre les services d'urgence au 112. Pour obtenir les dernières mises à jour sur la situation du trafic et les éventuelles nouvelles déviations, il est recommandé de consulter le site officiel du département du Bas‑Rhin ou de se référer aux panneaux d'information installés le long de l'autoroute.",
+  "mots_cles": [
+    "accident",
+    "autoroute A4",
+    "Brumath",
+    "circulation",
+    "déviation"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-28T10:03:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Saint-Jean-les-Deux-Jumeaux_-_Autoroute_A4_-_vue_a%C3%A9rienne_20190813.jpg/1280px-Saint-Jean-les-Deux-Jumeaux_-_Autoroute_A4_-_vue_a%C3%A9rienne_20190813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pymouss",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Jean-les-Deux-Jumeaux_-_Autoroute_A4_-_vue_a%C3%A9rienne_20190813.jpg",
+    "legende": "Vue aérienne de l' autoroute A4 sur les communes d' Ussy-sur-Marne et Saint-Jean-les-Deux-Jumeaux lors d'un vol entre RNS et CDG.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Saint-Jean-les-Deux-Jumeaux - Autoroute A4 - vue aérienne 20190813.jpg"
+  },
+  "sources": [
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Brumath. Accident sur l'A4 : un camion couché en contrebas, la circulation perturbée",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/28/accident-sur-l-a4-un-camion-couche-en-contrebas-la-circulation-perturbee"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
