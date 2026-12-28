@@ -1,0 +1,38 @@
+{
+  "slug": "paracetamol-fabrique-en-france-premieres-boites-attendues-en-juillet",
+  "titre": "Paracétamol fabriqué en France : premières boîtes attendues en juillet",
+  "chapeau": "Les premiers lots de paracétamol produits en France seront distribués aux pharmacies dès le mois de juillet, avec une légère revalorisation du prix pour les industriels qui ne sera pas répercutée sur le patient. Le ministre délégué à l’industrie a confirmé une hausse de six centimes d’euro par boîte, tandis que les sources divergent quant à la précision de l’année de mise en marché.",
+  "corps": "## Un lancement prévu pour le mois de juillet\nDes boîtes de paracétamol, entièrement fabriquées sur le territoire français, sont attendues dans les officines à compter du mois de juillet. Deux informations circulent : l’une indique simplement « dès juillet », l’autre précise « en juillet 2027 ». Cette différence reflète une incertitude quant à l’année exacte du déploiement, aucune des deux sources ne pouvant confirmer de façon définitive le calendrier.\n\n## Une revalorisation tarifaire limitée\nLe ministre délégué à l’industrie a déclaré que le prix des boîtes serait revalorisé de six centimes d’euro pour les industriels. Cette hausse, jugée marginale, ne doit pas entraîner d’augmentation du prix de vente au patient, comme le rappelent les deux communiqués : « sans augmentation de prix pour le patient ». L’objectif affiché est de soutenir la filière pharmaceutique nationale tout en préservant le pouvoir d’achat des consommateurs.\n\n## Contexte de la production locale\nLe projet s’inscrit dans une dynamique plus large de relocalisation de la production de médicaments essentiels, encouragée par les autorités publiques depuis plusieurs années. La fabrication française du paracétamol vise à réduire la dépendance aux importations, à sécuriser les approvisionnements et à créer des emplois dans le secteur pharmaceutique. Aucun chiffre précis n’a été communiqué quant aux volumes prévus ou aux investissements engagés.\n\n## Perspectives pour les patients et les acteurs du secteur\nSi les premières livraisons se concrétisent comme annoncé, les patients bénéficieront d’un accès à un produit de référence produit localement, sans variation de prix. Les industriels, quant à eux, disposeront d’une marge supplémentaire de six centimes par boîte, ce qui, selon les autorités, doit contribuer à la viabilité économique de la chaîne de production. Le suivi de la mise en œuvre de ce dispositif reste à observer, notamment en ce qui concerne le respect du calendrier annoncé.",
+  "mots_cles": [
+    "paracétamol",
+    "fabrication française",
+    "pharmacie",
+    "prix",
+    "ministre industrie"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-28T11:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg/1280px-%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jwh",
+    "licence": "CC BY-SA 3.0 lu",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/lu/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg",
+    "legende": "D'Particpanten un der Conférence-débat: «Économie circulaire et nouvelles formes de consommation. Stratégies européennes et perspectives luxembourgeoises», den 20. Oktober 2014 am CRP Henri-Tudor um K",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Économie circulaire et nouvelles formes de consommation.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Paracétamol «made in France» : les premières boîtes arriveront dans les pharmacies dès juillet",
+      "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

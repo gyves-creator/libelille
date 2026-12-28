@@ -219,5 +219,23 @@
     "titres_sources": [
       "Ce que dit l’irritabilité du régime chinois à propos du film « Dune » et de Kylian Mbappé"
     ]
+  },
+  {
+    "titre": "Controverses sportives 2026 : Infantino‑Trump, Léon Marchand, finale CAN",
+    "texte": "Des polémiques ont entaché le sport en 2026, notamment des accusations d’arrangements entre le président de la FIFA et l’ancien président américain, un différend autour du nageur Léon Marchand et une finale de la CAN jugée honteuse. Elles sont qualifiées de moments sombres de l’année.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-28T11:04:17+00:00",
+    "titres_sources": [
+      "Les arrangements Infantino-Trump, polémique Léon Marchand, honteuse finale de la CAN… Nos cartons rouges de l’année sport"
+    ]
+  },
+  {
+    "titre": "Les USA frappent une installation militaire cubaine, annonce Trump",
+    "texte": "Le président Donald Trump a annoncé lundi une frappe de précision des États‑Unis contre une installation militaire cubaine, associée à un prétendu programme de drones. Il a indiqué que l’opération ciblait aussi des appareils iraniens, russes et la base navale de Guantanamo.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T11:04:17+00:00",
+    "titres_sources": [
+      "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?"
+    ]
   }
 ]
