@@ -200,5 +200,24 @@
     "titres_sources": [
       "\"C'est le piéton qui est victime\" : à Lyon, ces places de stationnement, trop proches des passages piétons, vont bientôt devenir illégales"
     ]
+  },
+  {
+    "titre": "Paracétamol fabriqué en France disponible en juillet 2027",
+    "texte": "Le ministre délégué à l’industrie a indiqué que les premières boîtes de paracétamol produites en France seront distribuées dans les pharmacies dès juillet 2027. Leur prix sera revalorisé de six centimes d’euro pour les industriels, sans hausse pour les patients.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T10:34:11+00:00",
+    "titres_sources": [
+      "Paracétamol «made in France» : les premières boîtes arriveront dans les pharmacies dès juillet",
+      "Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027"
+    ]
+  },
+  {
+    "titre": "Menace de boycott en Chine du film Dune 3 après sanction de Mbappé",
+    "texte": "Il semblerait qu’une menace de boycott du troisième volet de Dune se profile en Chine, après l’interdiction de Kylian Mbappé en octobre pour des propos jugés désagréables à Pékin. Cette réaction serait perçue comme un signe de désinhibition et d’excès de confiance du président Xi.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T10:34:11+00:00",
+    "titres_sources": [
+      "Ce que dit l’irritabilité du régime chinois à propos du film « Dune » et de Kylian Mbappé"
+    ]
   }
 ]
