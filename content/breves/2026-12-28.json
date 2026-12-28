@@ -420,5 +420,23 @@
     "titres_sources": [
       "Le Problème à trois corps saison 2 : tout savoir sur la suite de la série Netflix"
     ]
+  },
+  {
+    "titre": "Familles juive et musulmane françaises expriment leurs craintes",
+    "texte": "Trois générations d’une famille juive et d’une famille musulmane ont témoigné de leurs inquiétudes quant à l’avenir de leurs proches, soulignant que les actes antisémites et racistes restent à un niveau historiquement élevé en France. Elles appellent à davantage de sécurité.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-28T15:33:38+00:00",
+    "titres_sources": [
+      "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme et le racisme"
+    ]
+  },
+  {
+    "titre": "Elisabeth Gressieux alerte sur le glissement de la finance",
+    "texte": "Dans une tribune, l’experte en éthique des affaires Elisabeth Gressieux souligne que l’ouverture quasi permanente des marchés américains éloigne la finance mondiale des pratiques vertueuses. Elle déplore ainsi un éloignement croissant des exigences éthiques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T15:33:38+00:00",
+    "titres_sources": [
+      "« Il importe, en tant qu’investisseur, de se questionner sur le rôle, la finalité et l’impact de notre investissement au sein de la société »"
+    ]
   }
 ]
