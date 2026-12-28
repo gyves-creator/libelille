@@ -564,5 +564,23 @@
     "titres_sources": [
       "Attaques à Cuba : Donald Trump lance des raids aériens sur La Havane pour tenter de faire capituler le régime cubain"
     ]
+  },
+  {
+    "titre": "Budget 2027 : 173 000 étudiants confrontés à un choix d’aides",
+    "texte": "L'adoption du budget prévoit que 173 000 étudiants devront choisir entre aide au logement et avantage fiscal pour leurs parents dès 2027. Cette option s’appliquerait aux foyers où les revenus parentaux dépassent 30 000 € par part, ce qui pourrait générer une économie d’environ 60 millions d’euros.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T19:33:36+00:00",
+    "titres_sources": [
+      "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027"
+    ]
+  },
+  {
+    "titre": "Incendie à Massy-Palaiseau : le RER B reste interrompu",
+    "texte": "Un incendie survenu le samedi 19 décembre à la gare de Massy‑Palaiseau a interrompu le trafic du RER B entre Antony et Le Guichet. Le trafic ne devrait pas reprendre cette semaine et aucune date de rétablissement n’a encore été communiquée.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T19:33:36+00:00",
+    "titres_sources": [
+      "RER B : le trafic ne reprendra pas cette semaine, la date du retour à la normale reste inconnue"
+    ]
   }
 ]
