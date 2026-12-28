@@ -600,5 +600,24 @@
     "titres_sources": [
       "Marco Rubio, le consul d’Amérique latine qui se rêvait président de Cuba"
     ]
+  },
+  {
+    "titre": "PSG et Mbappé couronnés aux Globe Soccer Awards 2026 à Dubaï",
+    "texte": "Lors de la 17e cérémonie, tenue le 28 décembre à l’hôtel Atlantis The Palm, le Paris Saint‑Germain a remporté le trophée du club de l’année tandis que Kylian Mbappé a été désigné meilleur joueur. Ces distinctions soulignent la domination du club sur la scène internationale.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-28T20:33:38+00:00",
+    "titres_sources": [
+      "Foot : le PSG fait une razzia, Mbappé élu meilleur joueur de la saison… Les résultats des Globe Soccer Awards",
+      "Globe Soccer Awards 2026 : le PSG et Kylian Mbappé triomphent à Dubaï"
+    ]
+  },
+  {
+    "titre": "Intrusion sur le site du cadastre signalée par le ministère",
+    "texte": "Le ministère de l’Économie a confirmé qu’une intrusion a compromis le service de consultation du plan cadastral, entraînant l’interruption de l’accès au site cadastre.gouv.fr depuis le 24 décembre. L’ampleur des données dérobées et le nombre de personnes concernées font encore l’objet d’une analyse.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T20:33:38+00:00",
+    "titres_sources": [
+      "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral"
+    ]
   }
 ]
