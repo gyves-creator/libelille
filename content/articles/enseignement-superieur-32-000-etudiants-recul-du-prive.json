@@ -1,0 +1,33 @@
+{
+  "slug": "enseignement-superieur-32-000-etudiants-recul-du-prive",
+  "titre": "Enseignement supérieur : +32 000 étudiants, recul du privé",
+  "chapeau": "Le ministère de l'Enseignement supérieur a indiqué que 32 000 étudiants supplémentaires se sont inscrits dans l’enseignement supérieur lors de l’année universitaire 2025‑2026. Parallèlement, le secteur privé de l’enseignement supérieur enregistre une baisse inédite depuis dix ans, attribuée aux restrictions récentes de prise en charge financière de l’apprentissage.",
+  "corps": "## Une hausse globale des effectifs\nLe dernier relevé statistique du ministère montre que le nombre total d’étudiants inscrits dans l’enseignement supérieur a progressé de 32 000 au cours de l’exercice 2025‑2026. Cette augmentation s’inscrit dans la continuité d’une dynamique d’allongement de la durée des études et d’une diversification des filières proposées, tant dans les universités que dans les écoles spécialisées. Le bilan annuel ne détaille pas la répartition exacte entre les établissements publics et privés, mais il confirme que le système d’enseignement supérieur reste capable d’accueillir un afflux supplémentaire d’apprenants chaque année.\n\n## Un recul du secteur privé lié à l’apprentissage\nDans le même document, le ministère souligne que le secteur privé de l’enseignement supérieur connaît une contraction sans précédent depuis une décennie. Cette tendance est mise en corrélation avec les récentes restrictions imposées à la prise en charge financière de l’apprentissage, qui ont limité les aides versées aux employeurs et aux apprentis. En conséquence, les établissements privés, qui dépendaient en partie de ces dispositifs pour attirer des étudiants en alternance, voient leur capacité d’accueil diminuer. Aucun chiffre chiffré n’est fourni sur l’ampleur exacte de la perte d’inscriptions, mais la qualification de « recul inédit » indique une évolution marquante par rapport aux années précédentes.\n\n## Contexte et enjeux structurels\nL’enseignement supérieur français se compose d’un réseau mixte d’institutions publiques et privées. Les établissements privés, souvent regroupés sous forme d’écoles de commerce, d’ingénierie ou d’art, complètent l’offre publique en proposant des programmes spécialisés et des formats d’alternance. Le financement de l’apprentissage, pilier de l’alternance, a longtemps permis de soutenir ces filières en offrant des aides aux entreprises qui embauchent des étudiants. La réduction de ces aides, décidée dans le cadre d’une politique de maîtrise des dépenses publiques, a donc un impact direct sur la compétitivité des écoles privées.\n\n## Perspectives pour l’année à venir\nLe ministère n’a pas encore publié de prévisions quant à l’évolution des effectifs pour la prochaine rentrée. Il reste toutefois probable que la tendance à la hausse du nombre total d’étudiants se poursuive, tandis que le secteur privé devra s’adapter à un environnement financier plus restrictif. Les établissements concernés pourraient renforcer leurs partenariats avec le secteur privé ou diversifier leurs sources de financement afin de compenser la perte de soutien à l’apprentissage.",
+  "mots_cles": [
+    "enseignement supérieur",
+    "inscription",
+    "secteur privé",
+    "apprentissage",
+    "financement"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-28T19:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Panth%C3%A9on-Sorbonne_site_Tolbiac.jpg/1280px-Panth%C3%A9on-Sorbonne_site_Tolbiac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Citizen59",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on-Sorbonne_site_Tolbiac.jpg",
+    "legende": "L'université Panthéon-Sorbonne site Tolbiac",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panthéon-Sorbonne site Tolbiac.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/28/l-enseignement-superieur-a-accueilli-32-000-etudiants-supplementaires-en-2025-2026_6826085_4401467.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

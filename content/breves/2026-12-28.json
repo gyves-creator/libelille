@@ -546,5 +546,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : « Nous couper du pétrole et du gaz russes (…) entraînera une grave crise énergétique en 2027 », affirme Robert Fico, premier ministre slovaque, après sa rencontre avec Vladimir Poutine"
     ]
+  },
+  {
+    "titre": "Sam Altman financerait 22,5 M$ pour un refuge autosuffisant en Californie",
+    "texte": "Le PDG d’OpenAI, Sam Altman, aurait déboursé plus de 22,5 M$ pour transformer son ranch californien en un abri souterrain autosuffisant, incluant une microcentrale solaire et d’importants réservoirs d’eau. Le projet, présenté comme un refuge anti‑apocalypse, suscite l’intérêt aux États‑Unis.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T19:03:44+00:00",
+    "titres_sources": [
+      "«Que savent-ils que nous ignorons ?» : le mystérieux refuge anti-apocalypse de Sam Altman intrigue aux États-Unis"
+    ]
+  },
+  {
+    "titre": "Donald Trump lancerait des raids aériens sur La Havane",
+    "texte": "Le président américain Donald Trump aurait ordonné des raids aériens nocturnes sur La Havane, ciblant une base navale cubaine dans le but de forcer le régime à capituler. Cette opération intervient quelques jours avant l’entrée en fonction du nouveau congrès démocrate.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T19:03:44+00:00",
+    "titres_sources": [
+      "Attaques à Cuba : Donald Trump lance des raids aériens sur La Havane pour tenter de faire capituler le régime cubain"
+    ]
   }
 ]
