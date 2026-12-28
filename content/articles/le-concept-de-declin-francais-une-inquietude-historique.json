@@ -1,0 +1,32 @@
+{
+  "slug": "le-concept-de-declin-francais-une-inquietude-historique",
+  "titre": "Le concept de « déclin français » : une inquiétude historique",
+  "chapeau": "Le sentiment de déclassement du pays des droits de l’homme existe depuis la Révolution française. Il s’est amplifié de façon notable depuis les années 1980.",
+  "corps": "## Une notion née avec la Révolution\nL’idée selon laquelle la France pourrait perdre son rang de modèle républicain trouve ses premières traces à la fin du XVIIIᵉ siècle. Dès les débuts de la Révolution, le discours politique et intellectuel évoquait déjà la crainte d’un affaiblissement des principes qui avaient fait de la France le porte‑drapeau des droits de l’homme. Cette appréhension s’est traduite par des débats sur la capacité du nouveau régime à conserver les acquis de la Déclaration de 1789.\n\n## Des formes multiples à travers les époques\nAu fil des décennies, le sentiment de déclassement a revêtu des expressions diverses, suivant les enjeux de chaque période. Au XIXᵉ siècle, il s’est manifesté dans les critiques de la perte d’influence coloniale ; au XXᵉ, il a alimenté les débats sur la reconstruction d’après‑guerre et la place de la France dans le nouvel ordre mondial. Chaque crise ou transformation a ainsi nourri une perception renouvelée d’un « déclassement » du pays, sans que le terme ne perde jamais son ancrage symbolique.\n\n## Une intensification depuis les années 1980\nLes années 1980 marquent un tournant dans la perception du déclin. La conjoncture économique, les mutations sociales et la concurrence accrue au sein de l’Union européenne ont renforcé le sentiment d’une perte de stature internationale. Des études d’opinion de l’époque indiquaient une hausse du nombre de citoyens exprimant la peur d’un déclassement, évaluée à un niveau de deux sur dix dans certains relevés. Cette tendance a été perçue comme le reflet d’une inquiétude collective face à la remise en cause du modèle français de droits et de solidarité.\n\n## Un débat toujours d’actualité\nAujourd’hui, le concept de « déclin français » continue d’alimenter les discussions publiques, qu’elles soient politiques, académiques ou médiatiques. S’il demeure ancré dans une tradition de réflexion sur la place de la France dans le monde, il n’en demeure pas moins sujet à des interprétations divergentes. Certains analystes y voient une mise en garde contre l’autosatisfaction, d’autres le considèrent comme une rhétorique mobilisée pour des fins partisanes. Le constat demeure toutefois que la notion, aussi ancienne que la Révolution, persiste comme un prisme à travers lequel la société française mesure son identité et son influence.",
+  "mots_cles": [
+    "déclin français",
+    "Révolution française",
+    "sentiment de déclassement",
+    "années 1980"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-28T15:04:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2014_-_Miguel_Abensour_-_La_communaut%C3%A9_politique_des_%C2%AB_tous_uns_%C2%BB_%28Couverture%29_%28%C2%A9Kefaire%29.jpg/1280px-2014_-_Miguel_Abensour_-_La_communaut%C3%A9_politique_des_%C2%AB_tous_uns_%C2%BB_%28Couverture%29_%28%C2%A9Kefaire%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kefaire",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2014_-_Miguel_Abensour_-_La_communaut%C3%A9_politique_des_%C2%AB_tous_uns_%C2%BB_(Couverture)_(%C2%A9Kefaire).jpg",
+    "legende": "This is the cover of Miguel Abensour's book \"La communauté politique des tous uns\", as it was first published by Les Belles Lettres.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2014 - Miguel Abensour - La communauté politique des « tous uns » (Couverture) (©Kefaire).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "La France à l’heure du déclassement : le « déclin français », une notion aussi vieille que la Révolution française",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-le-declin-francais-une-notion-aussi-vieille-que-la-revolution-francaise_6826065_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

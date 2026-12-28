@@ -1,0 +1,32 @@
+{
+  "slug": "clarence-seedorf-denonce-la-sous-representation-des-entraineurs-noirs-dans-le-fo",
+  "titre": "Clarence Seedorf dénonce la sous‑représentation des entraîneurs noirs dans le football",
+  "chapeau": "L’ancien milieu de terrain néerlandais a rappelé le faible nombre d’entraîneurs noirs à la tête des clubs. Il a appelé à une remise en cause du système qui maintient cette inégalité.",
+  "corps": "## Une prise de parole engagée\nClarence Seedorf, double champion d’Europe avec l’AC Milan et vainqueur de la Ligue des champions avec le Real Madrid, a exprimé son inquiétude lors d’une interview accordée à la Gazzetta dello Sport le lundi 28 décembre 2026. Il a souligné que, dans le monde du football, les personnes de couleur restent très peu nombreuses parmi les entraîneurs des équipes de haut niveau. Selon lui, cette situation reflète une problématique plus large, qu’il a qualifiée de « crise sociale » affectant l’ensemble du sport.\n\n## Un appel à la remise en question du système\nSeedorf a insisté sur la nécessité d’interroger les mécanismes qui limitent l’accès des entraîneurs noirs aux postes de direction. Il a évoqué le manque de visibilité et de soutien institutionnel, ainsi que les stéréotypes persistants qui freinent l’évolution de carrières prometteuses. L’ancien joueur a ainsi appelé les instances du football à mettre en place des mesures concrètes pour favoriser la diversité, sans préciser de programmes spécifiques.\n\n## Contexte historique de la sous‑représentation\nLe déséquilibre observé n’est pas nouveau. Depuis plusieurs décennies, le nombre d’entraîneurs noirs à la tête de clubs de première division reste marginal, tant en Europe qu’en Amérique du Sud. Cette sous‑représentation contraste avec la forte proportion de joueurs noirs évoluant au plus haut niveau. Les observateurs attribuent cet écart à des critères de recrutement souvent opaques, à un réseau de contacts limité et à une méconnaissance des talents issus de minorités.\n\n## Perspectives et attentes\nEn appelant à une réflexion collective, Seedorf a rappelé que le football, en tant que sport universel, doit incarner les valeurs d’égalité et d’inclusion qu’il prône. Il a laissé entendre que les changements attendus dépendront de la volonté des fédérations, des clubs et des instances dirigeantes à repenser leurs pratiques de sélection et de formation. Aucun plan d’action n’a été annoncé, mais la prise de parole du joueur-entraîneur suscite un débat déjà présent dans les milieux du sport.",
+  "mots_cles": [
+    "Clarence Seedorf",
+    "entraîneurs noirs",
+    "diversité football",
+    "inclusion sport"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-28T15:04:47+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "فاطمه عموزاد",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Clarence_Seedorf_Introductory_Press_Conferences,_2_June_2025_-_40_(cropped).jpg",
+    "legende": "مراسم معارفه سیدورف، مشاور مدیرعامل باشگاه استقلال در هتل اسپیناس پالاس",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Clarence Seedorf Introductory Press Conferences, 2 June 2025 - 40 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«Tant que les Blancs ne se seront pas approprié ce combat…» : les mots forts de Seedorf sur le peu d’entraîneurs de football noirs",
+      "url": "https://www.lefigaro.fr/sports/football/tant-que-les-blancs-ne-se-seront-pas-approprie-ce-combat-les-mots-forts-de-seedorf-sur-le-peu-d-entraineurs-de-football-noirs-20261228"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
