@@ -1,0 +1,32 @@
+{
+  "slug": "rn-propose-une-capitalisation-de-la-retraite-suscite-des-inquietudes",
+  "titre": "RN propose une capitalisation de la retraite, suscite des inquiétudes",
+  "chapeau": "Le Rassemblement national a présenté un projet de capitalisation visant à compléter le régime de retraite par répartition. Cette mesure, inscrite dans le programme présidentiel de 2027, suscite des réserves chez les acteurs du logement et de la formation professionnelle, dont les fonds seraient sollicités.",
+  "corps": "## Un projet de capitalisation intégré au programme RN\nLe parti du Rassemblement national a annoncé son intention d’introduire une composante de capitalisation dans le système de retraite français. Selon le texte présenté, ce dispositif viendrait s’ajouter au régime actuel de répartition, afin de diversifier les sources de financement des pensions. L’objectif affiché est de renforcer la pérennité du système tout en offrant aux futurs retraités la possibilité d’accumuler des droits individuels.\n\n## Réactions des secteurs du logement et de la formation professionnelle\nDes représentants du secteur du logement ainsi que des acteurs de la formation professionnelle ont exprimé leurs réserves quant à l’impact du projet. Ils soulignent que les fonds dont ils disposent pourraient être mis à contribution pour financer la partie capitalisée du régime, ce qui risquerait de réduire les ressources disponibles pour leurs missions principales. Les inquiétudes portent notamment sur la capacité de ces secteurs à maintenir leurs activités essentielles si une partie de leurs capitaux était détournée vers la retraite.\n\n## Contexte électoral et enjeux de la réforme\nCette proposition s’inscrit dans le cadre de la campagne présidentielle de 2027, où la question de la réforme des retraites occupe une place centrale. Le débat national porte depuis plusieurs années sur la manière d’adapter le système de retraite aux évolutions démographiques et économiques. Le Rassemblement national mise sur la capitalisation comme alternative ou complément au modèle par répartition, tandis que d’autres formations politiques continuent de défendre le système actuel ou d’en proposer d’autres ajustements.\n\n## Perspectives et suites attendues\nLe projet de capitalisation devra encore être détaillé et soumis aux instances législatives compétentes. Les réactions des professionnels du logement et de la formation professionnelle indiquent que le texte pourrait être l’objet de négociations approfondies avant toute adoption. En attendant, le sujet restera présent dans les débats publics à l’approche du premier tour de l’élection présidentielle, où chaque proposition de réforme sera examinée à la lumière des attentes des électeurs et des contraintes budgétaires.",
+  "mots_cles": [
+    "retraite",
+    "capitalisation",
+    "Rassemblement national",
+    "élection 2027"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-28T05:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pierre-Romain_Thionnet%2C_directeur_national_du_RNJ%3B.jpg/1280px-Pierre-Romain_Thionnet%2C_directeur_national_du_RNJ%3B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matleonard21",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pierre-Romain_Thionnet,_directeur_national_du_RNJ;.jpg",
+    "legende": "Pierre-Romain Thionnet, directeur national du RNJ, le 1er février 2023 à l'occasion d'une conférence du mouvement au siège du RN à Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pierre-Romain Thionnet, directeur national du RNJ;.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

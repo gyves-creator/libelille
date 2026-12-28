@@ -1,0 +1,32 @@
+{
+  "slug": "hausse-des-agressions-racistes-contre-les-citoyens-arabes-en-israel-depuis-la-fo",
+  "titre": "Hausse des agressions racistes contre les citoyens arabes en Israël depuis la formation du nouveau gouvernement",
+  "chapeau": "Depuis l’investiture du nouveau gouvernement, les citoyens arabes d’Israël sont confrontés à une recrudescence d’actes racistes. Les violences s’intensifient en marge des manifestations de la droite radicale, dans le cadre d’une stratégie de tension attribuée au camp de l’ancien premier ministre Benjamin Netanyahu.",
+  "corps": "## Un climat de tension aggravé\nDepuis que le nouveau cabinet a été installé, rendu possible par le soutien des formations politiques arabes, les incidents à caractère raciste se sont multipliés. Les agressions surviennent principalement lors de rassemblements organisés par des groupes de droite radicale, où les manifestants affichent des slogans hostiles aux populations arabes. Cette dynamique est perçue comme le reflet d’une stratégie de tension, que le camp de l’ancien premier ministre Benjamin Netanyahu aurait assumée.\n\n## Témoignages et réactions\nDes porte-parole de la communauté arabes ont exprimé leur inquiétude, évoquant la perspective d’une escalade violente. « Nous nous attendons à voir des gens mourir dans les rues », a déclaré un représentant, soulignant la gravité du climat actuel. Les autorités locales ont été sollicitées pour renforcer la sécurité dans les zones où les manifestations sont prévues, mais aucune mesure concrète n’a encore été annoncée.\n\n## Contexte politique israélien\nLe système politique israélien repose sur une coalition gouvernementale souvent fragile, où les partis arabes jouent un rôle déterminant pour assurer une majorité parlementaire. Cette dépendance a parfois conduit à des concessions, mais elle expose également les communautés arabes à des réactions hostiles de la part de secteurs de la société opposés à leur participation. Le recours à la droite radicale comme levier de pression politique n’est pas inédit dans l’histoire récente du pays, où les tensions intercommunautaires ont régulièrement éclaté lors de périodes de transition gouvernementale.\n\n## Perspectives d’avenir\nLes observateurs soulignent que l’escalade de la violence pourrait compromettre la stabilité sociale et politique d’Israël. Sans interventions claires et coordonnées pour protéger les citoyens arabes, le risque de nouvelles confrontations demeure élevé. La communauté internationale suit de près la situation, rappelant l’importance du respect des droits humains et de la coexistence pacifique dans le cadre du conflit israélo-palestinien plus large.\n\nEn l’absence de mesures concrètes de la part des autorités, la crainte d’une aggravation du climat de peur et de division persiste parmi les populations arabes, qui redoutent que les tensions actuelles ne se traduisent pas seulement par des actes isolés, mais par une vague plus large de violences dans les rues.",
+  "mots_cles": [
+    "Israël",
+    "citoyens arabes",
+    "racisme",
+    "tensions politiques"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T05:03:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Map_of_countries_visited_by_Benjamin_Netanyahu_from_2017_to_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Rossbif",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_countries_visited_by_Benjamin_Netanyahu_from_2017_to_2020.png",
+    "legende": "Carte des pays visités par Benjamin Netanyahu de 2017 à 2020",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Map of countries visited by Benjamin Netanyahu from 2017 to 2020.png"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
