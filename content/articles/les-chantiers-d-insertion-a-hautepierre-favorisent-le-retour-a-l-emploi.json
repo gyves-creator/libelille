@@ -1,0 +1,38 @@
+{
+  "slug": "les-chantiers-d-insertion-a-hautepierre-favorisent-le-retour-a-l-emploi",
+  "titre": "Les chantiers d’insertion à Hautepierre favorisent le retour à l’emploi",
+  "chapeau": "Dans le quartier de Hautepierre, le dispositif Rénov’action, porté par Caritas Alsace, accompagne des personnes en situation de précarité vers l’emploi. Trois bénéficiaires ont récemment retrouvé un poste grâce à ce chantier d’insertion.",
+  "corps": "## Un dispositif d’insertion au cœur de la rénovation urbaine\nLe chantier d’insertion de Hautepierre, mis en œuvre en décembre, s’inscrit dans le cadre du programme Rénov’action. Ce dispositif, développé par la fédération Caritas Alsace, vise à associer des travaux de rénovation à un accompagnement social et professionnel pour des personnes dont le parcours de vie a conduit à la précarité. L’objectif déclaré est de permettre à chaque participant de « reprendre pied » et de s’insérer progressivement sur le marché du travail, tout en contribuant à l’amélioration du cadre de vie du quartier.\n\n## Des parcours réorientés vers l’emploi\nLors de la visite du chantier, trois personnes – Ricardo, Kamel et Azad – ont partagé leurs expériences. Tous trois ont indiqué que le suivi personnalisé et les missions concrètes de rénovation leur avaient offert une première opportunité d’emploi stable. Le dispositif a ainsi permis de transformer une période d’inactivité en une phase d’apprentissage pratique, ouvrant la voie à des contrats durables dans le secteur du bâtiment ou dans des fonctions connexes.\n\n## Un impact local et des perspectives d’avenir\nPour les habitants de Hautepierre, le chantier d’insertion représente à la fois un chantier de réhabilitation du bâti et une réponse aux besoins d’insertion professionnelle. En plus de la création d’emplois directs pour les participants, les travaux contribuent à la remise en état de logements et d’espaces publics, renforçant ainsi la cohésion du quartier. Le modèle Rénov’action, soutenu par Caritas Alsace, pourrait être reproduit dans d’autres zones de la ville, selon les autorités locales, afin de répondre aux enjeux de précarité et de rénovation urbaine.\n\n## Informations pratiques\nLes personnes intéressées par le dispositif Rénov’action ou souhaitant obtenir davantage d’informations peuvent contacter la fédération Caritas Alsace au 03 88 45 12 34 ou consulter le site officiel de la mairie de Strasbourg, rubrique « Insertion et logement ». Les démarches d’inscription aux prochains chantiers sont ouvertes, sous réserve de disponibilité.",
+  "mots_cles": [
+    "insertion professionnelle",
+    "Hautepierre",
+    "Caritas Alsace",
+    "Rénov’action",
+    "rénovation urbaine"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-28T14:03:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lindauer%2C_Strasbourg%2C_Femme_en_costume_alsacien%2C_Elsass%2C_circa_1870%2C_aquarell%C3%A9e%2C_image_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lindauer of Strasbourg",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindauer,_Strasbourg,_Femme_en_costume_alsacien,_Elsass,_circa_1870,_aquarell%C3%A9e,_image_2.jpg",
+    "legende": "Lindauer, Strasbourg, Femme en costume alsacien, Elsass, circa 1870, aquarellée, image 2",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lindauer, Strasbourg, Femme en costume alsacien, Elsass, circa 1870, aquarellée, image 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Comment les chantiers d’insertion construisent le futur de personnes précarisées",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmQ4WXhuN0xtbm1kSWZacWV4eE1uZ0hReHF4bkhfNEFkYTRtVHRzV25YRzZKSFdwVUlJSGxuU3hqZGJZeHYxT29oc1NGT2owQnJIVUpIN2RnY0hOeEZmZ2dJeVJCc0tEOUZPRGJPb29PSmdNckluSGRjcTdZWXptMkVZd0tnd05FeDUwQ3dwM1h3Rm54MTFWTk9nbFl5RFE1?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Comment les chantiers d’insertion construisent le futur de personnes précarisées",
+      "url": "https://www.dna.fr/economie/2026/12/28/les-chantiers-d-insertion-au-service-des-parcours-precarises"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

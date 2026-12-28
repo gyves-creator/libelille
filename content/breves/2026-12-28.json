@@ -345,5 +345,25 @@
     "titres_sources": [
       "Après l'incendie à l'origine des explosions à Beyrouth, l'armée libanaise enquête sur les causes"
     ]
+  },
+  {
+    "titre": "Attaque américaine d’une usine de drones à La Havane",
+    "texte": "L'armée américaine aurait détruit, lundi, une installation militaire et un chantier naval du port de La Havane, ciblant des usines de drones cubains. Le président Donald Trump a déclaré l'opération isolée, tout en avertissant d'une possible réponse plus puissante si Cuba ripostait.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T14:03:47+00:00",
+    "titres_sources": [
+      "En quoi l’arsenal de drones cubains, détruit par Washington, pouvait être une menace pour les Etats-Unis ?",
+      "EN DIRECT, Cuba : le Congrès américain n’a pas été consulté avant l’attaque ; Donald Trump doit s’exprimer cet après-midi"
+    ]
+  },
+  {
+    "titre": "Zrinka Ljutic remporte son premier géant à Gosau",
+    "texte": "La Croate Zrinka Ljutic a remporté sa première victoire en Coupe du monde du slalom géant à Gosau, en Autriche. Mikaela Shiffrin a abandonné, laissant Julia Scheib et Nina O’Brien en tête du classement provisoire.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-28T14:03:47+00:00",
+    "titres_sources": [
+      "Ski alpin : première en géant pour Ljutic à Gosau, Shiffrin abandonne",
+      "Ski : la Croate Zrinka Ljutic en tête du géant de Gosau, Shiffrin au pied du podium provisoire"
+    ]
   }
 ]
