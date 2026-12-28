@@ -237,5 +237,23 @@
     "titres_sources": [
       "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?"
     ]
+  },
+  {
+    "titre": "Côte d’Ivoire : les producteurs de cacao redoutent l’impact du climat",
+    "texte": "Les cultivateurs ivoiriens de cacao, premier producteur mondial, craindraient que le réchauffement climatique rende le climat de plus en plus imprévisible et favorise des virus décimant les plantations. Sans aide concrète de l’État, ils redouteraient une forte baisse des récoltes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T11:37:15+00:00",
+    "titres_sources": [
+      "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique"
+    ]
+  },
+  {
+    "titre": "ISS : trois sorties spatiales prévues pour réparer une pompe de 2006",
+    "texte": "Deux sorties extravéhiculaires auraient déjà permis d’intervenir sur la pompe défectueuse de 2006 à l’extérieur de la Station spatiale internationale. Une troisième EVA, prévue dans le courant de la semaine, devrait finaliser les réparations et rétablir le fonctionnement normal.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-28T11:37:15+00:00",
+    "titres_sources": [
+      "Oubliez la trêve des fêtes de fin d’année : les astronautes enchaînent trois sorties spatiales pour une pompe de 2006 sur l’ISS"
+    ]
   }
 ]
