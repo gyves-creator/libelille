@@ -327,5 +327,23 @@
     "titres_sources": [
       "Mercato : l’Inter sur Donnarumma, Rashford reste à Manchester, Mavuba adjoint à Lille… Les infos à retenir ce lundi"
     ]
+  },
+  {
+    "titre": "Russie : radar à Kaliningrad pour surveiller l'espace aérien européen",
+    "texte": "Un nouveau radar a été installé à Kaliningrad, en territoire russe, afin de suivre les mouvements dans l'espace aérien européen, y compris au-dessus de la France. Cette capacité renforcera la surveillance russe de la région.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T13:33:37+00:00",
+    "titres_sources": [
+      "À Kaliningrad, la Russie se dote d’un radar pour surveiller l’Europe"
+    ]
+  },
+  {
+    "titre": "Armée libanaise enquête sur l'incendie à l'origine explosions à Beyrouth",
+    "texte": "L'armée libanaise a ouvert une enquête sur le feu qui aurait déclenché les explosions dans le quartier Madi de Beyrouth, selon un communiqué officiel. Cette investigation vise à déterminer les causes précises de l'incident.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T13:33:37+00:00",
+    "titres_sources": [
+      "Après l'incendie à l'origine des explosions à Beyrouth, l'armée libanaise enquête sur les causes"
+    ]
   }
 ]
