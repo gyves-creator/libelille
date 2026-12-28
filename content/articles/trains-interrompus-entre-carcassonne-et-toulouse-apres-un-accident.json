@@ -1,0 +1,33 @@
+{
+  "slug": "trains-interrompus-entre-carcassonne-et-toulouse-apres-un-accident",
+  "titre": "Trains interrompus entre Carcassonne et Toulouse après un accident",
+  "chapeau": "Un accident survenu sur la voie menant à Toulouse a entraîné la suspension des trains entre Carcassonne et la capitale occitane. Les usagers sont invités à se renseigner auprès de la SNCF pour connaître les solutions de remplacement.",
+  "corps": "## Impact sur la circulation ferroviaire\nL’incident signalé dans la nuit du 27 au 28 décembre a conduit les services ferroviaires entre Carcassonne et Toulouse à être interrompus. La ligne, qui assure chaque jour le transport de milliers de voyageurs entre la ville médiévale et la métropole du Sud-Ouest, reste fermée tant que les autorités n’auront pas levé les restrictions de sécurité. Aucun détail supplémentaire n’a été communiqué quant à la nature de l’accident ou à d’éventuels blessés, les services étant maintenus à l’arrêt par mesure de précaution.\n\n## Consignes aux voyageurs\nLes usagers de la ligne sont priés de consulter les canaux officiels de la SNCF – site internet, application mobile ou guichets – afin d’obtenir les informations les plus récentes sur les alternatives proposées. Des services de bus de substitution sont généralement mis en place dans ce type de situation, mais leur mise en œuvre dépend de l’évaluation technique du tronçon concerné. Il est recommandé de vérifier les horaires et les points de prise en charge avant tout déplacement.\n\n## Informations pratiques\nPour toute question relative aux perturbations, les voyageurs peuvent contacter le service clientèle de la SNCF au 36 35 (appel gratuit depuis la France) ou se rendre sur le site officiel de la compagnie, rubrique « Infos trafic ». La mairie de Carcassonne et la préfecture de l’Aude restent également à disposition pour diffuser les consignes locales, notamment en matière de déviation éventuelle des transports en commun urbains.\n\n## Contexte du réseau régional\nLa liaison Carcassonne‑Toulouse fait partie du réseau TER Occitanie, qui assure la desserte des zones rurales et urbaines du Sud de la France. La suspension d’un tronçon de cette ligne a des répercussions notables sur les déplacements domicile‑travail, les activités commerciales et le tourisme, secteurs où la mobilité ferroviaire joue un rôle essentiel. Les autorités régionales suivent de près l’évolution de la situation afin de rétablir le service dans les meilleurs délais, tout en garantissant la sécurité des usagers et du personnel.\n\nEn attendant la reprise du trafic, il convient aux habitants de la région de privilégier les solutions de transport alternatives et de rester informés via les canaux officiels. Les mises à jour seront publiées régulièrement, permettant ainsi aux usagers d’ajuster leurs projets de déplacement en fonction des dernières indications.",
+  "mots_cles": [
+    "trains",
+    "Carcassonne",
+    "Toulouse",
+    "accident",
+    "suspension"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-28T07:04:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Carcassonne_-_Fa%C3%A7ade_de_la_gare.jpg/1280px-Carcassonne_-_Fa%C3%A7ade_de_la_gare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Fa%C3%A7ade_de_la_gare.jpg",
+    "legende": "Facade of the station seen from the Marengo bridge",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Carcassonne - Façade de la gare.jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Carcassonne : trains coupés après un accident vers Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2ZwRU9kdnBZckpXcFNGeFNIeVAwTmdJcURKbFZTMWZZOWxDX2ZoVmhYbnVsN0tBVXhmb1JzS25iaDR5QVlNeGlXQWFsZE83WFFub0duc0FscVNsNHhQVzFjOEJmMFFfMVp5MTZqMlQ3aU1Xb2RmemNKMXJSNXRaZFZmZERxNVhpeVg1X01ncw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

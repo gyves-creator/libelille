@@ -70,5 +70,23 @@
     "titres_sources": [
       "\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?"
     ]
+  },
+  {
+    "titre": "Cyberattaques 2026 : hausse des vols de données, frigos piratés",
+    "texte": "Selon les autorités, les cyberincidents se seraient intensifiés tout au long de 2026, touchant entreprises, journalistes et ministères. Des cas de piratage d’appareils domestiques, dont des réfrigérateurs dans de grandes enseignes, auraient également été signalés.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-28T07:04:35+00:00",
+    "titres_sources": [
+      "Les cyberattaques en 2026, ça dit quoi ?"
+    ]
+  },
+  {
+    "titre": "Megaspeed inculpée à Singapour pour aide au contournement sanctions",
+    "texte": "Les autorités singapouriennes ont mis en examen Megaspeed pour des infractions financières présumées. La société serait accusée d’avoir facilité le détournement de restrictions américaines afin d’exporter des puces Nvidia destinées à l’intelligence artificielle vers la Chine.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T07:04:35+00:00",
+    "titres_sources": [
+      "L'entreprise Megaspeed inculpée d'infractions financières à Singapour"
+    ]
   }
 ]
