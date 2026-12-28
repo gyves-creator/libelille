@@ -474,5 +474,23 @@
     "titres_sources": [
       "Un retraité français emprisonné en Biélorussie pour des soupçons d'espionnage"
     ]
+  },
+  {
+    "titre": "La Syrie refuse toute normalisation avec Israël",
+    "texte": "La Syrie déclarerait ne pas envisager de normaliser ses relations avec Israël, invoquant l’occupation illégale du plateau du Golan depuis 1967. Elle ajouterait que d’autres zones du Sud seraient occupées depuis la chute de Bachar al‑Assad en décembre 2024.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T17:03:37+00:00",
+    "titres_sources": [
+      "Invoquant l'occupation illégale de certains de ses territoires, la Syrie n'envisage pas une normalisation de ses relations avec Israël"
+    ]
+  },
+  {
+    "titre": "Le bilan des morts à Gaza s’élèverait à 75 000 Palestiniens",
+    "texte": "Le ministère de la Santé de Gaza indique que le nombre de Palestiniens tués atteint 75 000, en ne comptant que les victimes militaires israéliennes. L’ONU estime ces chiffres fiables, excluant les décès dus au froid, à la malnutrition, aux maladies ou à l’effondrement de bâtiments.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T17:03:37+00:00",
+    "titres_sources": [
+      "\"Des milliers de personnes toujours portées disparues\" : le nombre de Palestiniens tués à Gaza atteint 75 000, selon le décompte du ministère de la Santé de l'enclave"
+    ]
   }
 ]
