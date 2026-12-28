@@ -52,5 +52,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit"
     ]
+  },
+  {
+    "titre": "Le Japon exécute deux condamnés, dont Satoshi Uematsu",
+    "texte": "Les autorités japonaises ont procédé à la pendaison de deux détenus, parmi lesquels Satoshi Uematsu, condamné en 2020 pour le meurtre de 19 personnes handicapées mentales en 2016. Cette exécution marque l'une des plus graves affaires de tuerie récente du pays.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T06:33:38+00:00",
+    "titres_sources": [
+      "Le Japon exécute par pendaison deux condamnés à mort"
+    ]
+  },
+  {
+    "titre": "Baisse du pouvoir d'achat réduit les étrennes à Sèvres",
+    "texte": "Face à la diminution du pouvoir d'achat, les enveloppes d'étrennes deviennent de plus en plus modestes, certains remplacent l'argent par des cadeaux. À Sèvres, le concierge David constate cette évolution dans la résidence où il travaille.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T06:33:38+00:00",
+    "titres_sources": [
+      "\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?"
+    ]
   }
 ]
