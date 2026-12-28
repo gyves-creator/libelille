@@ -510,5 +510,23 @@
     "titres_sources": [
       "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition"
     ]
+  },
+  {
+    "titre": "Enseignement supérieur : 32 000 étudiants supplémentaires en 2025‑2026",
+    "texte": "Le ministère de l'Enseignement supérieur indique que 32 000 étudiants de plus seront inscrits en 2025‑2026. Parallèlement, le secteur privé enregistre une baisse sans précédent depuis dix ans, attribuée aux nouvelles limites de prise en charge financière de l’apprentissage.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-28T18:04:00+00:00",
+    "titres_sources": [
+      "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026"
+    ]
+  },
+  {
+    "titre": "Première frappe américaine contre Cuba depuis 1961",
+    "texte": "Selon des informations rapportées, l'armée américaine aurait détruit une installation militaire et un chantier naval dans le port de La Havane le 28 décembre au matin. Cette opération représenterait la première action militaire des États‑Unis contre l'île depuis le fiasco de la baie des Cochons en 1961.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T18:04:00+00:00",
+    "titres_sources": [
+      "Cuba et les Etats-Unis dans les archives du « Monde » : du débarquement raté dans la baie des Cochons à la crise des missiles"
+    ]
   }
 ]
