@@ -126,5 +126,23 @@
     "titres_sources": [
       "Des médecins s’insurgent contre la violence dans les hôpitaux de GTA 6"
     ]
+  },
+  {
+    "titre": "Ouverture d’une cellule de régularisation fiscale dès le 1er janvier",
+    "texte": "Une cellule de régularisation a été mise en place sur le site des impôts dès le 1er janvier pour les contribuables souhaitant corriger leurs déclarations, qu’elles soient erronées de bonne foi ou non. Les pénalités seront légèrement allégées afin d’encourager les fraudeurs à se déclarer.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-28T08:34:15+00:00",
+    "titres_sources": [
+      "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux"
+    ]
+  },
+  {
+    "titre": "Israël tue le chef militaire du Hezbollah près de Beyrouth",
+    "texte": "Le samedi 26 décembre, une frappe israélienne a visé les abords de Beyrouth, tuant le chef militaire du Hezbollah, première attaque de ce type dans la capitale depuis six mois. L’opération intervient alors que le groupe intensifie ses pressions sur le gouvernement libanais.",
+    "rubrique": "international",
+    "publie_le": "2026-12-28T08:34:15+00:00",
+    "titres_sources": [
+      "En frappant le Hezbollah, Israël s’invite au cœur de la crise libanaise"
+    ]
   }
 ]

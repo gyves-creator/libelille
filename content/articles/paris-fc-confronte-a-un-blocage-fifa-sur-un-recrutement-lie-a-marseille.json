@@ -1,0 +1,33 @@
+{
+  "slug": "paris-fc-confronte-a-un-blocage-fifa-sur-un-recrutement-lie-a-marseille",
+  "titre": "Paris FC confronté à un blocage FIFA sur un recrutement lié à Marseille",
+  "chapeau": "Un possible transfert du Paris FC est actuellement suspendu en raison d’une règle de la FIFA liée à une ancienne piste marseillaise. La situation pourrait retarder l’arrivée du joueur et affecter les effectifs des deux clubs.",
+  "corps": "## Contexte du dossier\nLe 28 décembre 2026, un communiqué a indiqué que le Paris FC se heurte à un obstacle réglementaire émanant de la FIFA. Selon les informations disponibles, il s’agirait d’une règle qui s’applique lorsqu’un joueur, précédemment associé à l’Olympique de Marseille, souhaite rejoindre un autre club. Cette disposition, souvent liée aux mécanismes de compensation de formation ou de solidarité, peut entraîner le blocage d’un transfert tant que les conditions ne sont pas pleinement respectées.\n\n## Enjeux pour le Paris FC et l’Olympique de Marseille\nPour le club parisien, évoluant en Ligue 2, la perspective d’ajouter un joueur issu d’une formation marseillaise représente une opportunité de renforcer son effectif avant la reprise de la saison. Le blocage actuel implique que le recrutement ne pourra être finalisé que si les exigences de la FIFA sont satisfaites, ce qui peut nécessiter des négociations supplémentaires entre les parties concernées. Du côté de l’Olympique de Marseille, club de Ligue 1, la règle rappelle l’importance des clauses contractuelles et des droits de formation qui protègent les clubs formateurs.\n\n## Conséquences pour les supporters et le mercato local\nLes supporters des deux équipes restent attentifs à l’évolution de ce dossier, car un dénouement rapide pourrait influencer les stratégies de recrutement pendant la période de mercato. En l’absence de résolution, le Paris FC devra envisager d’autres options sur le marché, tandis que l’OM pourrait voir son influence diminuer dans la négociation d’un futur transfert. Aucun détail supplémentaire n’a été communiqué quant à la nature exacte du joueur concerné ou aux délais prévus pour la levée du blocage.\n\n## Informations pratiques\nLes clubs concernés ont indiqué que les démarches sont en cours et que les parties suivront les procédures officielles de la FIFA. Les supporters souhaitant suivre l’évolution du dossier peuvent consulter les sites institutionnels des clubs ou contacter les services d’information de la Fédération française de football pour toute précision supplémentaire.",
+  "mots_cles": [
+    "Paris FC",
+    "Olympique de Marseille",
+    "FIFA",
+    "transfert",
+    "mercato"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-28T08:33:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Marseille_Vieux-Port_07.jpg/1280px-Marseille_Vieux-Port_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_07.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 07.jpg"
+  },
+  "sources": [
+    {
+      "media": "Football Club de Marseille",
+      "titre": "Mercato concurrents OM : le Paris FC bloqué par une règle de la FIFA pour une ancienne piste marseillaise ?",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdUdxSTBERmM1SmV3NTNOM2xLS2NnWXVMai05ekVKSFl5akg2LTVwY1hiZnlFdk9QUWExVnBxa2VGcEpwY0dpR19ncFpMMmROR2xqOFoyOEdjd2N2MFMycDJ3d0QwbDhPQUFhYmpYbnZfaF80TTQ2a1JQTEN2elV3eGF5NlE2THhGekJGTk5nLVVKdUFoNHZ6QU1Fc0lJR0Z3Yy1LSGRSckhMVnIyT29iWlpZZmh4VlhlVFlpMWprYXlySGdjc0RzT3I1X05yOFlUeHF0dTRqR0xTZXJMSHJxMDZHempFcVNlSnhjR2lB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

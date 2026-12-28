@@ -1,0 +1,38 @@
+{
+  "slug": "fermeture-de-la-maison-du-gout-de-nice-prevue-pour-le-1er-fevrier-2027",
+  "titre": "Fermeture de la Maison du Goût de Nice prévue pour le 1er février 2027",
+  "chapeau": "Les boutiques du Goût de Nice et la Maison de Nice fermeront leurs portes le 1er février 2027, suite à la décision de la mairie qui les juge déficitaires. Les exposants, producteurs, artistes et artisans dénoncent l'absence de concertation et la perte d'une vitrine du savoir‑faire niçois.",
+  "corps": "## Décision de fermeture et motifs invoqués\r\nLa municipalité de Nice a annoncé la cessation d’activité des boutiques du Goût de Nice ainsi que de la Maison de Nice à compter du 1er février 2027. Selon les autorités locales, ces structures enregistrent des déficits persistants et leurs missions s'éloignent du cadre du service public. Aucun autre motif n’a été précisé dans les informations communiquées.\r\n\r\n## Réactions des exposants\r\nLes producteurs, artistes et artisans qui occupaient les espaces d’exposition ont exprimé leur mécontentement. Ils soulignent l’absence de dialogue préalable avec la collectivité et regrettent la disparition d’un lieu qu’ils qualifient de « véritable vitrine du territoire niçois ». Pour eux, la fermeture représente une perte d’opportunités de visibilité et de commercialisation de leurs créations locales.\r\n\r\n## Conséquences pour le quartier\r\nLa fermeture affectera le quartier où se situent les deux établissements, entraînant la suppression d’un point d’attraction touristique et commercial. Les visiteurs, tant locaux que touristes, ne pourront plus accéder aux produits régionaux présentés dans ces espaces, ce qui pourrait réduire le flux de clientèle dans les commerces avoisinants.\r\n\r\n## Informations pratiques\r\nLes personnes souhaitant obtenir des précisions sur les modalités de la fermeture ou explorer d’éventuelles alternatives peuvent se rapprocher du service des espaces culturels de la mairie de Nice. Les coordonnées et les mises à jour sont disponibles sur le site officiel de la ville.",
+  "mots_cles": [
+    "Nice",
+    "Maison du Goût",
+    "fermeture",
+    "artisans",
+    "exposants"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-28T08:33:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vieille_Ville%2C_Nice%2C_France_-_panoramio_%2817%29.jpg/1280px-Vieille_Ville%2C_Nice%2C_France_-_panoramio_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "trolvag",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vieille_Ville,_Nice,_France_-_panoramio_(17).jpg",
+    "legende": "Vieille Ville, Nice, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vieille Ville, Nice, France - panoramio (17).jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« C’était une véritable vitrine du territoire niçois » la fermeture de la Maison du Goût de Nice laisse les producteurs, artistes et artisans sur le carreau",
+      "url": "https://www.nicematin.com/economie/commerce/c-etait-une-veritable-vitrine-du-territoire-nicois-la-fermeture-de-la-maison-du-gout-de-nice-laisse-les-producteurs-artistes-et-artisans-sur-le-carreau-10770371"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« C’était une véritable vitrine du territoire niçois » la fermeture de la Maison du Goût de Nice laisse les producteurs, artistes et artisans sur le carreau",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdjR2dHhJcjl3MktVY1M3VjFSUHdIWkJ2WHR4NjhlSXo3VmNLaFE1T3FLOTREX1U0YzJSSnljcDlTQWlPZWJaZDJUMHBnUmlITG5RYlBaS3hFa2t0NDlQRUFKVUdyTVdlNlBVQno3VTJBTUFaRTdWWS1nQzBXOWZ6QVZOSElyZUNsamp3V3N4R3FFdDZLTnM1NjZIMEZWbEhlNTVuWURYREJta2RDSUpqbVhpYmVmSnU2TW4wTFRUcWg4Mlhxb1dpSjdOZlZyNG96WDhLTTlmZmNxRk9UcnE5c1VUVnBlcUYyVjFzcHVwX3V5MUxSRW1mcnVXTkZBQk5kRUxwN252NUhTaXdiMUU0eC12d0tzUDNwXzhjNlJpcjJHaUN4X2s1ZXJBVnI?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
