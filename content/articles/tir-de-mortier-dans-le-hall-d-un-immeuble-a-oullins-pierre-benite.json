@@ -1,0 +1,38 @@
+{
+  "slug": "tir-de-mortier-dans-le-hall-d-un-immeuble-a-oullins-pierre-benite",
+  "titre": "Tir de mortier dans le hall d’un immeuble à Oullins-Pierre-Bénite",
+  "chapeau": "Un tir de mortier a été déclenché dans le hall d’un bâtiment du centre d’Oullins-Pierre-Bénite dans la nuit du 27 décembre. Aucun blessé n’est à déplorer, mais les riverains ont décrit une soirée empreinte de peur.",
+  "corps": "## Un incident rare dans le quartier\nDans la petite rue du centre d’Oullins-Pierre-Bénite, deux individus ont fait exploser un mortier à l’entrée d’un immeuble aux alentours de 2 h 45 du matin, le dimanche 27 décembre. Le bruit et la déflagration ont été perçus comme un effondrement, d’après les témoignages des habitants qui ont décrit une scène d’effroi.\n\n## Conséquences immédiates\nAucun dommage corporel n’a été signalé et aucune blessure n’a été recensée. Les services de police ont été alertés, mais les dépêches ne précisent pas d’éventuelles mesures de sécurisation du site, ni de perturbations de la circulation ou des transports en commun. Les riverains restent vigilants et attendent d’éventuelles consignes de la part des autorités locales.\n\n## Réactions des autorités et mesures de prévention\nLa préfecture n’a pas encore communiqué de communiqué officiel sur les suites de l’incident. La mairie d’Oullins, qui assure la sécurité du quartier, invite les habitants à signaler tout comportement suspect et à rester en alerte jusqu’à la clôture de l’enquête. Les forces de l’ordre poursuivent leurs investigations pour identifier les auteurs et déterminer les motivations de cet acte.\n\n## Informations pratiques pour les riverains\nEn cas d’urgence ou de besoin d’assistance, les habitants peuvent contacter le numéro national de la police (17) ou se rendre à la brigade de gendarmerie la plus proche. Le site internet de la mairie d’Oullins propose également des mises à jour sur la situation et les éventuelles déviations routières. Les résidents sont encouragés à suivre les consignes de sécurité diffusées par les autorités locales.",
+  "mots_cles": [
+    "tir de mortier",
+    "Oullins-Pierre-Bénite",
+    "sécurité publique",
+    "enquête",
+    "habitants"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-29T07:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/H%C3%B4tel_de_Ville_d%27Oullins.JPG/1280px-H%C3%B4tel_de_Ville_d%27Oullins.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MairieOullins",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Ville_d%27Oullins.JPG",
+    "legende": "Hôtel de Ville d'Oullins / place Roger Salengro",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel de Ville d'Oullins.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. Tir de mortier dans un hall d’entrée : « J’ai cru qu’un immeuble s’était effondré »",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOV9yTUxoV3I5aHFTYnNIbFpxd1FqeExRREJoTVdLVnQ2VWdSUGcyd1hDb2Y5U04za0JOWGNRYlJqQW5NdVFHeEVpNDdVWFc0RzNsWEFLVnpwdGZ1eHItWDMxLXBtWFVBNTRRamlZdG14cGZxUElQSVVQWDVlekg3LU1ET212S2FNNDl5SHJteWNwVU9QYVpvd1lTbUxKZTNoVG9lVlBVbERYZUxtM3JRSTVyekgxdnFyUnRmeEduR0pjNXF0Qkhhc2lJVTNEOGc?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Métropole de Lyon. Tir de mortier dans un hall d’entrée : « J’ai cru qu’un immeuble s’était effondré »",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/29/tir-de-mortier-dans-un-hall-d-entree-j-ai-cru-qu-un-immeuble-s-etait-effondre"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

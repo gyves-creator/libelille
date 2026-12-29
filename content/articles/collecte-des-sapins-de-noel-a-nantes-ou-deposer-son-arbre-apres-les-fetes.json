@@ -1,0 +1,38 @@
+{
+  "slug": "collecte-des-sapins-de-noel-a-nantes-ou-deposer-son-arbre-apres-les-fetes",
+  "titre": "Collecte des sapins de Noël à Nantes : où déposer son arbre après les fêtes",
+  "chapeau": "Les habitants de Nantes s’interrogent sur les sites où déposer leur sapin une fois les festivités terminées. Les services municipaux sont appelés à préciser les points de collecte prévus pour la fin de l'année.",
+  "corps": "## Un besoin d’information pour les riverains\nAlors que les décorations de fin d’année sont rangées, la question de la destination des sapins de Noël devient centrale pour les résidents de Nantes. Aucun détail concret n’a encore été publié concernant les emplacements exacts où les arbres pourront être déposés, ce qui pousse les riverains à rechercher des indications auprès des autorités locales.\n\n## Le cadre habituel des collectes municipales\nDans la plupart des communes françaises, la période qui suit Noël est marquée par l’installation de points de collecte dédiés aux sapins. Ces sites sont généralement situés à proximité des déchetteries ou des espaces verts, et les arbres sont ensuite recyclés, souvent transformés en paillis ou en combustible. Cette pratique vise à éviter l’abandon d’arbres dans les espaces publics et à favoriser le réemploi des matières organiques.\n\n## Où se tourner pour obtenir les informations précises ?\nEn l’absence de communiqué officiel détaillant les lieux de dépôt à Nantes, les habitants sont invités à se rapprocher de la mairie ou du service de la propreté urbaine. Le site internet de la ville, ainsi que le numéro du service d’information municipale, constituent les canaux habituels pour obtenir les coordonnées des points de collecte. Il est également recommandé de consulter les panneaux d’affichage dans les quartiers, qui sont souvent mis à jour dès que les sites sont opérationnels.\n\n## Consignes pratiques à retenir\nDans l’attente d’une annonce précise, il est conseillé aux résidents de ne pas laisser leurs sapins dans la voie publique, afin d’éviter toute contravention. Le dépôt des arbres doit se faire dans les espaces prévus à cet effet, une fois que les informations seront confirmées par les services compétents. Pour toute question supplémentaire, le numéro d’accueil de la mairie de Nantes reste disponible, tout comme la page dédiée à la propreté sur le site municipal.",
+  "mots_cles": [
+    "Nantes",
+    "sapin de Noël",
+    "collecte",
+    "déchetterie",
+    "municipalité"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-29T07:03:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Street_lights_in_Nantes_01.jpg/1280px-Street_lights_in_Nantes_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_lights_in_Nantes_01.jpg",
+    "legende": "Street lights in Nantes",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Street lights in Nantes 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Fête de Noël : où trouver les points de collecte pour jeter son sapin à Nantes ?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3h6STREZDJ3bW5CMmE2UjdHVURmbWxDUjVmbE1xRTE3NnpmZ1V2U0tFTE5MLTAtWG1pdVRPZ3V3ZWFndVJLUWJ6Z21XWUx3THFJNnpnNnVPTlRwQTZ6dlNLSHlMVTJFemEyRG96Ui1CTWVvTFV4V0Q2SnczVzFLSFpMVjUxb3FLRGx6cUZxSTJtR3E2ZFRhSWNlNmZTQQ?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Fête de Noël : où trouver les points de collecte pour jeter son sapin à Nantes ?",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNME9vM0NmcGZaUEwzWWVoTmo0dzlqZjhzSG15Y2t6WFdOM3VNNDBOWUIyWDhxZnZCMUNZMW5vVl9qd3A4NDBnQ3lFZ0p5Tzd1Um43dFhsUXJ1bGJIX2k4SkF6UVcyNjQwYUJDOWJpT2lFWkJGNW1fNU9qOVFVRThjeGZrVGFjVHFOYTE4Z1RZbFVianYtNjRlQmJWSGhfUk1acW5HVzdqSXo2dS1tb2ZjTWliR1oxTXhQMnZLVGZ5R1ktLW1CcGE5em8zWDBRdEVFZFE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

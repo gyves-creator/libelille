@@ -1,0 +1,38 @@
+{
+  "slug": "les-glacieres-de-strasbourg-un-patrimoine-industriel-transmis-a-axima-refrigerat",
+  "titre": "Les Glacières de Strasbourg, un patrimoine industriel transmis à Axima Réfrigération",
+  "chapeau": "Les anciennes Glacières de Strasbourg, classées monument historique, ont trouvé un successeur industriel en la société Axima Réfrigération. Ce lien entre passé et présent rappelle le rôle des installations du XIXe siècle dans la production de glace et d’électricité, à l’heure des enjeux climatiques.",
+  "corps": "## Un héritage industriel au cœur du quartier de la Petite France\n\nEn 1897, des artisans du quartier de la Petite France, parmi eux des brasseurs et des bouchers, ont décidé de transformer les anciens moulins alimentés par les canaux de l’Ill en usines de production de glace artificielle et d’électricité. Cette initiative a donné naissance aux Glacières de Strasbourg, un complexe qui a fonctionné pendant près d’un siècle avant de cesser ses activités en 1990. Aujourd’hui, le site conserve le statut de monument historique, témoignant de l’ingéniosité industrielle de la région à la fin du XIXe siècle.\n\n## Axima Réfrigération, nouvelle gardienne du patrimoine\n\nL’entreprise Axima Réfrigération a été identifiée comme l’héritière juridique des Glacières. Cette transmission de responsabilité implique la prise en charge de l’héritage technique et patrimonial lié aux installations de réfrigération. Aucun projet concret de réouverture ou de transformation du site n’a été communiqué, la société se limitant à la mention de son rôle de successeur. La continuité entre l’ancienne activité de production de glace et les compétences actuelles de l’entreprise illustre la persistance d’un savoir-faire local dans le domaine du froid.\n\n## Un rappel historique à l’ère du réchauffement climatique\n\nLe fonctionnement des Glacières, qui a perduré jusqu’à la fin du XXᵉ siècle, constitue aujourd’hui une référence historique lorsqu’on aborde les problématiques de la transition énergétique. Le fait que ces installations aient produit à la fois de la glace et de l’électricité à partir de la force hydraulique des canaux souligne une forme d’autonomie énergétique qui suscite l’intérêt des spécialistes du développement durable. Le site, préservé comme monument, rappelle que les solutions techniques d’autrefois peuvent inspirer les réflexions contemporaines sur la maîtrise du froid et la réduction des émissions de gaz à effet de serre.\n\n## Perspectives pour les habitants de Strasbourg\n\nPour les riverains du quartier de la Petite France, la reconnaissance officielle du site comme monument historique assure la protection du patrimoine urbain et garantit que toute évolution future devra respecter les exigences de conservation. Les visiteurs peuvent toujours admirer la structure extérieure et les éléments architecturaux qui témoignent de l’époque industrielle. En l’absence d’information sur d’éventuelles visites guidées ou projets de valorisation, les habitants sont invités à se référer aux services municipaux chargés du patrimoine pour toute question relative à l’accès ou aux travaux éventuels.\n\nEn résumé, la désignation d’Axima Réfrigération comme successeur des Glacières de Strasbourg conserve le lien entre le passé industriel de la ville et les enjeux actuels de gestion du froid, tout en assurant la préservation du site pour les générations futures.",
+  "mots_cles": [
+    "Glacières de Strasbourg",
+    "patrimoine industriel",
+    "Axima Réfrigération",
+    "monument historique",
+    "réchauffement climatique"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-29T07:04:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Strasbourg-RemiLeblond-Barque2.jpg/1280px-Strasbourg-RemiLeblond-Barque2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rémi LEBLOND",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-RemiLeblond-Barque2.jpg",
+    "legende": "An old embarcation seen behind the panoramic plazza of the Vauban walk, in the Petite France neighborhood, in Strasbourg .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Strasbourg-RemiLeblond-Barque2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. Axima réfrigération, l’entreprise héritière des Glacières de Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0dDTTFNYlBjU0hoX3VEcE9ZWHBCejFUZWYxVkY5b0ZpOWo1TElVNEFpOGdQeW1WX2hBTG12TGl6ZllEcFNIaWQzZjlVR01OOGRkZEdWTHdyOTZvc0NkX1Y2bVROU0hlYTI2Wnpaa3ZHd0VGbWc4U1IwbjRZekZnQ3lDWDA3YXZmUjNIZW80VmN0blI5WlRkSHpTZTRxRE9IamhvT3J3NjRtSC1mZ0E?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Alsace. Ce que nous apprend le trésor industriel des anciennes Glacières de Strasbourg",
+      "url": "https://www.dna.fr/economie/2026/12/29/ce-que-nous-apprend-le-tresor-industriel-des-anciennes-glacieres-de-strasbourg"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "un-couple-du-sud-de-toulouse-transforme-son-camping-car-en-refuge-romantique",
+  "titre": "Un couple du sud de Toulouse transforme son camping‑car en refuge romantique",
+  "chapeau": "Un couple de la région toulousaine a réaménagé son camping‑car pour en faire un hébergement éphémère dédié aux couples en quête d’une escapade originale. Le projet, baptisé « Camping‑Car Toto », propose des nuits douillettes au sud de la ville, offrant une alternative aux hébergements traditionnels.",
+  "corps": "## Un concept original\nDans le sud de Toulouse, un couple a décidé de réinventer l’usage du camping‑car en le convertissant en un petit nid douillet destiné aux amoureux. Baptisé « Camping‑Car Toto », ce véhicule aménagé propose une expérience différente de celle des chambres d’hôtel ou des locations classiques, en privilégiant l’intimité d’un espace mobile et décoré avec soin. Le duo a ainsi créé un véritable cocon où chaque détail, du mobilier aux luminaires, vise à favoriser une atmosphère chaleureuse et romantique.\n\n## Fonctionnement et perspectives\nLe dispositif se présente comme une offre ponctuelle : les couples réservent une nuit ou un week‑end afin de profiter d’un cadre original, à la fois proche de la nature et équipé du confort nécessaire. Aucun détail sur les modalités de réservation n’a été communiqué, mais le projet s’inscrit dans la dynamique croissante du tourisme local, où les hébergements atypiques rencontrent un engouement particulier. En proposant un hébergement mobile, le couple répond à une demande de flexibilité tout en restant ancré dans le territoire toulousain.\n\n## Informations pratiques\nLes personnes intéressées peuvent se renseigner davantage via le site internet dédié au projet ou auprès de la mairie de Toulouse, qui pourra orienter les visiteurs vers les démarches à suivre. Aucun tarif ni condition particulière n’a été précisé dans les informations disponibles. Le « Camping‑Car Toto » constitue ainsi une nouvelle option pour les habitants et les visiteurs souhaitant découvrir le sud de la ville sous un angle inédit.",
+  "mots_cles": [
+    "camping-car",
+    "tourisme",
+    "Toulouse",
+    "hébergement",
+    "romantique"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-29T07:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Toulouse_-_H%C3%B4tel_Mercure_Toulouse_Sud_-_20260708_%281%29.jpg/1280px-Toulouse_-_H%C3%B4tel_Mercure_Toulouse_Sud_-_20260708_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Olybrius",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse_-_H%C3%B4tel_Mercure_Toulouse_Sud_-_20260708_(1).jpg",
+    "legende": "Toulouse (Haute-Garonne, France) - Vue depuis l'hôtel Mercure Toulouse Sud : le petit étang au pied de l'hôtel, la clinique Estela et le coteau de Pech-David.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse - Hôtel Mercure Toulouse Sud - 20260708 (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "REPORTAGE. \"L'idée est de proposer une expérience différente\" : au sud de Toulouse, comment ce couple a réaménagé son camping-car en refuge éphémère douillet pour amoureux",
+      "url": "https://www.ladepeche.fr/2026/12/29/reportage-lidee-est-de-proposer-une-experience-differente-au-sud-de-toulouse-comment-ce-couple-a-reamenage-son-camping-car-en-refuge-ephemere-douillet-13719762.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "REPORTAGE. \"L'idée est de proposer une expérience différente\" : au sud de Toulouse, comment ce couple a réaménagé son camping-car en refuge éphémère douillet pour amoureux",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOY1o4aUVQbU1uT2wyMGhwbEFJVkhxUUh2WHdPX3dPcUpfWlYxb2R2SjA1cDNWaE1BUXRhQ2k5OGs4dUFPTnFTeGdxdHVsWHBwdHctclVRaXdjZTZvNlNPNkNoejlaTGliUUpIOHpWakw2MDVTdHlvMGUxekFpbk1nemlORE1VNlhFYXUtQ1Y3LVZHem5NWGl3bTBkX0FXTUVvMjZtT2xlMjVtUXZadC1TRFdpb3ZlMVl1VU9HdWtuaVJVWWM0T3E1TGFlYlhNSDZnTzJFX3ZqQ0hyTDZnalJkS1dsMGdNMzJBeG11bTNZcUVvMG5qZXlxMlZnUFJ4Y1NQRVI3bnhNVEdkTnd4TkFPNDcwVWtTa1ZwbXZTUVYtX2NpaVJqQ1E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

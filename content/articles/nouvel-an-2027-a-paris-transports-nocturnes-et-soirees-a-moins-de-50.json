@@ -1,0 +1,37 @@
+{
+  "slug": "nouvel-an-2027-a-paris-transports-nocturnes-et-soirees-a-moins-de-50",
+  "titre": "Nouvel An 2027 à Paris : transports nocturnes et soirées à moins de 50 €",
+  "chapeau": "Pour la nuit du 31 décembre au 1er janvier 2027, certaines lignes de métro et de RER resteront en service afin de garantir la mobilité des Parisiens. Parallèlement, plusieurs établissements proposent des animations dansantes à un tarif inférieur à cinquante euros.",
+  "corps": "## Transports nocturnes pour le réveillon\r\nDans le cadre du passage à l’an 2027, les autorités de transport indiquent que des lignes de métro et de RER resteront ouvertes tout au long de la nuit du réveillon. Cette continuité vise à assurer aux habitants et aux visiteurs la possibilité de se déplacer entre les différents quartiers de la capitale, notamment vers les lieux de fête et les zones résidentielles. Les stations concernées seront signalées sur les panneaux d’information et les applications mobiles dédiées. Les usagers sont invités à consulter les horaires actualisés sur le site officiel du réseau afin d’anticiper leurs déplacements et d’éviter les éventuels points de congestion.\r\n\r\n## Soirées dansantes à prix abordable\r\nParallèlement aux mesures de mobilité, plusieurs clubs et salles de danse de la ville ont annoncé des programmes spéciaux pour le réveillon, avec un tarif d’entrée inférieur à cinquante euros. Ces offres concernent des espaces situés dans différents arrondissements, permettant ainsi aux habitants de choisir une animation proche de leur domicile. Les établissements mettent en avant une programmation variée, incluant des styles musicaux divers afin de répondre à un large public. Les places étant limitées, il est recommandé de réserver à l’avance via les sites internet ou les plateformes de billetterie des lieux concernés.\r\n\r\n## Conseils pratiques pour la nuit du 31 décembre\r\nAfin de profiter pleinement de la soirée tout en restant en sécurité, les usagers du réseau de transport sont encouragés à planifier leurs trajets à l’avance, à privilégier les itinéraires directs et à rester vigilants dans les zones très fréquentées. Les participants aux soirées sont invités à vérifier les conditions d’accès, notamment les éventuelles restrictions liées aux mesures sanitaires en vigueur, et à se munir d’une pièce d’identité. Pour toute information complémentaire sur les lignes ouvertes ou les programmes festifs, les sites institutionnels de la ville de Paris et du réseau de transport offrent des mises à jour en temps réel.",
+  "mots_cles": [
+    "Nouvel An",
+    "Paris",
+    "transports nocturnes",
+    "soirées abordables"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-29T07:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/P%C3%A9riph%C3%A9rique%2C_path_to_Le_Mill%C3%A9naire_shopping_mall%2C_Paris_2017.jpg/1280px-P%C3%A9riph%C3%A9rique%2C_path_to_Le_Mill%C3%A9naire_shopping_mall%2C_Paris_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Guilhem Vellut from Paris, France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A9riph%C3%A9rique,_path_to_Le_Mill%C3%A9naire_shopping_mall,_Paris_2017.jpg",
+    "legende": "Périphérique @ Path to Le Millénaire shopping mall @ Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Périphérique, path to Le Millénaire shopping mall, Paris 2017.jpg"
+  },
+  "sources": [
+    {
+      "media": "CNews",
+      "titre": "Nouvel An 2027 : quelles lignes et stations restent ouvertes à Paris toute la nuit ?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUlfU2c0NFJJVXBFaGRlSFREU2pkMm5JS1BOeG51ei1LVy0xaXJWdWVKLWZPeTNtcUxTY1JyNlRIeUg0VnJDTENOeFdMRHVxVmwzUTR6YW8wZF96czJVc0dHQUtGX3dCd3VrQzVjMUQ2OWZyZXFHVVBWTkFTSllFZkFlVFhMM3BadXBHUG5VekRXci1IX2gxVW1XNHR0eUdnVDFzVl81YWp2UURIdjRnV0UxNGk?oc=5"
+    },
+    {
+      "media": "Sortir à Paris",
+      "titre": "Où danser à Paris pour le Réveillon du Nouvel An 2027 ? Nos soirées abordables à moins de 50",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONzJqQzZLX2E2NzN1bG9WNnBOdURtLUVLUklPY1ZUNXBVaXN2UzU3XzhRYjRIWEQ2dkVsdl9oR29lX1pDcFBLVmdITU9WazhPdXhBOXh4U2x5Sl9YM0RMdmhXb0xXTUNpNnlBRUZhYWtyTUFVeUxyMFdVaGpGS0pBbGlzcGZKVkFZTUdnQVdoUjZ1djZkNlFhRmZHeTZxSnRWd0pXOTJDT2JidmcyWEwtbG5UcnlDVlNUOGFyaTJzTU5yN2JmVnMwQVVBTktZTE1ReUpDd3VPaFhxdWx2Ykt0R3N1T1V5V0FBU2tXRVhUdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

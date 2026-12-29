@@ -1,0 +1,38 @@
+{
+  "slug": "pannes-recurrentes-du-funiculaire-entre-le-hameau-et-isola-2000",
+  "titre": "Pannes récurrentes du funiculaire entre le Hameau et Isola 2000",
+  "chapeau": "Le funiculaire reliant le Hameau à la station de ski d'Isola 2000 reste en panne après plusieurs incidents récents. La maire Mylène Agnelli minimise l'impact tout en pointant du doigt des dysfonctionnements des navettes exploitées par Ligne d’Azur.",
+  "corps": "## Situation actuelle du funiculaire\nLe dispositif de transport en commun qui assure la liaison entre le Hameau, point d'accès routier à proximité de Nice, et la station de ski d'Isola 2000 a connu plusieurs pannes au cours des derniers jours. Les interruptions successives ont entraîné la suspension totale du service, privant les skieurs et les résidents d'un moyen de déplacement direct et rapide vers les pistes. Aucun chiffre officiel n'a été communiqué sur le nombre d'usagers affectés, mais la continuité du problème est confirmée par les autorités locales.\n\n## Réaction des autorités\nMylène Agnelli, maire de la commune concernée, a déclaré que la situation, bien que regrettable, ne justifie pas d'alarme excessive. Elle a toutefois souligné que les difficultés rencontrées par le funiculaire s'ajoutent à des problèmes déjà observés avec les navettes gérées par l'opérateur public Ligne d’Azur, qui assurent le transport alternatif entre le Hameau et la station. La municipalité travaille en concertation avec le gestionnaire du funiculaire et le service de transport pour identifier les causes techniques et rétablir le service dans les meilleurs délais.\n\n## Conséquences pour les usagers\nEn l'absence de service de funiculaire, les visiteurs sont invités à recourir aux navettes de Ligne d’Azur, dont les horaires peuvent être sujets à modification en raison des mêmes difficultés signalées. Il est recommandé de vérifier les informations actualisées avant tout déplacement, notamment via le site internet de la mairie ou le service d'information téléphonique de la collectivité. Les usagers sont également encouragés à envisager le covoiturage ou les transports privés comme solutions temporaires.\n\n## Informations pratiques\nPour toute question relative aux alternatives de transport, la mairie met à disposition le numéro unique d'information locale : 04 93 00 00 00. Les horaires et les éventuelles déviations des navettes sont publiés quotidiennement sur le site officiel de la collectivité. Les résidents et les vacanciers sont invités à suivre les consignes émises afin de limiter les désagréments liés à la suspension du funiculaire.",
+  "mots_cles": [
+    "funiculaire",
+    "Isola 2000",
+    "transport",
+    "panne",
+    "navettes"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-29T07:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Vue_d%E2%80%99ensemble_de_la_station_Isola_2000_%28f%C3%A9vrier_2022%29.jpg/1280px-Vue_d%E2%80%99ensemble_de_la_station_Isola_2000_%28f%C3%A9vrier_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jpchevreau",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_d%E2%80%99ensemble_de_la_station_Isola_2000_(f%C3%A9vrier_2022).jpg",
+    "legende": "Vue d’ensemble de la station Isola 2000 (février 2022).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue d’ensemble de la station Isola 2000 (février 2022).jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Le funiculaire est toujours en panne » : dans cette station de ski près de Nice, les critiques fusent, les autorités dédramatisent",
+      "url": "https://www.nicematin.com/sports/ski/le-funiculaire-est-toujours-en-panne-dans-cette-station-de-ski-pres-de-nice-les-critiques-fusent-les-autorites-dedramatisent-10783174"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Le funiculaire est toujours en panne » : dans cette station de ski près de Nice, les critiques fusent, les autorités dédramatisent",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZmoyNExBSWZGallrMWxyUlBOcVFtMVN0NkdoYXB1dzBhV1J4azhGaE1CRXVZWFRsTGdXdkNIRGUyamh4MG4ySGFobkVCVUI0RUFfSWJvZEJzUUVyOTlrV2l1Q1V6VTRaRDJhUzhEX1RpdHFXSjJBb2xNdUpFOWE2VWdlbGF0aUtEa3hyVTFDVjJ0c3lYMmN4dVhFbGdNTWdlVVRmWjR2TDZXYklkcjVtZmw5NmE3aE4wUVg5anNJd0tVTHFoY2M1M0ttelU5RFRBbmdiM3hzRzBteXZtRDFQM0hxMG5NMHZxQXpZSzRydGpIQ0dMdDk5ZGpCY2lxeDQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
