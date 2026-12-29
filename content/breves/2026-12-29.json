@@ -270,5 +270,23 @@
     "titres_sources": [
       "Une semaine de panne informatique pour les plus grands journaux scientifiques au monde, et toujours aucune nouvelle"
     ]
+  },
+  {
+    "titre": "Camion surchargé s'effondre au Nigeria, 41 morts",
+    "texte": "Un camion transportant 112 passagers s’est renversé sur la route Lapai-Lambata, au centre du Nigeria, provoquant 41 décès et 71 blessés. L’incident survient dans une région où les transports routiers sont fréquemment surchargés.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T12:32:17+00:00",
+    "titres_sources": [
+      "Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés"
+    ]
+  },
+  {
+    "titre": "Ordonnances des médecins de secteur 3 non remboursées à partir du 1er janvier",
+    "texte": "À compter du 1er janvier, les prescriptions des médecins de secteur 3 non conventionnés ne seront plus remboursées, conformément à un décret issu du budget de la Sécurité sociale 2026. Cette décision vise à encourager les praticiens à se conventionner ou à rester conventionnés.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T12:32:17+00:00",
+    "titres_sources": [
+      "Médecins de secteur 3 : au 1er janvier, les ordonnances de ces professionnels non-conventionnés ne seront plus remboursées"
+    ]
   }
 ]
