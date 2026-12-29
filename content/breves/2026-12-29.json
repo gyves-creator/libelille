@@ -579,5 +579,23 @@
     "titres_sources": [
       "Narcotrafiquant libéré par erreur : la mécanique d’un fiasco judiciaire"
     ]
+  },
+  {
+    "titre": "Poutine s’excuse après l’interception d’un missile russe en Finlande",
+    "texte": "Le président russe Vladimir Poutine a présenté ses excuses à son homologue finlandais après que la Finlande a abattu un missile russe qui avait violé son espace aérien cinq jours auparavant. Moscou invoque une défaillance technique comme explication.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T20:03:37+00:00",
+    "titres_sources": [
+      "Missile russe abattu en Finlande : Vladimir Poutine a présenté ses excuses, selon Helsinki"
+    ]
+  },
+  {
+    "titre": "Retard de 12 h du TGV Paris‑Toulon suite à une panne",
+    "texte": "Il aurait été indiqué que 450 passagers d’un TGV Paris‑Toulon ont mis douze heures au lieu de quatre, la panne les obligeant à passer la nuit à bord. Le trafic ferroviaire entre Paris et le Sud‑Est serait resté fortement perturbé le mardi 29 décembre.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T20:03:37+00:00",
+    "titres_sources": [
+      "VIDEO. \"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de ! heures"
+    ]
   }
 ]
