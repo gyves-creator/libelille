@@ -251,5 +251,24 @@
     "titres_sources": [
       "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique"
     ]
+  },
+  {
+    "titre": "Gel des tarifs Intercités Paris‑Clermont et Paris‑Toulouse en 2027",
+    "texte": "Le gouvernement a confirmé que les prix des trains Intercités Paris‑Clermont et Paris‑Toulouse resteront figés en 2027, la SNCF ne répercutant pas l’inflation de 1,9 %. Cette mesure, la deuxième consécutive, s’inscrit dans la dynamique d’investissement lancée en 2018.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T12:03:37+00:00",
+    "titres_sources": [
+      "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+      "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand"
+    ]
+  },
+  {
+    "titre": "Panne des sites Springer Nature depuis le 24 décembre",
+    "texte": "Depuis le 24 décembre, les plateformes en ligne de Springer Nature sont indisponibles suite à un incident de cybersécurité dont la nature n’est pas précisée, provoquant une interruption d’une semaine pour les principaux journaux scientifiques. La situation inquiète le milieu de la recherche.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T12:03:37+00:00",
+    "titres_sources": [
+      "Une semaine de panne informatique pour les plus grands journaux scientifiques au monde, et toujours aucune nouvelle"
+    ]
   }
 ]
