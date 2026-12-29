@@ -1,0 +1,37 @@
+{
+  "slug": "ukraine-et-russie-prevoient-un-echange-de-700-prisonniers-a-la-fin-du-mois",
+  "titre": "Ukraine et Russie prévoient un échange de 700 prisonniers à la fin du mois",
+  "chapeau": "Les autorités de Kiev et de Moscou ont confirmé un accord pour un échange d'environ sept cents prisonniers de guerre d'ici la fin décembre. Les modalités et l'identité des détenus restent pour l'heure indéterminées.",
+  "corps": "## Un accord annoncé simultanément\nDes responsables des deux camps ont communiqué, via leurs canaux officiels, la mise en place d'un échange de prisonniers d'une ampleur estimée à sept cents personnes. L'annonce a été faite le 29 décembre, chaque partie précisant que les listes des détenus concernés étaient désormais finalisées. Selon les autorités ukrainiennes, l'échange devrait intervenir le mercredi suivant, tandis que la partie russe évoque une fenêtre s'étalant du mercredi au jeudi.\n\n## Absence de précisions sur les modalités\nLes messages publiés sur la plateforme Telegram par les deux gouvernements ne contiennent aucune information détaillée concernant les conditions de l'échange, les lieux de remise ou les procédures de vérification. De même, aucune identité de prisonniers n’a été communiquée, ce qui laisse le public dans l’attente de précisions supplémentaires. Cette discrétion s’inscrit dans la pratique habituelle des négociations de ce type, où la confidentialité est souvent préservée jusqu'à la mise en œuvre concrète.\n\n## Cadre historique des échanges\nLes échanges de prisonniers entre l'Ukraine et la Russie s’inscrivent dans un contexte de conflit qui dure depuis 2014, ponctué de multiples accords ponctuels visant à réduire le nombre de détenus de chaque côté. De tels échanges sont généralement perçus comme des gestes humanitaires, même s’ils ne résolvent pas les tensions sous-jacentes. Le nombre annoncé, sept cents, représente une des plus importantes opérations de ce type depuis le début des hostilités.\n\n## Perspectives et incertitudes\nEn l'absence de détails supplémentaires, la mise en œuvre effective de l'échange reste conditionnelle. Les autorités ukrainiennes et russes devront encore s'entendre sur les aspects logistiques et sécuritaires. Si les deux parties respectent leurs engagements, l'opération pourrait se dérouler dans les prochains jours, conformément aux indications communiquées. Dans le cas contraire, le calendrier pourrait être revu, sans que de nouvelles informations ne soient immédiatement disponibles.",
+  "mots_cles": [
+    "échange de prisonniers",
+    "Ukraine",
+    "Russie",
+    "conflit"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-29T10:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg/1280px-Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Don Ramey Logan",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg",
+    "legende": "\"Short Final Runway 13 Right\" - Palm Springs International Airport, final approach on runway 13R.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palm Springs International Airport photo Don Ramey Logan.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+      "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "panne-d-un-tgv-bloque-la-lgv-paris-lyon-trafic-retarde",
+  "titre": "Panne d’un TGV bloque la LGV Paris‑Lyon, trafic retardé",
+  "chapeau": "Une panne d’un TGV a immobilisé toute la nuit la ligne à grande vitesse entre Paris et Lyon, entraînant un ralentissement du trafic le mardi suivant. Les voyageurs du service Paris‑Toulon ont finalement atteint leur destination en début de matinée, après huit heures de retard, et seront indemnisés à hauteur de 150 % du tarif initial.",
+  "corps": "## Une panne qui paralysait la LGV Paris‑Lyon\n\nDans la soirée du lundi, un train à grande vitesse de la SNCF est tombé en panne sur la ligne à grande vitesse (LGV) reliant Paris à Lyon. Le matériel est resté bloqué pendant toute la nuit, ce qui a contraint les opérateurs à suspendre le trafic normal sur ce tronçon. Dès le mardi matin, les circulations ont repris à vitesse réduite, provoquant des retards généralisés sur les services qui empruntent cet axe stratégique du réseau ferroviaire français.\n\n## Conséquences pour les voyageurs du Paris‑Toulon\n\nLe train concerné assurait la liaison Paris‑Toulon, un itinéraire long de plusieurs heures qui utilise la même LGV jusqu’à la région Sud‑Est. En raison de la panne, les passagers n’ont pu atteindre leur destination qu’en début de matinée, soit après un retard cumulé d’environ huit heures. Cette situation a affecté l’ensemble des usagers du service, qui ont dû attendre toute la nuit dans le TGV immobilisé.\n\n## Indemnisation annoncée par la compagnie ferroviaire\n\nLa SNCF a indiqué que les voyageurs concernés seront indemnisés à hauteur de 150 % du prix du billet, conformément aux dispositions applicables en cas de perturbation importante du service. Cette mesure vise à compenser les désagréments subis, notamment le temps d’attente prolongé et les éventuelles pertes de correspondances ou d’engagements professionnels.\n\n## Contexte et enjeux du réseau à grande vitesse\n\nLa LGV Paris‑Lyon constitue l’une des artères principales du réseau ferroviaire français, assurant la liaison entre la capitale et le Sud‑Est du pays, ainsi que l’accès à la Méditerranée via des services comme celui Paris‑Toulon. Toute interruption sur ce tronçon a des répercussions immédiates sur la ponctualité des trains, la capacité d’accueil et la fluidité du trafic national. Les opérateurs mettent en œuvre des procédures d’assistance et de rétablissement rapide afin de limiter l’impact sur les usagers, mais les incidents techniques restent une source récurrente de perturbations.\n\nCette panne rappelle l’importance de la maintenance préventive et de la résilience du système ferroviaire, notamment dans un contexte où la demande de mobilité rapide et fiable demeure élevée.",
+  "mots_cles": [
+    "SNCF",
+    "TGV",
+    "panne",
+    "trafic",
+    "indemnisation"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-29T10:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anniversaire_40_ans_TGV.jpg/1280px-Anniversaire_40_ans_TGV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mohamed SY",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anniversaire_40_ans_TGV.jpg",
+    "legende": "Réunion des rames des records de vitesse sur rail, au TSEE de Villeneuve-Saint-Georges : • TGV Sud-Est n° 16 (380 km/h en 1981) ; • TGV Atlantique n° 325 (515,3 km/h en 1990) ; • TGV POS n° 4402 (574,",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Anniversaire 40 ans TGV.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "SNCF : un TGV en panne bloqué toute la nuit, le trafic perturbé mardi entre Paris et le Sud-Est",
+      "url": "https://www.lefigaro.fr/conjoncture/sncf-un-tgv-en-panne-bloque-toute-la-nuit-le-trafic-perturbe-mardi-entre-paris-et-le-sud-est-20261229"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Des voyageurs bloqués toute la nuit dans un TGV de la SNCF, trafic perturbé mardi sur la ligne Sud-Est",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

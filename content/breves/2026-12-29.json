@@ -178,5 +178,23 @@
     "titres_sources": [
       "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol"
     ]
+  },
+  {
+    "titre": "Le site des amendes reste indisponible, délai de grâce annoncé",
+    "texte": "L'administration aurait confirmé que la plateforme de paiement des contraventions demeure fermée suite à un piratage, mais offrirait aux usagers un délai de tolérance pour régler leurs amendes en retard. Le nombre de jours accordés n'a pas été précisé.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T10:03:50+00:00",
+    "titres_sources": [
+      "Finalement, un répit pour les PV : le site des amendes est toujours fermé après un piratage, mais les retardataires auront droit à un délai « de tolérance »"
+    ]
+  },
+  {
+    "titre": "Un bug d’AirPods Pro pourrait saturer le stockage des iPhone",
+    "texte": "Un dysfonctionnement du catalogue de mises à jour d’Apple pourrait entraîner la création de copies du logiciel des AirPods Pro 3 sur les iPhone, même lorsque les écouteurs sont à jour. Un développeur aurait observé une hausse de l’espace « Données système » jusqu’à 130 Go en quatre semaines.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T10:03:50+00:00",
+    "titres_sources": [
+      "Vous n’avez plus de stockage sur votre iPhone ? Un bug des AirPods Pro est peut-être responsable"
+    ]
   }
 ]
