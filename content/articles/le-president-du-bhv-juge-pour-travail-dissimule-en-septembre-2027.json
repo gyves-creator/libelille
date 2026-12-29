@@ -1,0 +1,33 @@
+{
+  "slug": "le-president-du-bhv-juge-pour-travail-dissimule-en-septembre-2027",
+  "titre": "Le président du BHV jugé pour travail dissimulé en septembre 2027",
+  "chapeau": "Le président du Bazar de l'Hôtel de Ville, Karl‑Stéphane Cottendin, devra comparaître devant le tribunal correctionnel le 20 septembre 2027 pour des faits de travail dissimulé. Cette procédure intervient quelques jours après la fermeture définitive du magasin, annoncée le dimanche précédent.",
+  "corps": "## Le calendrier judiciaire\nLe parquet de Paris a indiqué que l’audience correctionnelle aura lieu le 20 septembre 2027. Karl‑Stéphane Cottendin, à la tête du BHV, ainsi que la société elle‑même, seront entendus pour des faits reprochés de travail dissimulé, c’est‑à‑dire d’avoir employé du personnel sans les déclarer aux autorités compétentes.\n\n## Contexte de la fermeture du BHV\nLe Bazar de l'Hôtel de Ville, emblème du commerce parisien depuis plus d’un siècle, a annoncé la cessation définitive de son activité le dimanche précédent. La décision de fermer les portes du magasin a été prise après plusieurs mois de difficultés économiques, marquant la fin d’une présence physique dans le centre de Paris. Cette fermeture intervient alors que les autorités judiciaires ouvrent une enquête sur les pratiques de gestion du personnel pendant les dernières opérations de l’enseigne.\n\n## Les pratiques de travail contestées\nL’enquête porte notamment sur l’utilisation, par le BHV, de solutions de travail temporaire durant le déménagement d’une partie du magasin. Le parquet précise que plusieurs dispositifs de mise à disposition de main‑d’œuvre, dont la plateforme numérique Yoojo, auraient été mobilisés. Ces recours sont suspectés d’avoir été employés pour contourner les obligations légales en matière de déclaration d’emploi, ce qui constitue le fondement de l’infraction de travail dissimulé.\n\n## Perspectives de la procédure\nLa comparution devant le tribunal correctionnel permettra d’établir si les faits reprochés sont avérés et, le cas échéant, de déterminer les sanctions applicables. Le cadre juridique français prévoit des peines d’amende et, dans certains cas, des peines d’emprisonnement pour les dirigeants d’entreprise reconnus coupables de dissimulation d’emploi. La suite de la procédure reste donc à suivre, dans l’attente d’un verdict qui pourrait avoir des répercussions sur la responsabilité des dirigeants du secteur du commerce de détail.",
+  "mots_cles": [
+    "BHV",
+    "travail dissimulé",
+    "Karl‑Stéphane Cottendin",
+    "parquet de Paris",
+    "Yoojo"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-29T19:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Assembl%C3%A9e_nationale_%28visite_septembre_2024%29_40.jpg/1280px-Assembl%C3%A9e_nationale_%28visite_septembre_2024%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "PanierAvide",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_(visite_septembre_2024)_40.jpg",
+    "legende": "Visite de l'assemblée nationale en septembre 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assemblée nationale (visite septembre 2024) 40.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
+      "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
