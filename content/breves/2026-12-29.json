@@ -360,5 +360,23 @@
     "titres_sources": [
       "Rugby : Antoine Dupont parmi les cinq meilleurs joueurs de l’histoire selon un site de référence anglais"
     ]
+  },
+  {
+    "titre": "Transports nocturnes gratuits du réveillon en Île‑de‑France",
+    "texte": "À Paris et en Île‑de‑France, plusieurs lignes de trains, RER et métros resteront en service toute la nuit du 31 décembre à 17 h jusqu’au 1er janvier midi. Ces services seront gratuits, précise Île‑de‑France Mobilités.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T14:09:24+00:00",
+    "titres_sources": [
+      "Nouvel an : quelles lignes de trains, RER et métros seront ouvertes le soir du réveillon en Île-de-France ?"
+    ]
+  },
+  {
+    "titre": "New York : des Américains critiquent les frappes US à La Havane",
+    "texte": "Un reportage indique que les Américains à New York désapprouvent les frappes américaines menées contre un port de La Havane, destinées à détruire un programme de développement de drones. Ces réactions interviennent dix mois après le déclenchement du conflit avec l’Iran.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T14:09:24+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Aucune guerre n'a libéré un pays et sa population\" : à New York, ces Américains désapprouvent les frappes à Cuba"
+    ]
   }
 ]
