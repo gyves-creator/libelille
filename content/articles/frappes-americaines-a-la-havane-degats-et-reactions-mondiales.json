@@ -1,0 +1,38 @@
+{
+  "slug": "frappes-americaines-a-la-havane-degats-et-reactions-mondiales",
+  "titre": "Frappes américaines à La Havane : dégâts et réactions mondiales",
+  "chapeau": "Des frappes américaines ont visé des installations militaires du port de La Havane le 28 décembre, entraînant la destruction de plusieurs bâtiments dans le quartier très peuplé de Casablanca. Paris, Berlin et Londres ont limité leurs réactions à un appel au respect du droit international, tandis que la Chine et la Russie ont condamné l'opération.",
+  "corps": "## Destruction à Casablanca\nLes frappes menées par les forces américaines ont touché le port de la capitale cubaine, ciblant des installations militaires. Dans le quartier de Casablanca, plusieurs bâtiments ont été réduits à l’état de ruines, affectant une zone où réside une population dense, dont environ un millier d’enfants et d’adolescents, selon les autorités locales. Aucun chiffre supplémentaire n’a été communiqué sur le nombre de victimes ou l’étendue exacte des dommages.\n\n## Réactions internationales\nLes gouvernements de Paris, Berlin et Londres ont réagi avec prudence, appelant au respect du droit international sans formuler de condamnation explicite de l’action américaine. De leur côté, les représentants de la Chine et de la Russie ont dénoncé les frappes, tout en soulignant que cette opération pouvait servir leurs propres intérêts géopolitiques.\n\n## Contexte et enjeux\nLes relations entre les États-Unis et Cuba sont marquées depuis plusieurs décennies par des tensions persistantes, notamment depuis la révolution cubaine et les sanctions économiques qui ont suivi. L’intervention militaire du 28 décembre s’inscrit dans ce cadre de méfiance mutuelle, où chaque partie justifie ses actions par des considérations de sécurité nationale. Les réactions contrastées des capitales européennes, ainsi que la condamnation de Moscou et Pékin, illustrent la complexité des alignements géopolitiques actuels, chaque acteur cherchant à concilier principes juridiques et intérêts stratégiques.",
+  "mots_cles": [
+    "Cuba",
+    "frappes américaines",
+    "réactions internationales",
+    "La Havane",
+    "quartier Casablanca"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-29T05:03:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Man_talking_on_the_phone_in_Montr%C3%A9al-Pierre_Elliott_Trudeau_International_Airport_006.jpg/1280px-Man_talking_on_the_phone_in_Montr%C3%A9al-Pierre_Elliott_Trudeau_International_Airport_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Man_talking_on_the_phone_in_Montr%C3%A9al-Pierre_Elliott_Trudeau_International_Airport_006.jpg",
+    "legende": "Man talking on the phone in Montréal-Pierre Elliott Trudeau International Airport.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Man talking on the phone in Montréal-Pierre Elliott Trudeau International Airport 006.jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Frappes américaines à Cuba : en Europe, des réactions prudentes ; à Moscou et Pékin, des condamnations non dénuées d’arrière-pensées",
+      "url": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Après les frappes américaines à Cuba, les premières images des dégâts",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-a-cuba-les-premieres-images-des-degats_8347670.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
