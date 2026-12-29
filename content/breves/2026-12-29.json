@@ -232,5 +232,24 @@
     "titres_sources": [
       "La Up revient chez Volkswagen : « Nous poursuivons cette histoire à succès »"
     ]
+  },
+  {
+    "titre": "Ferrari pourrait recruter Christian Horner après Vasseur",
+    "texte": "Ferrari envisagerait de proposer le poste de directeur d’équipe à Christian Horner, ancien dirigeant de Red Bull, pour remplacer Frédéric Vasseur. Cette démarche susciterait déjà des divisions au sein de l’écurie.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-29T11:33:34+00:00",
+    "titres_sources": [
+      "Formule 1 : Ferrari rêve de Christian Horner pour remplacer Vasseur, mais sa nomination divise déjà en interne",
+      "Formule 1 : Ferrari songe à Christian Horner pour succéder à Frédéric Vasseur, une idée qui ne fait pas l'unanimité en interne"
+    ]
+  },
+  {
+    "titre": "Frappes américaines à La Havane ne mettraient pas fin à l’intérêt de Washington",
+    "texte": "Des frappes américaines ont visé le port de La Havane le lundi 28 décembre. Ces attaques semblent peu susceptibles de mettre un terme à la longue fascination de Washington pour l’île.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T11:33:34+00:00",
+    "titres_sources": [
+      "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique"
+    ]
   }
 ]
