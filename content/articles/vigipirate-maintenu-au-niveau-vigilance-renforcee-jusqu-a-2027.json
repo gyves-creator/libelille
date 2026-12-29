@@ -1,0 +1,38 @@
+{
+  "slug": "vigipirate-maintenu-au-niveau-vigilance-renforcee-jusqu-a-2027",
+  "titre": "Vigipirate maintenu au niveau « vigilance renforcée » jusqu'à 2027",
+  "chapeau": "Le niveau intermédiaire du dispositif de sécurité nationale Vigipirate, qualifié de « vigilance renforcée », restera en vigueur jusqu'à l'élection présidentielle de 2027. Cette décision, annoncée par le ministre de l'Intérieur, résulte d'une analyse de la menace qui ne justifie pas de relever le niveau d'alerte.",
+  "corps": "## Le dispositif Vigipirate en bref\nLe plan Vigipirate, instauré en 1995, constitue le cadre national de prévention et de réaction face aux menaces terroristes et aux risques majeurs. Il s'articule autour de trois niveaux d'alerte : le niveau bas, le niveau intermédiaire – désigné « vigilance renforcée » – et le niveau élevé, appelé « alerte maximale ». Chaque palier déclenche des mesures proportionnées, allant du renforcement de la présence policière à la mise en œuvre de protocoles d'intervention spécifiques. Le niveau intermédiaire, actuellement en place, implique une surveillance accrue des sites sensibles, la diffusion d'alertes aux forces de l'ordre et la sensibilisation du public aux consignes de sécurité.\n\n## Décision du gouvernement\nLe ministre de l'Intérieur, Sébastien Lecornu, a indiqué que l'analyse des services de renseignement ne justifie pas, à ce jour, une modification du niveau d'alerte. Ainsi, le dispositif restera au stade « vigilance renforcée » pour la période couvrant l'hiver et le printemps 2027, période qui coïncide avec la campagne électorale présidentielle. Aucun élément nouveau n'a été signalé comme susceptible d'entraîner une escalade du risque, d'où le maintien du statut actuel.\n\n## Implications pour le public et les autorités locales\nLe maintien du niveau intermédiaire implique la poursuite des mesures déjà en place : contrôles de sécurité renforcés dans les transports, surveillance accrue des lieux de rassemblement et coopération étroite entre les services de police et les collectivités territoriales. Les autorités locales sont tenues de rester vigilantes, de mettre à jour leurs plans de secours et d'informer les usagers des consignes de prévention. Cette continuité vise à garantir une protection homogène du quotidien tout en évitant les perturbations inutiles que pourrait engendrer un changement de niveau d'alerte.\n\n## Perspectives jusqu'aux élections\nL'horizon électoral de 2027 constitue le repère temporel principal de la décision. Le gouvernement a choisi de ne pas réévaluer le niveau d'alerte avant la fin de la campagne, tout en restant prêt à intervenir rapidement en cas d'évolution de la menace. Cette posture reflète une volonté d'assurer la stabilité sécuritaire pendant une période politiquement sensible, tout en préservant la proportionnalité des réponses aux risques identifiés.",
+  "mots_cles": [
+    "Vigipirate",
+    "sécurité",
+    "alerte",
+    "élection présidentielle 2027",
+    "France"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-29T15:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg/1280px-Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "© Patrice Normand/Leextra via opale",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_(cropped).jpg",
+    "legende": "Official portrait of Sébastien Lecornu (French Minister of the Armed Forces des Armées) ©Patrice Normand/Leextra",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Portrait officiel de Sébastien Lecornu - Ministre des Armées (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
+      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Vigipirate : le niveau d’alerte, actuellement intermédiaire « vigilance renforcée », restera inchangé jusqu’à l’élection présidentielle de 2027, annonce Sébastien Lecornu",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
