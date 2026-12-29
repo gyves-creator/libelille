@@ -1,0 +1,33 @@
+{
+  "slug": "mercato-d-hiver-balde-confirme-au-barca-cherki-en-reflexion-yildiz-cible-par-le",
+  "titre": "Mercato d'hiver : Balde confirmé au Barça, Cherki en réflexion, Yildiz ciblé par le PSG et Donnarumma vers l'Inter",
+  "chapeau": "À l'approche de la fenêtre hivernale des transferts, plusieurs dossiers s'articulent autour de joueurs clés. Barcelona confirme la présence de Balde, tandis que Manchester City, le PSG et l'Inter sont au cœur de nouvelles négociations.",
+  "corps": "## Confirmation et maintiens de postes\nLe gardien international belge, Thibaut Balde, reste officiellement lié à son club actuel, le FC Barcelone, alors que la période de transfert s'apprête à s'ouvrir. Cette décision vient alors que le mercato d'hiver, qui débute dans les prochains jours, suscite de nombreuses spéculations parmi les grands clubs européens.\n\n## Départs envisagés et intérêts croissants\nÀ Manchester City, le jeune attaquant Rayan Cherki n'écarte pas la possibilité d'un départ. Bien que aucune offre officielle n'ait été annoncée, le joueur semble ouvert à l'idée de quitter la capitale anglaise. Parallèlement, le Paris Saint‑Germain intensifie ses démarches pour recruter le milieu de terrain Yildiz, dont le nom circule régulièrement dans les discussions de transfert. Aucun accord définitif n'est encore signé, mais le club parisien apparaît comme le principal prétendant.\n\n## Un accord probable pour l'Inter\nL'International italien Gianluigi Donnarumma aurait donné son accord pour rejoindre le club italien de l'Inter Milan. Cette perspective, évoquée dans les dernières informations, laisse présager un renforcement de la ligne de but milanaise dès le prochain mercato. Aucun détail supplémentaire sur les modalités du transfert n’a été communiqué.\n\n## Contexte du mercato hivernal\nLe mercato d'hiver, qui s'étend généralement de début janvier à la mi-février, constitue une période stratégique pour les clubs désireux d'ajuster leurs effectifs en cours de saison. Les mouvements évoqués – maintien de Balde, éventuel départ de Cherki, intérêt du PSG pour Yildiz et possible arrivée de Donnarumma à l'Inter – illustrent la dynamique habituelle de cette fenêtre, où les clubs cherchent à consolider leurs projets sportifs avant la seconde moitié de la campagne.\n\nCes informations, rassemblées à l'approche de l'ouverture officielle du marché, reflètent les tendances actuelles du football européen, où les transferts de joueurs de haut niveau restent au cœur des stratégies de compétition.",
+  "mots_cles": [
+    "mercato",
+    "football",
+    "transfert",
+    "PSG",
+    "Inter"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-29T11:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Parc_des_Princes_Paris_Saint_Germain_z_31.jpg/1280px-Parc_des_Princes_Paris_Saint_Germain_z_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_31.jpg",
+    "legende": "Parc des Princes Paris Saint Germain",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Parc des Princes Paris Saint Germain z 31.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "Balde reste au Barça, Cherki n'exclut pas un départ de City, Yildiz courtisé par le PSG... Les dernières infos du mercato à retenir",
+      "url": "https://video.lefigaro.fr/figaro/sports/football/transferts/balde-reste-au-barca-cherki-n-exclut-pas-un-depart-de-city-yildiz-courtise-par-le-psg-les-dernieres-infos-du-mercato-a-retenir-20261229"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
