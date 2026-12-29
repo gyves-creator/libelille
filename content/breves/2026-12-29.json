@@ -342,5 +342,23 @@
     "titres_sources": [
       "\"Ça tire de partout\" : à Toulouse, les habitants d'Empalot vivent dans la peur des balles perdues"
     ]
+  },
+  {
+    "titre": "Centres de données : une multiplication contestée en France",
+    "texte": "Selon France Nature Environnement, les projets de centres de données se multiplieraient dans plusieurs territoires, de Marseille à la Savoie, et rencontreraient une opposition croissante. L’organisme alerterait ainsi sur un problème récurrent sur l’ensemble du pays.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-29T13:58:53+00:00",
+    "titres_sources": [
+      "Plusieurs projets de centres de données contestés à Marseille et en Île-de-France, \"on a le même problème partout\", déplore France Nature Environnement"
+    ]
+  },
+  {
+    "titre": "Antoine Dupont parmi les cinq meilleurs joueurs de rugby",
+    "texte": "Un podcast anglais dédié au rugby aurait classé Antoine Dupont parmi les cinq meilleurs joueurs de l’histoire, selon son top‑10 établi par d’anciens internationaux. Cette sélection placerait le demi de mêlée français aux côtés des légendes du sport.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-29T13:58:53+00:00",
+    "titres_sources": [
+      "Rugby : Antoine Dupont parmi les cinq meilleurs joueurs de l’histoire selon un site de référence anglais"
+    ]
   }
 ]
