@@ -16,5 +16,23 @@
     "titres_sources": [
       "Des momies retirées de musées britanniques faute de « consentement » des défunts"
     ]
+  },
+  {
+    "titre": "Mouez Kattoursi disparu, bracelet inactif depuis le 24 décembre",
+    "texte": "Le narcotrafiquant Mouez Kattoursi, libéré après une erreur judiciaire, aurait disparu. Son bracelet électronique ne fonctionnerait plus depuis la soirée du 24 décembre.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-29T05:33:57+00:00",
+    "titres_sources": [
+      "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu"
+    ]
+  },
+  {
+    "titre": "Échange de 700 prisonniers annoncé, Zelensky alerte sur offensive russe",
+    "texte": "Kiev et Moscou ont annoncé cet échange de 700 prisonniers prévu cette semaine. Volodymyr Zelensky a indiqué sur Telegram que la Russie préparerait une offensive de grande ampleur, à la veille d’une deuxième trêve.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T05:33:57+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine"
+    ]
   }
 ]
