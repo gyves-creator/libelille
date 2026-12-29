@@ -469,5 +469,24 @@
     "titres_sources": [
       "Les douanes saisissent près de 300 000 produits dangereux au port de Marseille"
     ]
+  },
+  {
+    "titre": "Les tarifs TGV Inoui augmentent de 1,5 % en 2027",
+    "texte": "La SNCF a annoncé une hausse moyenne de 1,5 % des tarifs des TGV Inoui pour 2027. Aucun ajustement de prix n’est prévu pour les services Ouigo, les billets restant ainsi en dessous de l’inflation pour la cinquième année consécutive.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T17:03:36+00:00",
+    "titres_sources": [
+      "La SNCF va relever les tarifs de ses TGV Inoui de 1,5% en moyenne en 2027",
+      "Les prix des TGV Inoui vont augmenter de 1,5% en 2027, aucune augmentation pour les Ouigo"
+    ]
+  },
+  {
+    "titre": "Le président du BHV jugé pour travail dissimulé le 20 septembre",
+    "texte": "Karl‑Stéphane Cottendin, président du groupe BHV, doit comparaître le 20 septembre devant la justice pour des faits de travail dissimulé. Il est soupçonné d’avoir employé plusieurs salariés sans déclaration préalable et d’avoir refusé de fournir aux enquêteurs les documents requis.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T17:03:36+00:00",
+    "titres_sources": [
+      "Le président du BHV, Karl-Stéphane Cottendin, sera jugé le 20 septembre pour «travail dissimulé»"
+    ]
   }
 ]
