@@ -1,0 +1,38 @@
+{
+  "slug": "analyse-du-prochain-affrontement-brest-marseille-en-ligue-1",
+  "titre": "Analyse du prochain affrontement Brest‑Marseille en Ligue 1",
+  "chapeau": "Un pronostic et une analyse détaillée du match opposant le Stade Brestois à l’Olympique de Marseille ont été publiés. Les études soulignent une dynamique retrouvée de l’OM, tout en rappelant les soubresauts extra‑sportifs qui l’accompagnent.",
+  "corps": "## Un aperçu du duel à venir\nLe prochain rendez‑vous de la Ligue 1 opposera le Stade Brestois à l’Olympique de Marseille. Des experts ont présenté leurs pronostics, accompagnés de cotes de paris, ainsi qu’une analyse du contexte sportif et extra‑sportif des deux formations. L’objectif de ces études est d’éclairer les supporters et les parieurs sur les éléments susceptibles d’influencer le résultat.\n\n## Marseille : une forme en remontée, mais des incertitudes persistantes\nLes commentaires soulignent que l’OM semble retrouver une dynamique positive après une période de performances irrégulières. Cette amélioration est toutefois nuancée par la mention de « soubresauts extra‑sportifs », indiquant des problèmes hors du terrain qui pourraient affecter la concentration de l’équipe. Aucun détail précis n’est fourni sur la nature de ces incidents, la mention restant générale.\n\n## Brest et le cadre du match\nLe Stade Brestois, qui évolue habituellement au Stade Francis‑Le Blé, accueillera la rencontre. Le club brestois a montré une capacité à exploiter son terrain pour mettre la pression sur les équipes adverses. Les analyses ne précisent pas les forces en présence, mais insistent sur le fait que le match constitue le prochain défi du Stade Brestois, avec l’OM comme adversaire direct.\n\n## Contexte de la compétition et informations pratiques\nDans le cadre du championnat français de football, chaque rencontre influence le classement général et les chances de qualification européenne ou de maintien. Les pronostics publiés offrent aux supporters des repères pour anticiper l’enjeu du match.\n\nPour les habitants de Marseille souhaitant suivre le match ou se rendre à l’événement, les sites officiels des clubs et les points de vente habituels restent les sources d’information les plus fiables. Les services de billetterie des deux équipes peuvent être contactés pour connaître les modalités d’accès, les éventuelles restrictions sanitaires et les alternatives de transport.\n\nEn l’absence de détails supplémentaires, les supporters sont invités à consulter les canaux officiels des clubs pour les dernières mises à jour concernant les horaires, les conditions d’accès et les éventuelles consignes de sécurité.",
+  "mots_cles": [
+    "Stade Brestois",
+    "Olympique de Marseille",
+    "Ligue 1",
+    "pronostic",
+    "analyse"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-29T08:33:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rue_de_Toulouse_9-11%2C_Marseille.jpg/1280px-Rue_de_Toulouse_9-11%2C_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_de_Toulouse_9-11,_Marseille.jpg",
+    "legende": "Rue de Toulouse 9-11, Marseille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue de Toulouse 9-11, Marseille.jpg"
+  },
+  "sources": [
+    {
+      "media": "Complete Sports",
+      "titre": "Pronostic Stade Brestois vs Marseille : Cotes et Analyse",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NmdYSkYtdlJ6RG0teHNUS3JQN2hSelpmcTB1ZWlGbzQ5UGIyWkliMjBiMEcwbUYxdHluUEt0MVlYcU4tMVFvUUdoUUo4OU52WUdmU0JCRmEyYVBjQ0xfcWZfb3lzRVE2OUpvNzhRcWR5Vk03Z2V1bUlieVc?oc=5"
+    },
+    {
+      "media": "Le Télégramme",
+      "titre": "Brest - Marseille : une dynamique retrouvée mais toujours des soubresauts extra-sportifs… Où en est l’OM, prochain adversaire du Stade Brestois",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQdTFpalZaN2ZmZ0pwZkthTDRXdHR2OFViR0F5SlJLSmhMZEhyT2NoenlGSk1QWU1Ycmltck8xOEZPUXNTSXh6bnJKdVg2R0ZkTlRtZnRCYUJxM0ZxMGtkQjRpd0ZLTzI2Slhpa21SRVl6RHVLNTVsSF9aeFlJU3pTQ2I0d0w0UllqZGdoU3FuX0VLdDNRYlI1QW9IV1pPWVozRFNBS3dXMDJMaHBycHA1cEcxQ0hXdnRqS1FVTmYtM1ZuNnRUa3RoSmNQZDBsTXk4bV9vTXppNXBiZkd5YjN2bEtvRzZFWnMxM19KOXFYd2JRMzdCWlRBdWdJZ3d2WkN4bGNFb20zd0o5TUNMUG45VUllN1lwR3hoeElsdW8waERNUktITlpta2tqVy1MbGdO?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
