@@ -306,5 +306,23 @@
     "titres_sources": [
       "Alina Fernández, fille de Fidel Castro, voit dans les frappes américaines «l’espoir» d’une chute du régime cubain"
     ]
+  },
+  {
+    "titre": "La NASA déplace une fusée partielle à son pas de tir en Floride",
+    "texte": "Lundi 28 décembre, la NASA a transporté une version partielle de la fusée Artemis III jusqu’à son pas de tir en Floride. Un essai de remplissage prévu le 6 janvier devra vérifier la résolution des fuites d’hydrogène constatées lors des deux précédentes missions.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T13:03:40+00:00",
+    "titres_sources": [
+      "Pourquoi La Nasa a baladé une fusée décapitée jusqu’à son pas de tir"
+    ]
+  },
+  {
+    "titre": "Le format « concept » de YouTube séduit la télévision",
+    "texte": "Des vidéos de type « concept », telles que « Qui est l’imposteur ? » ou « Qui des 30 ? », enregistrent des audiences record. Des sociétés de production françaises et étrangères achètent désormais les droits d’adaptation pour la télévision.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T13:03:40+00:00",
+    "titres_sources": [
+      "« Qui est l’imposteur ? », « Jure c’est à toi », « Qui des 30 ? »… : comment le « concept », format roi de YouTube, séduit aujourd’hui la télévision"
+    ]
   }
 ]
