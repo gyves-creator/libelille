@@ -669,5 +669,23 @@
     "titres_sources": [
       "La Chine part à la conquête des sports d'hiver"
     ]
+  },
+  {
+    "titre": "Cyberattaque du cadastre : jusqu'à 35 M de données personnelles compromises",
+    "texte": "Un groupe de hackers aurait extrait 81 millions d’enregistrements du cadastre, dont 35 millions d’identifiants de personnes physiques, selon le site d’alertes FrenchBreaches. Le nombre exact de victimes reste à confirmer.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T21:35:06+00:00",
+    "titres_sources": [
+      "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé"
+    ]
+  },
+  {
+    "titre": "Canton de Genève ferme ses sites publics en ligne jusqu’au 4 janvier",
+    "texte": "Les sites internet de plusieurs services publics du canton de Genève sont inaccessibles depuis le 23 décembre, décision prise pour se prémunir contre d’éventuelles cyberattaques. La suspension restera en vigueur jusqu’au 4 janvier.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T21:35:06+00:00",
+    "titres_sources": [
+      "Cyberattaques : pour les fêtes, le canton de Genève se barricade et ferme plusieurs de ses sites internet"
+    ]
   }
 ]
