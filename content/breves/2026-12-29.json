@@ -160,5 +160,23 @@
     "titres_sources": [
       "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun"
     ]
+  },
+  {
+    "titre": "La Finlande prévoit l’achat d’un radar antidrones",
+    "texte": "Le ministre de la Défense a annoncé que la Finlande achètera un système radar destiné à contrer les drones, suite au survol d’un missile russe. Cette acquisition s’inscrit dans un programme global de renforcement de la défense aérienne.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T09:33:36+00:00",
+    "titres_sources": [
+      "Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones"
+    ]
+  },
+  {
+    "titre": "Seqens signe un accord sur le paracétamol à Roussillon",
+    "texte": "Le PDG de Seqens a déclaré que la signature d’un accord sur le principe actif du paracétamol permettra de créer directement une trentaine d’emplois sur le site de Roussillon, en Isère. Le projet, lancé en 2021, doit renforcer la production locale.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T09:33:36+00:00",
+    "titres_sources": [
+      "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol"
+    ]
   }
 ]
