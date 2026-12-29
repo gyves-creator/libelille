@@ -34,5 +34,23 @@
     "titres_sources": [
       "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine"
     ]
+  },
+  {
+    "titre": "Programme russe d'envoi de détenues au front depuis 2024",
+    "texte": "Selon un média indépendant, l’armée russe aurait, dès 2024, expérimenté le recrutement de femmes incarcérées pour les déployer près des lignes de combat. Ces anciennes détenues seraient exposées à des violences sexuelles et à des menaces de mort.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T06:03:46+00:00",
+    "titres_sources": [
+      "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front"
+    ]
+  },
+  {
+    "titre": "Hôtels tunisiens transformés en résidences seniors, modèle économique",
+    "texte": "Selon une analyse, des hôtels tunisiens sont depuis plus d’une décennie reconvertis en résidences médicalisées pour personnes âgées, offrant un coût inférieur et un confort souvent jugé supérieur aux établissements français. Ce modèle attire l’attention des investisseurs européens.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T06:03:46+00:00",
+    "titres_sources": [
+      "« Un Ehpad géant pour l’Europe » ? En Tunisie, le business très prometteur des maisons de retraite pour les seniors"
+    ]
   }
 ]

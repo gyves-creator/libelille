@@ -1,0 +1,33 @@
+{
+  "slug": "audit-des-comptes-revele-salaire-eleve-et-achats-d-electromenager-d-une-ancienne",
+  "titre": "Audit des comptes révèle salaire élevé et achats d'électroménager d'une ancienne directrice en Corse-du-Sud",
+  "chapeau": "Un contrôle du centre de gestion de la fonction publique territoriale en Corse‑du‑Sud a mis en lumière la situation particulière d’une ancienne directrice générale des services. Retirée fin 2024, elle a vu son poste attribué à son fils, suscitant des interrogations sur la gestion salariale et les dépenses engagées.",
+  "corps": "## Un contrôle qui soulève des questions\nLe contrôle des comptes du centre de gestion de la fonction publique territoriale de Corse‑du‑Sud a mis en évidence un salaire jugé « miraculeux » ainsi que des achats d’électroménager associés à l’ancienne directrice générale des services. L’audit, réalisé dans le cadre de la mission de vérification régulière des dépenses publiques, a relevé que la rémunération perçue dépassait les niveaux habituels pour un poste équivalent, sans toutefois préciser de montants.\n\n## Une succession familiale à la tête du service\nL’ancienne directrice générale des services a quitté ses fonctions à la retraite à la fin de l’année 2024. Son successeur, désigné immédiatement après son départ, est son fils. Cette passation de pouvoir, bien que légale, a été pointée du doigt par le contrôle pour son caractère atypique dans la fonction publique territoriale, où les nominations sont généralement soumises à des procédures de sélection ouvertes.\n\n## Implications pour la gestion locale\nLe constat de dépenses inhabituelles et la nomination familiale ont conduit les autorités de la région à envisager un examen plus approfondi des pratiques de recrutement et de la politique salariale du centre de gestion. Aucun manquement juridique n’a encore été formellement constaté, mais le contrôle incite à une plus grande transparence afin de garantir la conformité aux règles de la fonction publique.\n\n## Le cadre institutionnel\nLe centre de gestion de la fonction publique territoriale a pour mission d’assurer la gestion administrative, financière et salariale des agents territoriaux. Il veille notamment à l’application des règles de rémunération et à la conformité des dépenses. Les contrôles réguliers, comme celui-ci, sont destinés à prévenir les dérives et à assurer une utilisation rigoureuse des fonds publics.\n\nCe contrôle souligne l’importance d’une vigilance continue dans la gestion des ressources humaines et financières au sein des administrations locales, afin de préserver la confiance du public dans les institutions.",
+  "mots_cles": [
+    "Corse-du-Sud",
+    "fonction publique territoriale",
+    "contrôle des comptes",
+    "retraite",
+    "nomination"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-29T06:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bonifacio.jpg/1280px-Bonifacio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Traroth",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Bonifacio.jpg",
+    "legende": "View of Bonifacio, Corsica",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bonifacio.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
+      "url": "https://www.lefigaro.fr/conjoncture/salaire-mirobolant-achats-d-electromenager-la-chambre-regionale-des-comptes-epingle-une-ancienne-fonctionnaire-corse-20261228"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
