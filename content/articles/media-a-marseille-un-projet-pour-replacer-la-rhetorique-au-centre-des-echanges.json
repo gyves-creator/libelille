@@ -1,0 +1,38 @@
+{
+  "slug": "media-a-marseille-un-projet-pour-replacer-la-rhetorique-au-centre-des-echanges",
+  "titre": "Média à Marseille : un projet pour replacer la rhétorique au centre des échanges",
+  "chapeau": "Un projet de média aurait été évoqué à Marseille afin de remettre la rhétorique au cœur des débats publics. Aucun détail concret n’est encore disponible, la proposition restant à l’état de discussion.",
+  "corps": "## Un projet évoqué, mais peu de précisions\nUn média serait en cours d’élaboration à Marseille avec l’objectif déclaré de placer la rhétorique au centre des échanges d’idées. La nature exacte du support – radio, presse écrite ou plateforme numérique – n’est pas précisée, de même que les partenaires éventuels ou le calendrier de lancement. La formulation de la proposition, présentée sous forme interrogative, laisse entendre qu’il s’agit davantage d’une réflexion en cours que d’une décision définitive.\n\n## Contexte médiatique marseillais\nMarseille possède déjà un tissu médiatique diversifié, allant des grands quotidiens nationaux aux radios locales, en passant par de nombreuses plateformes numériques spécialisées. Dans ce cadre, un nouveau média centré sur la rhétorique pourrait s’inscrire dans une dynamique de renouveau du débat public, en offrant des espaces de discussion structurés et en favorisant l’art de l’argumentation. Les initiatives locales visant à enrichir la parole publique sont souvent soutenues par des collectivités territoriales ou des associations culturelles, bien que aucune institution n’ait encore confirmé son implication dans ce projet.\n\n## Implications pour les habitants\nSi le média venait à se concrétiser, il pourrait proposer des programmes d’analyse de discours, des ateliers de prise de parole ou des émissions dédiées aux enjeux locaux. Une telle offre pourrait, en théorie, contribuer à une meilleure compréhension des arguments politiques et sociétaux, tout en encourageant la participation citoyenne. Aucun changement immédiat dans les services de transport, la voirie ou les consignes de sécurité n’est annoncé, et aucune perturbation n’est attendue pour le moment.\n\n## Vers quelles suites ?\nEn l’absence d’informations officielles, il convient de rester prudent quant aux échéances et aux modalités de mise en œuvre. Les habitants intéressés peuvent se tenir informés via les canaux habituels de la mairie ou du conseil municipal, notamment le site internet de la ville de Marseille, où les projets culturels et médiatiques sont régulièrement publiés. En cas de besoin, le service d’information de la mairie reste joignable au numéro dédié aux questions citoyennes.",
+  "mots_cles": [
+    "Marseille",
+    "média",
+    "rhétorique",
+    "débat public",
+    "projet"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-29T08:03:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Marseille_Vieux-Port_15.jpg/1280px-Marseille_Vieux-Port_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_15.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 15.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Un média à Marseille pour remettre la rhétorique au cœur des échanges ?",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWsydmtrUXRIMmMwcDd6bDZVSHpMM3JRVVh5MXVyam01dnBURDh0NDRtTTJwT043SEJmRTl5UUFqMFo2bTRIbDE0YTJwblo1dFJqQzUwTDF6amZ5UmVpSmgwU2ZwTHhhVjlXcm11d1hXWnhXZE5yMkw4bVI2SklwdWhmMG94aHEzZk5sTU5FbEUyLXNRMmFaN3dOZUI?oc=5"
+    },
+    {
+      "media": "La Provence",
+      "titre": "Un média à Marseille pour remettre la rhétorique au cœur des échanges ?",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFBwaGdPc0R3MU9sMUxvVG1kSkZCUVd4MkQ2cDY2d0w1V1pTZ3FQYUhhTlNzelhqUUJpWmJXTHV6S2ZLNXRJdWJSOXZ2d2pGWldIcnlza0dvaXE0eDlFeEJfaUpqQmpJZmhBenF5MUhoMk5walNDOFJBUWE0U050NmZqRUFmR0JidUtMQUdGdjdkRzQ4bGRoTnNrdEJ1dlNIMFZSQ3hVaWMzSnBpQWdxUDEzenZGTFhTdFZ1SlFZaE1OVkFBN2JfMTNfYTgzWFpzdTNjdzNHaw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

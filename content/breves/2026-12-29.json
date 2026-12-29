@@ -106,5 +106,23 @@
     "titres_sources": [
       "\"La preuve que notre réaction n'est pas si anodine\" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position \"très claire\" sur Cuba"
     ]
+  },
+  {
+    "titre": "Des cours de drone introduits dans les lycées estoniens",
+    "texte": "Dans le cadre du conflit russo-ukrainien, les lycéens estoniens bénéficient désormais de cours pratiques de pilotage de drones. Cette initiative vise à renforcer leurs compétences en technologies émergentes.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T08:03:53+00:00",
+    "titres_sources": [
+      "Estonie : des cours de drone dans les lycées"
+    ]
+  },
+  {
+    "titre": "Création d’un conseil de simplification pour les entreprises",
+    "texte": "Un conseil de simplification dédié aux entreprises sera instauré en janvier pour évaluer les effets des nouvelles normes. Il sera présidé par l’ancienne ministre du Commerce Véronique Louwagie, avec le président du Medef Patrick Martin parmi les membres.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T08:03:53+00:00",
+    "titres_sources": [
+      "Un conseil de la simplification pour les entreprises, chargé d'évaluer l'impact des nouvelles normes, sera mis en place en janvier"
+    ]
   }
 ]
