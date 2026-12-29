@@ -633,5 +633,23 @@
     "titres_sources": [
       "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans grâce à un geste discret d'appel à l'aide"
     ]
+  },
+  {
+    "titre": "Le chèque menacé de disparition, l’État le décourage",
+    "texte": "L’État français supprimerait progressivement le chèque, chaque titre coûtant 2,50 € à l’encaissement. Quelques communes auraient déjà interdit certains paiements par chèque.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T21:03:36+00:00",
+    "titres_sources": [
+      "Moyens de paiement : les Français utilisent-ils encore les chèques ?"
+    ]
+  },
+  {
+    "titre": "Kramatorsk menacée de destruction totale, l’armée ukrainienne résiste",
+    "texte": "Selon les autorités ukrainiennes, Kramatorsk serait vouée à être entièrement rasée dans les prochains mois. L’armée ukrainienne tiendrait le front, tandis que les frappes russes de bombes, missiles et drones intensifieraient les destructions civiles.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T21:03:36+00:00",
+    "titres_sources": [
+      "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes"
+    ]
   }
 ]
