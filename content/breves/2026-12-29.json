@@ -432,5 +432,24 @@
     "titres_sources": [
       "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant"
     ]
+  },
+  {
+    "titre": "Corinna Schumacher parle du quotidien depuis l'accident de 2013",
+    "texte": "Dans un documentaire diffusé début octobre, Corinna Schumacher a décrit le quotidien de son mari depuis l'accident de décembre 2013. Elle a évoqué les difficultés et les moments de protection mutuelle au sein de leur famille.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-29T16:03:42+00:00",
+    "titres_sources": [
+      "«Michael nous a toujours protégés, et maintenant, c’est nous qui le protégeons» : l’épouse de Schumacher livre des confidences bouleversantes",
+      "13 ans après l'accident de Michael Schumacher son épouse lève le voile sur leur quotidien"
+    ]
+  },
+  {
+    "titre": "Des dirigeants appellent à renforcer les liens avec les parties prenantes",
+    "texte": "Dans une tribune, Patrick Dupoux, Bruno Roche et Justin Vaïsse ont souligné que la résilience des entreprises face aux crises repose sur la solidité des relations avec leurs parties prenantes. Ils prônent l’adoption d’une économie de la mutualité pour renforcer cette robustesse.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-29T16:03:42+00:00",
+    "titres_sources": [
+      "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »"
+    ]
   }
 ]

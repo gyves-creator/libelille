@@ -1,0 +1,33 @@
+{
+  "slug": "sony-autorise-l-usage-des-donnees-playstation-pour-entrainer-des-ia-aucune-optio",
+  "titre": "Sony autorise l'usage des données PlayStation pour entraîner des IA, aucune option de refus",
+  "chapeau": "Sony a annoncé, à l'approche des fêtes, une modification de sa charte de confidentialité autorisant l'exploitation des données des joueurs pour l'entraînement de modèles d'intelligence artificielle. Aucun réglage ne permet de refuser cette utilisation, mais le Règlement général sur la protection des données (RGPD) offre aux utilisateurs européens un recours possible.",
+  "corps": "## Une mise à jour de la charte de confidentialité\nSony a informé les utilisateurs de sa plateforme de jeux vidéo que la charte de confidentialité a été révisée afin de permettre l'exploitation des informations personnelles collectées auprès des joueurs. Cette évolution législative vise à fournir à l'entreprise des jeux de données suffisants pour entraîner des algorithmes d'intelligence artificielle, une pratique de plus en plus courante dans le secteur du divertissement numérique. La communication a été diffusée pendant la période de Noël, moment où l'activité des joueurs est généralement accrue.\n\n## Absence d'option d'exclusion\nSelon les informations communiquées, les paramètres du service ne proposent pas de mécanisme permettant aux utilisateurs de refuser explicitement l'utilisation de leurs données à des fins d'entraînement d'IA. Cette absence de choix soulève des questions quant à la capacité des joueurs à exercer un contrôle effectif sur leurs informations personnelles dans le cadre de l'utilisation des services en ligne de la marque.\n\n## Le recours offert par le RGPD\nPour les résidents européens, le Règlement général sur la protection des données (RGPD) prévoit des droits spécifiques, notamment le droit d'opposition à un traitement de données à des fins de recherche ou d'innovation. Les joueurs concernés peuvent ainsi formuler une demande de refus auprès de Sony, ce qui obligerait l'entreprise à cesser d'utiliser leurs données à des fins d'entraînement d'IA. Le texte indique que le RGPD constitue le principal recours disponible, sans préciser les modalités exactes de mise en œuvre.\n\n## Contexte du secteur\nL'exploitation de données utilisateur pour le développement d'IA s'inscrit dans une tendance plus large où les éditeurs de jeux vidéo cherchent à améliorer les performances des systèmes de recommandation, de personnalisation et de détection de fraudes. Cette pratique implique toutefois une balance délicate entre innovation technologique et respect de la vie privée, un équilibre qui dépend largement des cadres juridiques nationaux et européens.\n\nEn l'absence d'options de désinscription intégrées, les joueurs devront se tourner vers les procédures prévues par le RGPD pour faire valoir leurs droits. La situation illustre les enjeux croissants liés à la protection des données dans l'univers du jeu vidéo, où les avancées de l'intelligence artificielle rencontrent les exigences de la législation sur la vie privée.",
+  "mots_cles": [
+    "PlayStation",
+    "Sony",
+    "intelligence artificielle",
+    "données personnelles",
+    "RGPD"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-29T16:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PSX-Console-wController.png/1280px-PSX-Console-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Evan-Amos",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png",
+    "legende": "A Sony PlayStation (SCPH-5001), shown with a DualShock controller and Memory Card . This is the PNG version.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:PSX-Console-wController.png"
+  },
+  "sources": [
+    {
+      "media": "Numerama",
+      "titre": "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
+      "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
