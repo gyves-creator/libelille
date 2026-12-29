@@ -414,5 +414,23 @@
     "titres_sources": [
       "La solitude est mauvaise pour la santé cardiovasculaire"
     ]
+  },
+  {
+    "titre": "Bangladesh‑Inde : le retour manqué de Sheikh Hasina fragilise les liens",
+    "texte": "Le spécialiste sud‑asien Michael Kugelman estime que le retour avorté de l’ex‑première ministre Sheikh Hasina a détérioré les relations bilatérales entre le Bangladesh et l’Inde. Cette évolution ravive les tensions diplomatiques entre Dacca et New Delhi.",
+    "rubrique": "international",
+    "publie_le": "2026-12-29T15:33:37+00:00",
+    "titres_sources": [
+      "Bangladesh : « L’ex-dirigeante Sheikh Hasina a fini par parasiter l’ensemble de la relation bilatérale de Dacca et Delhi »"
+    ]
+  },
+  {
+    "titre": "Google signale le vol de code de son IA Gemini 4 Carbon",
+    "texte": "Google a confirmé le vol d’une partie du code de son modèle d’IA Gemini 4 Carbon, suite à une intrusion exploitant une faille liée à l’identifiant d’un employé. L’entreprise assure que les données clients restent intactes, tout en restant vague sur le contenu exact dérobé.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T15:33:37+00:00",
+    "titres_sources": [
+      "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant"
+    ]
   }
 ]
