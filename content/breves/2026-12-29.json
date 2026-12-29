@@ -88,5 +88,23 @@
     "titres_sources": [
       "Le \"cringe\", cette peur d'être gênant qui a marqué les réseaux sociaux en 2026"
     ]
+  },
+  {
+    "titre": "La série Harry Potter enregistre des audiences record sur HBO Max",
+    "texte": "Les deux premiers épisodes de la série Harry Potter sont diffusés sur HBO Max depuis le 25 décembre. Selon HBO, le premier épisode aurait rassemblé 46,8 millions de téléspectateurs dans le monde en trois jours.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-29T07:35:32+00:00",
+    "titres_sources": [
+      "Sans surprise, la série Harry Potter fait un carton"
+    ]
+  },
+  {
+    "titre": "Macron réaffirme sa position sur Cuba après les frappes américaines",
+    "texte": "Après les frappes américaines contre La Havane, le président américain a demandé à Emmanuel Macron de se concentrer sur la France plutôt que sur Cuba. L’entourage du chef de l’État a réaffirmé une position claire sur l’île, qualifiant la réaction française de non anodine.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-29T07:35:32+00:00",
+    "titres_sources": [
+      "\"La preuve que notre réaction n'est pas si anodine\" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position \"très claire\" sur Cuba"
+    ]
   }
 ]

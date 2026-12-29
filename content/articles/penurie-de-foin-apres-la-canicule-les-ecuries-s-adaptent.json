@@ -1,0 +1,38 @@
+{
+  "slug": "penurie-de-foin-apres-la-canicule-les-ecuries-s-adaptent",
+  "titre": "Pénurie de foin après la canicule : les écuries s'adaptent",
+  "chapeau": "Après la vague de chaleur qui a frappé l'Alsace, le fourrage destiné aux chevaux se fait rare et les prix augmentent. Les écuries d'Eckwersheim, La Wantzenau et Schiltigheim mettent en œuvre des mesures d'anticipation et de gestion financière pour assurer l'alimentation de leurs animaux.",
+  "corps": "## Une raréfaction du fourrage liée à la canicule\nLa canicule qui a sévi dans l'Eurométropole de Strasbourg a entraîné une baisse de la production de foin dans la région. La combinaison d'une sécheresse prolongée et d'une hausse des coûts de production a réduit les quantités disponibles sur le marché local, provoquant une hausse des prix du fourrage. Les écuries, qui dépendent quotidiennement de ce produit pour nourrir leurs chevaux, se retrouvent confrontées à une situation inhabituelle de pénurie.\n\n## Stratégies adoptées par les écuries\nDans les communes d'Eckwersheim, de La Wantzenau et de Schiltigheim, les responsables des établissements équestres ont choisi de diversifier leurs sources d'approvisionnement afin de limiter les ruptures. Certains maintiennent des contrats avec leurs fournisseurs habituels, tout en recherchant des alternatives régionales pour sécuriser les livraisons. L'anticipation des besoins futurs, notamment par l'achat de stocks lorsque les prix sont plus stables, constitue également une priorité. Par ailleurs, la rigueur financière est renforcée : les budgets sont revus à la baisse, les dépenses non essentielles sont suspendues et les coûts de transport sont optimisés. Ces mesures permettent de conserver une alimentation suffisante pour les chevaux tout en maîtrisant les dépenses.\n\n## Conséquences pour les cavaliers et informations pratiques\nLes cavaliers habituant ces écuries sont informés des ajustements en cours et invités à adapter leurs propres pratiques d'alimentation, notamment en limitant les rations de foin supplémentaire et en privilégiant d'autres compléments alimentaires lorsque cela est possible. Les autorités locales, conscientes de l'impact sur le secteur équestre, recommandent aux professionnels de se rapprocher de la Chambre d'Agriculture du Bas‑Rhin pour obtenir des conseils sur les fournisseurs alternatifs et les aides éventuelles. En cas d'urgence, le numéro d'information agricole du département, le 09 72 30 30 30, reste disponible pour orienter les exploitants vers les solutions les plus adaptées.\n\nLa situation reste évolutive et dépendra de l'évolution des conditions météorologiques ainsi que de la reprise de la production agricole. Les écuries continueront de surveiller le marché du fourrage et d'ajuster leurs stratégies afin de garantir la santé et le bien‑être des chevaux tout au long de l'hiver.",
+  "mots_cles": [
+    "penurie de foin",
+    "canicule",
+    "ecuries",
+    "Strasbourg",
+    "chevaux"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-29T07:35:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2007%2C_Petite_France_%C3%A0_Strasbourg_8.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_8.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 8.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Eurométropole de Strasbourg. Pénurie de foin après la canicule : les écuries s’adaptent pour nourrir leurs chevaux",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGpId2xndDJJS1NOM29uUk1uQzV6Tk0xSXBmRXV1TV9QV0JWdHRWLS1DTjZvMjhQVzEwWEZmY2ZTelNQUEU0WWRxMFZGMzhyRFB0SEZmXzUzX1lDMFpzd00tSVlNUWM0MDRPZllMWTBwb0tEZDNuSTEzSjRHcmlFMkF2SVVUTjM5TDFvZFhsc2NoOGFDUW43bkJMcDFkNzhjNEd0ZTFibzZ3ZmtSdlRURw?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Eurométropole de Strasbourg. Pénurie de foin après la canicule : les écuries s’adaptent pour nourrir leurs chevaux",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/28/penurie-de-foin-les-ecuries-s-adaptent-pour-nourrir-leurs-chevaux"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

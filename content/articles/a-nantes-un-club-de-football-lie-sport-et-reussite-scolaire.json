@@ -1,0 +1,38 @@
+{
+  "slug": "a-nantes-un-club-de-football-lie-sport-et-reussite-scolaire",
+  "titre": "À Nantes, un club de football lie sport et réussite scolaire",
+  "chapeau": "Dans la métropole nantaise, une structure sportive a choisi d'articuler la formation footballistique de ses jeunes licenciés avec un suivi attentif de leur parcours éducatif. Cette démarche entend concilier la pratique de haut niveau sur les terrains et l'exigence des résultats scolaires.",
+  "corps": "À Nantes, l'apprentissage du sport collectif s'accompagne désormais d'une attention accrue portée aux salles de classe. Une association sportive locale développe un projet au sein duquel l'activité physique ne constitue plus le seul critère de valorisation des jeunes adhérents. L'initiative vise à préserver l'équilibre entre la progression sportive et l'assiduité requise pour les études, afin d'offrir un cadre structuré aux joueurs en formation.\n\n## Un engagement axé sur l'accompagnement éducatif\n\nCe choix pédagogique se traduit par une politique claire : les performances enregistrées lors des entraînements et des rencontres officielles ne dispensent en rien de la réussite scolaire. Les encadrants intègrent la régularité et les efforts fournis en milieu scolaire dans le suivi quotidien des sportifs. Le club souhaite ainsi sensibiliser les familles comme les jeunes aux réalités de l'après-carrière sportive et aux incertitudes inhérentes aux parcours professionnels dans le football.\n\nÀ travers ce double cursus informel, l'équipe dirigeante met l'accent sur les valeurs d'assiduité et de travail. Cette organisation entend prémunir les jeunes joueurs contre les risques d'échec ou d'abandon précoce de leur formation générale, rappelant que l'accès au statut professionnel demeure exceptionnel dans le sport de haut niveau.\n\n## Des repères durables pour les jeunes de l'agglomération\n\nPour les habitants et les parents de l'agglomération nantaise, cette structure propose une alternative aux filières de détection exclusivement sportives. L'ambition déclarée consiste à former des individus complets, aptes à s'insérer professionnellement quelle que soit l'issue de leur pratique sportive.\n\nLes informations concernant les inscriptions et les modalités de ce suivi sont accessibles auprès des structures associatives et sportives locales, ainsi que via les services municipaux dédiés aux sports de la ville de Nantes.",
+  "mots_cles": [
+    "Nantes",
+    "football",
+    "jeunesse",
+    "formation scolaire",
+    "sport amateur"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2026-12-29T07:35:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/W1757-Nantes_Sand-Dumas_46011.JPG/1280px-W1757-Nantes_Sand-Dumas_46011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Llann Wé²",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:W1757-Nantes_Sand-Dumas_46011.JPG",
+    "legende": "Angle des rues Dumas et Sand , Fr-44- Nantes .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:W1757-Nantes Sand-Dumas 46011.JPG"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "« Du football mais pas que » : à Nantes, ce club mise autant sur l’école que sur les performances de ses jeunes joueurs",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORkxJZlFwdFMyaEltb1o3aXpkZ0tkcDcwbHlfOF9NMjBuOHJUWlZma1dSVkg0S2ZPbHlNbF94bHFCNlNJd2x4V1RlQXJNaGNWcWpmblRsaVRxNExWMTNwNklCSkZoa0x4QXFtQjZ4blEwVko3Rm9GTXp6UUpaZUNjNGs5cmd1Z2VmY3ZXV28yNGlRTDBDejFfUHJEbUk2bklaY1RfSWRLQngwUmNGVmY1eFRXRTJBQURncU1JNE5HSE9JVU1xMWRCb0ROVjFQa0wyNGpERmhCcmpvN05Xd3htdlI2VlpQcFBkbnlmN0ZTeUJqRUkzU19mSUpJalhzQnE1?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "« Du football mais pas que » : à Nantes, ce club mise autant sur l’école que sur les performances de ses jeunes joueurs",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPdHlsQTUxSERMZUFHaGZmS1h6NVhma3dNV2lJN2M2Q2FmckEtakhXLWgzUDE4WFp3M1JMY0s3Nk00TE51YWlkb3k2V1lkUzQ5eHBjZ2R1WXVJNlc2VnFINTJtbElhNTF1cjRfTldvX1pIbWIwbFlMS3pKalJJQzBZRzVad2Z6YVY5MWZoNjA0Nm9FN1NueHBKVTNXYlRsMTE2TjJfYTY5czZvRC1zMU1FU2h0Ym1wY0phOE1jY1FpMktQUzhpcm53ckZZR1JPZTNmdTNPVzBwSVgwSHdTd3ZfZWI5dVZoMlAzbjVMeUUyZ2RLSlNxNDMzS3laM2wtUmNIbmRWYkZnY3NtRlV6emFId0hsWjJ3VmtTb2hR?oc=5"
+    }
+  ],
+  "modele": "gemini/gemini-3.8-flash"
+}

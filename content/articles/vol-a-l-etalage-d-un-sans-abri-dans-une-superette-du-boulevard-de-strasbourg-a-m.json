@@ -1,0 +1,38 @@
+{
+  "slug": "vol-a-l-etalage-d-un-sans-abri-dans-une-superette-du-boulevard-de-strasbourg-a-m",
+  "titre": "Vol à l'étalage d'un sans-abri dans une supérette du boulevard de Strasbourg à Montpellier",
+  "chapeau": "Un homme sans domicile fixe, en état d'ivresse et vêtu d'une veste encore sous antivol, a été interpellé le dimanche 27 décembre après avoir dérobé des marchandises d'une valeur de 55 €. L'agression a eu lieu dans une supérette du boulevard de Strasbourg et le suspect a été remis aux services de police.",
+  "corps": "## Vol à l'étalage dans le quartier du centre‑ville\nDans la soirée du 27 décembre, le gérant d’une supérette située sur le boulevard de Strasbourg, artère commerçante de Montpellier, a surpris un individu en train de placer des produits d’une valeur de cinquante‑cinq euros dans son sac. L’homme, identifié comme étant sans domicile fixe, était sous l'emprise de l'alcool et portait une veste dont le dispositif antivol était encore actif. Le propriétaire, alerté par la scène, a immédiatement appelé les forces de l’ordre.\n\n## Intervention policière et suite de l'enquête\nLes policiers sont arrivés rapidement sur les lieux, ont constaté le vol et procédé à l'arrestation du suspect. Celui‑ci a été placé en garde à vue et confié aux services de police judiciaire pour la suite des investigations. Aucun autre acte de délinquance n’a été signalé dans le secteur au cours de la même période, et aucune perturbation du trafic routier ou des transports publics n’a été rapportée.\n\n## Conséquences pour les riverains\nL’incident n’a entraîné aucune fermeture de voie ni modification des itinéraires de bus circulant sur le boulevard de Strasbourg. Les commerçants du quartier ont été informés de la situation et ont rappelé l’importance de la vigilance face aux comportements suspects, notamment en période de fêtes où les vols à l’étalage sont plus fréquents.\n\n## Informations pratiques\nLes habitants souhaitant signaler des faits similaires sont invités à contacter le commissariat le plus proche ou à composer le 17, numéro d’urgence de la police nationale. Le site internet de la mairie de Montpellier propose également une rubrique dédiée à la prévention de la délinquance et aux dispositifs d’aide aux personnes en situation de précarité.",
+  "mots_cles": [
+    "Montpellier",
+    "vol à l'étalage",
+    "sans domicile fixe",
+    "police",
+    "boulevard de Strasbourg"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-29T07:35:18+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Montpellier_OSM_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Description Montpellier OSM 01.png This map was created from OpenStreetMap project data, collected by the OpenStreetMap ",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier_OSM_01.png",
+    "legende": "Carte OSM de Montpellier, Hérault",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier OSM 01.png"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Alcoolisé et avec une veste encore sous antivol, un homme surpris la main dans le sac dans une supérette de Montpellier",
+      "url": "https://www.midilibre.fr/2026/12/29/alcoolise-et-avec-une-veste-encore-sous-antivol-un-homme-surpris-la-main-dans-le-sac-dans-une-superette-de-montpellier-13722849.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Alcoolisé et avec une veste encore sous antivol, un homme surpris la main dans le sac dans une supérette de Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQXBXTVFsdERrR0huWGRVM084ZnhtZEMzUXFFSXRJVWdDN285VGJOR1V6bWpOR1lwSWk1LTRpXzB6U2Rfa01VMk12WDZYNUxZU3haU0ZySEJ0VG16VDhhUlQwVnllNkdKZHZmejZySkVPRWlFbWJYRnlxcUJTQkV3N3NVdldDLVYzMC1kemtPVVltYXBxOVFLR01jclpVU2NuSEdxMXpNSmZsclItMmxWazJsWjRtY3lVbHI1Y2Y0Vl9OX1p4bzBZMWdtMHpIaVFxTFRrV0VqNkRhTUtzdk9PdHM1ekRreTJYR1U2TEtpazNvZVZzenFTWkRjQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

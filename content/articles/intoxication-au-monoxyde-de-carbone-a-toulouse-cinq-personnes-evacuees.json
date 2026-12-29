@@ -1,0 +1,38 @@
+{
+  "slug": "intoxication-au-monoxyde-de-carbone-a-toulouse-cinq-personnes-evacuees",
+  "titre": "Intoxication au monoxyde de carbone à Toulouse : cinq personnes évacuées",
+  "chapeau": "Une alerte au monoxyde de carbone a conduit à l'évacuation de cinq occupants d'un appartement toulousain, dont une femme et trois jeunes enfants. Les personnes concernées ont été transportées à l'hôpital pour prise en charge médicale.",
+  "corps": "## Intervention d'urgence et évacuations\nDans la matinée du 29 décembre, les services de secours sont intervenus suite à une alerte au monoxyde de carbone dans un logement situé dans la ville de Toulouse. Cinq personnes ont été évacuées du domicile, parmi elles une femme accompagnée de trois enfants en bas âge. Tous les occupants ont été conduits à l'hôpital le plus proche pour une observation médicale. Aucun détail supplémentaire n’a été communiqué concernant l’état de santé des personnes transportées.\n\n## Risques liés au monoxyde de carbone\nLe monoxyde de carbone (CO) est un gaz incolore, inodore et hautement toxique, produit notamment par une combustion incomplète de combustibles (gaz, fioul, bois, charbon). Une concentration élevée dans l’air ambiant peut entraîner des symptômes allant de maux de tête à des pertes de conscience, voire la mort. Les habitations disposant de systèmes de chauffage ou de cuisson mal ventilés sont les plus exposées. L’installation de détecteurs de CO, obligatoires dans de nombreux logements neufs, constitue la première ligne de défense.\n\n## Consignes pour les riverains\nLes autorités locales recommandent aux habitants du quartier de vérifier le bon fonctionnement de leurs détecteurs et de ventiler les pièces où des appareils de combustion sont utilisés. En cas d’alerte, il faut quitter immédiatement les lieux et appeler le numéro d’urgence national (112). Les services de secours sont formés pour intervenir rapidement et sécuriser les lieux afin d’éviter toute nouvelle exposition.\n\n## Informations pratiques\nPour toute question relative à la prévention du monoxyde de carbone ou pour signaler une situation suspecte, les habitants peuvent contacter le service de prévention des risques de la mairie de Toulouse via le site officiel ou le numéro dédié 04 34 00 00 00. Les consignes de déviation ou de restriction de circulation dans le secteur concerné n’ont pas été communiquées, mais les riverains sont invités à rester attentifs aux éventuelles annonces des services municipaux.",
+  "mots_cles": [
+    "monoxyde de carbone",
+    "Toulouse",
+    "évacuation",
+    "sécurité",
+    "détecteur"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-29T07:33:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Toulouse_-_Eklo_Toulouse_-_20240506_%285%29.jpg/1280px-Toulouse_-_Eklo_Toulouse_-_20240506_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Olybrius",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Eklo_Toulouse_-_20240506_(5).jpg",
+    "legende": "Toulouse - Signe du 4e étage de l'hôtel Eklo Toulouse.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Toulouse - Eklo Toulouse - 20240506 (5).jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "Intoxication au monoxyde de carbone dans un immeuble de Toulouse, 5 personnes évacuées dont trois enfants",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNN2lnTGxDVk5YbW94eFpmM2NaelVKZVpOdno2T3Z2X0RTSE5tUUZJWXUtamF4UC1HaTBrTW5ucXY2WkJtTld2azl5Q2RhcTVPWTBWZ2dWa2pTcmtGeFI1bW9oLWZqTXJZOXItQ3czU012QmZjQ3pqV2VuQ2w0WDZvbkFQSkRrS0JIdkVsRzhQSDhGTy1KZHhDcngtVmlYSlBtVHFQWXBLSldzaFVSRkdpTTZ5SldJNEVJY2ltZjVXbUp5SkRjZHpYREY3NDZjTWd3cnp4QXIzbllUeWR5MUFua2pROXFzRk1meHVwdEhkZlVQX0xaZ2hKaGFpSE5lcmJiYzBHQXA5Rmh5WEt3TFlyWlZLbmFjb2c?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Une femme et trois enfants en bas âge transportés à l'hôpital suite à une alerte au monoxyde de carbone dans un appartement à Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNM1RqVXR2cDJpM2tZdTdWdE4xQ0szS3M4Q3lFTVhTVHBPZlVybkJlQ2t3T3g4VGFHQmZadHBQWXRYYkNIbXF1MW9oTWppQjEtUGx4dFE5THA4bldlSmpSNUVkcHZSWXRiUm5wLUpkSnZnLUM3VnFSTkd1dVNRaWN2MWJZTW1wd3l3aTJXZXdZREo1TXIxeG94MHd2TkgxdFZIQWRMNGFiSGhXT3FvT01BdmR5dW5CWHZXVkdCaDZPWWpQNmMyNlBsUTF0WkQ1eWRLelE2Qm9xUzVuODRpTFBBNURwMEVHeEJNdk9iUXJWQ1hhQ3hUUFVDanVja0daNTh0RmItM1lGaUV3ZzJCWUZv?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "viol-presume-d-une-adolescente-a-bellecour-un-homme-interpelle",
+  "titre": "Viol présumé d'une adolescente à Bellecour : un homme interpellé",
+  "chapeau": "Une adolescente de 15 ans a signalé avoir été victime d’un viol dans le parking souterrain de la place Bellecour, à Lyon. Un homme a été arrêté dimanche soir devant son domicile dans le 8ᵉ arrondissement, soupçonné d’avoir commis les faits.",
+  "corps": "## Déclaration de la victime et première intervention\nL’adolescente, qui a souhaité rester anonyme, a porté plainte auprès des services de police après avoir été agressée dans le parking souterrain de la place Bellecour. Les faits se seraient déroulés dans la soirée du 27 décembre. La victime, en fuite au moment des faits, a immédiatement signalé l’incident, permettant aux forces de l’ordre d’ouvrir une enquête.\n\n## Arrestation du suspect\nDans le cadre de l’enquête, la police a interpellé un homme devant son domicile, situé dans le 8ᵉ arrondissement de Lyon, au cours de la soirée du même jour. L’homme est placé en garde à vue et est soupçonné d’avoir violé la mineure. Aucun autre détail concernant l’identité du suspect n’a été communiqué, conformément aux règles de confidentialité en matière de procédure pénale.\n\n## Enquête en cours et mesures de sécurité\nLes autorités précisent que l’enquête se poursuit afin d’établir les circonstances exactes de l’agression et de déterminer d’éventuelles responsabilités complémentaires. Aucun élément ne laisse actuellement supposer une implication d’autres personnes. La police invite les usagers du parking à rester vigilants et à signaler tout comportement suspect aux forces de l’ordre.\n\n## Informations pratiques pour les habitants\nLes habitants de Lyon, notamment ceux résidant à proximité de la place Bellecour, sont encouragés à contacter le numéro d’urgence national (17) ou la police municipale en cas de besoin. Pour suivre l’évolution de l’enquête, il est possible de consulter le site internet de la préfecture du Rhône ou de se rendre directement au commissariat le plus proche.",
+  "mots_cles": [
+    "viol",
+    "Bellecour",
+    "Lyon",
+    "interpellation"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-29T07:33:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Vue_de_Lyon_sous_la_domination_romaine_prise_de_l%27ancien_confluent.jpg/1280px-Vue_de_Lyon_sous_la_domination_romaine_prise_de_l%27ancien_confluent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dessin: Antoine-Marie Chenavard Gravure: Henri-Joseph Dubouchet",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_de_Lyon_sous_la_domination_romaine_prise_de_l%27ancien_confluent.jpg",
+    "legende": "Reconstitution de Lugdunum vue depuis le confluent du Rhône et de la Saône. Procédé: gravure en taille-douce ; burin ; eau-forte Cote: 16Fi 130",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue de Lyon sous la domination romaine prise de l'ancien confluent.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lyon Mag",
+      "titre": "Lyon : une adolescente de 15 ans dénonce un viol dans un parking de Bellecour, un suspect interpellé",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1g3WW9OSjE3ak94aXJMSU9OZWlqZE1HdHBKWkstYnBrempZZk9vSFA2SHFtMmxidUdraTU5OENwaXBwZEoybGxRbWhfQnB5Tm9PNG9aUW5mTUtyaUxjOVAzQTRBQjRKQjdneTBucGp4UWtSVnM1NlJvMTV4TGkzLWI3Z0RaRWxuUG45clpBTVlRTEY5VjdzbzQ2MmVpTEpWV0JsTHJfZjNuRmxuRWhISVNB?oc=5"
+    },
+    {
+      "media": "Le Progrès",
+      "titre": "Lyon. Un homme interpellé : il est soupçonné d’avoir violé une adolescente en fugue",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWp1dEZDbnRHZjB3dUdjRGQxb1AzTExscDUwdlVneDJqSy1ZVkN4NVhoYVd2aFRXbUt6R3ZfbmdIN0hCWFNoTHdiYUpPOWFybmRISEJ2bW15OGZacTBleFZtNDZtRkQzZl9tNUE5S3NDT2hYSVlRVG5CZ2NGUm0zRTRNTlNnQi1MTlFtY2x0QkFJMmRxY25hcFpmMzVIMlpMSFJ6ZUtOT2RraU95dDZZWGFOREpuQ3kxVjJyak91YlRwZEhTaU0tZm5QOGxGZngzQmwwTzVR?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Lyon. Un homme interpellé : il est soupçonné d’avoir violé une adolescente en fugue",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/29/un-homme-interpelle-a-lyon-il-est-soupconne-d-avoir-viole-une-adolescente-en-fugue"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
