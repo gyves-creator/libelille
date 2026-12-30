@@ -656,5 +656,23 @@
     "titres_sources": [
       "Vols dans les exploitations agricoles : en Occitanie, les agriculteurs contraints de renforcer leur sécurité"
     ]
+  },
+  {
+    "titre": "Israël affirme avoir frappé un camion d'armes du Hezbollah au Liban",
+    "texte": "L'armée israélienne a déclaré avoir touché un véhicule transportant des armes destinées au Hezbollah, précisant que la cargaison devait renforcer les capacités opérationnelles du groupe. L'armée libanaise, après inspection, affirme n'avoir trouvé aucune arme ni munition à bord.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T21:03:39+00:00",
+    "titres_sources": [
+      "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément"
+    ]
+  },
+  {
+    "titre": "Les ventes de livres reculent de 6,2 % au premier semestre",
+    "texte": "Selon une étude, les ventes de livres auraient reculé de 6,2 % au cours du premier semestre, signe d'une crise alimentée par la baisse de lecture et la concurrence des écrans. Certaines librairies seraient contraintes de fermer, tandis que d’autres parviendraient à tenir le coup.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-30T21:03:39+00:00",
+    "titres_sources": [
+      "Baisse de la lecture, concurrence des écrans… Les librairies traversent une période difficile"
+    ]
   }
 ]
