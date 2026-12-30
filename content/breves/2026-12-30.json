@@ -584,5 +584,23 @@
     "titres_sources": [
       "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic"
     ]
+  },
+  {
+    "titre": "Google annonce (fausse) fermeture d’onglet pour recherche d’ex",
+    "texte": "Le compte hispanophone de Google a publié qu’il fermerait l’onglet des internautes cherchant à reconquérir leur ex. Il s’est avéré qu’il s’agissait d’un canular, le message faisant référence à un calendrier.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T19:43:05+00:00",
+    "titres_sources": [
+      "Google promet de fermer l’onglet si vous cherchez à récupérer votre ex, c’est un canular"
+    ]
+  },
+  {
+    "titre": "Le tribunal place un garçon de 9 ans chez sa tante, fin des blocages",
+    "texte": "Le tribunal a ordonné le placement du garçon de 9 ans, issu de la communauté des gens du voyage, chez sa tante. Cette décision met fin aux blocages de routes qui avaient eu lieu en décembre dans le Morbihan, les parents se déclarant satisfaits du jugement.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-30T19:43:05+00:00",
+    "titres_sources": [
+      "Enfant placé de la communauté des gens du voyage : le tribunal ordonne le placement chez sa tante"
+    ]
   }
 ]
