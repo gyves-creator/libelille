@@ -1,0 +1,33 @@
+{
+  "slug": "objectif-de-165-000-t-de-recyclage-textile-annuel-d-ici-2031",
+  "titre": "Objectif de 165 000 t de recyclage textile annuel d’ici 2031",
+  "chapeau": "Le gouvernement vient de fixer un objectif de 165 000 tonnes de vêtements à traiter chaque année d’ici cinq ans, dans le cadre d’un plan visant à réduire de 35 % les déchets textiles d’ici 2031. Le secteur de la mode et du recyclage qualifie ces ambitions de « disproportionnées ».",
+  "corps": "## Un nouveau cadre pour le recyclage textile\nLe cahier des charges récemment publié impose aux acteurs du secteur de traiter chaque année au moins 165 000 tonnes de vêtements, chaussures et linge de maison. Cette ambition s’inscrit dans une trajectoire de réduction de 35 % des déchets textiles qui ne font pas l’objet d’une collecte séparée, par rapport à l’année de référence 2024. L’objectif, à atteindre à l’horizon 2031, repose sur une amélioration des filières de tri et de valorisation, ainsi que sur le renforcement des obligations de responsabilité élargie des producteurs.\n\n## Réactions du secteur\nLes organisations professionnelles du textile et du recyclage ont rapidement réagi, estimant que les seuils fixés sont excessifs au regard des capacités actuelles d’infrastructure et des coûts associés. Elles dénoncent notamment le caractère « disproportionné » des exigences, qui, selon elles, risquent de créer des tensions financières et logistiques. Aucun chiffre précis n’a été fourni quant aux investissements nécessaires pour atteindre ces volumes, la discussion restant ouverte entre les autorités et les parties prenantes.\n\n## Contexte et enjeux\nLe volume de déchets textiles représente chaque année plusieurs millions de tonnes en Europe, dont une part importante n’est pas séparée lors de la collecte domestique. Le recyclage permet de récupérer fibres, matériaux et métaux, tout en limitant l’usage de ressources vierges. Les objectifs affichés s’inscrivent dans la stratégie nationale de transition écologique, qui vise à réduire l’impact environnemental de la consommation et à favoriser l’économie circulaire. La mise en œuvre de ces mesures dépendra toutefois de la capacité des filières à développer des solutions de tri automatisé, à améliorer les procédés de recyclage et à sensibiliser les consommateurs à la séparation des textiles.\n\n## Perspectives\nSi les ambitions gouvernementales sont maintenues, les prochains mois seront marqués par des négociations entre l’État, les industriels et les organisations de recyclage afin de préciser les modalités d’application et les soutiens financiers éventuels. Le suivi des indicateurs de performance, notamment le taux de collecte séparée et le volume réel de matières recyclées, constituera le principal levier d’évaluation du succès du dispositif.",
+  "mots_cles": [
+    "recyclage textile",
+    "déchets",
+    "objectif gouvernemental",
+    "secteur",
+    "transition écologique"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-30T10:04:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG/1280px-H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chatsam",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG",
+    "legende": "Hôtel de Roquelaure",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel de Roquelaure - petit salon bleu 2.JPG"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

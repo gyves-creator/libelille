@@ -180,5 +180,23 @@
     "titres_sources": [
       "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé"
     ]
+  },
+  {
+    "titre": "Cacao ivoirien soumis à nouvelles exigences de traçabilité européenne",
+    "texte": "Les producteurs ivoiriens destinés à l’Union européenne devront garantir que leurs fèves de cacao ne proviennent pas de parcelles déboisées après 2020. Cette mesure impose une traçabilité renforcée, jugée complexe à mettre en œuvre par les acteurs du secteur.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T10:04:30+00:00",
+    "titres_sources": [
+      "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation"
+    ]
+  },
+  {
+    "titre": "Intermarché rappelle un lot de saumon fumé suspecté de listériose",
+    "texte": "Un lot de saumon fumé commercialisé sous la marque Capitaine Cook entre le 2 et le 18 décembre a été rappelé en raison d’un risque possible de listériose. Le produit était disponible dans toutes les enseignes Intermarché en France.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-30T10:04:30+00:00",
+    "titres_sources": [
+      "Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison de la présence possible de Listériose"
+    ]
   }
 ]

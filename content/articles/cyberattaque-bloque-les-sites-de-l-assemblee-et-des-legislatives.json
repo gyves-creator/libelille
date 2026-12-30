@@ -1,0 +1,42 @@
+{
+  "slug": "cyberattaque-bloque-les-sites-de-l-assemblee-et-des-legislatives",
+  "titre": "Cyberattaque bloque les sites de l'Assemblée et des législatives",
+  "chapeau": "Une cyberattaque a rendu inaccessibles dans la matinée les sites internet de l'Assemblée nationale et de la campagne des élections législatives. L'incident, détecté par le site FrenchBreaches, serait attribué au même groupe qui a visé la direction générale des finances publiques la nuit du 23 au 24 décembre.",
+  "corps": "## Chronologie de l'incident\nDans la nuit de mardi à mercredi, les serveurs hébergeant les sites officiels de l'Assemblée nationale ainsi que ceux dédiés aux élections législatives ont été la cible d'une intrusion informatique. Dès les premières heures du mercredi matin, les deux portails étaient indisponibles, les tentatives d'accès aboutissant à des messages d'erreur. Le dysfonctionnement s'est maintenu tout au long de la matinée, empêchant le public et les acteurs institutionnels de consulter les informations habituellement publiées en ligne.\n\n## Réaction et contexte\nLe site spécialisé dans la surveillance des fuites de données, FrenchBreaches, a été le premier à identifier l'attaque. Selon ses analyses, il s'agirait du même groupe de cybercriminels qui avait déjà ciblé la direction générale des finances publiques lors de l'opération survenue dans la nuit du 23 au 24 décembre. Cette éventuelle continuité d'action suggère une campagne coordonnée visant des institutions publiques majeures, sans que des revendications ou des motivations précises n'aient été rendues publiques à ce jour.\n\nLes responsables des sites n'ont pas immédiatement communiqué de détails techniques sur la nature de la faille exploitée, mais l'indisponibilité prolongée indique une perturbation importante des services en ligne. Aucun communiqué officiel de la part de l'Assemblée nationale ou du ministère chargé de l'organisation des élections législatives n'a été publié dans les premières heures suivant l'incident.\n\n## Impact et perspectives\nL'indisponibilité des plateformes numériques affecte la diffusion d'informations législatives, les communications institutionnelles et la mise à disposition de documents relatifs au scrutin. Dans un contexte où les campagnes électorales se déroulent largement sur internet, une telle interruption peut compliquer la transparence et l'accès aux données pour les électeurs et les observateurs.\n\nLes autorités compétentes sont susceptibles d'initier des investigations afin de déterminer l'étendue de la compromission, de sécuriser les infrastructures et de prévenir de futures intrusions. Le rappel de la vulnérabilité des systèmes d'information gouvernementaux s'inscrit dans un contexte plus large de menaces cybernétiques croissantes ciblant les services publics en Europe et dans le monde.",
+  "mots_cles": [
+    "cyberattaque",
+    "Assemblée nationale",
+    "élections législatives",
+    "FrenchBreaches"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-30T10:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/National_Assembly_Paris%28Assembl%C3%A9e_nationale%29_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg/1280px-National_Assembly_Paris%28Assembl%C3%A9e_nationale%29_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_Paris(Assembl%C3%A9e_nationale)_(Ank_Kumar,_Infosys_Limited)_02.jpg",
+    "legende": "National Assembly Building in Paris, France (French: Assemblée nationale)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:National Assembly Paris(Assemblée nationale) (Ank Kumar, Infosys Limited) 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+    },
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+      "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
