@@ -401,5 +401,23 @@
     "titres_sources": [
       "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’espace à l’émergence d’une figure de transition"
     ]
+  },
+  {
+    "titre": "Explosion à Kiev : des personnes piégées sous les décombres",
+    "texte": "Une explosion d'origine inconnue a partiellement détruit un immeuble à Kiev mercredi, alors qu'aucune alerte aérienne n'était en cours. Des services de secours recherchent d'éventuelles victimes coincées sous les décombres.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T15:03:49+00:00",
+    "titres_sources": [
+      "DIRECT. Guerre en Ukraine : des personnes possiblement \"piégées\" sous les décombres après une explosion dans un immeuble à Kiev"
+    ]
+  },
+  {
+    "titre": "Défaçage du site de l'Assemblée : cyberattaque à l'apparence anodine",
+    "texte": "Le site de l'Assemblée nationale a été victime d'un défaçage, forme de cyberattaque qui modifie l'affichage sans affecter les utilisateurs. Bien que souvent inoffensive, ce type d'intrusion peut dissimuler une infection plus profonde.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T15:03:49+00:00",
+    "titres_sources": [
+      "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?"
+    ]
   }
 ]

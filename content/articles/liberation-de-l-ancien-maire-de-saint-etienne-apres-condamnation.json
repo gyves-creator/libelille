@@ -1,0 +1,38 @@
+{
+  "slug": "liberation-de-l-ancien-maire-de-saint-etienne-apres-condamnation",
+  "titre": "Libération de l’ancien maire de Saint‑Étienne après condamnation",
+  "chapeau": "L’ancien maire de Saint‑Étienne, incarcéré depuis début septembre dans l’affaire de chantage à la sextape, a été remis en liberté sous contrôle judiciaire. Une de ses avocates a exprimé sa satisfaction à l’annonce de cette libération.",
+  "corps": "## Contexte judiciaire\nGaël Perdriau, ancien élu du parti Les Républicains à la tête de la municipalité de Saint‑Étienne, faisait l’objet d’une mise en détention depuis le début du mois de septembre 2026. Il était poursuivi dans le cadre d’une affaire de chantage à la sextape, qui visait à enregistrer à son insu le premier adjoint Gilles Artigues, alors rival politique, dans une chambre d’hôtel, en présence d’un prostitué. Le tribunal a reconnu coupable Perdriau ainsi que trois membres de son entourage d’avoir conspiré pour réaliser cet enregistrement clandestin.\n\n## Décision de remise en liberté\nLe mercredi 30 décembre 2026, le juge d’instruction a prononcé la remise en liberté de Perdriau, assortie d’un contrôle judiciaire. Cette mesure intervient après près de quatre mois de détention provisoire. Aucun détail supplémentaire n’a été communiqué sur les conditions exactes du contrôle, au-delà de la mention de la surveillance judiciaire.\n\n## Réaction du cabinet d’avocats\nL’une des avocates de l’ancien maire a déclaré que la décision de libération constituait « une étape attendue depuis longtemps », se satisfaisant de la fin de la détention. Aucun autre commentaire officiel n’a été fourni par les autorités judiciaires ou par les représentants de la victime, Gilles Artigues.\n\n## Implications politiques\nCette affaire, qui a mis en lumière des pratiques de chantage et d’espionnage politique, a entraîné la condamnation de plusieurs responsables de l’entourage de Perdriau. La remise en liberté du principal inculpé ne modifie pas le verdict prononcé, qui reste en vigueur. Le suivi judiciaire de l’affaire se poursuivra, notamment à travers le contrôle imposé à l’ancien maire, qui demeure sous surveillance des autorités compétentes.\n\nLe dossier s’inscrit dans un contexte plus large de lutte contre les abus de pouvoir et les atteintes à la vie privée dans la sphère politique française, rappelant l’importance de la protection des droits individuels face aux dérives de certains acteurs institutionnels.",
+  "mots_cles": [
+    "Gaël Perdriau",
+    "Saint‑Étienne",
+    "sextape",
+    "chantage",
+    "libération"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-30T15:03:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ga%C3%ABl_Perdriau_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Gagouou",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ga%C3%ABl_Perdriau_(cropped).jpg",
+    "legende": "Actuel Maire de Saint-Étienne (depuis 2014). Diplômé de l'ESC Saint-Étienne.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gaël Perdriau (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "\"Cette incarcération devait cesser\", réagit l'une des avocates de Gaël Perdriau, après la remise en liberté de l'ancien maire de Saint-Etienne",
+      "url": "https://www.franceinfo.fr/societe/justice/cette-incarceration-devait-cesser-reagit-l-une-des-avocates-de-gael-perdriau-apres-la-remise-en-liberte-de-l-ancien-maire-de-saint-etienne_8350097.html#xtor=RSS-3-%5Bsociete%5D"
+    },
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Gaël Perdriau, l’ancien maire de Saint-Etienne condamné pour chantage à la « sextape », remis en liberté sous contrôle judiciaire",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/30/gael-perdriau-l-ancien-maire-de-saint-etienne-condamne-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_6826597_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

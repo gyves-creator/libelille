@@ -1,0 +1,37 @@
+{
+  "slug": "deces-du-gardien-de-santos-diogenes-dans-un-accident-maritime",
+  "titre": "Décès du gardien de Santos Diogenes dans un accident maritime",
+  "chapeau": "Le gardien de Santos, Diogenes, a trouvé la mort lors d'un accident en mer au large de l'État de Rio de Janeiro. Le club a confirmé le décès, qui a également coûté la vie à sa mère, son enfant de onze mois et à sa nounou.",
+  "corps": "## Un drame qui touche le football brésilien\nDiogenes, âgé de vingt‑cinq ans, était le gardien de but titulaire du Santos Football Club, l’un des clubs les plus emblématiques du football brésilien. Mercredi, le club a publié un communiqué officiel annonçant le décès du joueur suite à un accident de bateau survenu au large de la côte de l'État de Rio de Janeiro. L’annonce a suivi la déclaration préalable du club selon laquelle le gardien était porté disparu en mer.\n\n## Les circonstances de l’accident\nLes informations disponibles indiquent que l’incident s’est produit alors que le gardien se trouvait à bord d’un bateau. L’accident a entraîné la mort de Diogenes ainsi que celle de trois personnes qui l’accompagnaient : sa mère, son enfant âgé de onze mois et la nounou qui s’occupait du bébé. Aucun détail supplémentaire n’a été communiqué quant aux causes exactes de la collision ou du naufrage, et les autorités brésiliennes n’ont pas encore publié de rapport officiel.\n\n## Réactions du monde du football\nLa nouvelle a rapidement suscité une vague de condoléances au sein de la communauté footballistique nationale et internationale. Des clubs, des joueurs et des instances du football ont exprimé leur tristesse et leur soutien à la famille du gardien. Le terme « le football brésilien est en deuil » a été largement employé pour souligner l’impact de la perte d’un jeune talent prometteur sur le sport du pays.\n\n## Un rappel de la fragilité de la vie des sportifs\nAu-delà de la dimension sportive, ce drame rappelle la vulnérabilité des athlètes en dehors du terrain. Diogenes, qui venait de s’affirmer comme l’un des gardiens les plus fiables de son équipe, laisse derrière lui une famille endeuillée et un club confronté à la perte soudaine d’un joueur clé. Le Santos FC devra désormais réorganiser son effectif de gardiens tout en soutenant les proches du défunt pendant cette période douloureuse.",
+  "mots_cles": [
+    "football brésilien",
+    "Santos FC",
+    "accident maritime",
+    "Diogenes"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-30T15:03:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Di%C3%B3genes_Lara%2C_Estadio%2C_1946-02-02_%28142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Di%C3%B3genes_Lara,_Estadio,_1946-02-02_(142).jpg",
+    "legende": "Diógenes Lara.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Diógenes Lara, Estadio, 1946-02-02 (142).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Le gardien brésilien de Santos Diogenes est mort après un accident en mer",
+      "url": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "«Le football brésilien est en deuil» : le gardien de Santos retrouvé mort après un accident de bateau",
+      "url": "https://www.lefigaro.fr/sports/football/le-football-bresilien-est-en-deuil-le-gardien-de-santos-retrouve-mort-apres-un-accident-de-bateau-20261230"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
