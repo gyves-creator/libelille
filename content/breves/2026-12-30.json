@@ -510,5 +510,23 @@
     "titres_sources": [
       "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi"
     ]
+  },
+  {
+    "titre": "IFOP, CSA et Ipsos BVA publient leurs classements de personnalités",
+    "texte": "L'IFOP, le CSA et Ipsos BVA ont publié chacun leur classement des personnalités préférées, selon leurs propres méthodologies. Ces dernières laissent la possibilité d’une intervention éditoriale des médias qui les commandent.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-30T18:03:42+00:00",
+    "titres_sources": [
+      "Presse : la bataille des « personnalités préférées »"
+    ]
+  },
+  {
+    "titre": "Cessez-le-feu meurtrier à Gaza persiste après l'arrivée d'Eisenkot",
+    "texte": "Le cessez‑le‑feu meurtrier à Gaza semblerait se prolonger malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien. Depuis son investiture le 10 décembre, les assassinats continueraient dans l’enclave, avec plus de 75 000 Palestiniens tués depuis le 7 octobre 2023.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T18:03:42+00:00",
+    "titres_sources": [
+      "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien"
+    ]
   }
 ]
