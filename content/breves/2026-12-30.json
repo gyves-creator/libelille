@@ -456,5 +456,23 @@
     "titres_sources": [
       "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque"
     ]
+  },
+  {
+    "titre": "Cyberattaque sur KeepCool et Neoness : données clients compromises",
+    "texte": "Le groupe KeepCool/Neoness a indiqué qu’une cyberattaque a permis le vol de coordonnées bancaires ainsi que noms, prénoms, courriels et adresses de ses clients. Le nombre de personnes affectées n’a pas été communiqué.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T16:33:55+00:00",
+    "titres_sources": [
+      "Les réseaux de salles de sport KeepCool et Neoness visés par une cyberattaque, des coordonnées bancaires dérobées"
+    ]
+  },
+  {
+    "titre": "Inspection saisie après libération erronée d’un narcotrafiquant",
+    "texte": "Le garde des Sceaux, Gérald Darmanin, a annoncé que l’Inspection générale de la justice a été saisie après la remise en liberté, qualifiée d’erreur, d’un narcotrafiquant. Le ministère de la Justice indique que les conclusions seront publiées et que le ministre en tirera les suites.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-30T16:33:55+00:00",
+    "titres_sources": [
+      "L'Inspection générale de la justice saisie après la remise en liberté par \"erreur\" d'un narcotrafiquant, annonce le garde des Sceaux, Gérald Darmanin"
+    ]
   }
 ]
