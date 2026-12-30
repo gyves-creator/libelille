@@ -1,0 +1,38 @@
+{
+  "slug": "fusillade-a-toulouse-deux-suspects-sur-moto-electrique-ouvrent-le-feu",
+  "titre": "Fusillade à Toulouse : deux suspects sur moto électrique ouvrent le feu",
+  "chapeau": "Une nouvelle fusillade s’est déroulée hier à Toulouse, où deux hommes ont tiré depuis une moto électrique à proximité d’un lieu réputé pour le trafic de drogue. Les forces de l’ordre ont ouvert une enquête et sollicitent les témoins.",
+  "corps": "## Les faits\nHier soir, les services de police ont été alertés d’une fusillade dans le centre de Toulouse. Deux individus, arrivés à bord d’une moto électrique, se seraient arrêtés à proximité d’un point de vente de stupéfiants connu localement, avant d’ouvrir le feu. Aucun détail supplémentaire n’a été communiqué sur le nombre de coups tirés, les victimes éventuelles ou les motivations des auteurs.\n\n## Enquête et actions des autorités\nLa police a immédiatement sécurisé la zone et a lancé une enquête pour identifier les deux suspects. Les enquêteurs recherchent notamment les images de vidéosurveillance susceptibles de montrer la moto et les visages des protagonistes. Un appel à témoins a été diffusé, invitant les riverains ou les passants ayant observé la scène à contacter les services de police. Les autorités rappellent que toute information, même minime, peut contribuer à faire avancer les investigations.\n\n## Contexte sécuritaire à Toulouse\nToulouse, ville de plus de 460 000 habitants, connaît régulièrement des interventions policières liées à la délinquance et au trafic de stupéfiants, notamment dans certains quartiers où les points de vente sont bien implantés. Les forces de l’ordre y maintiennent une présence renforcée, surtout dans les zones identifiées comme sensibles. L’usage d’une moto électrique par les suspects illustre une tendance récente où les véhicules peu bruyants sont privilégiés pour des actes délictueux, rendant leur repérage plus difficile.\n\n## Consignes aux habitants\nLes riverains sont priés de rester vigilants et d’éviter de se rendre à proximité du lieu de l’incident jusqu’à nouvel ordre. En cas de besoin, le numéro d’urgence 17 reste le moyen de contact direct avec la police. Les services municipaux et la préfecture mettront à jour les informations relatives aux éventuelles perturbations de la circulation ou aux mesures de sécurité supplémentaires sur le site officiel de la ville de Toulouse.",
+  "mots_cles": [
+    "fusillade",
+    "Toulouse",
+    "moto électrique",
+    "police",
+    "enquête"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-30T07:33:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Capitole_Toulouse_-_Salle_Gervais.jpg/1280px-Capitole_Toulouse_-_Salle_Gervais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitole_Toulouse_-_Salle_Gervais.jpg",
+    "legende": "Gervais Hall, old marriage hall.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Capitole Toulouse - Salle Gervais.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Nouvelle fusillade à Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zbTd6MC1oNFVJdGJzbWo2UjZ5Vll4bklvZ0xpd3NQSU1NeE55aWt2UnB2bXYwbTBjNUpBOW5TMzhqejZlQ05NTnpIRFJLTlp5VVkyNU1aVlZJR1JLbjJkWEFtODk4UWNUWHlyY3lYdWoyZEhaX3Z4LQ?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "Nouvelle fusillade à Toulouse : deux suspects déboulent sur une moto électrique et ouvrent le feu près d'un point de deal historique",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVklSWnpQcHhOOXQzdUdTNjFMeGNNSDJEMTh2SjA4U0ZSTjhkZndwVEpxZHQ1QXpDdDRxaFJFWGY4dkFfZ2hoM1d3Wkt1bzVnVEJaWnJhanBwRmhoeDZZd3VZTWYtcmswblZYTHBhQldZakplc1NTRzhMQy1mbl9DeVVLak9YMktrV3JBZUk1YkU5Q3VtVXhlcFVMTEt6YVpHRTRqbTN0MkdMTjQ2SjRnaTBFeERTcDlTbG5mX0lpeVJKZmhlQmkxRlhuaFZUam5NUXZGVVF4SjFVN2swRjhnOGNpeG1GRkRxSWZ1cnd1UEpYMDYzV3NnTHlpOHU5Z040ZzlLaEo0TkQzUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "montpellier-suppression-de-800-places-stationnement-pres-des-pietons",
+  "titre": "Montpellier : suppression de 800 places stationnement près des piétons",
+  "chapeau": "La ville de Montpellier prévoit de retirer 800 emplacements de stationnement situés à cinq mètres d’un passage piéton, avec pour objectif de finaliser l’opération avant la fin de l’année. Les automobilistes devront se tourner vers d’autres places disponibles et respecter la signalisation temporaire qui sera mise en place.",
+  "corps": "## Objectif de la mesure\nDans le cadre de la sécurisation des déplacements piétonniers, les autorités municipales ont décidé de condamner les places de stationnement qui ne respectent pas la distance minimale de cinq mètres devant les passages piétons. Cette distance, imposée par le code de la route, vise à garantir une visibilité suffisante pour les usagers et à réduire les risques d’accident. Au total, 800 emplacements identifiés dans différents quartiers de Montpellier seront concernés.\n\n## Calendrier et mise en œuvre\nLe plan prévoit que les travaux de suppression des places de stationnement soient achevés avant le 31 décembre 2026. Des panneaux de signalisation temporaires seront installés afin d’indiquer aux conducteurs les zones concernées et les alternatives de stationnement à proximité. Les services de voirie interviendront progressivement, de façon à limiter les perturbations du trafic local.\n\n## Impact pour les usagers\nLes automobilistes habitant ou se rendant dans les zones concernées devront anticiper la recherche d’une place de stationnement libre. Il est recommandé de privilégier les parkings publics, les zones de stationnement autorisées à distance réglementaire du passage piéton, ou d’utiliser les transports en commun lorsque cela est possible. Aucun changement n’est prévu concernant les tarifs de stationnement ni les zones de stationnement payant déjà en place.\n\n## Contexte et informations pratiques\nLa règle des cinq mètres s’applique à l’ensemble du territoire national et est régulièrement contrôlée par les forces de l’ordre. Sa mise en conformité dans les villes contribue à l’amélioration de la fluidité du trafic et à la sécurité des piétons. Pour toute question relative à la localisation exacte des places concernées ou aux modalités de stationnement alternatives, les usagers peuvent consulter le site officiel de la ville de Montpellier ou se rapprocher du service d’information de la mairie.",
+  "mots_cles": [
+    "stationnement",
+    "Montpellier",
+    "passage piéton",
+    "urbanisme"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-30T07:34:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kathedrale_Montpellier_4.jpg/1280px-Kathedrale_Montpellier_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pedemann",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kathedrale_Montpellier_4.jpg",
+    "legende": "Kathedrale von Montpellier (Cathédrale Saint-Pierre de Montpellier) - einer von 12 Seitenaltären",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kathedrale Montpellier 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "\"Il faut finir avant la fin de l'année\" : dernière ligne droite pour condamner les places de stationnement situées cinq mètres avant un passage piéton, 800 concernées à Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRzNKUG5WRFlieUEzVXFvX0ljRXhwUDRLVDJucTFCdlRvOVhFSXFyd0JQRXp4R0J3OHRWMTVxUVA1QU5xaFRPVHQ2SmdIOGNvNVVRTXNCN2Rna293QVFwOUNQZWxtMjdaZENLWFhsdTd1eDQzb09fTFNoVmNHai11eVlUMXkycmJZUXhjWHJsYjhxQVFWVTZTRnFpNFRsa1N2bm5wVlRNRXR4NlNTbTcxdVg2dnlzVlNZNUg3Z050QTh2NUhaWjdBSmlsUjUwWE8xb2VHWGhvb2dNUEwtczE4SjRhYXNfTGRyV29neDJvUW1aVE9RT1FzaExETnk3UnVXQVI5T0ZxTWZRVmtpaGw0QTRUWFE3ZHVZVi1RUGw3a1diYzUwcUo3LUFYdkp6R055REFRRExCTnlRNzFnY1NBUEFnX3QxdDJHZTFNc2RpRU5ZWEoxd1BPb1dnSFRnSVk5M1FOS2lBRGZzUUozMlgtTjlR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

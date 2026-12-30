@@ -1,0 +1,33 @@
+{
+  "slug": "perturbations-du-reseau-lignes-d-azur-a-nice-pour-le-nouvel-an",
+  "titre": "Perturbations du réseau Lignes d'Azur à Nice pour le Nouvel An",
+  "chapeau": "Des perturbations sont attendues sur le réseau de transport public Lignes d'Azur à Nice à l'occasion du Nouvel An. Les usagers sont invités à se tenir informés des éventuels changements d'horaires ou de lignes et à consulter les canaux officiels.",
+  "corps": "## Informations générales\nLe réseau Lignes d'Azur, qui assure la desserte en bus, tramway et navettes maritimes de la métropole niçoise, a annoncé que des perturbations seront observées pendant la période du Nouvel An. Aucun détail précis n’a été communiqué quant à la nature exacte de ces désagréments, mais l’avertissement porte sur l’ensemble du système de transport collectif de la ville. Cette alerte s’inscrit dans la pratique habituelle des autorités de transport, qui préviennent les usagers en amont de toute modification susceptible d’affecter la fluidité du service, notamment lors d’événements festifs ou de pics de fréquentation.\n\n## Conséquences pour les usagers\nEn pratique, les habitants de Nice et les visiteurs devront s’attendre à d’éventuels retards, à la suppression temporaire de certaines lignes ou à des horaires réduits. Les informations détaillées seront diffusées par les canaux habituels : panneaux d’affichage dans les arrêts, site internet officiel des Lignes d'Azur, applications mobiles et messages d’alerte sur les réseaux sociaux. Il est recommandé de vérifier régulièrement ces sources avant tout déplacement, afin d’ajuster son itinéraire ou de prévoir des alternatives, comme le covoiturage, le vélo ou la marche à pied lorsque les distances le permettent.\n\n## Conseils pratiques\nPour limiter les désagréments, les usagers sont encouragés à planifier leurs trajets en amont, à arriver tôt aux arrêts afin de compenser d’éventuels retards, et à privilégier les lignes qui ne sont pas concernées par les modifications annoncées. En cas de besoin d’assistance, le service client des Lignes d'Azur reste joignable via les coordonnées disponibles sur le site officiel, où il est également possible de consulter les cartes actualisées des itinéraires et les horaires en temps réel. Les autorités municipales rappellent que la sécurité des passagers demeure la priorité et que toutes les mesures prises visent à assurer la continuité du service dans les meilleures conditions possibles pendant la période festive.",
+  "mots_cles": [
+    "Nice",
+    "Lignes d'Azur",
+    "perturbations",
+    "Nouvel An",
+    "transports"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-30T07:34:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Marketplace%2C_Nice%2C_France%2C_ca._1895_%284275693859%29.jpg/1280px-Marketplace%2C_Nice%2C_France%2C_ca._1895_%284275693859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "trialsanderrors",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marketplace,_Nice,_France,_ca._1895_(4275693859).jpg",
+    "legende": "1759 P.Z. Nice , Marché. Photochrom print by Photoglob Zürich , between 1890 and 1900. From the Photochrom Prints Collection at the Library of Congress More photochroms from France More photochrom pri",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marketplace, Nice, France, ca. 1895 (4275693859).jpg"
+  },
+  "sources": [
+    {
+      "media": "www.nicemag.fr",
+      "titre": "Nice : des perturbations sur le réseau Lignes d'Azur pour le Nouvel An",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzFYclZzVFRyZUgwYVFPakg5eG1COE8wMDM0dFNxTVR0VDlSSG1SZG9jbF83cTktRjRLSlJ1cmkyLW4tSjIwOGVGVk56U2YwMWpCN2ZlTjJ2aEw5enh3cVVfRTd2SFNwZi1oWlFseGtDZ2RpTnprYkV2anV4OGJFVWxyaWVqRjktY3k0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

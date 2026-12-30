@@ -1,0 +1,33 @@
+{
+  "slug": "vigilance-jaune-aux-vents-annoncee-ce-mercredi-dans-le-rhone-et-l-isere",
+  "titre": "Vigilance jaune aux vents annoncée ce mercredi dans le Rhône et l'Isère",
+  "chapeau": "Une vigilance jaune aux vents a été annoncée pour ce mercredi dans les départements du Rhône et de l'Isère. Les autorités recommandent aux habitants de rester prudents et de suivre les consignes en cas de rafales.",
+  "corps": "## Vigilance jaune : signification et portée\nLa vigilance jaune correspond à un niveau de risque modéré. Elle indique que des rafales de vent supérieures à la moyenne sont attendues, sans toutefois atteindre le seuil d'alerte maximale. Cette alerte, émise par les services météorologiques, incite à la prudence sans imposer d'obligations légales.\n\n## Impacts attendus pour les usagers\nDans les zones concernées, les vents peuvent entraîner des désagréments sur le réseau de transport, notamment des retards ou des annulations de services ferroviaires et de bus. Les activités extérieures, comme les travaux de chantier ou les manifestations sportives, sont susceptibles d'être perturbées. Les résidents sont également invités à sécuriser les objets susceptibles d'être déplacés par le vent (panneaux, meubles de jardin, bâches, etc.).\n\n## Consignes pratiques pour les riverains\nIl est recommandé de consulter régulièrement les prévisions sur le site de Météo‑France ou via les applications dédiées afin de rester informé des évolutions. En cas de vent fort, il convient d'éviter les déplacements non essentiels dans les zones exposées, de rester à l'écart des arbres ou des structures susceptibles de céder, et de suivre les consignes éventuelles des services de la préfecture ou de la mairie. Pour toute question ou signalement, les habitants peuvent contacter le service d'information météorologique de la préfecture ou se rendre sur le site officiel de la région.\n\nEn résumé, la vigilance jaune aux vents du mercredi invite les habitants du Rhône et de l'Isère à prendre des précautions simples mais efficaces afin de limiter les désagréments liés aux rafales attendues.",
+  "mots_cles": [
+    "vigilance",
+    "vents",
+    "Rhône",
+    "Isère",
+    "météo"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-30T07:33:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lyon_5e_-_Cath%C3%A9drale_Saint-Jean_-_Statue_de_saint_Fran%C3%A7ois_d%27Assise_%28Jean-Marie_Bonnassieux%29.jpg/1280px-Lyon_5e_-_Cath%C3%A9drale_Saint-Jean_-_Statue_de_saint_Fran%C3%A7ois_d%27Assise_%28Jean-Marie_Bonnassieux%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Romainbehar",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_5e_-_Cath%C3%A9drale_Saint-Jean_-_Statue_de_saint_Fran%C3%A7ois_d%27Assise_(Jean-Marie_Bonnassieux).jpg",
+    "legende": "Statue de saint François d'Assise, par Jean-Marie Bonnassieux.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyon 5e - Cathédrale Saint-Jean - Statue de saint François d'Assise (Jean-Marie Bonnassieux).jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Vigilance jaune aux vents ce mercredi dans le Rhône et l'Isère",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1RZTHRRa2ZtUEFiQnV6NEZDT0ZMX3paTUM4TUJkUFViVUVsTGhWRDNPaHFpS004UFY5bUdVOVJZNnB1eGZ1VnFBWDNQX2VqSjhiNG0wbnBES0pLdW9FOEI2MVE3N01qWjNaZ1R3cjI0M1VSSy1mRDl5SExtOVJfNGhyRnJTdGhTQndDaXJpRnYzcFhOams4aDdQT3lGdUJ0QnVxTVFwM0Rfd3RES1R1UllRV1N1VTB0aFBFZWMzWV9KZnlsZ3BTbVk0a3dSc2pNVGNtQXlObk5ha3A0ZE1V?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

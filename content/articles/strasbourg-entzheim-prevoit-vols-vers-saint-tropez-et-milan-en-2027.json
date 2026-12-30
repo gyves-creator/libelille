@@ -1,0 +1,38 @@
+{
+  "slug": "strasbourg-entzheim-prevoit-vols-vers-saint-tropez-et-milan-en-2027",
+  "titre": "Strasbourg-Entzheim prévoit vols vers Saint‑Tropez et Milan en 2027",
+  "chapeau": "L'aéroport de Strasbourg-Entzheim envisage d'ouvrir en mai 2027 des liaisons directes vers Saint‑Tropez et Milan, sous réserve d'une fréquentation suffisante. Ces nouvelles destinations pourraient élargir les possibilités de déplacement des habitants de la région.",
+  "corps": "## Nouvelles liaisons envisagées\r\nL'aéroport de Strasbourg-Entzheim a indiqué son intention de proposer, à partir de mai 2027, des vols directs vers les villes de Saint‑Tropez, sur la Côte d'Azur, et Milan, en Italie. Cette initiative s'inscrit dans la volonté de diversifier l'offre aérienne de l'aéroport, qui dessert déjà un réseau de destinations nationales et européennes. Pour les usagers du Grand Est, l'ouverture de ces lignes représente une opportunité supplémentaire de rejoindre deux pôles touristiques majeurs sans devoir transiter par d'autres aéroports.\r\n\r\n## Conditions de mise en œuvre\r\nLe lancement de ces services dépendra de la capacité des compagnies aériennes à atteindre un niveau de remplissage jugé viable. En d'autres termes, les vols ne seront mis en place que si la demande de passagers s'avère suffisante pour garantir la rentabilité des liaisons. Cette clause de conditionnalité est courante dans le secteur aérien, où de nouveaux itinéraires sont souvent soumis à des seuils de réservation avant d'être confirmés.\r\n\r\n## Impact pour les habitants\r\nSi les vols sont instaurés, les résidents de Strasbourg et des communes environnantes pourront bénéficier d'un accès direct à deux destinations très prisées, tant pour les vacances que pour les déplacements professionnels. Cela pourrait également réduire le temps de trajet et les coûts associés aux correspondances actuelles via d'autres aéroports français ou belges. En revanche, aucune modification immédiate des infrastructures routières ou des services de transport en commun n'est annoncée, les changements se limitant à l'offre de vols.\r\n\r\n## Informations pratiques\r\nPour suivre l'évolution de ce projet, les usagers sont invités à consulter le site officiel de l'aéroport de Strasbourg-Entzheim, où seront publiées les confirmations définitives ainsi que les éventuelles modalités de réservation. En cas de questions, le service d'information de l'aéroport reste joignable par téléphone au numéro indiqué sur la page de contact du site.",
+  "mots_cles": [
+    "Strasbourg",
+    "aéroport",
+    "vols",
+    "Saint‑Tropez",
+    "Milan"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-30T07:34:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A%C3%A9roport-strasbourg-entzheim-vue-a%C3%A9rienne.jpg/1280px-A%C3%A9roport-strasbourg-entzheim-vue-a%C3%A9rienne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Adrienhumb",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A%C3%A9roport-strasbourg-entzheim-vue-a%C3%A9rienne.jpg",
+    "legende": "Aéroport Strasbourg-Entzheim vu du ciel",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Aéroport-strasbourg-entzheim-vue-aérienne.jpg"
+  },
+  "sources": [
+    {
+      "media": "stephanelarue.com",
+      "titre": "Strasbourg : Saint-Tropez et Milan arrivent en mai 2027, si les vols se remplissent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFZhRjFLZ0VHRU1QdjBXOFF5Rnh3TVU1Qy1zd2tnTHlNVWJfVzA4RkNXeHJnYlV4MXA2SVoyRV9zSlpNUmlEZ0RRWVlmMU8yQzVWZHgzRlRtdjhUWVlOZUJnWGpkazRNc2JfSExMVnY2eDNSVmJmY2tZWmY2bkZZMHVuekI0SGVjUHEwQVJLcGNWSVRlMzQ0QjVRZXU5R1g5Y0xwVG5nS0RJQ3M?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Près de Strasbourg : en 2027, cet aéroport proposera des vols vers Saint-Tropez et Milan... s'il y a assez de passagers",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ0ltZGN2WmtNc2JfYU5SaHNYSG9kN2U2Y1E4RnZxaHlNSEhPNjJqRUppWEV2Wk1IUFNMTFFpSWY0REdrQWs2Y1BBLXN3RzdjVGVLcW9uaDVGa21iRWJuRkExVTZGTDA5bVVLbzV2QTNkTnNVaU5HbWdtYUZzelR5UzBRcFpZV0M3Q1VUaVkxS2l1czhjNTFJWmdheUcwSnNHMHVsYkNUWlVFTC1Vb1NpbkR3ZEo1UWI1TGpsaTR2dGFCM1Z6Zkl6RzBvci0tNnBtX1NIUHdPSWd0Wm5EUWp2dDdvMUtCZUJHOVhSS0o2MFk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
