@@ -162,5 +162,23 @@
     "titres_sources": [
       "GTA 6 : Rockstar aurait discrètement durci son système de romance, et les joueurs sont mécontents"
     ]
+  },
+  {
+    "titre": "Prime au rétrofit supprimée en 2027, dernières aides avant le 31 déc",
+    "texte": "Le décret publié au Journal officiel le 30 décembre officialise la suppression de la prime au rétrofit à compter du 1er janvier 2027. Seules les conversions facturées au plus tard le 31 décembre 2026 resteront éligibles.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T09:33:35+00:00",
+    "titres_sources": [
+      "Prime au rétrofit : l’aide de l’État définitivement supprimée au 1er janvier 2027"
+    ]
+  },
+  {
+    "titre": "Champion de code polonais admet que l’IA d’OpenAI le dépasse",
+    "texte": "Il aurait indiqué que, après avoir battu l’IA d’OpenAI lors de la finale mondiale d’AtCoder en juillet 2025, il trouve désormais difficile de suivre son évolution, l’IA ayant largement surpassé les performances humaines en 2026.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T09:33:35+00:00",
+    "titres_sources": [
+      "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé"
+    ]
   }
 ]
