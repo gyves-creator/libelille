@@ -438,5 +438,23 @@
     "titres_sources": [
       "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques"
     ]
+  },
+  {
+    "titre": "Des dizaines de milliers d'Arabes Mahamid fuient le Niger",
+    "texte": "Des Arabes nomades Mahamid, présents au Niger depuis les années 1970, ont été sommés de partir avant le 31 décembre et fuient vers le Tchad et le Nigeria. Qualifiés de ressortissants tchadiens indésirables, ils subissent des expulsions, confiscation de leurs papiers, les exposant au risque d’apatridie.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T16:03:40+00:00",
+    "titres_sources": [
+      "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria"
+    ]
+  },
+  {
+    "titre": "Le service de paiement en ligne Antai reprend après cyberattaque",
+    "texte": "Le service en ligne de paiement des amendes, géré par l’Agence nationale de traitement automatisé des infractions, a été réactivé après la cyberattaque qui avait contraint son arrêt. Le ministère de l’Intérieur avait annoncé le 24 décembre la suspension conservatoire du site.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-30T16:03:40+00:00",
+    "titres_sources": [
+      "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque"
+    ]
   }
 ]

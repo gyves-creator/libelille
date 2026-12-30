@@ -1,0 +1,38 @@
+{
+  "slug": "effondrement-d-un-immeuble-a-leverkusen-huit-morts-et-enquete-ouverte",
+  "titre": "Effondrement d'un immeuble à Leverkusen : huit morts et enquête ouverte",
+  "chapeau": "Un immeuble s’est effondré à Leverkusen, faisant huit victimes. La police a ouvert une enquête contre un résident de 56 ans soupçonné d’avoir déclenché une explosion.",
+  "corps": "## Un drame qui fait huit morts\nLe 30 décembre 2026, un immeuble résidentiel s’est effondré dans la ville de Leverkusen, en Allemagne, entraînant la mort de huit personnes. Les autorités ont rapidement déclaré l’ouverture d’une enquête judiciaire afin de déterminer les circonstances de la catastrophe. Un habitant du bâtiment, âgé de 56 ans, est placé sous le coup des investigations, les services de police et le parquet le suspectant d’avoir provoqué une explosion qui aurait pu être à l’origine de l’effondrement.\n\n## Les investigations en cours\nLes enquêteurs n’ont pas encore identifié la cause exacte du désastre. La police a indiqué que les raisons précises de l’effondrement, ainsi que les motifs éventuels de l’acte suspecté, demeurent à éclaircir. L’enquête porte donc sur les aspects techniques de l’explosion, la possible présence de matériaux dangereux et les antécédents du suspect. Aucun autre suspect n’a été mentionné et aucune accusation formelle n’a été portée à ce stade.\n\n## Contexte local et national\nLeverkusen, ville industrielle du Land de Rhénanie-du-Nord-Westphalie, compte plusieurs dizaines de milliers d’habitants et possède un parc immobilier dense. Les effondrements de bâtiments restent rares en Allemagne, où les normes de construction sont généralement strictes. Lorsqu’un tel incident survient, les autorités locales et fédérales mobilisent leurs services d’urgence et déclenchent des procédures d’enquête approfondies, incluant la coopération entre police, parquet et experts en génie civil.\n\n## Réactions et suites attendues\nLes services de secours ont été déployés immédiatement après l’effondrement, mais les victimes n’ont pu être sauvées. La mairie de Leverkusen a exprimé sa profonde tristesse et a annoncé le suivi des familles affectées. Le déroulement de l’enquête, qui pourrait inclure des expertises techniques et des auditions, déterminera si l’acte suspecté relève d’une intention criminelle ou d’une négligence. Les conclusions attendues permettront d’éclaircir les responsabilités et, le cas échéant, d’envisager des mesures de prévention pour éviter la récurrence d’un tel drame.",
+  "mots_cles": [
+    "effondrement",
+    "Leverkusen",
+    "enquête",
+    "explosion",
+    "Allemagne"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T16:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Pano-bayer-leverkusen.jpg/1280px-Pano-bayer-leverkusen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "A.Savin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pano-bayer-leverkusen.jpg",
+    "legende": "A pano of the Bayer main factories in Leverkusen, Germany.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pano-bayer-leverkusen.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
