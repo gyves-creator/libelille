@@ -16,5 +16,23 @@
     "titres_sources": [
       "En Egypte, l’heure de vérité pour le site d’information « Mada Masr », épine dans le pied du régime Al-Sissi"
     ]
+  },
+  {
+    "titre": "Le Snep révèle le top 10 des albums les plus écoutés en 2026",
+    "texte": "Le Snep a publié mercredi son classement annuel des titres les plus diffusés en France en 2026. Le top‑10 des albums comprend huit productions françaises, dont Disiz, Theodora, Nono La Grinta et PLK.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T05:33:59+00:00",
+    "titres_sources": [
+      "Disiz et Theodora, Nono La Grinta, PLK... Découvrez les titres les plus écoutés en France en 2026"
+    ]
+  },
+  {
+    "titre": "Cyberattaque rend les sites de l'Assemblée nationale et des élections illisibles",
+    "texte": "Le site officiel de l'Assemblée nationale et la plateforme des élections législatives ont été victimes d'une cyberattaque entre la nuit de mardi et mercredi, les rendant inaccessibles. Les autorités enquêtent sur l'incident.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-30T05:33:59+00:00",
+    "titres_sources": [
+      "Les sites de l'Assemblée nationale et des élections législatives piratés"
+    ]
   }
 ]
