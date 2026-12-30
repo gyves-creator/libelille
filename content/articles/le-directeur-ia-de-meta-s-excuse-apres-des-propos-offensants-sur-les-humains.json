@@ -1,0 +1,43 @@
+{
+  "slug": "le-directeur-ia-de-meta-s-excuse-apres-des-propos-offensants-sur-les-humains",
+  "titre": "Le directeur IA de Meta s'excuse après des propos offensants sur les humains",
+  "chapeau": "Alexandr Wang, responsable de l'intelligence artificielle chez Meta, a présenté ses excuses publiques le 29 décembre 2026. Ses déclarations, tenues lors d’une rencontre privée avec des fondateurs de start‑up de la Silicon Valley l’été dernier, avaient été rendues publiques par le New York Times.",
+  "corps": "## Des propos jugés inacceptables\nLors d’une réunion informelle organisée au cours de l’été 2026, le directeur de l’intelligence artificielle de Meta, Alexandr Wang, âgé de 29 ans, aurait affirmé que « les humains sont tellement stupides » et que « l’IA sera à coup sûr meilleure que les humains pour monter des entreprises ». Ces propos, enregistrés et diffusés par le New York Times, ont rapidement suscité l’indignation dans le secteur technologique.\n\n## Des excuses officielles\nLe 29 décembre 2026, Wang a présenté des excuses publiques, qualifiant ses remarques de « complètement idiotes ». Il a déclaré regretter les mots employés et a soutenu que les extraits publiés avaient été sortis de leur contexte, soulignant que son intention n’était pas de dénigrer l’humanité mais d’exprimer une vision optimiste de l’avenir de l’intelligence artificielle.\n\n## Réactions et mise en perspective\nL’incident intervient à un moment où les débats sur le rôle de l’IA dans la société sont particulièrement vifs. Les dirigeants d’entreprises technologiques, les régulateurs et les observateurs publics s’interrogent sur les limites éthiques de l’automatisation et sur la façon dont les acteurs du secteur communiquent leurs ambitions. Aucun chiffre ou échéance précise n’a été fourni quant à la capacité de l’IA à remplacer les humains dans la création d’entreprises, et aucune déclaration officielle de Meta n’a été citée au-delà des excuses du responsable.\n\n## Conséquences pour Meta\nMeta n’a pas publié de communiqué détaillé au sujet de l’incident, se limitant à relayer les excuses de son directeur IA. L’entreprise continue de développer des solutions d’intelligence artificielle destinées à renforcer ses services numériques, tout en faisant face à une attention accrue des médias et du public sur la manière dont ses dirigeants expriment leurs opinions sur la technologie et l’humanité.",
+  "mots_cles": [
+    "IA",
+    "Meta",
+    "Alexandr Wang",
+    "excuses",
+    "déclarations"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-30T11:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Texas_Tech_University%2C_Student_Union.jpg/1280px-Texas_Tech_University%2C_Student_Union.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Holzman Moss Bottino Architecture",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Texas_Tech_University,_Student_Union.jpg",
+    "legende": "Complementing the Spanish Renaissance-inspired campus architecture, the union utilizes a prescribed palette of materials in original ways, resulting in a building that melds with the campus fabric, wh",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Texas Tech University, Student Union.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "\"Les humains sont tellement stupides\" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'\"attardés\"",
+      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html#xtor=RSS-3-%5Binternet%5D"
+    },
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html"
+    },
+    {
+      "media": "Numerama",
+      "titre": "« C’était complètement idiot » : le patron de l’IA chez Meta s’excuse après avoir traité les humains d’« attardés » face à l’IA",
+      "url": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
