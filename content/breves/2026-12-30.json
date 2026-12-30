@@ -292,5 +292,23 @@
     "titres_sources": [
       "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026"
     ]
+  },
+  {
+    "titre": "Bâtiment belge de plus d'un siècle se répare lui‑même",
+    "texte": "Le bâtiment belge, âgé d’un siècle, pourrait se réparer ses fissures grâce à un mécanisme de béton auto‑réparateur. Si ce phénomène se confirme, il démontrerait la longévité d’une technologie encore peu comprise.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T12:36:12+00:00",
+    "titres_sources": [
+      "Ce bâtiment belge a plus d’un siècle, et il referme ses fissures tout seul"
+    ]
+  },
+  {
+    "titre": "France face à une vague de cyberattaques, ministre promet accélération",
+    "texte": "Le ministre de l’intérieur, face à une vague de cyberattaques, pourrait accélérer la sécurisation des systèmes informatiques de l’État. Si l’intelligence artificielle industrialise les attaques, ses capacités de cyberdéfense seraient mises à rude épreuve.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T12:36:12+00:00",
+    "titres_sources": [
+      "\"Une ampleur et une intensité sans précédent\" : face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'État\""
+    ]
   }
 ]
