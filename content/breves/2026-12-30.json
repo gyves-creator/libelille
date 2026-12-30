@@ -419,5 +419,24 @@
     "titres_sources": [
       "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?"
     ]
+  },
+  {
+    "titre": "Insultes racistes ciblent les U13 du PSG lors d’un tournoi en Espagne",
+    "texte": "Les joueurs de la catégorie U13 du Paris Saint‑Germain, engagés dans le LaLiga FC Futures au stade de Gran Canaria, ont fait l’objet de commentaires à caractère racial sur les réseaux sociaux. Cette vague d’insultes a été signalée pendant le tournoi de la semaine du 28 décembre.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-30T15:33:37+00:00",
+    "titres_sources": [
+      "Des insultes racistes prononcées à l’encontre des U13 du PSG en Espagne à l'occasion d'un tournoi",
+      "Une vague d’insultes contre les U13 du PSG lors d’un tournoi en Espagne"
+    ]
+  },
+  {
+    "titre": "Deux Français inculpés aux USA pour revente massive de données volées",
+    "texte": "Des autorités américaines ont inculpé deux ressortissants français, soupçonnés d’avoir revendu à grande échelle des informations dérobées lors de cyberattaques. Ils seraient également à l’origine d’un forum dédié aux activités cybercriminelles.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-30T15:33:37+00:00",
+    "titres_sources": [
+      "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques"
+    ]
   }
 ]
