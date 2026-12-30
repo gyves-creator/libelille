@@ -34,5 +34,23 @@
     "titres_sources": [
       "Les sites de l'Assemblée nationale et des élections législatives piratés"
     ]
+  },
+  {
+    "titre": "2026 : le ras‑le‑bol grandissant contre les influenceurs",
+    "texte": "En 2026, les influenceurs seraient de plus en plus décriés sur les réseaux, accusés d’étalage de richesses et de placements de produits excessifs. Cette remise en cause du modèle, jugé trop lisse, pourrait entraîner une perte de spontanéité et de popularité.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T06:03:49+00:00",
+    "titres_sources": [
+      "Surconsommation, déconnexion, discours trop lisses 2026, l’année du ras-le-bol pour les influenceurs"
+    ]
+  },
+  {
+    "titre": "Sécheresse 2026 : les ostréiculteurs confrontés à une chute de 30 %",
+    "texte": "Les ostréiculteurs auraient perdu jusqu’à 30 % de leur production suite à la sécheresse estivale de 2026, rendant les huîtres plus petites et rares. Malgré de bonnes ventes durant les fêtes, le secteur peinerait à compenser ces pertes.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T06:03:49+00:00",
+    "titres_sources": [
+      "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\""
+    ]
   }
 ]

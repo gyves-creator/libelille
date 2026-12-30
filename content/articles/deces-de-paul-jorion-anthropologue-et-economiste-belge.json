@@ -1,0 +1,38 @@
+{
+  "slug": "deces-de-paul-jorion-anthropologue-et-economiste-belge",
+  "titre": "Décès de Paul Jorion, anthropologue et économiste belge",
+  "chapeau": "Paul Jorion, figure reconnue pour ses travaux en anthropologie sociale et en finance, est décédé à Vannes des suites d’un cancer. Son fils, Sylvestre Sbille, a confirmé le décès mardi.",
+  "corps": "## Un parcours académique et intellectuel\n\nNé en Belgique, Paul Jorion a d’abord exercé comme enseignant en anthropologie sociale, d’abord à Bruxelles puis à l’université de Cambridge. Au fil de sa carrière, il a publié de nombreux essais qui mêlent analyses sociologiques et réflexions économiques, consolidant sa réputation d’interdisciplinarité. Son enseignement et ses écrits ont influencé plusieurs générations d’étudiants et de chercheurs, tant en Europe qu’à l’étranger.\n\n## Une prévision qui a marqué la finance\n\nDans un ouvrage publié avant la crise de 2008, Jorion avait anticipé la débâcle des subprimes aux États‑Unis, soulignant les vulnérabilités du système financier mondial. Cette prévision, largement citée dans les milieux académiques et économiques, a confirmé la pertinence de son approche critique de la finance. Son analyse a été considérée comme une des rares à avoir mis en garde contre les dérives du crédit à risque avant que la crise ne se déclenche.\n\nSa mort, annoncée par son fils qui a déclaré : \"Il s'est éteint mardi à Vannes des suites d'un cancer\", marque la disparition d’un penseur dont les travaux continuent d’alimenter les débats sur la régulation financière et la compréhension des phénomènes économiques globaux.\n\n## Héritage et influence\n\nAu-delà de ses contributions théoriques, Paul Jorion a laissé un héritage d’interrogation critique sur les mécanismes du capitalisme contemporain. Ses écrits restent étudiés dans les programmes d’anthropologie économique et de sociologie de la finance. La communauté académique et les observateurs du secteur financier ont rendu hommage à son parcours, soulignant la rare combinaison de rigueur scientifique et de capacité à anticiper les crises majeures.\n\nAlors que le monde continue de faire face à de nouveaux défis économiques, les analyses de Jorion offrent un cadre de référence pour comprendre les interactions entre culture, marché et pouvoir, rappelant l’importance d’une approche interdisciplinaire dans l’étude des phénomènes financiers.",
+  "mots_cles": [
+    "Paul Jorion",
+    "anthropologie",
+    "crise des subprimes",
+    "finance",
+    "mort"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-30T06:03:45+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/PaulJorion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ute Hoeft",
+    "licence": "CC BY-SA 3.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:PaulJorion.jpg",
+    "legende": "Paul Jorion - Saint Goustan",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:PaulJorion.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
+      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
