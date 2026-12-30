@@ -528,5 +528,24 @@
     "titres_sources": [
       "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien"
     ]
+  },
+  {
+    "titre": "Netanyahu refuse de quitter la résidence officielle du Premier ministre",
+    "texte": "Benjamin Netanyahu refuse de libérer la résidence officielle du Premier ministre, désormais occupée par son successeur, Gadi Eisenkot, qui a dû s’installer à l’hôtel. L’ancien chef du gouvernement invoque des travaux de sécurisation de son domicile privé comme motif de son maintien.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T18:33:38+00:00",
+    "titres_sources": [
+      "G. Eisenkot à l'hôtel : B. Netanyahou squatte-t-il son logement officiel ?",
+      "En Israël, Netanyahou refuse de quitter la résidence officielle du premier ministre, Eisenkot logé à l’hôtel"
+    ]
+  },
+  {
+    "titre": "Conseils essentiels face à une fuite de données personnelles",
+    "texte": "Il est impossible d’empêcher totalement les fuites lorsqu’on confie ses données à des administrations ou à des entreprises. Toutefois, quelques bons réflexes à adopter avant et après la fuite permettent de limiter les conséquences.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-30T18:33:38+00:00",
+    "titres_sources": [
+      "Les bons réflexes à avoir en cas de fuite de données"
+    ]
   }
 ]
