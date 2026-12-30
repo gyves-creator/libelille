@@ -70,5 +70,23 @@
     "titres_sources": [
       "REPORTAGE. \"Le format papier résiste à l'envahisseur du numérique\" : les cartes de vœux s'offrent une seconde jeunesse"
     ]
+  },
+  {
+    "titre": "Plus de la moitié des fleurons du CAC 40 détenus par des étrangers",
+    "texte": "Selon une étude, un peu plus de la moitié des fleurons du CAC 40 seraient détenus par des investisseurs non‑résidents, ce qui impliquerait qu’une entreprise sur deux cotée à la bourse de Paris aurait un actionnariat étranger.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-30T07:06:02+00:00",
+    "titres_sources": [
+      "Une entreprise sur deux cotée à la bourse de Paris a un actionnariat étranger"
+    ]
+  },
+  {
+    "titre": "Des frappes russes auraient plongé le centre de l'Ukraine dans le noir",
+    "texte": "Des frappes russes auraient entraîné une panne d’électricité totale dans le centre de l’Ukraine, laissant 223 mineurs bloqués sous terre. Les autorités demanderaient à la population d’éviter tout déplacement non indispensable tant que le courant ne serait pas rétabli.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T07:06:02+00:00",
+    "titres_sources": [
+      "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, 223 mineurs bloqués sous terre"
+    ]
   }
 ]

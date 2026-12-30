@@ -1,0 +1,38 @@
+{
+  "slug": "cinq-soirees-inedites-pour-le-nouvel-an-a-strasbourg",
+  "titre": "Cinq soirées inédites pour le Nouvel An à Strasbourg",
+  "chapeau": "La ville de Strasbourg propose cinq soirées thématiques pour célébrer le passage à 2027, mêlant danse, banquet géant et ambiance fluo. Les places restant limitées, les habitants sont invités à réserver rapidement.",
+  "corps": "## Des soirées originales pour bien commencer l'année\r\n\r\nDans le cadre des festivités du Nouvel An, plusieurs établissements et espaces culturels de Strasbourg organisent cinq événements distincts, étalés sur plus d'une journée. Le programme, annoncé comme une alternative aux traditionnels coupes de champagne, mise sur la danse continue, des repas de grande envergure et un décor lumineux aux couleurs fluorescentes. Chaque soirée se veut immersive, invitant le public à rester jusqu'au petit matin pour profiter d'une ambiance festive prolongée.\r\n\r\n## Réservations et informations pratiques\r\n\r\nLes organisateurs précisent que les capacités d'accueil sont restreintes et que les inscriptions se font en ligne ou directement auprès des lieux concernés. Aucun détail supplémentaire sur les adresses exactes n'est fourni dans les communications officielles, mais il est indiqué que les manifestations se dérouleront dans différents quartiers de la ville, afin de répartir les flux de participants. Les habitants désireux de prendre part à ces soirées sont donc encouragés à consulter les sites internet des structures concernées ou la plateforme municipale dédiée aux événements du Nouvel An.\r\n\r\n## Impact sur la vie quotidienne\r\n\r\nAucun renseignement n'a été communiqué concernant d'éventuelles perturbations de la circulation, de modifications d'horaires de transport ou de restrictions d'accès. En l'absence d'indications contraires, les services de la ville ne prévoient pas de mesures particulières pour les résidents. Toutefois, il est recommandé de rester attentif aux éventuelles annonces locales en vue d'éventuels aménagements temporaires, notamment dans les zones où se tiendront les soirées.\r\n\r\n## Conseils aux habitants\r\n\r\nPour obtenir les informations les plus à jour, les habitants peuvent consulter le site officiel de la mairie de Strasbourg ou appeler le service d'information citoyenne. Les réservations se font rapidement, il est donc conseillé de s'inscrire dès que possible afin de garantir une place. En cas de besoin, le numéro du service d'accueil municipal est disponible sur le site internet de la ville.",
+  "mots_cles": [
+    "Nouvel An",
+    "Strasbourg",
+    "soirées",
+    "danse",
+    "réservations"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-30T07:05:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2007%2C_Petite_France_%C3%A0_Strasbourg_10.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_10.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 10.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. 26 heures de danse, banquet géant et thème fluo : cinq soirées pour célébrer Nouvel An autrement",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONjNCd3BLVldtcFVCNUlVX3FHVFcybkFfLU9jNlZSUEpUeWFkbHlNaHlMdU5fWHZCZk91eGdaMGNvU2pYVUpLQWVCZDZ2N29wbjVYb0FUdFpJckVqZGE2QWJYcTBwYzMzTHVfdktQY0hWMWU4Y2ZxdXBGYzlqbHIxUkd0OXlEbzlZRVN3ZUZCLTZsRGRNMlFUY0xLNnZ6bGxXam0wTDBtU1NpUkl5ZUhGcDVhVzNLQzA4X1VUSzVGblFfN1hDUFZoanVENmgzakpNSG13VEV3?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. 26 heures de danse, banquet géant et thème fluo : cinq soirées pour célébrer Nouvel An autrement",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/30/26-heures-de-danse-banquet-geant-et-theme-fluo-cinq-soirees-pour-celebrer-nouvel-an-autrement"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

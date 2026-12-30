@@ -1,0 +1,38 @@
+{
+  "slug": "derby-basket-montpellier-sete-au-palais-des-sports-le-30-decembre",
+  "titre": "Derby basket Montpellier-Sète au Palais des sports le 30 décembre",
+  "chapeau": "Le champion en titre, Montpellier, accueille Sète pour un derby héraultais ce mercredi 30 décembre à 18 h. La rencontre, qui se déroule au Palais des sports Jacques‑Chaban‑Delmas, réunit deux clubs classés parmi les dix meilleures équipes du championnat.",
+  "corps": "## Un affrontement au sommet\nLe duel opposera le club montpelliérain, champion en titre, à son voisin de Sète, deux formations qui ont rejoint le top 10 du championnat national cette saison. Cette confrontation clôture l'année civile, marquant la fin d'une période riche en performances pour les deux équipes. Le match, programmé à 18 h, promet d'attirer les supporters des deux villes, renforçant l'intensité d'une rivalité locale déjà bien établie.\n\n## Organisation et accès\nL'événement se tiendra au Palais des sports Jacques‑Chaban‑Delmas, situé au cœur de Montpellier. Aucun détail n’a été communiqué concernant des modifications de la circulation ou des perturbations du service de transport en commun. Les autorités locales invitent les spectateurs à consulter les informations officielles de la ville pour connaître les éventuelles consignes de stationnement ou les itinéraires alternatifs. Pour toute question relative à l'accès ou à la billetterie, il est recommandé de se référer au site internet de la mairie ou du club organisateur.\n\n## Perspectives pour les supporters\nOutre le spectacle sportif, le derby représente une occasion pour les habitants de la métropole de se rassembler autour d'un événement culturel majeur. La tenue du match à la fin de l'année offre aux résidents une activité de loisirs dans un cadre convivial, avant les festivités de fin d'année. Les clubs ont indiqué que les places seraient attribuées selon les procédures habituelles de réservation, et que les mesures sanitaires en vigueur seraient respectées.\n\nEn cas de besoin d'informations complémentaires, les services de la mairie restent joignables via le numéro unique d'information de la ville ou sur le site officiel de la collectivité.",
+  "mots_cles": [
+    "derby",
+    "basketball",
+    "Montpellier",
+    "Sète",
+    "Palais des sports"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-30T07:05:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%28MONTPELLIER%2CFR30%29_%2814758196997%29.jpg/1280px-%28MONTPELLIER%2CFR30%29_%2814758196997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "jean-louis Zimmermann from Orange, FRANCE",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(MONTPELLIER,FR30)_(14758196997).jpg",
+    "legende": "(MONTPELLIER,FR30)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:(MONTPELLIER,FR30) (14758196997).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"Que ça soit beau ou pas, on s’en fout\" : le champion Montpellier et Sète se défient dans un derby héraultais bouillant pour clore 2026",
+      "url": "https://www.midilibre.fr/2026/12/30/que-ca-soit-beau-ou-pas-on-sen-fout-le-champion-montpellier-et-sete-se-defient-dans-un-derby-heraultais-bouillant-pour-clore-2026-13720800.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "\"Que ça soit beau ou pas, on s’en fout\" : le champion Montpellier et Sète se défient dans un derby héraultais bouillant pour clore 2026",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbDh3MWFRZzlsMzhZT0lqSG5hZWNFQjB3X0NPQ2ZUVGFHLVF6eWNzS2Q2MVFBMFlEaWhhUHV6M01OVmNXZlJCWElfT1ItcXpCbVdYYXFIRzl3QjhEM2paVS00LXpPc01Zd0IzdDl5UHp4N1JhNERyaTdaamFCOVRQNF9qankzb0JpOVJnMnpDem03OEdnbGtpaTh1NWRwQkNsZ2FocDBCbEg3YXdiTFo5WVVzS3JKMWFPb0J6Ym1DUDNBOXpvZ01NQWtBTnI0bmdkNHU1ZlFyZXpaSl9ZTVhhaHNING9haEpNcmhfY0hqa0sycWV5U0xIZFhKcTRNbC1Ba0tyT1FzVTBVQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

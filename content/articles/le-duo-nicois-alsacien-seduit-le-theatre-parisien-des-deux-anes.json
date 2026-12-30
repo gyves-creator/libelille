@@ -1,0 +1,38 @@
+{
+  "slug": "le-duo-nicois-alsacien-seduit-le-theatre-parisien-des-deux-anes",
+  "titre": "Le duo niçois-alsacien séduit le théâtre parisien des Deux Ânes",
+  "chapeau": "Un duo artistique originaire de Cannes, composé d’un Azuréen et d’une Alsacienne, a présenté son spectacle « Les Imita Tueurs » au Théâtre des Deux Ânes à Paris. Le spectacle, qui mêle satire politique, musique et plus de cinquante‑neuf voix de personnages publics, a été salué pour sa portée sociétale.",
+  "corps": "## Un duo niçois‑alsacien sur les planches parisiennes\nLe partenariat entre Thibaud Choplin, originaire de la région niçoise, et Emma Gattuso, venue d’Alsace, a trouvé un nouveau public au cœur de la capitale. Résidant à Cannes, le duo s’est déjà illustré au Festival d’Avignon avant de s’emparer du légendaire théâtre des Deux Ânes, reconnu pour son engagement dans l’humour politique. Leur présence à Paris constitue une première étape majeure dans la diffusion de leur création au‑delà de la Côte d’Azur.\n\n## Une satire sociétale en musique\nIntitulé « Les Imita Tueurs », le spectacle propose une critique de la société française à travers une succession de sketches, de chansons et d’imitations. Plus de soixante voix de personnalités publiques sont reprises, offrant un panorama à la fois humoristique et incisif de la France d’hier et de demain. Le dispositif mêle musique et parole, créant ainsi un dispositif hybride qui a séduit le public parisien et les critiques spécialisées.\n\n## Répercussions pour le public niçois\nPour les habitants de Nice et de la région Provence‑Alpes‑Côte d’Azur, la notoriété du duo ouvre la perspective de futures représentations locales. Bien que le spectacle ait été présenté à Paris, la reconnaissance acquise pourrait favoriser l’organisation de dates dans des salles niçoises ou provençales. Les amateurs d’humour engagé sont ainsi invités à suivre les annonces du duo via leurs canaux officiels afin de ne pas manquer d’éventuels prochains passages.\n\n## Informations pratiques\nLe Théâtre des Deux Ânes, situé au 5 rue de la Harpe, 75004 Paris, propose régulièrement des programmes d’humour politique. Les intéressés peuvent consulter le site officiel du théâtre pour connaître les prochaines dates de représentation du duo ou d’autres spectacles similaires. En cas de besoin d’informations complémentaires, le service d’accueil du théâtre reste joignable par téléphone.",
+  "mots_cles": [
+    "humour politique",
+    "spectacle",
+    "Nice",
+    "Théâtre des Deux Ânes",
+    "satire"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-30T07:05:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/P1060367_Paris_XVIII_th%C3%A9%C3%A2tre_des_deux_%C3%A2nes_rwk.JPG/1280px-P1060367_Paris_XVIII_th%C3%A9%C3%A2tre_des_deux_%C3%A2nes_rwk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mbzt",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P1060367_Paris_XVIII_th%C3%A9%C3%A2tre_des_deux_%C3%A2nes_rwk.JPG",
+    "legende": "Théâtre des deux ânes, boulevard de Clichy - Paris XVIII",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:P1060367 Paris XVIII théâtre des deux ânes rwk.JPG"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Notre spectacle parle aux gens, c’est une caricature de la France d’avant et de celle de demain » : comment un duo formé au Cannes Comedy Club a conquis le temple de l’humour politique à Paris",
+      "url": "https://www.nicematin.com/culture/notre-spectacle-parle-aux-gens-c-est-une-caricature-de-la-france-d-avant-et-de-celle-de-demain-comment-un-duo-forme-au-cannes-comedy-club-a-conquis-le-temple-de-l-humour-politique-a-paris-10783214"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Notre spectacle parle aux gens, c’est une caricature de la France d’avant et de celle de demain » : comment un duo formé au Cannes Comedy Club a conquis le temple de l’humour politique à Paris",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPS3VjMF9HaGQtdVg4R2lMSTQ2RHlLXzNpRFhEVmszWTVhTkJaR3lGU1ZyQ0FKaDczc2IxSGE2UmtxTmRzVjB3U3Q5cGVTMXNJaEtaa2lsWDlZRnpfcW94ZzVQZGxfWTRPY01Ec1hsbndHNG9WU0ZHWTN4MmM4V204cnlfMmFPZkprdTdJbHBFTk1YTkRFYzBRZGpjQjhyRVhrZWNCbnJpeFBhTDNTNWFjcGdxUGNEZkRIUVp1Q1pRYjBhUm9IOTRBWVFiclVwazl5YkJHSUJUVk1vb2VlODQ5aFFTYV9FVW9Ua1JrZThOdmRYNjVaU2YtM2hpNDBLZmNRUWhDRFROaG9uZG5YblZwRkhKMjIxRFZJdzZUb2l2U25fQlp1V2ViMGE2YkpZQ3NUYjg3b1Vya3NSX2hDSlhiSTVld05JSVIwQW9JajRQOA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

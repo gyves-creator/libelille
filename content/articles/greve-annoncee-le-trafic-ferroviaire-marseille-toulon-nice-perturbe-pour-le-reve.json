@@ -1,0 +1,33 @@
+{
+  "slug": "greve-annoncee-le-trafic-ferroviaire-marseille-toulon-nice-perturbe-pour-le-reve",
+  "titre": "Grève annoncée : le trafic ferroviaire Marseille‑Toulon‑Nice perturbé pour le réveillon",
+  "chapeau": "Un nouvel appel à la grève risque de réduire ou d’interrompre les services de train entre Marseille, Toulon et Nice à l’approche du réveillon du Nouvel An. Les usagers sont invités à se tenir informés des éventuelles modifications d’horaires et à envisager des solutions alternatives.",
+  "corps": "## Un appel à la grève qui menace le réseau régional\nUn nouveau mouvement social a été annoncé, ciblant les lignes ferroviaires reliant Marseille, Toulon et Nice pendant la période du réveillon du Nouvel An. Cette mobilisation, qui concerne les agents du transport ferroviaire, pourrait entraîner des suppressions de circulations, des retards importants ou un allongement des temps d’attente dans les gares desservies. Aucun détail quant au nombre de trains affectés ou aux horaires précis n’a été communiqué à ce stade.\n\n## Conséquences pour les voyageurs\nEn l’absence d’information précise, les usagers doivent anticiper des perturbations susceptibles d’impacter leurs projets de déplacement, notamment les trajets familiaux ou les déplacements professionnels prévus pour la soirée du 31 décembre. Les autorités ferroviaires recommandent de vérifier régulièrement les informations diffusées par les canaux officiels, tels que le site internet de la compagnie nationale ou les applications mobiles dédiées, afin d’obtenir les dernières mises à jour sur les horaires et les éventuelles annulations.\n\n## Mesures d’accompagnement et alternatives\nDans le cadre de la prévention des désagréments, les services de transport public locaux pourraient mettre en place des solutions de substitution, comme des lignes de bus temporaires ou des services de covoiturage. Les usagers sont encouragés à se rapprocher des points d’information des gares ou à consulter les sites institutionnels pour connaître les dispositifs mis en place. En cas de besoin urgent, le numéro d’assistance clientèle de la compagnie ferroviaire reste disponible pour fournir des renseignements personnalisés.\n\n## Recommandations pratiques\nPour limiter les impacts, il est conseillé aux voyageurs de :\n- Vérifier les horaires la veille du déplacement, en privilégiant les sources officielles ;\n- Réserver leurs billets à l’avance, lorsque cela est possible, afin de sécuriser leur place ;\n- Envisager des modes de transport alternatifs, notamment les services de bus interurbains ou le covoiturage, surtout si les informations indiquent une suspension totale du service.\n\nEn l’absence de confirmation définitive des modalités de la grève, les informations restent susceptibles d’évoluer. Les usagers sont donc invités à rester vigilants et à suivre les communications officielles jusqu’à la date du réveillon.",
+  "mots_cles": [
+    "grève",
+    "trafic ferroviaire",
+    "Marseille",
+    "Nouvel an",
+    "perturbations"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-30T07:03:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/SNCF_TGV_PSE_Viaduc_de_Cize_-_Bolozon.jpg/1280px-SNCF_TGV_PSE_Viaduc_de_Cize_-_Bolozon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kabelleger / David Gubler ( http://www.bahnbilder.ch )",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SNCF_TGV_PSE_Viaduc_de_Cize_-_Bolozon.jpg",
+    "legende": "A SNCF TGV PSE trainset is crossing the Cize–Bolozon viaduct over the Ain river. The viaduct is part of the Haut-Bugey line, which was reopened in December 2010 for TGV services between Geneva and Par",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:SNCF TGV PSE Viaduc de Cize - Bolozon.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 3 Régions",
+      "titre": "Un nouvel appel à la grève va perturber le trafic des trains entre Marseille, Toulon et Nice pour le réveillon du nouvel an",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPYUJGMmpESmVQZ2lZRDg2TnFZeFlhZEpGVzlXUXdMU2NwZzJ4cG9hNmxIZ0tWUlZ5dHlHekdoOEJGaERXRkNmcjRaQURnWi1OOEZiLTltTUNoVXF5SElrS1hJQ0R4TVVSVjdtRTQ1eUUzYjQ0MmRXZU5aVXhoY0I3clRodGMyeGt4OGhLZktmN3dRSUhDLWFyLXFDdnBGOHN1VFlTSndRWXZxSEJNd2k1Z1FTdUNMYTRwcEljUXZvVkN5eGRWVXZIaTJSRU13S0hqenlBQXNMU3FtNVpZQU1wUmhyczAwLVJFNWZTWDJLLUlzc1NqZUFQOGNrV2JySUp6d01rZi1RNWxOb1RtMXVNUzZKenVoTVNNeUd2M1JyVF9rejVtN213bzlWeVpwdEpoSVBiem5xd0lMTl8wVjFzV3Z0NA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

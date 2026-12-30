@@ -1,0 +1,33 @@
+{
+  "slug": "incendie-pres-de-l-eglise-notre-dame-de-bellecombe-a-lyon-aucun-blesse",
+  "titre": "Incendie près de l'église Notre-Dame-de-Bellecombe à Lyon, aucun blessé",
+  "chapeau": "Un feu s’est déclaré le 30 décembre 2026 à proximité de l’église Notre-Dame-de-Bellecombe, dans le 6ᵉ arrondissement de Lyon. Aucun blessé n’a été signalé et les services de secours sont intervenus rapidement.",
+  "corps": "## Un incident maîtrisé rapidement\nDans la nuit du 30 décembre, les pompiers de Lyon ont été alertés d’un foyer incandescent qui s’est déclaré contre la façade de l’église Notre-Dame-de-Bellecombe, située dans le quartier de la Guillotière. L’intervention a permis d’éteindre le brasier sans qu’aucune personne ne soit blessée. Les autorités n’ont pas indiqué de cause précise à ce stade, l’enquête étant ouverte pour déterminer les circonstances de l’incendie.\n\n## Conséquences pour les riverains\nAucun arrêt de circulation majeur n’a été signalé dans les environs immédiats. Les accès piétonniers à la place devant l’église sont restés ouverts, bien que le passage du véhicule de secours ait pu entraîner des ralentissements temporaires. Aucun service de transport en commun n’a été suspendu, et les habitants du secteur n’ont reçu aucune consigne particulière de la part des services municipaux.\n\n## Le cadre historique de l’église\nL’église Notre-Dame-de-Bellecombe, édifiée au XIXᵉ siècle, constitue un repère architectural du 6ᵉ arrondissement. Elle accueille régulièrement des offices religieux et des activités culturelles, ce qui en fait un lieu de vie important pour les habitants du quartier. Les bâtiments historiques, notamment ceux construits en pierre de taille, sont soumis à des normes de sécurité renforcées, incluant la présence de systèmes de détection incendie et de dispositifs d’extinction.\n\n## Suivi de l’enquête et informations pratiques\nLes services de la préfecture de police ont indiqué que l’enquête était en cours et que toute personne disposant d’informations utiles était invitée à se manifester. En cas d’urgence, les riverains peuvent contacter le numéro d’appel d’urgence national (112) ou le service de la mairie du 6ᵉ arrondissement, accessible via le site officiel de la ville de Lyon. Les autorités rappellent que la vigilance citoyenne contribue à la prévention de ce type d’incident.\n\nCet épisode rappelle l’importance de la réactivité des services de secours et la nécessité pour les usagers de rester attentifs aux consignes de sécurité, notamment dans les zones où se concentrent des édifices historiques et des flux piétonniers importants.",
+  "mots_cles": [
+    "incendie",
+    "Lyon",
+    "église",
+    "sécurité",
+    "services de secours"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-30T07:03:58+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Vue_perspective_de_la_ville_de_Lyon.jpg/1280px-Vue_perspective_de_la_ville_de_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_perspective_de_la_ville_de_Lyon.jpg",
+    "legende": "Vue d'optique de la ville de Lyon depuis le faubourg de la Croix-Rousse signalant les édifices et lieux importants de la ville. Planche n°43.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue perspective de la ville de Lyon.jpg"
+  },
+  "sources": [
+    {
+      "media": "stephanelarue.com",
+      "titre": "Lyon 6e : un feu éclate contre l’église Notre-Dame-de-Bellecombe, aucun blessé",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdktGQlpTNm85YUNTQXNLU3R1cTFwUlN2aTRQUHZzV2Z5OGVFNEJMamJuX1FBT2d2UE9OdXhnWjhoUGhVZGFwSk45clZfaThlZUswSzlyUEd0VjlwaVdMQURVVnpqTXV6ZS10ZEhWUmxoTmYxUlVLNm9kenpxbGF3S1FvUjc3dFgzSUlIM2xhWFNXWm1tcWZ1UnNzS1VFRllkbXBaVg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
