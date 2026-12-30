@@ -198,5 +198,24 @@
     "titres_sources": [
       "Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison de la présence possible de Listériose"
     ]
+  },
+  {
+    "titre": "Effondrement à Leverkusen : huit morts, enquête sur un habitant",
+    "texte": "Un immeuble s’est effondré à Leverkusen, en Allemagne, faisant huit victimes. La police et le parquet ont ouvert une enquête contre un habitant de 56 ans soupçonné d’avoir déclenché une explosion, la cause exacte restant à déterminer.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T10:33:44+00:00",
+    "titres_sources": [
+      "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+      "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant"
+    ]
+  },
+  {
+    "titre": "Allègre : la social-démocratie exige partage des richesses",
+    "texte": "L’économiste Guillaume Allègre soutient que la social‑démocratie ne constitue pas un simple compromis mais une double exigence. Il estime que l’acceptation de l’économie de marché doit s’accompagner d’un partage des ressources et des richesses afin d’offrir davantage d’opportunités aux moins favorisés.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-30T10:33:44+00:00",
+    "titres_sources": [
+      "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »"
+    ]
   }
 ]
