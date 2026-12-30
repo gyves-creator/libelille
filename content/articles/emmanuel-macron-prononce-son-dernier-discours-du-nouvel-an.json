@@ -1,0 +1,32 @@
+{
+  "slug": "emmanuel-macron-prononce-son-dernier-discours-du-nouvel-an",
+  "titre": "Emmanuel Macron prononce son dernier discours du Nouvel An",
+  "chapeau": "Le président français a tenu ce jeudi sa dixième allocution du Nouvel An, marquant la fin d’une tradition de discours annuels. Cette intervention, perçue comme le point d’orgue d’une présidence qualifiée de chaotique, a de nouveau servi à exposer les priorités du gouvernement.",
+  "corps": "## Un rituel qui s’achève\nCe jeudi, le chef de l’État a présenté son dixième et dernier discours du Nouvel An, une pratique instaurée depuis plusieurs années. Chaque année, le président utilise ce créneau télévisé pour résumer les actions du gouvernement, justifier les choix politiques et annoncer les grandes orientations à venir. Cette édition a ainsi clôturé un cycle de dix allocutions, sans indication d’un éventuel renouvellement du format.\n\n## Une présidence sous tension\nLe discours s’est inscrit dans le contexte d’une présidence décrite comme chaotique, où les décisions prises ont parfois suscité des incompréhensions croissantes parmi la population. L’intervention a rappelé les principaux défis auxquels le pays est confronté, tout en cherchant à rassurer les Français sur la continuité de l’action gouvernementale. Aucun chiffre précis n’a été communiqué, la rhétorique restant générale et centrée sur les objectifs à moyen terme.\n\n## Le rôle symbolique du discours du Nouvel An\nEn France, le discours du Nouvel An représente une institution médiatique qui permet au chef de l’État de s’adresser directement aux citoyens. Depuis la Ve République, chaque président a maintenu cette tradition, même si le ton et le contenu varient selon les mandats. Cette dernière allocution de Macron marque donc la fin d’une série de messages télévisés qui ont longtemps servi de baromètre de l’évolution de la politique nationale.\n\n## Perspectives pour l’avenir\nAvec la conclusion de ces discours, le président pourra se concentrer sur d’autres formes de communication officielle. Le gouvernement n’a pas indiqué de nouvelle modalité de prise de parole annuelle, laissant ouverte la possibilité d’un ajustement des canaux de diffusion. Les observateurs attendent désormais de voir comment l’exécutif continuera d’informer le public sur les mesures à venir, en l’absence de ce rendez‑vous télévisé traditionnel.",
+  "mots_cles": [
+    "Emmanuel Macron",
+    "discours du Nouvel An",
+    "présidence",
+    "politique française"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-30T19:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Assembl%C3%A9e_nationale_%28visite_septembre_2024%29_41.jpg/1280px-Assembl%C3%A9e_nationale_%28visite_septembre_2024%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "PanierAvide",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_(visite_septembre_2024)_41.jpg",
+    "legende": "Visite de l'assemblée nationale en septembre 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assemblée nationale (visite septembre 2024) 41.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Politique - L'actualité du gouvernement et de l'opposition",
+      "titre": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+      "url": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

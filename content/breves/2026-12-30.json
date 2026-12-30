@@ -547,5 +547,24 @@
     "titres_sources": [
       "Les bons réflexes à avoir en cas de fuite de données"
     ]
+  },
+  {
+    "titre": "Le Conseil constitutionnel valide l’essentiel du budget 2027",
+    "texte": "Le Conseil constitutionnel a validé, mercredi, l’essentiel du projet de loi de finances et du projet de loi de financement de la Sécurité sociale 2027, après 11 saisines, ouvrant la promulgation d’ici jeudi. Onze mesures ont été censurées, mais le cœur des textes reste inchangé.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-30T19:03:51+00:00",
+    "titres_sources": [
+      "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+      "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures"
+    ]
+  },
+  {
+    "titre": "L’Italie suspend les livraisons d’armes à l’Ukraine",
+    "texte": "Le gouvernement italien a annoncé la suspension des livraisons d’armes à l’armée ukrainienne, sous la pression des partenaires de la coalition et d’une opinion publique de plus en plus sceptique. La décision restera en vigueur jusqu’aux élections législatives prévues pour 2027.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T19:03:51+00:00",
+    "titres_sources": [
+      "L’Italie suspend ses livraisons d’armes à l’Ukraine"
+    ]
   }
 ]
