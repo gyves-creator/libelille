@@ -674,5 +674,23 @@
     "titres_sources": [
       "Baisse de la lecture, concurrence des écrans… Les librairies traversent une période difficile"
     ]
+  },
+  {
+    "titre": "Grèce : interdiction des réseaux sociaux aux moins de 15 ans dès 2027",
+    "texte": "Le gouvernement grec prévoit d'interdire l'accès aux réseaux sociaux aux moins de 15 ans à compter du 1er janvier 2027, via une application de vérification d’âge. Les contrôles restant facultatifs, des risques de contournement subsistent.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T21:33:37+00:00",
+    "titres_sources": [
+      "En 2027, la Grèce va serrer la vis face aux réseaux sociaux"
+    ]
+  },
+  {
+    "titre": "Cyberattaques : sites de l'Assemblée et élections législatives ciblés",
+    "texte": "Des sites internet de l'Assemblée nationale et des élections législatives ont été victimes d'une cyberattaque, selon le Premier ministre Sébastien Lecornu. Il qualifie cette intrusion d'une vague sans précédent, suivant les précédents assauts sur le cadastre et le ministère de l'Intérieur.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-30T21:33:37+00:00",
+    "titres_sources": [
+      "Cyberattaques : la France à la merci des pirates ?"
+    ]
   }
 ]
