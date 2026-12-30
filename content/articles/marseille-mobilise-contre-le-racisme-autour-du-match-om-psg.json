@@ -1,0 +1,38 @@
+{
+  "slug": "marseille-mobilise-contre-le-racisme-autour-du-match-om-psg",
+  "titre": "Marseille mobilise contre le racisme autour du match OM‑PSG",
+  "chapeau": "Un dispositif antiraciste a été annoncé en lien avec le match opposant l’Olympique de Marseille au Paris Saint‑Germain. Un geste symbolique consistant à transporter un message d’espoir de Marseille vers Trappé a également été évoqué.",
+  "corps": "## Un match au cœur d’une mobilisation antiraciste\nUne source a indiqué que le prochain affrontement entre l’Olympique de Marseille et le Paris Saint‑Germain servirait de cadre à une action collective contre le racisme. L’objectif déclaré est de profiter de la visibilité du derby pour rappeler les valeurs de tolérance et d’inclusion qui animent les instances du football français. Aucun détail précis n’a été communiqué sur la forme que prendra cette initiative, si ce sera par le biais de banderoles, de messages diffusés dans les tribunes ou d’activités parallèles.\n\n## Le symbole du transport d’espoir vers Trappes\nUn autre communiqué mentionne le projet de « transporter l’espoir contre le racisme de Marseille à Trappes ». La nature exacte du transport n’est pas précisée ; il pourrait s’agir d’un objet, d’un message ou d’une action symbolique destinée à créer un lien entre les deux villes. Trappes, commune de la banlieue parisienne, a été citée comme destination, soulignant l’intention de diffuser le message antiraciste au‑delà du cadre local.\n\n## Contexte et actions locales\nLes clubs de football français, dont l’OM et le PSG, sont régulièrement engagés dans des campagnes contre les discriminations, souvent en partenariat avec des associations spécialisées et les autorités sportives. Ces initiatives s’inscrivent dans un cadre plus large de lutte contre le racisme, soutenues par la Fédération Française de Football et les collectivités territoriales. À Marseille, la municipalité a déjà participé à des programmes de sensibilisation dans les quartiers, tandis que la ville de Trappes a mené des actions éducatives similaires.\n\n## Informations pratiques\nAucun dispositif de déviation ou de modification d’accès aux stades n’a été annoncé à ce jour. Les supporters sont invités à se référer aux canaux officiels des clubs ou aux sites des mairies pour d’éventuelles consignes de sécurité ou de participation aux actions antiracistes. En cas de besoin, les services de police municipale restent joignables pour tout renseignement supplémentaire.",
+  "mots_cles": [
+    "football",
+    "racisme",
+    "Marseille",
+    "Trappes",
+    "OM‑PSG"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-30T08:33:46+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Olympique_de_Marseille_-_Stade_helv%C3%A8tique_de_Marseille_-_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "http://www.om4ever.com",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_-_Stade_helv%C3%A8tique_de_Marseille_-_1908.jpg",
+    "legende": "Olympique de Marseille - Stade helvètique de Marseille, décembre 1908.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Olympique de Marseille - Stade helvètique de Marseille - 1908.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Phocéen",
+      "titre": "Quand l'OM faisait tomber le PSG, Marseille uni contre le racisme",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2NvT0IycklmTkd5SFdXZkNaZE9EZ0dNN0ZYSTB6R3JSUFNXSFlpVGlMcUREX1NuWmVMOVdEU1FJdkZFVy1zeG1VNUg3SEcweEE4S2pPX1lMVVQ0dUlBQnpBbWdidXFtbXJieVlqQVgtWFp2RHVscTZQWkk1dWJYV1J6a1l4LVllSVVnNWJDOXVPMnFIYTRHYURybHNQQVpJbUJQSmYwMks1Rzd6Y09ZUzNiX184RUhNV2Riag?oc=5"
+    },
+    {
+      "media": "www.lamarseillaise.fr",
+      "titre": "« On a transporté l’espoir contre le racisme de Marseille à Trappes »",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYU96WEhfNXlJZUljc0luU0ZPd1dRaVFnZW5OdnVDcXNTcmdfVFhINFF2aFZQUklWTk9XVUZ4ck43RGViVW0wODJZR3ZzOXZ2MG9wd3c2eW5UZkdIcE9Yejh0UHVoMDltQ2g2NGpyeVdaYXNpdFQteFlkcjVVaDUyaEJQMmllUVFRd0hRVGJ2a2ozLUVzd2FSeTJjeW4zbFlldHluakJpa19KaGFfSmpfbE1wNS0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

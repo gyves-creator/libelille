@@ -124,5 +124,24 @@
     "titres_sources": [
       "REPORTAGE. \"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après la frappe américaine sur La Havane"
     ]
+  },
+  {
+    "titre": "Disparition du gardien du Santos après un naufrage tragique",
+    "texte": "Le gardien du Santos, Diogenes Vinicius, aurait disparu en mer lors d’une tempête le mercredi 30 décembre, alors que sa mère, son bébé de 11 mois et la nounou périrent dans le naufrage. Neymar a lancé un appel pour le retrouver.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-30T08:33:53+00:00",
+    "titres_sources": [
+      "Brésil: les gardien de but de Santos est introuvable après un accident en mer",
+      "Le gardien de Santos disparaît après un tragique accident de bateau, Neymar lance un appel pour le retrouver"
+    ]
+  },
+  {
+    "titre": "Pochettino estime l’affaire Balogun très négative pour les USA",
+    "texte": "L’ancien sélectionneur des États‑Unis, Mauricio Pochettino, a déclaré mardi que l’affaire Folarin Balogun avait eu un impact très négatif sur la sélection américaine lors du Mondial 2026. Il a qualifié le scandale de préjudiciable pour le groupe.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-30T08:33:53+00:00",
+    "titres_sources": [
+      "Coupe du monde 2026 : l'affaire Balogun a eu un «impact très négatif» sur la sélection américaine, confie Pochettino"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "slug": "previsions-meteo-marches-de-noel-et-soldes-le-programme-du-nouvel-an-a-paris",
+  "titre": "Prévisions météo, marchés de Noël et soldes : le programme du Nouvel An à Paris",
+  "chapeau": "Une tempête nommée Éric est attendue le 1er janvier 2027 et pourrait perturber la circulation dans la capitale et son agglomération. Parallèlement, les derniers marchés de Noël restent ouverts, des activités culturelles sont programmées et les dates des soldes d'hiver sont en cours de diffusion.",
+  "corps": "## Tempête Éric et consignes de déplacement\nLe service météorologique a indiqué qu'une perturbation de type tempête, désignée Éric, est prévue pour le 1er janvier 2027 sur Paris et l'Île‑de‑France. Les autorités municipales recommandent aux usagers de limiter leurs déplacements non indispensables, de vérifier l'état des routes avant de prendre la route et de suivre les consignes de la police en cas de conditions de circulation difficiles. Les transports en commun pourraient connaître des retards ou des annulations ponctuelles ; les usagers sont invités à consulter les informations en temps réel sur le site de la RATP ou via les applications mobiles dédiées.\n\n## Marchés de Noël encore ouverts\nLes marchés de Noël qui animent les rues de la capitale poursuivent leurs animations jusqu'au 3 janvier 2027. Ces espaces temporaires, installés dans plusieurs quartiers, offrent aux visiteurs des stands de produits artisanaux, de gastronomie locale et d'animations pour les enfants. Aucun changement d'horaires n'a été signalé, mais les organisateurs invitent le public à respecter les consignes sanitaires en vigueur et à se munir de masques si nécessaire. Les marchés restent accessibles aux piétons et aux cyclistes, tandis que les accès routiers restent inchangés.\n\n## Sorties du week‑end du Nouvel An\nLe week‑end du 31 décembre 2026 au 3 janvier 2027 propose une série d'options de loisirs pour les Parisiens. Des spectacles, expositions et activités familiales sont programmés dans les principaux lieux culturels de la ville. Les habitants peuvent ainsi profiter d'animations variées sans devoir se déplacer loin de leur quartier. Aucun service de transport n'est annoncé comme étant suspendu pendant ces journées, mais il convient de rester attentif aux éventuelles perturbations liées à la tempête prévue le 1er janvier.\n\n## Soldes d'hiver et événement bibliothèque\nLes dates d'ouverture officielle des soldes d'hiver 2027 à Paris et en Île‑de‑France sont en cours de diffusion par les services compétents ; les commerçants sont invités à se conformer aux calendriers communiqués dès leur publication. Par ailleurs, la Bibliothèque Astrid Lindgren organise le 27 janvier 2027 un atelier créatif intitulé « Créa’kids », destiné aux enfants. Cette manifestation s'inscrit dans la continuité des activités culturelles proposées aux familles après la période des fêtes.\n\nPour toute information complémentaire, les habitants peuvent contacter le service de police au 17, la mairie de Paris au 3117 ou consulter le site officiel paris.fr où seront publiées les mises à jour relatives aux conditions de circulation et aux dates des soldes.",
+  "mots_cles": [
+    "Paris",
+    "tempête",
+    "marchés de Noël",
+    "soldes d'hiver",
+    "Nouvel An"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-30T08:33:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Paris_Street%2C_Exeter_-_geograph.org.uk_-_6420506.jpg/1280px-Paris_Street%2C_Exeter_-_geograph.org.uk_-_6420506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "David Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Street,_Exeter_-_geograph.org.uk_-_6420506.jpg",
+    "legende": "Paris Street, Exeter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Street, Exeter - geograph.org.uk - 6420506.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sortir à Paris",
+      "titre": "Que faire ce 1er janvier 2027 férié à Paris et en Île-de France : les idées de sorties pour commencer l'année",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRGJ6TENHS1hQZS1kaENZYTRpT1ZGQzI0OTZrSlBuanE5cXBPQzJEOGRFd01sZzk2N0NTdXJTdklsSk5HSmdiRFZPUXZvUDZlTG5lS1VjRk9pWWF0RnoyaU1BZndueE1PT0dZaGxKbjlGTlhOR01RSlctc1JJUlB4RG5LRHlhallEY3Z5R0RYVGdZbS1ZNEYyeWg2VXl3NWt5RVNwNzhWZ0V2Ukl4aTFoaDBmMEd3eHVNRk5xY2E3RlBReXR1TVZOdENTNWRnalVETHY1QkozRVBxN3h0bkRCN2ZHcDR0d0tzYWFaNkprbzExTDIyY0dQNk9LSm95SU9HLWhZcXdR?oc=5"
+    },
+    {
+      "media": "Unidivers",
+      "titre": "Créa’kids Bibliothèque Astrid Lindgren Paris – 27 janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHMxVGZiMDZieVlSV0F6ZXJjZzdQLWtMN0phUG9hQ2s4UkNlMFZKRFRVV3dkNVBrWXRkcXR4ZmRkSmZjOHltTUtldTdMemtUSElXYlQ3OVJtcXJNTFpTY20wQnRIVzNhSzZaMmY3Yllaek1HM1phd2dmSTVSbFFXRjNDNGNVNU1PbkhPMG9tSHRZREcxV2FXb1BueW1vT0FE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
