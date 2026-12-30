@@ -273,5 +273,24 @@
     "titres_sources": [
       "Les derniers vœux d'Emmanuel Macron aux Français"
     ]
+  },
+  {
+    "titre": "Six Kings Slam à Riyad : 6 M$ pour le vainqueur, diffusion Netflix",
+    "texte": "Le tournoi Six Kings Slam se déroule cette semaine à Riyad, en Arabie saoudite. Le vainqueur percevra une récompense de six millions de dollars et la compétition est diffusée sur Netflix.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-30T12:03:33+00:00",
+    "titres_sources": [
+      "Tennis : les sommes astronomiques du Six Kings Slam, exhibition en Arabie saoudite",
+      "Arabie saoudite: le Six Kings Slam prévoit une somme de 6 millions de dollars pour le vainqueur du tournoi"
+    ]
+  },
+  {
+    "titre": "Comics et mangas plébiscités par les lecteurs du Monde en 2026",
+    "texte": "Selon un sondage du quotidien, les titres qui ont le plus marqué les lecteurs en 2026 sont «Terre ou Lune» de Jade Khoo, «L’Insensé» de Manu Larcenet et «Le Clan de Walden» de Catherine Meurisse. Ces œuvres illustrent la diversité du paysage graphique actuel.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T12:03:33+00:00",
+    "titres_sources": [
+      "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026"
+    ]
   }
 ]
