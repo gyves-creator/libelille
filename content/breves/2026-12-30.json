@@ -52,5 +52,23 @@
     "titres_sources": [
       "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\""
     ]
+  },
+  {
+    "titre": "Mouez Kattoursi, principal narcotrafiquant, toujours introuvable",
+    "texte": "Les forces de l’ordre auraient redouté la cavale du suspect, disparu depuis plusieurs jours. Son absence prolongée alimente les inquiétudes quant à la maîtrise du trafic.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-30T06:33:52+00:00",
+    "titres_sources": [
+      "\"C'était inévitable\" : pourquoi ces policiers redoutaient la cavale du narcotrafiquant Mouez Kattoursi"
+    ]
+  },
+  {
+    "titre": "Les cartes de vœux physiques connaissent un regain d’intérêt",
+    "texte": "Un reportage indiquerait que, malgré la prédominance du numérique, près d’un Français sur deux envisagerait d’offrir une carte papier en 2026. Cette tendance suggère une seconde jeunesse du format traditionnel.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T06:33:52+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Le format papier résiste à l'envahisseur du numérique\" : les cartes de vœux s'offrent une seconde jeunesse"
+    ]
   }
 ]
