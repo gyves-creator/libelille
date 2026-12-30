@@ -106,5 +106,23 @@
     "titres_sources": [
       "Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma"
     ]
+  },
+  {
+    "titre": "IA promet des prévisions météo d'un mois en 2026",
+    "texte": "Des avancées en intelligence artificielle en 2026 auraient permis d’étendre les prévisions météorologiques à un mois, améliorant la détection des cyclones et des canicules. Les spécialistes restent toutefois prudents quant à la capacité de ces outils à anticiper les effets du réchauffement climatique.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-30T08:03:48+00:00",
+    "titres_sources": [
+      "Prévoir la météo jusqu'à un mois à l'avance : les nouvelles promesses de l'intelligence artificielle"
+    ]
+  },
+  {
+    "titre": "Réactions mitigées de la diaspora cubaine à Miami après frappe US",
+    "texte": "Il semblerait que des membres de la communauté cubaine de Miami aient critiqué la frappe américaine sur La Havane, alors que la communauté internationale demande la fin des attaques contre Cuba. Les Cubains aux États-Unis présenteraient des avis partagés sur l’intervention de leur président.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T08:03:48+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après la frappe américaine sur La Havane"
+    ]
   }
 ]
