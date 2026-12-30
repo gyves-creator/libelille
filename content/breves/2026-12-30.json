@@ -236,5 +236,24 @@
     "titres_sources": [
       "Vous pouvez lire l’intégralité du script de Spider-Man: Brand New Day"
     ]
+  },
+  {
+    "titre": "Un hooligan condamné à dix ans pour menaces contre Angel Di María",
+    "texte": "La justice argentine a condamné à dix ans de prison un hooligan à l'origine d'une menace et du dépôt d'une tête de porc devant l'agence immobilière d'un ancien joueur du PSG. Cette décision renforce la lutte contre les intimidations visant la famille d'Angel Di María.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-30T11:33:35+00:00",
+    "titres_sources": [
+      "Menaces et tête de porc devant une agence immobilière appartenant à un ancien joueur du PSG : un hooligan condamné à dix ans de prison",
+      "Dix ans de prison pour un hooligan qui avait fait déposer une tête de porc devant une agence"
+    ]
+  },
+  {
+    "titre": "L’Arménie sélectionne un groupe français pour la « Trump Route»",
+    "texte": "Le gouvernement arménien a retenu un groupe français afin de concevoir la « Trump Route », un couloir commercial destiné à contourner la Russie et l'Iran. Ce projet, soutenu par les États‑Unis, doit relier l'Azerbaïdjan à son enclave du Nakhitchevan suite à l'accord signé avec Bakou.",
+    "rubrique": "international",
+    "publie_le": "2026-12-30T11:33:35+00:00",
+    "titres_sources": [
+      "L’Arménie choisit un groupe français pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran"
+    ]
   }
 ]
