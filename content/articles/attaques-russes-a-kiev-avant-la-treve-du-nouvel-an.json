@@ -1,0 +1,38 @@
+{
+  "slug": "attaques-russes-a-kiev-avant-la-treve-du-nouvel-an",
+  "titre": "Attaques russes à Kiev avant la trêve du Nouvel An",
+  "chapeau": "Des frappes russes ont fait retentir plusieurs explosions à Kiev dès minuit, à quelques heures de la mise en place d’une pause de 48 heures prévue pour le Nouvel An. Le président Volodymyr Zelensky a averti que Moscou préparait une attaque massive, évoquant « environ 70 missiles ».",
+  "corps": "## Des explosions majeures à Kiev\nDans la nuit du mardi au mercredi, la capitale ukrainienne a été le théâtre d’au moins quatre fortes explosions, signalées peu après minuit. Les détonations, qualifiées de « fortes », ont été localisées dans différents quartiers de la ville, sans précision sur les cibles exactes. Les autorités ukrainiennes ont indiqué que ces frappes s’inscrivaient dans une série d’attaques russes récurrentes, rappelant que les civils paient le plus lourd tribut dans ce conflit.\n\n## Contexte de la trêve et avertissements de Kiev\nLe calendrier militaire prévoyait l’entrée en vigueur d’un cessez‑le‑feu de 48 heures, du 31 décembre au 2 janvier, marquant la deuxième des trois pauses de Noël et du Nouvel An négociées par les États-Unis. Cette trêve devait suspendre les hostilités entre l’Ukraine et la Russie pendant les festivités. Cependant, les frappes de Kiev ont eu lieu avant que la pause ne commence, soulevant des doutes sur le respect du calendrier de désengagement.\n\nLe président Volodymyr Zelensky a publiquement mis en garde la communauté internationale, affirmant que la Russie préparait une offensive d’envergure. Il a indiqué que Moscou avait mobilisé « environ 70 missiles » en vue d’une attaque massive avant le déclenchement du cessez‑le‑feu. Selon les autorités ukrainiennes, la Russie profiterait des intervalles de trêve pour reconstituer ses stocks d’armement, augmentant ainsi le risque de nouvelles hostilités dès la levée du moratoire.\n\n## Réactions et implications humanitaires\nLes autorités de Kiev ont dénoncé ces actions comme une violation du principe humanitaire, rappelant que les civils subissent les conséquences les plus graves des bombardements. Aucun bilan précis n’a été communiqué à ce stade, les services de secours restant mobilisés pour évaluer les dommages et assister les victimes.\n\nCette escalade, survenue à la veille d’une période traditionnellement dédiée à la cessation des combats, illustre la fragilité des accords de trêve dans un conflit où les parties restent méfiantes quant à la bonne foi de l’adversaire. Le respect du cessez‑le‑feu prévu dépendra désormais de la capacité des deux camps à s’abstenir de toute provocation supplémentaire, alors que la communauté internationale observe attentivement le déroulement de la pause hivernale.",
+  "mots_cles": [
+    "Ukraine",
+    "Kiev",
+    "trêve du Nouvel An",
+    "missiles russes",
+    "Zelensky"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T05:03:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kyiv_%28234807751%29.jpeg/1280px-Kyiv_%28234807751%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Francisco Anzola",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kyiv_(234807751).jpeg",
+    "legende": "500px provided description: Kyiv [#church ,#cathedral ,#eastern orthodox ,#Ukraine ,#Kyiv ,#Kiev ,#St. Sophia]",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kyiv (234807751).jpeg"
+  },
+  "sources": [
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
