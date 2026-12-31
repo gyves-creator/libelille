@@ -579,5 +579,23 @@
     "titres_sources": [
       "La France toujours championne du pessimisme : l’année 2026 a été mauvaise pour 95% des habitants"
     ]
+  },
+  {
+    "titre": "Un même acteur, 0xRuby, soupçonné d'attaques contre plusieurs services publics",
+    "texte": "L'Office anti‑cybercriminalité de la police nationale enquêterait sur un acteur, nommé 0xRuby, à l'origine d'attaques contre Parcoursup, l'Assemblée nationale, l'ANTS et le cadastre. Le suspect aurait revendiqué les intrusions sur le site de l'Assemblée et du cadastre, entravant le fonctionnement d'un système de données personnelles.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T20:03:38+00:00",
+    "titres_sources": [
+      "Un \"même acteur malveillant\" se trouve derrière les cyberattaques au préjudice de Parcoursup, l'Assemblée, l'ANTS et du cadastre"
+    ]
+  },
+  {
+    "titre": "Lettres de Sébastien Lecornu : étalement possible du surplus d’impôt sur les indemnités de rupture",
+    "texte": "Sébastien Lecornu, ministre du Travail, solliciterait une bienveillance fiscale pour les salariés ayant reçu une indemnité de rupture. En cas de difficultés, ils pourraient étaler le paiement du surplus d’impôt rétroactif prévu dans le budget 2027, selon Matignon.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-31T20:03:38+00:00",
+    "titres_sources": [
+      "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »"
+    ]
   }
 ]
