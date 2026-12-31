@@ -561,5 +561,23 @@
     "titres_sources": [
       "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien"
     ]
+  },
+  {
+    "titre": "Marine Le Pen lance un appel d'espérance à 100 jours de l'élection",
+    "texte": "À cent jours du premier tour, la présidente du Rassemblement national a présenté des vœux d'espérance. Elle estime que l’élection doit permettre à la France de sortir du déni et de l’inertie qui la paralysent.",
+    "rubrique": "presidentielle",
+    "publie_le": "2026-12-31T19:33:32+00:00",
+    "titres_sources": [
+      "VIDEO. \"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle"
+    ]
+  },
+  {
+    "titre": "La France, pays le plus pessimiste selon Ipsos en 2026",
+    "texte": "Selon un sondage Ipsos, 2026 aurait été mauvaise pour 95 % des Français, plaçant le pays en tête du pessimisme parmi trente nations étudiées. C’est la deuxième année consécutive que la France figure parmi les plus pessimistes.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-31T19:33:32+00:00",
+    "titres_sources": [
+      "La France toujours championne du pessimisme : l’année 2026 a été mauvaise pour 95% des habitants"
+    ]
   }
 ]
