@@ -1,0 +1,38 @@
+{
+  "slug": "ian-brossat-plaide-pour-la-requisition-du-bhv-en-hebergement-d-urgence",
+  "titre": "Ian Brossat plaide pour la réquisition du BHV en hébergement d'urgence",
+  "chapeau": "Le sénateur communiste Ian Brossat a exprimé son soutien à une éventuelle réquisition provisoire du bâtiment du BHV afin d’y installer un dispositif d’hébergement d’urgence. Le magasin, fermé définitivement dimanche, resterait à terme dédié au commerce, selon ses propos.",
+  "corps": "## Une proposition de réquisition provisoire\nLe sénateur Ian Brossat a déclaré être favorable à ce que le préfet procède, à titre provisoire, à la réquisition du bâtiment du BHV pour le transformer en hébergement d’urgence. Il a rappelé l’impossibilité de laisser des personnes, y compris des familles, dormir dans la rue alors que des locaux restent inoccupés. Cette prise de parole intervient dans le contexte de la fermeture définitive du magasin, annoncée le dimanche précédent.\n\n## Le BHV, un symbole commercial désormais vacant\nLe BHV, magasin emblématique du centre de Paris, a cessé ses activités de façon définitive ce dimanche. Son édifice, longtemps associé au commerce de détail, se trouve aujourd’hui inoccupé, ce qui alimente le débat sur la meilleure utilisation de cet espace dans un contexte de crise du logement. Le sénateur a souligné que, malgré la proposition de réquisition, il souhaite que, sur le long terme, le bâtiment retrouve une vocation commerciale.\n\n## Cadre juridique et perspectives\nEn France, le préfet dispose du pouvoir de réquisitionner des biens privés en cas d’urgence, notamment pour répondre à des besoins de santé ou de logement. La proposition de M. Brossat reste une suggestion politique ; aucune décision officielle de réquisition n’a été annoncée à ce jour. Le sénateur a ainsi placé la question de l’utilisation du BHV dans le débat plus large sur les solutions d’hébergement d’urgence, sans préciser de calendrier ni de modalités concrètes.\n\n## Réactions et enjeux\nLes propos du sénateur mettent en lumière la tension entre la nécessité d’offrir un toit aux personnes sans-abri et la volonté de préserver les espaces commerciaux historiques. Aucun autre acteur n’a été cité comme ayant pris position sur la réquisition du BHV. La discussion s’inscrit dans une dynamique nationale où la pénurie de logements d’urgence pousse les élus à envisager des mesures exceptionnelles.\n\nEn l’absence de décision formelle, la proposition de réquisition du BHV reste une option évoquée par un élu, qui conjugue exigence sociale et préservation du patrimoine commercial parisien.",
+  "mots_cles": [
+    "BHV",
+    "réquisition",
+    "hébergement d'urgence",
+    "Ian Brossat",
+    "logement"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2026-12-31T15:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Paul_Schosseler%2C_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg/1280px-Paul_Schosseler%2C_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jwh",
+    "licence": "CC BY-SA 3.0 lu",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/lu/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paul_Schosseler,_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg",
+    "legende": "De Paul Schosseler, Direkter vum Centre de ressources des technologies pour l'environnement (CRTE) beim Centre de recherche public Henri-Tudor, bei senger Interventioun an der Conférence-débat: «Écono",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paul Schosseler, Économie circulaire et nouvelles formes de consommation.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "BHV : le sénateur communiste Ian Brossat appelle à réquisitionner le grand magasin pour de «l’hébergement d’urgence»",
+      "url": "https://www.lefigaro.fr/societes/bhv-le-senateur-communiste-ian-brossat-appelle-a-requisitionner-le-grand-magasin-pour-de-l-hebergement-d-urgence-20261231"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
+      "url": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

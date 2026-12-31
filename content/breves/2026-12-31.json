@@ -396,5 +396,23 @@
     "titres_sources": [
       "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat"
     ]
+  },
+  {
+    "titre": "Le CHU de Guyane opérationnel, mais sous pression budgétaire",
+    "texte": "Le centre hospitalier universitaire de Guyane est devenu opérationnel le 1 janvier, concrétisant la fusion des trois établissements de Cayenne après dix‑huit mois de convention avec l’université. Cette nouvelle structure, attendue pour renforcer l’offre de soins locale, se voit déjà confrontée à des tensions budgétaires.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-31T15:04:02+00:00",
+    "titres_sources": [
+      "En Guyane, le centre hospitalier universitaire enfin opérationnel, mais déjà sous pression budgétaire"
+    ]
+  },
+  {
+    "titre": "Budget 2024 : gel APL, hausse gaz et passe Navigo dès janvier",
+    "texte": "À compter du 1 janvier, le gel des APL, la hausse du gaz et du passe Navigo, le durcissement des critères d’impayés de loyer et de règles de cumul emploi‑retraite s’ajoutent. Le Trésor crée une cellule de régularisation fiscale et réduit le remboursement de soins médicaux.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T15:04:02+00:00",
+    "titres_sources": [
+      "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite..."
+    ]
   }
 ]

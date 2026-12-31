@@ -1,0 +1,38 @@
+{
+  "slug": "site-des-impots-ferme-jusqu-au-4-janvier-pour-prevenir-les-cyberattaques",
+  "titre": "Site des impôts fermé jusqu'au 4 janvier pour prévenir les cyberattaques",
+  "chapeau": "Le portail fiscal en ligne a été suspendu jusqu'au 4 janvier, décision prise en réponse à une recrudescence des cybermenaces. Le ministre des Finances et la Direction générale des Finances publiques justifient cette mesure par la nécessité de prévenir des dommages plus graves.",
+  "corps": "## Suspension préventive du service en ligne\nLe site officiel de la déclaration et du paiement des impôts a été mis hors ligne à compter du mercredi 30 décembre, avec une reprise prévue le 4 janvier. Cette interruption, qualifiée de préventive, s’inscrit dans le cadre d’une stratégie de protection face à une hausse des tentatives d’intrusion informatique ciblant les infrastructures publiques.\n\n## Motifs avancés par les autorités\nLe ministre des Finances, Sébastien Lecornu, a indiqué que les usagers devront « encore accepter ces interruptions temporaires », estimant que cette mesure permet d’éviter des dégâts bien plus importants. La Direction générale des Finances publiques a précisé que la fermeture répond à la « doctrine de précaution demandée par le Premier ministre », soulignant ainsi l’alignement de la décision avec la politique nationale de cybersécurité.\n\n## Contexte de la menace cybernétique\nLes autorités publiques ont signalé une intensification des cyberattaques ciblant les systèmes d’information gouvernementaux au cours des dernières semaines. Cette évolution a conduit les services informatiques à activer des protocoles de défense renforcés, incluant la mise hors service temporaire de plateformes critiques afin de limiter les risques de compromission des données fiscales des contribuables.\n\n## Impact sur les contribuables\nPendant la période de suspension, les contribuables ne pourront pas accéder aux services en ligne habituels, tels que la consultation de leurs avis d’imposition ou le paiement par internet. Les canaux traditionnels – guichets physiques, téléservices et courrier – restent opérationnels, bien que les délais de traitement puissent être allongés. Les usagers sont invités à anticiper leurs démarches et à recourir aux alternatives proposées par l’administration.\n\n## Perspectives à moyen terme\nLa réouverture du site est conditionnée à l’évaluation des risques résiduels et à la mise en place de mesures correctives supplémentaires. Les autorités s’engagent à renforcer la résilience du système fiscal numérique, notamment par la mise à jour des protocoles de sécurité et la formation du personnel aux nouvelles menaces cybernétiques. Cette interruption, bien que ponctuelle, illustre la priorité accordée à la protection des données publiques dans un contexte de menace informatique croissante.",
+  "mots_cles": [
+    "cyberattaque",
+    "site impôts",
+    "prévention",
+    "sécurité informatique",
+    "Sébastien Lecornu"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2026-12-31T15:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/20221127_-_C%C3%A9ret_-_Tech_2.jpg/1280px-20221127_-_C%C3%A9ret_-_Tech_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fabricio Cardenas",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20221127_-_C%C3%A9ret_-_Tech_2.jpg",
+    "legende": "The Tech in Céret at the end of november.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:20221127 - Céret - Tech 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Pixels : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html"
+    },
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
