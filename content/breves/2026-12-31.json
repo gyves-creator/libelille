@@ -124,5 +124,23 @@
     "titres_sources": [
       "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France, annonce Laurent Nuñez, un peu plus que l'an dernier"
     ]
+  },
+  {
+    "titre": "Ian Brossat favorable à la réquisition du BHV pour hébergement",
+    "texte": "Le sénateur communiste Ian Brossat soutient la réquisition provisoire du BHV par le préfet pour y créer un hébergement d'urgence. Il souligne que des familles dorment dans la rue alors que le magasin, fermé dimanche, reste vacant.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T08:33:52+00:00",
+    "titres_sources": [
+      "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\""
+    ]
+  },
+  {
+    "titre": "Huawei met en vente son usine 5G inachevée du nord de Strasbourg",
+    "texte": "Huawei a annoncé la mise en vente de son site industriel dédié à la 5G, implanté au nord de Strasbourg, qui n’a jamais été mis en service. Le projet, considéré comme mort-né, n’a produit aucune installation.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T08:33:52+00:00",
+    "titres_sources": [
+      "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit"
+    ]
   }
 ]
