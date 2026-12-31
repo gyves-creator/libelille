@@ -414,5 +414,24 @@
     "titres_sources": [
       "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite..."
     ]
+  },
+  {
+    "titre": "Fuite de données personnelles suite à l'attaque de France Titres",
+    "texte": "Le ministère de l'Intérieur a confirmé une compromission de données après la cyberattaque du site France Titres. Des analyses ont montré que des photos de cartes d'identité et des informations personnelles, dont adresses et dates de naissance, figuraient dans les fichiers divulgués.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T15:33:56+00:00",
+    "titres_sources": [
+      "Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
+      "France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données"
+    ]
+  },
+  {
+    "titre": "TotalEnergies suspend la vente de GPL dans 250 stations",
+    "texte": "Depuis le début du mois, TotalEnergies a arrêté la commercialisation de GPL dans 250 stations en raison de problèmes liés au gel. Les stations encore ouvertes restent fonctionnelles, mais les conducteurs de GPL prévoyant de rouler le 31 décembre pourraient peiner à faire le plein.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T15:33:56+00:00",
+    "titres_sources": [
+      "Carburants : face aux dangers du GPL, les pompistes prêtent main-forte aux usagers dans certaines stations"
+    ]
   }
 ]
