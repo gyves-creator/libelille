@@ -341,5 +341,23 @@
     "titres_sources": [
       "C’est la fin de Free2move : le service d’autopartage annonce son arrêt à Paris"
     ]
+  },
+  {
+    "titre": "Le Real Madrid perd Courtois pour cause de blessure",
+    "texte": "Le Real Madrid aurait annoncé que son gardien international belge, Thibaut Courtois, souffre d’une entorse à la cheville droite. Cette blessure l’écarte des prochains matchs, privant le club d’un titulaire clé.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T13:33:31+00:00",
+    "titres_sources": [
+      "Real Madrid : coup dur pour le Real Madrid qui perd Thibaut Courtois sur blessure"
+    ]
+  },
+  {
+    "titre": "La Turquie abandonne les S‑400, vise les F‑35",
+    "texte": "La Turquie aurait décidé de renoncer à ses systèmes sol‑air S‑400 russes, dans l’espoir d’obtenir les chasseurs F‑35 américains dont l’accès lui avait été refusé en 2019. La destination finale des batteries n’a pas été précisée.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T13:33:31+00:00",
+    "titres_sources": [
+      "Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses missiles russes S-400"
+    ]
   }
 ]
