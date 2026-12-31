@@ -1,0 +1,33 @@
+{
+  "slug": "opposition-a-la-loi-solidarite-et-renouvellement-urbain-appel-a-la-secession",
+  "titre": "Opposition à la loi solidarité et renouvellement urbain : appel à la sécession",
+  "chapeau": "Des responsables politiques contestent la loi solidarité et renouvellement urbain, invoquant le droit à la sécession et à l’entre‑soi. Ils critiquent le ministre du Logement pour son refus de sanctionner les communes qui n’atteignent pas leurs objectifs de construction de logements sociaux, alors que la majorité des ménages français y sont éligibles.",
+  "corps": "## Une tribune qui alimente le débat\nDans une tribune publiée dans un quotidien national, l’urbaniste Gwenaëlle d’Aboville rappelle que près de sept ménages sur dix en France pourraient bénéficier du logement social. Elle dénonce le comportement du ministre du Logement, qui, selon elle, ne prévoit aucune sanction pour les collectivités locales qui ne respectent pas les objectifs fixés par la loi solidarité et renouvellement urbain. Cette absence de mesures coercitives, qualifiée de « bafouage » du logement social, alimente la contestation parmi certains élus.\n\n## Revendications de souveraineté locale\nDes voix politiques s’élèvent pour réclamer un droit à la sécession, ainsi qu’un droit à l’entre‑soi, en réaction à ce qu’ils perçoivent comme une imposition centrale de normes de construction. L’argument avancé est que les communes, soumises à des exigences jugées excessives, devraient pouvoir se soustraire à ces obligations ou, à défaut, bénéficier d’un traitement différencié. Cette position, bien que controversée, souligne les tensions entre la volonté d’accroître l’offre de logements sociaux et la préservation de l’autonomie locale.\n\n## Le contexte du logement social en France\nLe logement social constitue un pilier de la politique du logement depuis plusieurs décennies, visant à offrir des habitations abordables aux ménages aux revenus modestes. Les objectifs de construction fixés par la loi solidarité et renouvellement urbain visent à répondre à une demande persistante, aggravée par la hausse des prix de l’immobilier et la pénurie de logements accessibles. Toutefois, l’application de ces objectifs varie selon les territoires, certains affichant des retards significatifs.\n\n## Perspectives et enjeux futurs\nLe débat met en lumière la difficulté de concilier les exigences nationales en matière de logement social avec les réalités locales. Tant que le ministre du Logement maintiendra une politique de non‑sanction, les revendications de sécession et d’entre‑soi pourraient se renforcer, poussant les acteurs politiques à rechercher des compromis ou des ajustements législatifs. Le suivi de ces discussions sera déterminant pour l’évolution de la stratégie nationale de construction de logements sociaux et pour la relation entre l’État et les collectivités territoriales.",
+  "mots_cles": [
+    "logement social",
+    "loi solidarité",
+    "sécession",
+    "urbanisme",
+    "politique du logement"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-31T06:03:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/LOGO_Ministre_de_la_Ville_et_du_Logement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lesactusdujour",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:LOGO_Ministre_de_la_Ville_et_du_Logement.png",
+    "legende": "logo du ministere en question",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:LOGO Ministre de la Ville et du Logement.png"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« Le personnel politique qui s’oppose à la loi solidarité et renouvellement urbain réclame un droit à faire sécession, un droit à l’entre-soi »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/31/le-personnel-politique-qui-s-oppose-a-la-loi-solidarite-et-renouvellement-urbain-reclame-un-droit-a-faire-secession-un-droit-a-l-entre-soi_6826949_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
