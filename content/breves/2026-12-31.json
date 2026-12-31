@@ -615,5 +615,23 @@
     "titres_sources": [
       "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre"
     ]
+  },
+  {
+    "titre": "Propriétaires d'Airbnb inquiets des fêtes de réveillon non autorisées",
+    "texte": "Les locations de logements sur Airbnb sont redoutées pendant le réveillon, car certaines fêtes non autorisées laissent les biens saccagés. Les propriétaires craignent ainsi des dégâts matériels importants.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T20:45:10+00:00",
+    "titres_sources": [
+      "Locations du réveillon, quand la fête dégénère"
+    ]
+  },
+  {
+    "titre": "Warriors envisageraient un échange de Draymond Green contre Anthony Davis",
+    "texte": "Des rumeurs indiqueraient que les Golden State Warriors planifient d’échanger Draymond Green contre Anthony Davis afin de renforcer l’effectif de Stephen Curry. Ce pari, visant un possible cinquième titre, resterait conditionné à la santé des joueurs clés.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T20:45:10+00:00",
+    "titres_sources": [
+      "NBA : avec Anthony Davis, Golden State s’offre un pari pour couronner une dernière fois Curry"
+    ]
   }
 ]
