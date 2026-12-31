@@ -1,0 +1,33 @@
+{
+  "slug": "un-pere-de-famille-tue-a-valence-trois-jeunes-mis-en-examen-pour-tirs-d-intimida",
+  "titre": "Un père de famille tué à Valence, trois jeunes mis en examen pour tirs d'intimidation",
+  "chapeau": "Un habitant de Valence, Drôme, a perdu la vie après avoir été touché par une balle perdue lors d’une fusillade dans le quartier de Fontbarlettes. Trois jeunes ont été arrêtés, mis en examen et placés en détention provisoire pour avoir ouvert le feu dans le but d’intimider la population locale.",
+  "corps": "## Les faits\nLe dimanche, des coups de feu ont éclaté dans le quartier de Fontbarlettes, à Valence. Un père de famille se trouvait sur les lieux lorsqu’une balle perdue l’a atteint, entraînant son décès. Les autorités ont rapidement identifié trois jeunes suspects qui ont ouvert le feu dans le secteur, où le trafic de stupéfiants est déjà bien implanté.\n\n## Arrestations et mise en examen\nLes trois individus ont été appréhendés peu après les tirs et placés en détention provisoire. Ils ont été mis en examen pour avoir délibérément tiré afin d’intimider les riverains. Au cours de l’instruction, ils ont déclaré avoir été recrutés via une messagerie cryptée sur internet, dans le cadre d’une opération visant à terroriser le quartier. Les faits sont actuellement examinés par la justice, qui poursuit l’enquête sur les éventuels réseaux à l’origine de ces recrutements.\n\n## Contexte du quartier de Fontbarlettes\nFontbarlettes, quartier de Valence, est régulièrement signalé comme étant confronté à des activités de narcotrafic. Les tensions liées à ces trafics ont parfois débouché sur des actes de violence, dont des règlements de comptes ou des démonstrations de force destinées à asseoir le contrôle du territoire. L’incident du dimanche s’inscrit ainsi dans un climat de rivalités et de pressions exercées sur la population locale, qui se retrouve parfois prise en otage entre les différents acteurs du marché illicite.\n\n## Réactions des autorités\nLes services de police ont souligné la gravité de l’acte, le qualifiant de « tir d’intimidation » visant à semer la peur parmi les habitants. Elles ont rappelé que la lutte contre le trafic de drogue passe également par la prévention de ce type de violences, en ciblant les réseaux de recrutement en ligne et en renforçant la présence sécuritaire dans les zones sensibles. Le parquet a indiqué que les investigations se poursuivaient afin de déterminer l’éventuelle implication d’organisations plus larges.",
+  "mots_cles": [
+    "Valence",
+    "balle perdue",
+    "Fontbarlettes",
+    "narcotrafic",
+    "intimidation"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2026-12-31T16:03:29+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Valence_-_Esplanade_Champ_de_Mars_-_View_WNW_on_Parc_Jouvet.jpg/1280px-Valence_-_Esplanade_Champ_de_Mars_-_View_WNW_on_Parc_Jouvet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Txllxt TxllxT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valence_-_Esplanade_Champ_de_Mars_-_View_WNW_on_Parc_Jouvet.jpg",
+    "legende": "Valence - Esplanade Champ de Mars - View WNW on Parc Jouvet",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Valence - Esplanade Champ de Mars - View WNW on Parc Jouvet.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Société",
+      "titre": "\"Ils devaient impressionner (...) la population locale par cette ouverture de feu\" : un père de famille tué par une balle perdue à Valence",
+      "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bsociete%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

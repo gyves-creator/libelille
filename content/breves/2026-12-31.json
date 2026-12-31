@@ -433,5 +433,24 @@
     "titres_sources": [
       "Carburants : face aux dangers du GPL, les pompistes prêtent main-forte aux usagers dans certaines stations"
     ]
+  },
+  {
+    "titre": "Mbappé élu meilleur joueur et attaquant de l'année en Espagne",
+    "texte": "Les lecteurs du quotidien sportif AS ont désigné Kylian Mbappé meilleur joueur et meilleur attaquant de l'année, devançant largement Yamal et Raphinha. Cette distinction reflète la popularité du Français auprès du public espagnol.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T16:03:34+00:00",
+    "titres_sources": [
+      "En Espagne, Mbappé élu meilleur joueur et attaquant de l’année en surclassant Yamal et Raphinha",
+      "Liga : Kylian Mbappé élu meilleur joueur par le quotidien espagnol AS"
+    ]
+  },
+  {
+    "titre": "HappyVore racheté par LDC, présidence conservée par Guillaume Dubois",
+    "texte": "Le groupe français LDC a annoncé le rachat de HappyVore, spécialiste des protéines végétales, sans préciser le montant de l'opération. La présidence restera assurée par Guillaume Dubois, cofondateur de l’entreprise.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T16:03:34+00:00",
+    "titres_sources": [
+      "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC"
+    ]
   }
 ]
