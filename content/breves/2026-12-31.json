@@ -233,5 +233,23 @@
     "titres_sources": [
       "DIRECT. Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île"
     ]
+  },
+  {
+    "titre": "Iran prêt à reprendre la guerre, président américain en réunion de crise",
+    "texte": "L'Iran a déclaré sa disponibilité à relancer le conflit avec les États‑Unis. Le président des États‑Unis aurait réuni ses plus proches conseillers afin d’évaluer la situation.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T11:33:38+00:00",
+    "titres_sources": [
+      "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis"
+    ]
+  },
+  {
+    "titre": "OpenAI imite les excuses d’Anthropic et propose un reset de Codex",
+    "texte": "OpenAI aurait repris le ton des excuses d’Anthropic, profitant du scandale Umber Finch pour séduire les utilisateurs déçus de Claude. La société annoncerait également une remise à zéro des compteurs d’utilisation de Codex.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T11:33:38+00:00",
+    "titres_sources": [
+      "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude"
+    ]
   }
 ]
