@@ -642,5 +642,23 @@
     "titres_sources": [
       "Rugby : joueur le plus décisif d’Europe en 2026, Antoine Dupont affole (encore) les compteurs"
     ]
+  },
+  {
+    "titre": "Vêtements chauffants : intérêt face au retour du froid",
+    "texte": "Après un début d’hiver doux, le froid semble revenir, incitant certains à superposer les habits tandis que d’autres envisagent le textile chauffant. Cette technologie serait évaluée comme alternative pour se réchauffer, selon les observations.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T21:33:36+00:00",
+    "titres_sources": [
+      "Que valent les vêtements chauffants ?"
+    ]
+  },
+  {
+    "titre": "« Révolte du café » : une protestation déguisée en Russie",
+    "texte": "Des internautes russes publieraient des vidéos où l’on voit leur café accompagné de routes détériorées ou de poubelles, utilisant la boisson comme symbole de mécontentement. Cette forme d’expression serait perçue comme un moyen détourné de critiquer les services publics.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T21:33:36+00:00",
+    "titres_sources": [
+      "Russie : et si boire un café était un geste politique ?"
+    ]
   }
 ]
