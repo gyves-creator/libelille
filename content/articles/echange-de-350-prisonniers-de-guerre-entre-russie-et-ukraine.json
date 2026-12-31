@@ -1,0 +1,38 @@
+{
+  "slug": "echange-de-350-prisonniers-de-guerre-entre-russie-et-ukraine",
+  "titre": "Échange de 350 prisonniers de guerre entre Russie et Ukraine",
+  "chapeau": "La Russie a annoncé un nouveau transfert de 350 prisonniers de guerre ukrainiens et de 350 soldats russes, portant à 700 le nombre de rapatriements de chaque côté cette semaine. Cette opération s’inscrit dans le cadre d’un accord, conclu sous médiation américaine en novembre, qui prévoit le déplacement de 3 404 personnes et une seconde phase attendue jeudi.",
+  "corps": "## Un nouveau volet d’échange\nDans un communiqué, les autorités russes ont indiqué que, suite à l’échange déjà réalisé mercredi, une seconde série de 350 prisonniers de guerre de chaque camp a été effectuée. Ce double mouvement porte le total des soldats rapatriés cette semaine à 700 pour la Russie et 700 pour l’Ukraine, témoignant d’une intensification des négociations en cours.\n\n## Le cadre de l’accord\nL’échange s’inscrit dans le cadre d’un accord conclu en novembre dernier, sous l’égide des États‑Unis, qui vise à organiser le retour de prisonniers de guerre et de civils détenus depuis le début du conflit. L’accord prévoit le traitement de 3 404 personnes, réparties en plusieurs phases de libération. Les deux parties ont ainsi déjà procédé à un premier lot d’échanges avant celui annoncé aujourd’hui.\n\n## Perspectives pour la suite\nLes responsables ukrainiens et russes ont indiqué que la seconde partie de l’échange, comprenant à nouveau 350 détenus de chaque camp, devrait se dérouler jeudi. Aucun détail supplémentaire n’a été communiqué quant aux modalités exactes ou aux lieux de remise. Le suivi de ces transferts reste donc tributaire des confirmations officielles à venir.\n\n## Contexte du conflit\nLe conflit entre la Russie et l’Ukraine, déclenché en 2022, a généré des dizaines de milliers de prisonniers de guerre des deux côtés. Les échanges de détenus constituent l’un des rares canaux de coopération entre les deux gouvernements, souvent facilités par des médiateurs internationaux. Les accords de ce type sont régulièrement critiqués pour leur mise en œuvre lente, mais ils restent un élément clé des efforts humanitaires visant à réduire le nombre de personnes privées de liberté dans le cadre du conflit.",
+  "mots_cles": [
+    "prisonniers de guerre",
+    "Russie",
+    "Ukraine",
+    "échange",
+    "accord"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-31T11:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Guerre_en_Ukraine_%2851918799782%29.jpg/1280px-Guerre_en_Ukraine_%2851918799782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "ActuaLitté",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guerre_en_Ukraine_(51918799782).jpg",
+    "legende": "retrouver le dossier &lt;a href=\" https://actualitte.com/dossier/223/la-guerre-de-vladimir-poutine-contre-l-ukraine \" rel=\"noreferrer nofollow\"&gt;actualitte.com/dossier/223/la-guerre-de-vladimir-pout",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Guerre en Ukraine (51918799782).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
