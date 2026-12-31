@@ -452,5 +452,23 @@
     "titres_sources": [
       "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC"
     ]
+  },
+  {
+    "titre": "Tempête Eric : le Premier ministre préconise la plus grande prudence",
+    "texte": "Le Premier ministre Sébastien Lecornu a lancé un appel à la vigilance face à la tempête Eric qui menace le pays. Il recommande la plus grande prudence, notamment lors des retours de réveillon, afin d’éviter tout incident.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T16:33:30+00:00",
+    "titres_sources": [
+      "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu"
+    ]
+  },
+  {
+    "titre": "Disney+ restreint l’accès aux comptes en déplacement",
+    "texte": "Disney+ a annoncé que l’option « I’m Away From Home » sera désormais bloquée pour les abonnés qui utilisent le service hors de leur domicile. Cette mesure intervient après plusieurs augmentations tarifaires et l’introduction de publicités, suscitant la colère des usagers.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T16:33:30+00:00",
+    "titres_sources": [
+      "Disney+ est sous le feu des critiques, la plateforme bloque désormais ses abonnés en déplacement"
+    ]
   }
 ]
