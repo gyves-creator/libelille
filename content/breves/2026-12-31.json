@@ -269,5 +269,23 @@
     "titres_sources": [
       "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemble nationale revendique un vol de données"
     ]
+  },
+  {
+    "titre": "Fabián Ruiz évoque ses succès avec le PSG et l’Espagne",
+    "texte": "Dans un entretien, le milieu de terrain espagnol aurait rappelé ses titres, champion du monde avec la Roja et double vainqueur de la Ligue des champions avec le Paris Saint‑Germain. Il aurait également commenté les méthodes de Luis Enrique et son adaptation à la capitale.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T12:17:45+00:00",
+    "titres_sources": [
+      "Foot : «les deux meilleures équipes du moment», Fabián Ruiz savoure sa réussite avec le PSG et l’Espagne"
+    ]
+  },
+  {
+    "titre": "Avalanche au Cachemire : le bilan s’élèverait à 65 morts",
+    "texte": "Le ministre indien des Sciences aurait indiqué qu’une avalanche aurait fait au moins 65 victimes dans un village du Cachemire dimanche. Les communications coupées auraient retardé l’alerte, alors que la région subit déjà une violente tempête ayant déjà causé 30 morts.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T12:17:45+00:00",
+    "titres_sources": [
+      "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien"
+    ]
   }
 ]

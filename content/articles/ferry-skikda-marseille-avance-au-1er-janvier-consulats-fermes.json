@@ -1,0 +1,38 @@
+{
+  "slug": "ferry-skikda-marseille-avance-au-1er-janvier-consulats-fermes",
+  "titre": "Ferry Skikda-Marseille avancé au 1er janvier, consulats fermés",
+  "chapeau": "Le départ du ferry reliant Skikda à Marseille, prévu initialement le 3 janvier, est avancé au 1er janvier. Les consulats d’Algérie à Paris, Marseille et Metz seront fermés le même jour.",
+  "corps": "## Modification du service de ferry\nAlgérie Ferries a annoncé que la traversée maritime entre le port algérien de Skikda et le port de Marseille, initialement planifiée pour le 3 janvier, est désormais programmée pour le 1er janvier. Cette avancée de deux jours affecte les passagers qui avaient réservé leurs billets pour la date du 3. Aucun détail supplémentaire n’a été communiqué concernant les raisons de ce changement ni les éventuelles répercussions sur les autres liaisons du même opérateur.\n\nLes usagers sont invités à vérifier leurs réservations et à se rapprocher du service client d’Algérie Ferries pour connaître les modalités de modification ou de remboursement éventuel. Le site internet du transporteur propose habituellement les informations actualisées sur les horaires, les formalités d’embarquement et les conditions d’annulation.\n\n## Fermeture des consulats algériens le 1er janvier\nPar ailleurs, les consulats d’Algérie situés à Paris, Marseille et Metz seront fermés le 1er janvier. Cette fermeture concerne les services consulaires habituels, notamment la délivrance de passeports, de visas et l’assistance aux ressortissants algériens. Aucun autre jour de fermeture n’a été indiqué.\n\nLes personnes ayant besoin d’un service consulaire pendant cette période sont priées de consulter les sites officiels des consulats ou de contacter les numéros d’urgence généralement affichés sur les pages dédiées. Les sites offrent souvent la possibilité de prendre rendez‑rendez‑vous en ligne ou de soumettre des demandes électroniques, ce qui peut limiter les désagréments liés à la fermeture temporaire.\n\n## Conséquences pratiques pour les habitants de Marseille\nPour les habitants de la métropole marseillaise, le déplacement du ferry implique une réorganisation des déplacements, notamment pour ceux qui attendent des proches ou des marchandises en provenance d’Algérie. Les quais du Vieux‑Port et du port de la Joliette, où les ferries d’Algérie Ferries accostent habituellement, pourraient connaître une affluence accrue le 1er janvier. Les usagers sont donc encouragés à anticiper les temps d’attente, à privilégier les transports en commun et à respecter les consignes de sécurité affichées.\n\nDe même, la fermeture des consulats le jour même peut entraîner un afflux de demandes d’information en ligne. Les résidents souhaitant obtenir des renseignements sur les démarches administratives sont invités à consulter les plateformes numériques des consulats ou à se rendre dans les mairies d’arrondissement, qui orientent souvent les citoyens vers les services consulaires en cas d’urgence.\n\nEn l’absence d’autres précisions, les autorités locales n’ont pas annoncé de mesures spécifiques, telles que des déviations routières ou des restrictions de stationnement, liées à ces événements. Les usagers peuvent toutefois suivre les informations diffusées sur les panneaux d’affichage du port et les sites institutionnels de la ville de Marseille pour rester informés en temps réel.",
+  "mots_cles": [
+    "ferry",
+    "Marseille",
+    "Skikda",
+    "consulat",
+    "fermeture"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2026-12-31T12:17:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marseille_Vieux-Port_05.jpg/1280px-Marseille_Vieux-Port_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Vieux-Port_05.jpg",
+    "legende": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille Vieux-Port 05.jpg"
+  },
+  "sources": [
+    {
+      "media": "Voyage France Algerie",
+      "titre": "Algérie Ferries : traversée Skikda-Marseille avancée au 1er janvier",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkpaS0xTS1pKanJIajBGdi11d3FaRTVkTFByaElETTNHSjhESzlxTldIN0NLQmNTcU12YWp0SXhSVjZ4ajgtY3ozdUtmamhxYVJ5bTNIZkpMdWo2UXJjMGM5RWtxU1NpQV9BemtwWTJQUEdvMTdQa0FtT19GN0haa3AtbWo0aDQ?oc=5"
+    },
+    {
+      "media": "Algérie Zoom",
+      "titre": "Algérie Ferries : la traversée Skikda – Marseille du 3 janvier change de date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmVBeVo0S3VxdjFLYkRIelBLcVpKNGcwaHRESHBKSmppOWhnZ2xMSDRuUzlhakRnb29Rdk5xVGkzaGJmaldCRFM2M2FkYVh3QUJZTGJ3X3RrWG1tNDdMTWd6eDVRS0d5NW9kaWJFODZrU0JfbzVzemVnM1gyZGxEaE9kUzFfZ0NuYnR1SUkyUzk2VGs?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
