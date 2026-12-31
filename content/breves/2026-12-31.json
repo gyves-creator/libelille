@@ -179,5 +179,23 @@
     "titres_sources": [
       "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier"
     ]
+  },
+  {
+    "titre": "Boulanger baisse le prix du Samsung Galaxy Z Fold7 à 1 399 €",
+    "texte": "Le détaillant Boulanger propose le Galaxy Z Fold7 256 Go à 1 399 €, contre 2 099,99 € auparavant. Cette réduction intervient alors que le modèle Z Fold 8 a déjà remplacé le précédent dans les rayons.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T10:04:12+00:00",
+    "titres_sources": [
+      "Boulanger retire 700 € au Galaxy Z Fold7, le toujours très bon smartphone pliable de Samsung"
+    ]
+  },
+  {
+    "titre": "Appel à une régulation étatique des intelligences artificielles autonomes",
+    "texte": "Des analystes estiment que les sociétés modernes agissent comme des somnambules face aux intelligences artificielles autonomes. Ils jugent indispensable que les États reprennent le contrôle des acteurs privés.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T10:04:12+00:00",
+    "titres_sources": [
+      "IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale"
+    ]
   }
 ]

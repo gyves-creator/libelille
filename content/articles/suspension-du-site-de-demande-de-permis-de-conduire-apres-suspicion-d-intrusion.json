@@ -1,0 +1,38 @@
+{
+  "slug": "suspension-du-site-de-demande-de-permis-de-conduire-apres-suspicion-d-intrusion",
+  "titre": "Suspension du site de demande de permis de conduire après suspicion d’intrusion informatique",
+  "chapeau": "Le site dédié au traitement des demandes de permis de conduire a été mis hors ligne mercredi soir, suite à la détection d’une possible intrusion. Le ministre de l’Intérieur, Laurent Nuñez, a précisé qu’aucune fuite de données n’a été constatée.",
+  "corps": "## Suspension du service en ligne\nLe système informatique chargé de centraliser les dossiers de demande de permis de conduire a été suspendu de manière préventive mercredi soir, après la détection d’une activité suspecte. Cette décision a été annoncée le jeudi suivant par le ministre de l’Intérieur, Laurent Nuñez, qui a indiqué que la mesure visait à sécuriser le traitement des dossiers en attendant les vérifications techniques nécessaires.\n\n## Nature de l’intrusion et réponses officielles\nDans une déclaration officielle, le ministre a précisé : « Nous avons eu une intrusion dans le système de France Titres ». Il a ajouté que, malgré cette intrusion, aucune exfiltration de données n’avait été relevée. Le terme « intrusion » désigne ici un accès non autorisé au réseau, sans que des informations personnelles aient été transférées ou compromises.\n\n## Contexte et enjeux du service France Titres\nFrance Titres, l’entité publique responsable de la délivrance des titres de conduite, gère chaque année plusieurs millions de dossiers. Le site en ligne permet aux usagers de déposer leurs demandes, de suivre l’avancement de leur dossier et de recevoir les notifications relatives à l’obtention du permis. Une interruption du service impacte donc la capacité des candidats à finaliser leurs démarches, même si aucune perte d’information n’est à déplorer.\n\n## Mesures de sécurisation et suivi\nLes services techniques de France Titres ont été mobilisés pour analyser l’incident, renforcer les protections du système et rétablir le service dans les meilleurs délais. Le ministre a souligné que les équipes continuent de travailler en étroite collaboration avec les autorités compétentes afin de garantir la continuité du traitement des dossiers et la protection des données des usagers.\n\nCette suspension préventive s’inscrit dans un contexte où les administrations publiques renforcent leurs dispositifs de cybersécurité face à la recrudescence des tentatives d’intrusion. Aucun autre incident similaire n’a été signalé récemment dans le secteur des titres administratifs.",
+  "mots_cles": [
+    "cyberattaque",
+    "permis de conduire",
+    "France Titres",
+    "intrusion",
+    "suspension du site"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2026-12-31T10:03:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Entr%C3%A9e_Institut_de_France_23_quai_de_Conti.jpg/1280px-Entr%C3%A9e_Institut_de_France_23_quai_de_Conti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jebulon",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Institut_de_France_23_quai_de_Conti.jpg",
+    "legende": "Main entrance of the Institut de France , 23 quai de Conti in Paris, 6th arrdt. It is also the entrance of the Bibliothèque Mazarine , the oldest public library in France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Entrée Institut de France 23 quai de Conti.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez"
+    },
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
