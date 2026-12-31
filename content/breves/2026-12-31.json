@@ -106,5 +106,23 @@
     "titres_sources": [
       "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes"
     ]
+  },
+  {
+    "titre": "Ordonnances 2027 : médecins non conventionnés inquiets",
+    "texte": "La loi de financement de la Sécurité sociale 2026 prévoit la fin du remboursement des ordonnances en 2027, ce qui affecterait les patients du secteur 3. Les médecins non conventionnés s'interrogeraient sur leur avenir et la prise en charge des soins.",
+    "rubrique": "societe",
+    "publie_le": "2026-12-31T08:04:00+00:00",
+    "titres_sources": [
+      "Avec la fin du remboursement de leurs ordonnances en 2027, les médecins non conventionnés s’interrogent sur leur devenir"
+    ]
+  },
+  {
+    "titre": "Nouvel An 2027 : 93 000 forces de l'ordre mobilisées",
+    "texte": "Le ministre de l'Intérieur aurait indiqué que 93 000 policiers et gendarmes seraient mobilisés pour le Nouvel An 2027, légèrement plus qu'en 2026. Ils auraient trois missions : sécuriser les grands rassemblements publics, lutter contre la délinquance et combattre les violences urbaines dans certains quartiers.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T08:04:00+00:00",
+    "titres_sources": [
+      "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France, annonce Laurent Nuñez, un peu plus que l'an dernier"
+    ]
   }
 ]

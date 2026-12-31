@@ -1,0 +1,38 @@
+{
+  "slug": "une-boulangerie-pres-de-strasbourg-remporte-la-medaille-d-or-du-concours-de-gale",
+  "titre": "Une boulangerie près de Strasbourg remporte la médaille d’or du concours de galettes du Bas‑Rhin",
+  "chapeau": "Une pâtisserie située aux abords de Strasbourg a été couronnée au premier prix du concours des boulangers du Bas‑Rhin pour sa galette des rois. Cette distinction met en lumière le savoir‑faire local et suscite l’intérêt des habitants pour la tradition de l’Épiphanie.",
+  "corps": "## Une reconnaissance régionale pour une spécialité française\nLe concours des boulangers du Bas‑Rhin, organisé chaque année, rassemble les artisans pâtissiers du département autour de la galette des rois, pâtisserie emblématique de l’Épiphanie. Le jury, composé de professionnels du secteur et de représentants de la Chambre de métiers, évalue les créations selon des critères de goût, de texture et de présentation. Cette année, la médaille d’or a été attribuée à une boulangerie implantée dans la périphérie de Strasbourg.\n\n## Impact pour les habitants et la filière locale\nPour les riverains, cette récompense représente une occasion de découvrir une production artisanale de qualité à proximité, sans devoir se déplacer vers le centre-ville. La reconnaissance peut également entraîner une hausse de la fréquentation du commerce, renforçant ainsi l’activité économique locale. Les consommateurs, soucieux de soutenir les producteurs régionaux, sont incités à privilégier les produits issus de cette tradition culinaire.\n\n## La galette des rois, un rite partagé\nLa galette des rois, consommée chaque 6 janvier, symbolise le partage et la convivialité. Sa pâte feuilletée, généralement garnie de frangipane, se décline en de nombreuses variantes régionales. Le concours met en avant la diversité des recettes tout en valorisant le respect des techniques classiques. La victoire de la boulangerie près de Strasbourg souligne la capacité du terroir alsacien à perpétuer et à enrichir ce patrimoine gastronomique.\n\n## Informations pratiques\nLes habitants souhaitant déguster la galette primée peuvent se rendre dans les commerces de proximité du secteur concerné. Pour connaître les horaires d’ouverture ou les points de vente, il est recommandé de consulter le site internet de la mairie ou de contacter le service d’information touristique de la ville de Strasbourg. En cas de besoin d’informations complémentaires, le numéro du service municipal d’accueil du public reste disponible.",
+  "mots_cles": [
+    "galette des rois",
+    "boulangerie",
+    "Bas-Rhin",
+    "Strasbourg",
+    "concours"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-31T08:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rue_Strasbourg_-_Caen_%28FR14%29_-_2021-11-11_-_1.jpg/1280px-Rue_Strasbourg_-_Caen_%28FR14%29_-_2021-11-11_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Strasbourg_-_Caen_(FR14)_-_2021-11-11_-_1.jpg",
+    "legende": "Rue de Strasbourg, Caen.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue Strasbourg - Caen (FR14) - 2021-11-11 - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Galette des rois : cette boulangerie près de Strasbourg décroche la médaille d'or au concours des boulangers du Bas-Rhin",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1ZfWTFhbFZSdVFrOUgtMWRYSERqOFVNNnNwWFV1TmVlLTVDeVlqdVBZM0hGVnl6eGJIR3JpYmpwelVHOGVIcmxBNUR0cmoxdjR3WThnRGwzYTdGY2s3eTZjSTRaMWwxdjJvZXpTNFYxRHQzeW9OcUtIczJIcS1WaG5sOUYxMEVEcm5kaGpRTHNYSjl4bzNfdQ?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Galette des rois : cette boulangerie près de Strasbourg décroche la médaille d'or au concours des boulangers du Bas-Rhin",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSEMtQWZyOV9BR0JnYkFkOEJKTFp1WHdaNWM2UHhsS2Ztbi05SWJUU2RSS1l6N1ZHNjNNV2ZMZzFjaEtYN0l2bjBLbGczcTRMa2JlUVdYdEVySDdRZ1FyTk5hWXd0U1hhbzhZMkIzSWtVQzNGdi1ZbDVxT0ZIR1Yxc01kYUgtV3g4YWRDbGVhZmJCcnpjRGFEc3NxR3EwRHd2SDdWT01jNlgxSmJ2VGd3Z3lWRm9ReEdneVVsOHh3YVNOa1RuUERsRmRIdW5BSnZHc2o4aDZUUDhBTlBVUHR5Y2lES0hfRmFnbnNEYWJrMmVMa2w2MlBrbHQ2dGtpUS1ZUENV?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
