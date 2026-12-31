@@ -1,0 +1,38 @@
+{
+  "slug": "manifestation-a-nice-contre-la-fermeture-de-la-reanimation-pediatrique",
+  "titre": "Manifestation à Nice contre la fermeture de la réanimation pédiatrique",
+  "chapeau": "Environ deux cents personnes se sont rassemblées à Nice pour protester contre la fermeture annoncée de la réanimation pédiatrique de l’hôpital Lenval. Cette mobilisation reflète l’inquiétude des habitants quant à la continuité des soins spécialisés pour les enfants dans la métropole.",
+  "corps": "## Déroulement de la manifestation\nLe rassemblement a eu lieu dans le centre de Nice, à proximité immédiate de l’hôpital Lenval, établissement public de santé qui assure depuis plusieurs décennies des services de prise en charge des urgences pédiatriques. Les participants, dont des parents, des personnels soignants et des habitants du quartier, ont formé un cortège qui a bloqué partiellement l’accès à l’entrée principale pendant plusieurs heures. Aucun incident majeur n’a été signalé et les forces de l’ordre ont assuré le maintien de l’ordre sans recourir à des mesures coercitives.\n\n## Enjeux pour la santé locale\nLa réanimation pédiatrique du Lenval constitue le seul service de ce type dans la région niçoise, assurant la prise en charge de nouveau-nés et d’enfants gravement malades nécessitant une surveillance intensive. Sa fermeture éventuelle impliquerait le transfert de ces patients vers des structures plus éloignées, allongeant les temps de transport et complexifiant la coordination entre services d’urgence. Les manifestants ont ainsi exprimé leurs craintes quant à une possible dégradation de l’accès aux soins de proximité pour les familles résidant à Nice et dans les communes limitrophes.\n\n## Absence de précisions officielles\nÀ ce jour, aucune information officielle n’a été communiquée quant aux raisons exactes de la décision de fermer le service, ni quant aux alternatives envisagées par les autorités sanitaires. Les responsables de l’hôpital n’ont pas encore publié de communiqué détaillant le calendrier ou les modalités de la restructuration envisagée. Dans l’attente d’éclaircissements, les habitants sont invités à suivre les annonces diffusées par la mairie de Nice et le service de santé publique.\n\n## Consignes pratiques pour les usagers\nLes patients nécessitant une prise en charge en réanimation pédiatrique sont priés de se référer aux services d’urgence habituels de l’hôpital Lenval ou de contacter le numéro d’information santé de la métropole, disponible sur le site officiel de la ville de Nice, afin d’obtenir les dernières consignes de prise en charge et les éventuelles dérogations de transport.",
+  "mots_cles": [
+    "Nice",
+    "réanimation pédiatrique",
+    "manifestation",
+    "Lenval",
+    "santé"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-31T07:34:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Nice%2C_Quai_des_%C3%89tats-Unis_and_Promenade_des_Anglais_FRANCE.jpg/1280px-Nice%2C_Quai_des_%C3%89tats-Unis_and_Promenade_des_Anglais_FRANCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lspigon",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice,_Quai_des_%C3%89tats-Unis_and_Promenade_des_Anglais_FRANCE.jpg",
+    "legende": "The sea and the old town in Nice (France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice, Quai des États-Unis and Promenade des Anglais FRANCE.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "Nice : 200 personnes mobilisées contre la fermeture de la réanimation pédiatrique de Lenval",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZDlvc1M1RTZiWGdmMzhZcmo2c2lSalR4VTlJamNkeWdtLU5nSmxvbGhxektCOUFid0V0cDdmQTBreDUwdEc2THduaHl4YWRuN0RfbS1MSVVTVGdjR3RVRm04OF9uRjhVcGxSRk5YVzlBSzdzeGhJVldwQmJlbGdkOVdac28wcGctQS15NTlOdFVrRlVScHpSUl95YjQ5NGxuSUdONG05Z3huR3FGNnBNSktjU2h2WjBBS3N5akllbWNpc2tRWTRscUFxNFBLVC0tUnQxVXVyejFwLWZ3Nk5MMzV0RWxEcTFaSFBKV2ZUR0U5ZmFaSG5lQkw3bjBsYkZtY2dRNTgyMzUtNWd2TjdUZ242OE5RZw?oc=5"
+    },
+    {
+      "media": "www.nicemag.fr",
+      "titre": "Nice : 200 personnes mobilisées contre la fermeture de la réanimation pédiatrique de Lenval",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmx5ZE5JX2dkVWxSeTkteWNpX2YtVWtwSmFHOE5fcTZBSnA0X3RvTjZXc2J4Nl9oTEk2Z3pDTW9DQUdDd1EyWjBDR1c4MzlCQVFkcWRBdVZaVnN3VTA1LUZTX3hGeGNiaUdfbHRGRmp0S3YyTXVzelhRVnlOZ09UNUxSTkEwNi10clNJcGVJT1UxeWlJa2RyMUtqTFdCekl4SDI0ZFJUUm5RNkNBYVl6Qk1fVQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

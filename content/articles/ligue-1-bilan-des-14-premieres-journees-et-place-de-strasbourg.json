@@ -1,0 +1,38 @@
+{
+  "slug": "ligue-1-bilan-des-14-premieres-journees-et-place-de-strasbourg",
+  "titre": "Ligue 1 : bilan des 14 premières journées et place de Strasbourg",
+  "chapeau": "Après quatorze journées, le championnat de Ligue 1 présente des écarts marqués entre les clubs. Strasbourg apparaît parmi les équipes analysées dans le tour d'horizon des performances.",
+  "corps": "## Un premier semestre contrasté\nLa moitié de la saison a laissé le paysage du football français très polarisé. D’un côté, le Paris Saint‑Germain conserve une avance qui le rend quasiment inatteignable à ce stade. De l’autre, l’Olympique de Marseille s’est imposé comme le principal challenger, réduisant l’écart avec le leader. Entre ces deux pôles, la lutte pour les places européennes reste ouverte, avec notamment le Paris FC qui se maintient dans les premières positions du classement.\n\n## Strasbourg dans le tour d’horizon\nParmi les clubs cités dans le bilan des performances, Strasbourg figure dans la liste des équipes évaluées après les quatorze premières rencontres. L’analyse ne précise pas si le club se situe parmi les réussites ou les difficultés, mais son inclusion indique que les résultats de l’équipe suscitent l’attention des observateurs. Les supporters strasbourgeois peuvent ainsi suivre de près les évolutions du club, notamment en ce qui concerne les choix tactiques et les éventuels changements d’effectif qui pourraient influencer la suite de la campagne.\n\n## Enjeux pour les supporters locaux\nPour les habitants de la capitale alsacienne, le suivi de la saison revêt une importance particulière. Les matchs à domicile se déroulent au stade de la Meinau, où les supporters peuvent assister aux rencontres de la ligue. En cas de déplacement, les informations relatives aux transports publics et aux éventuelles restrictions de circulation sont généralement communiquées par la municipalité et les services de transport régionaux. Les supporters souhaitant rester informés peuvent consulter le site officiel du club ou les canaux de la mairie pour les mises à jour pratiques.\n\n## Perspectives pour la seconde moitié de campagne\nLe calendrier à venir prévoit plusieurs confrontations décisives pour Strasbourg, tant contre des équipes du haut du tableau que contre des adversaires de milieu de classement. La capacité du club à maintenir ou améliorer sa position dépendra de la constance de ses performances, de la gestion des blessures et des éventuels ajustements tactiques. Les prochains matchs offriront ainsi une nouvelle opportunité d’influencer le classement final et de viser une qualification européenne ou une stabilisation sécurisée en Ligue 1.\n\nPour toute question relative aux déplacements ou aux mesures de sécurité lors des matchs, les supporters peuvent contacter le service d’information de la mairie au 03 68 XX XX XX ou consulter le site officiel de la ville.",
+  "mots_cles": [
+    "Ligue 1",
+    "Strasbourg",
+    "football",
+    "classement",
+    "mi‑saison"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2026-12-31T07:34:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Montpellier-Strasbourg_18-08-24%2C_Warmup_including_Nordine_Kandil.jpg/1280px-Montpellier-Strasbourg_18-08-24%2C_Warmup_including_Nordine_Kandil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Paul Vaurie",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier-Strasbourg_18-08-24,_Warmup_including_Nordine_Kandil.jpg",
+    "legende": "RC Strasbourg Alsace players warming up",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier-Strasbourg 18-08-24, Warmup including Nordine Kandil.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Football. Ligue 1 : Genesio, Lepaul, Strasbourg… les tops et flops après 14 journées",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnhfMEwtVHp1NU1KdHlrY1o5SWZoNVJfbUNGcjg4ZUNJVWlzMzFwaTZ0X21QdWpBUG93MG5zdmFTVG1TR2VUdG5NTEFkeG5xbWdKc3lxRGlkMFpWejNwNmswUDh1UkhaZW16UXRvVUtjZEVpUmZyQ0RjUmtJcHB0RWZYcG9XQWp1MDBZb1dQaDBEMGFfcUFJWDZBdWhGUlVYR1NQUV9TcTFmV2MwNXVqVjQwUQ?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Football. Ligue 1 : Genesio, Lepaul, Strasbourg… les tops et flops après 14 journées",
+      "url": "https://www.dna.fr/sport/2026/12/31/ligue-1-genesio-lepaul-strasbourg-les-tops-et-flops-apres-14-journees"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -88,5 +88,23 @@
     "titres_sources": [
       "En Allemagne, une pétition pour interdire les feux d'artifice privés pendant le Nouvel An récolte plus de trois millions de signatures"
     ]
+  },
+  {
+    "titre": "PlayStation Plus propose quatre jeux gratuits en janvier 2027",
+    "texte": "Sony ajoute un titre supplémentaire à l’offre mensuelle, portant le nombre de jeux offerts à quatre pour les abonnés. Le mode multijoueur de Ghost of Yōtei figure parmi la sélection.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T07:34:59+00:00",
+    "titres_sources": [
+      "PlayStation Plus : les 4 jeux offerts en janvier 2027"
+    ]
+  },
+  {
+    "titre": "Crans-Montana organise un hommage à un an du drame Constellation",
+    "texte": "Les proches des 41 victimes et les habitants de la station se réuniront jeudi soir pour commémorer le drame qui avait fait 115 blessés. La cérémonie marque la première célébration du Nouvel An depuis le sinistre.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T07:34:59+00:00",
+    "titres_sources": [
+      "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "slug": "nouvel-an-a-paris-programme-televise-et-soiree-festive-prevus",
+  "titre": "Nouvel an à Paris : programme télévisé et soirée festive prévus",
+  "chapeau": "Un programme spécial est annoncé sur France 2 pour la soirée du 31 décembre à Paris, et une fête dite « 100 % festive » serait organisée dans la capitale. Les habitants sont invités à suivre les informations officielles pour connaître les éventuelles consignes ou modifications d’accès.",
+  "corps": "## Programme télévisé prévu\nUn intitulé de soirée, présenté comme la « Grande Soirée du 31 », serait diffusé sur la chaîne France 2 pour accompagner le réveillon de la Saint‑Sylvestre. Le libellé suggère une couverture télévisée de l’événement, mais aucun détail supplémentaire n’a été communiqué concernant les horaires, les intervenants ou le contenu exact. En l’absence d’informations confirmées, il convient de considérer ce programme comme prévu, sous réserve d’éventuels ajustements de dernière minute.\n\n## Soirée festive annoncée\nParallèlement, un autre communiqué mentionne la mise en place d’une « Réveillon Paris New Year Big Party 2027 », décrite comme une soirée « 100 % festive ». Aucun élément concret n’est fourni quant au lieu, aux modalités d’accès ou aux mesures de sécurité. Le libellé laisse entendre une organisation ouverte au public, mais les précisions restent à confirmer.\n\n## Contexte des célébrations parisiennes\nChaque année, la capitale française accueille de nombreuses manifestations pour le passage à la nouvelle année, allant des feux d’artifice sur la Tour Eiffel aux concerts en plein air et aux animations télévisées. France 2 assure traditionnellement la diffusion d’un programme spécial, incluant souvent des performances musicales, des rétrospectives de l’année écoulée et le compte à rebours officiel. Les autorités municipales et la préfecture de police annoncent généralement des consignes de sécurité, des restrictions de circulation et des itinéraires de déviation afin de garantir la fluidité du trafic et la sécurité des participants.\n\n## Informations pratiques pour les Parisiens\nDans l’attente de précisions supplémentaires, les habitants sont invités à consulter le site officiel de la Ville de Paris (paris.fr) ou à appeler le numéro d’information municipal au 3977 pour toute question relative aux transports, aux fermetures de voies ou aux mesures sanitaires éventuelles. Les services de la police nationale et de la préfecture de police resteront également mobilisés pour assurer le bon déroulement des festivités et la sécurité du public.",
+  "mots_cles": [
+    "Nouvel an",
+    "Paris",
+    "France 2",
+    "soirée festive",
+    "déclarations"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-31T07:33:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Paris_Street%2C_Exeter_-_geograph.org.uk_-_7091166.jpg/1280px-Paris_Street%2C_Exeter_-_geograph.org.uk_-_7091166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "David Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Street,_Exeter_-_geograph.org.uk_-_7091166.jpg",
+    "legende": "Paris Street, Exeter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris Street, Exeter - geograph.org.uk - 7091166.jpg"
+  },
+  "sources": [
+    {
+      "media": "Télé 7 Jours",
+      "titre": "La Grande Soirée du 31 de Paris : que nous réserve France 2 pour le réveillon de la Saint-Sylvestre ?",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcmZGNXRXei05S2Rva0hkUEg4MXBrdWRCbnlITDIxSmFyYVljT0tjeHJlTkszVjVOZ1QzMDRtLTlwZHRXTnlzS0FTZ1BrbE5zZG1RT0pnWkFxbGdVOEJ4RTl1LUN2YVVvRTBwMmdnbGdWU0txd3Fka0wwRGlXQm5VNlNoM3FST2pHR1FUYmhUT2FBOURXRVhQR1pJMFF5QWdlQVpFS1g4elB4M0ZFcTk0aUgxbXRKcHdxNUhVZjZLVDRHSnlvUjluVDJIVjF2TGRSZ0dPbmVzYjExUkxSVjlRRTJzWGswcHA2Q3M1azN6V3J2VXp4S3NB?oc=5"
+    },
+    {
+      "media": "Sortir à Paris",
+      "titre": "Réveillon PARIS NEW YEAR BIG PARTY 2027 : soirée 100% festive",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbkQyRkVkWmJpWk5KWWtqQ09TbTNmYXNzZkI5X2YzMWlfWkxyVnlFNmRFOVJsYmVVaTMzRzcwcTBrekw4TzY3bGlyU20ydUtDWmFIdVJQR1plMmZyOHVRUW10eE8ydUNhTFBhcGRGVTUxbUk4TzBnUVQ1TWZEb2duMDE5Y2dPRlVMQkVfa1VPMXRZN2tJNTdkTC1rb0RuaFRCRVVwOHhveEFDYi00WmMycmdBNVVTYzVSMUhKT3JORkY0elFaV3VN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

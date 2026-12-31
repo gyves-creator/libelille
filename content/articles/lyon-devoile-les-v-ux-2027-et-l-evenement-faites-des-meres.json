@@ -1,0 +1,38 @@
+{
+  "slug": "lyon-devoile-les-v-ux-2027-et-l-evenement-faites-des-meres",
+  "titre": "Lyon dévoile les vœux 2027 et l'événement « Faites des Mères »",
+  "chapeau": "Les autorités lyonnaises ont publié les dates et les lieux des cérémonies de vœux pour 2027. Un programme culturel intitulé « Faites des Mères » sera également proposé, avec une billetterie ouverte.",
+  "corps": "## Cérémonies de vœux 2027 à Lyon\nLes services municipaux de Lyon ont annoncé la tenue des cérémonies de vœux pour l'année 2027. Les informations diffusées précisent que plusieurs dates seront retenues et que les lieux de rassemblement seront définis, sans toutefois détailler les sites exacts. Cette tradition, instaurée chaque début d'année, rassemble habituellement les habitants, les élus locaux et les représentants d’associations autour d’un discours officiel et de moments festifs. Les résidents sont invités à se tenir informés des communications officielles afin de connaître les horaires précis et les éventuelles mesures de circulation ou de stationnement associées.\n\n## Programme « Faites des Mères » et billetterie\nParallèlement aux vœux, un événement culturel nommé « Faites des Mères » est prévu pour 2027. La diffusion indique que la billetterie est désormais disponible, sans préciser le nombre de places, les tarifs ni les modalités d’achat. L’intitulé suggère une programmation dédiée aux femmes, potentiellement composée de spectacles, d’expositions ou d’ateliers, conformément aux initiatives culturelles régulièrement organisées par la ville. Les personnes intéressées sont encouragées à consulter le site officiel de la ville de Lyon ou les points de vente habituels pour obtenir les informations détaillées et réserver leurs places.\n\n## Implications pratiques pour les habitants\nL’annonce de ces deux événements implique que les habitants de Lyon devront, le moment venu, tenir compte des éventuelles modifications de la voirie ou des transports en commun, notamment si les cérémonies se tiennent dans des espaces publics très fréquentés. Les services de la voirie et les opérateurs de transport publient habituellement des déviations ou des horaires renforcés en amont de telles manifestations. En cas de doute, il est recommandé de consulter le site internet de la ville ou de contacter le centre d'information dédié aux événements publics.\n\n## Informations pratiques\nPour toute question relative aux dates, aux lieux ou à la billetterie, les citoyens peuvent se référer au site officiel de la ville de Lyon ou appeler le numéro d'information générale de la mairie. Les mises à jour seront également diffusées via les canaux de communication municipaux habituels.",
+  "mots_cles": [
+    "Lyon",
+    "vœux 2027",
+    "Faites des Mères",
+    "événement",
+    "billetterie"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-31T07:33:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Impasse_Berger_street_sign_dedicated_to_Patrice_Berger_%28Lyon%29_August_2023.jpg/1280px-Impasse_Berger_street_sign_dedicated_to_Patrice_Berger_%28Lyon%29_August_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Impasse_Berger_street_sign_dedicated_to_Patrice_Berger_(Lyon)_August_2023.jpg",
+    "legende": "Impasse Berger street sign dedicated to Patrice Berger (Lyon) August 2023.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Impasse Berger street sign dedicated to Patrice Berger (Lyon) August 2023.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Vœux 2027 à Lyon : dates et lieux des cérémonies",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWU3WWp1Z0k4UF9WdjRrcGRiZXJES1VSMEFYVGR4dXREQXlwYzJKbnJlR3k3Vmo1ejFkYXlVSExoTFoyRmYxSDBRSnRQRXFRQW00eWZkSTV1UFRSR0VhajRWekdlVFZYS1Y5ejYtSDFnYlVzeEtuN0pVbWNiRV9OWlZlV1pLaTRDUmZTVHRuSmVDMHhybzBOWllxdzBzazRGQ1ZxY0Zkcm5Ua3l3SVZmVnA4emM?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Faites des Mères à Lyon 2027 | billetterie",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWFGZlEyandueEF2TDFmVXJpaktyS1NBV05jckVGMW0tSjlmY3h1ZkZyc1NGVWNSbmN2bk9NZ2FzMTRReFpnMktGaHpsNmlkbWo1SjlIQ2lsWW85VmNsMmo0VHVKRmgtNFliSmlaNS04S3cweGJrN1EtZGVvWlhub2UyWjNERVFsUnhrdDFJRWlsSm5p?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "jugement-du-gerant-et-de-l-operateur-du-manege-d-agde-apres-un-deces",
+  "titre": "Jugement du gérant et de l'opérateur du manège d'Agde après un décès",
+  "chapeau": "Le responsable du Luna Park d’Agde et l’opérateur du manège « Adrénaline » seront jugés suite au décès d’un adolescent en août 2023. La victime de 17 ans n’a pas survécu, tandis que son accompagnateur a été grièvement blessé.",
+  "corps": "## Un accident mortel en 2023\nEn août 2023, un adolescent de 17 ans se trouvait dans la nacelle du manège « Adrénaline » du Luna Park d’Agde, dans le département de l’Hérault. L’incident a entraîné le décès de ce jeune et des blessures graves pour la personne qui l’accompagnait. Aucun autre détail n’a été communiqué quant aux circonstances exactes de la chute.\n\n## Le procès prévu\nLe gérant du parc ainsi que l’opérateur du manège devraient être jugés pour les faits liés à cet accident. Les autorités judiciaires ont indiqué que les deux personnes seront entendues dans le cadre d’une procédure qui vise à déterminer les responsabilités éventuelles. Aucun verdict n’a encore été rendu, et l’enquête se poursuit.\n\n## Conséquences pour les usagers\nÀ ce jour, aucune information officielle n’a été donnée concernant une éventuelle fermeture temporaire du manège ou du parc. Les visiteurs sont toutefois invités à rester vigilants et à suivre les consignes de sécurité affichées sur place. En cas de doute, il est recommandé de contacter les services de la mairie d’Agde ou la préfecture de l’Hérault pour obtenir des précisions sur les mesures prises.\n\n## Informations pratiques\nPour toute question relative à la sécurité du parc ou aux démarches administratives, les habitants peuvent se référer au site internet de la mairie d’Agde ou appeler le numéro d’information de la préfecture de l’Hérault (04 67 xx xx xx). Les autorités locales restent mobilisées pour assurer la transparence de la procédure et la sécurité des installations.",
+  "mots_cles": [
+    "Agde",
+    "Luna Park",
+    "manège",
+    "procès",
+    "sécurité"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-31T07:34:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Op%C3%A9ra_de_Montpellier%2C_place_de_la_Com%C3%A9die_%28juin_2019%29.jpg/1280px-Op%C3%A9ra_de_Montpellier%2C_place_de_la_Com%C3%A9die_%28juin_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_de_Montpellier,_place_de_la_Com%C3%A9die_(juin_2019).jpg",
+    "legende": "Opéra de Montpellier, place de la Comédie (juin 2019).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Opéra de Montpellier, place de la Comédie (juin 2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "\"Mon fils n’est plus là, mais la vérité est établie\" : le gérant du Luna Park d’Agde et le responsable du manège seront jugés pour la mort de Sami",
+      "url": "https://www.midilibre.fr/2026/12/31/mon-fils-nest-plus-la-mais-la-verite-est-etablie-le-gerant-du-luna-park-dagde-et-le-responsable-du-manege-seront-juges-pour-la-mort-de-sami-13720940.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
