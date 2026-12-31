@@ -378,5 +378,23 @@
     "titres_sources": [
       "Une légende des fléchettes vend aux enchères son orteil amputé conservé dans de la vodka"
     ]
+  },
+  {
+    "titre": "Prix du vidéoprojecteur Philips NeoPix 244 réduit de 100 €",
+    "texte": "Electro Dépôt a baissé le prix du vidéoprojecteur Philips NeoPix 244, passant de 229 € à 129 €. L’appareil propose une résolution Full HD native, offrant une option économique pour les soirées cinéma à domicile.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T14:33:36+00:00",
+    "titres_sources": [
+      "Le petit vidéoprojecteur Full HD Philips NeoPix 244 voit son prix baisser de 100 €"
+    ]
+  },
+  {
+    "titre": "Concours MIT : IA pour la preuve la plus courte du théorème de Fermat",
+    "texte": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte du théorème de Fermat, avec l’IA. Les participants ont déjà réduit la démonstration, mais la brièveté n’assure pas plus de clarté, soulevant le débat sur le contrôle des preuves.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T14:33:36+00:00",
+    "titres_sources": [
+      "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat"
+    ]
   }
 ]
