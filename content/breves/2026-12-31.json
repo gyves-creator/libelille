@@ -542,5 +542,24 @@
     "titres_sources": [
       "Liga : le prodige du Real Madrid Endrick va être opéré d’une fracture du pied"
     ]
+  },
+  {
+    "titre": "Calendrier 2027 : Coupes du monde de rugby, basket et autres grands rendez‑vous sportifs",
+    "texte": "Le programme 2027 prévoit des Coupes du monde en rugby, basket, football et tennis de table, ainsi que des championnats du monde de natation. Le handball ouvrira et clôturera l’année, tandis que le Tour de France restera l’épreuve phare du cyclisme.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T19:03:55+00:00",
+    "titres_sources": [
+      "Coupes du monde de rugby et de basket, Tour de France… Les événements sportifs à ne pas manquer en 2027",
+      "Coupes du monde de rugby et de basket, Mondiaux de natation, Tour de France… Les événements sportifs à ne pas manquer en 2027"
+    ]
+  },
+  {
+    "titre": "Poutine présente des excuses à la Finlande après le survol d’un missile",
+    "texte": "Le président russe aurait présenté des excuses à son homologue finlandais, Alexander Stubb, pour le missile qui a traversé l’espace aérien finlandais, niant la responsabilité russe d’un drone abattu en Pologne. Il aurait ajouté que cet incident visait à diviser les membres de l’Alliance atlantique.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T19:03:55+00:00",
+    "titres_sources": [
+      "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien"
+    ]
   }
 ]

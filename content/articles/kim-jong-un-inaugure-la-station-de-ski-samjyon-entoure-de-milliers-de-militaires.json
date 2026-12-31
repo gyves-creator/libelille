@@ -1,0 +1,32 @@
+{
+  "slug": "kim-jong-un-inaugure-la-station-de-ski-samjyon-entoure-de-milliers-de-militaires",
+  "titre": "Kim Jong-un inaugure la station de ski Samjyon entouré de milliers de militaires",
+  "chapeau": "Le dirigeant nord-coréen a été photographié au milieu d’une vaste formation de soldats lors de l’inauguration d’une nouvelle station de ski. L’événement, présenté comme un signe d’ouverture du pays au tourisme, intervient dans un contexte de sanctions internationales liées aux programmes balistiques et nucléaires.",
+  "corps": "## Une inauguration au décor militaire\nLe chef d’État a fait figure d’apparition publique lors de la cérémonie d’ouverture de la station de ski de Samjyon, construite récemment dans les montagnes du nord du pays. Sur le cliché diffusé, il se tient au centre d’une foule de militaires, comptée en plusieurs milliers, soulignant la présence constante de l’armée dans les manifestations officielles. La date de l’événement, le 24 décembre, a été choisie pour coïncider avec les fêtes de fin d’année, période traditionnellement propice à la promotion du tourisme.\n\n## Le tourisme comme nouvelle priorité\nL’autorité nord-coréenne a indiqué que le développement de stations de ski faisait partie d’une stratégie visant à diversifier l’économie et à attirer des visiteurs étrangers, notamment en provenance de Chine, principal partenaire commercial. Le projet de Samjyon s’inscrit dans une série d’initiatives récentes visant à créer des infrastructures de loisirs capables de générer des recettes touristiques, un secteur historiquement limité en raison de l’isolement du pays.\n\n## Un contexte de sanctions persistantes\nMalgré ces ambitions touristiques, le régime reste soumis à des sanctions imposées par la communauté internationale en raison de ses programmes balistiques et nucléaires. Ces restrictions affectent les flux financiers et les échanges commerciaux, limitant les possibilités de développement du secteur touristique. L’ouverture de Samjyon apparaît donc comme une tentative de contourner, partiellement, les contraintes économiques imposées par la communauté internationale.\n\n## Perspectives et incertitudes\nL’impact réel de la station de ski sur le nombre de visiteurs étrangers demeure à évaluer. Si l’objectif affiché est d’attirer une clientèle chinoise, les restrictions de voyage et les sanctions pourraient freiner la fréquentation attendue. Le rôle visible de l’armée lors de l’inauguration souligne, quant à lui, la persistance du contrôle étatique sur les projets de développement, rappelant que toute initiative économique s’inscrit dans le cadre d’une politique de sécurité et de légitimité du régime.",
+  "mots_cles": [
+    "Kim Jong-un",
+    "station de ski Samjyon",
+    "tourisme nord-coréen",
+    "sanctions internationales"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2026-12-31T19:03:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped%29.jpg/1280px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Владимир Смирнов / ТАСС",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
+    "legende": "Kim Jong Un, General Secretary of the Workers' Party of Korea",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kim Jong-un and Vladimir Putin (2023-09-13) 12 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Kim Jong-un pose entouré de milliers de soldats",
+      "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html#xtor=RSS-3-%5Bsports%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
