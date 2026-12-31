@@ -1,0 +1,32 @@
+{
+  "slug": "emmanuel-macron-prepare-dernier-message-avant-la-presidentielle-2027",
+  "titre": "Emmanuel Macron prépare dernier message avant la présidentielle 2027",
+  "chapeau": "Le président sortant s’apprête à prononcer, ce jeudi 31 décembre, un dernier message à la nation. Dans ce discours, il n’exclut pas la possibilité de se présenter à nouveau, ouvrant ainsi le débat sur une éventuelle candidature à un troisième mandat.",
+  "corps": "## Un discours prévu pour la veille du Nouvel An\nLe chef de l’État doit s’adresser à la nation ce jeudi 31 décembre, dans le cadre d’un message que l’on qualifie de dernier avant la clôture de son mandat actuel. Cette tradition de prise de parole à la fin de l’année permet de faire le bilan d’une présidence et d’annoncer les grandes orientations à venir. Le contenu exact du propos n’a pas encore été rendu public, mais la formulation même du terme « dernier message » indique que le président considère ce discours comme la clôture de son mandat en cours.\n\n## Possibilité d’une candidature à un troisième mandat\nAu cours de ce même message, le président ne ferme pas la porte à une éventuelle candidature à la prochaine élection présidentielle, prévue en 2027. Il indique qu’il n’exclut pas la perspective de se porter candidat à un troisième mandat, ce qui relance le débat sur la durée maximale d’exercice du pouvoir exécutif en France. La Constitution de la Ve République fixe à deux le nombre de mandats consécutifs autorisés pour le président de la République. Toute modification de cette règle nécessiterait une révision constitutionnelle, procédure qui implique le Parlement et, le cas échéant, un référendum. Aucun projet de révision n’a été officiellement présenté à ce jour.\n\n## Le contexte électoral à l’horizon 2027\nL’élection présidentielle de 2027 s’inscrit dans un cycle de cinq ans, conformément au calendrier électoral fixé par la loi. Les électeurs seront appelés à choisir parmi les candidats qui se présenteront à l’issue de la campagne officielle, dont les modalités d’inscription et de vote sont détaillées sur le site officiel du service public. Le fait que le président sortant évoque la possibilité d’une troisième candidature intervient dans un contexte où la question de la limitation du nombre de mandats suscite régulièrement des discussions parmi les juristes et les acteurs politiques.\n\n## Réactions attendues et suite du débat\nL’annonce d’une éventuelle candidature à un troisième mandat, même sous forme de simple non-exclusion, est susceptible de générer des réactions variées au sein des partis et de la société civile. Certains pourront y voir une continuité de la politique actuelle, d’autres y percevront une remise en cause du principe de rotation du pouvoir. Le débat qui s’en découlera sera alimenté par les positions des différents acteurs institutionnels, notamment le Parlement, qui aurait à jouer un rôle clé en cas de proposition de modification constitutionnelle. En attendant la diffusion du discours, les observateurs restent attentifs aux déclarations officielles qui préciseront le cadre et les intentions du président pour la suite de la campagne électorale.",
+  "mots_cles": [
+    "Emmanuel Macron",
+    "présidentielle 2027",
+    "troisième mandat",
+    "message de fin d'année"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2026-12-31T05:03:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Emmanuel_Macron_in_July_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Presidencia de la República Mexicana",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_in_July_2017.jpg",
+    "legende": "Emmanuel Macron in July 2017",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Emmanuel Macron in July 2017.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Les derniers vœux d’Emmanuel Macron, un président en quête d’avenir",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "bombardements-de-la-havane-une-escalade-americaine-qui-interpelle-l-onu",
+  "titre": "Bombardements de La Havane : une escalade américaine qui interpelle l’ONU",
+  "chapeau": "Les frappes américaines sur la capitale cubaine ont déclenché une vive confrontation diplomatique à l’ONU, où les grandes puissances se sont livrées à un échange de positions contradictoires. Le président Donald Trump a réaffirmé son intention de renforcer l’influence des États‑Unis en Amérique latine, tandis que les observateurs dénoncent une logique de force au détriment du droit international.",
+  "corps": "## Une attaque américaine qui bouleverse la région\nDes bombardements ont visé La Havane, marquant une escalade militaire sans précédent sur le sol cubain. Le chef de l’État‑unien, Donald Trump, a profité de l’opération pour rappeler son objectif d’affirmer la domination américaine dans la zone latino‑américaine. Cette posture, rappelant des décennies de politique d’influence, a été analysée dans un podcast où les journalistes Angeline Montoya et Nicolas Chapuis ont décortiqué les motivations du président.\n\n## Le débat à l’ONU entre puissance et droit\nAu lendemain des frappes, la question a été portée à l’Assemblée générale des Nations unies. La Russie et la Chine, alliées traditionnelles de Cuba, ont exprimé leur désapprobation, tandis que les États‑Unis ont défendu leur action comme légitime. Selon la chroniqueuse Sylvie Kauffmann, « C’était la force contre le droit et c’est la force qui l’a emporté ». Cette remarque souligne la perception d’un affrontement entre la puissance militaire et les principes juridiques qui régissent les relations internationales.\n\n## Réactions et perspectives\nLes divergences affichées à l’ONU traduisent une tension croissante entre les grandes puissances, chacune cherchant à affirmer son influence dans un ordre mondial jugé en mutation. Aucun chiffre officiel n’a été communiqué concernant les victimes ou les dommages matériels, et les autorités cubaines n’ont pas encore publié de déclaration détaillée. Le climat de duplicité évoqué par les observateurs reflète une dynamique où les discours officiels masquent souvent des intérêts géopolitiques sous-jacents.\n\n## Enjeux pour l’Amérique latine\nL’intervention américaine sur le territoire cubain rappelle les antécédents de la politique de la « doctrine Monroe » et les tentatives historiques de contrôler la région. Le renforcement de la présence américaine, tel que réaffirmé par le président, pourrait entraîner une reconfiguration des alliances régionales, notamment avec les pays qui partagent les positions de Moscou et Pékin. Le débat reste ouvert quant aux conséquences à long terme pour la stabilité et la souveraineté des États de la région.",
+  "mots_cles": [
+    "Cuba",
+    "États‑Unis",
+    "ONU",
+    "Donald Trump",
+    "force vs droit"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-31T05:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BurstCube_Deploys_from_International_Space_Station_%28SVS14608_-_Deployment_Late%29.jpg/1280px-BurstCube_Deploys_from_International_Space_Station_%28SVS14608_-_Deployment_Late%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "NASA's Scientific Visualization Studio - Advocates in Manpower Management, Inc./Sophia Roberts, University of Maryland C",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:BurstCube_Deploys_from_International_Space_Station_(SVS14608_-_Deployment_Late).jpg",
+    "legende": "BurstCube (left) and SNOOPI (Signals of Opportunity P-band Investigation) begin to separate as they enter low-Earth orbit. They deployed from the International Space Station on April 18, 2024. Credit:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:BurstCube Deploys from International Space Station (SVS14608 - Deployment Late).jpg"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
