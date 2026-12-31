@@ -470,5 +470,23 @@
     "titres_sources": [
       "Disney+ est sous le feu des critiques, la plateforme bloque désormais ses abonnés en déplacement"
     ]
+  },
+  {
+    "titre": "Africains marquants de 2026 : personnalités et faits divers",
+    "texte": "Une sélection publiée recense Fatima Ezzahra El‑Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka ainsi que des soignants, militants, journalistes, lauréats du Nobel, sportifs et artistes qui ont marqué l'actualité africaine en 2026. Leur visibilité reflète succès, controverses ou engagements.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T17:03:31+00:00",
+    "titres_sources": [
+      "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…"
+    ]
+  },
+  {
+    "titre": "Cyberattaques paralysent sites gouvernementaux cette semaine",
+    "texte": "Des incidents récents ont entraîné la mise hors ligne de plusieurs plateformes publiques, dont Parcoursup, le site de l'Assemblée nationale et le portail Beauvau, à la suite de suspicions d'intrusion. Ces pannes soulignent la vulnérabilité des systèmes de défense informatiques de l'État.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T17:03:31+00:00",
+    "titres_sources": [
+      "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques"
+    ]
   }
 ]
