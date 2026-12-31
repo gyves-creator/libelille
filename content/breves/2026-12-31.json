@@ -287,5 +287,23 @@
     "titres_sources": [
       "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien"
     ]
+  },
+  {
+    "titre": "Le casque de Formule 1 : sécurité, style et objet de collection",
+    "texte": "Le casque, indispensable à la survie du pilote, possède également une forte valeur symbolique et commerciale. Son évolution reflète les exigences de sécurité et les tendances du merchandising au fil des décennies.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T12:33:35+00:00",
+    "titres_sources": [
+      "Sécurité, style et merchandising : un casque de Formule 1 aux multiples vertus"
+    ]
+  },
+  {
+    "titre": "Withings prévoit de rétablir son application sur GrapheneOS",
+    "texte": "Après le blocage de son application Android le 21 décembre, Withings annoncera une mise à jour prévue le 4 janvier pour rétablir l’accès sur GrapheneOS et autres systèmes alternatifs. Les utilisateurs pourront ainsi de nouveau l’utiliser.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T12:33:35+00:00",
+    "titres_sources": [
+      "« Ça n'a jamais été notre objectif » : Withings va débloquer son application sur GrapheneOS"
+    ]
   }
 ]
