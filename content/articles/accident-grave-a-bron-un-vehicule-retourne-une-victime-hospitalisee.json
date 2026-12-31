@@ -1,0 +1,38 @@
+{
+  "slug": "accident-grave-a-bron-un-vehicule-retourne-une-victime-hospitalisee",
+  "titre": "Accident grave à Bron : un véhicule retourné, une victime hospitalisée",
+  "chapeau": "Un accident survenu à Bron a vu un véhicule se renverser sur son toit, entraînant une blessure grave. Les secours ont rapidement pris en charge la victime, qui a été transportée vers un hôpital de la métropole lyonnaise.",
+  "corps": "## Déroulement de l’accident\nDans la commune de Bron, située au sud‑est de la métropole de Lyon, un véhicule a perdu le contrôle et s’est retrouvé sur son toit. Les circonstances exactes de la perte de stabilité n’ont pas encore été précisées par les autorités. L’incident a immédiatement mobilisé les services d’urgence présents sur le secteur.\n\n## Intervention des secours\nLes équipes de secours, alertées dès les premières minutes, sont intervenues sur les lieux pour sécuriser la zone et porter assistance à la personne blessée. La victime, dont l’état a été qualifié de grave, a été prise en charge sur place puis transportée par ambulance vers un établissement hospitalier de la région lyonnaise, où elle bénéficie d’une prise en charge médicale adaptée.\n\n## Conséquences et mesures prises\nAucun détail supplémentaire n’a été communiqué concernant d’éventuelles perturbations de la circulation ou des déviations temporaires. Les services de la police et de la gendarmerie sont susceptibles de poursuivre les investigations afin de déterminer les causes exactes de l’accident. Les habitants de Bron sont invités à rester attentifs aux informations diffusées par la mairie ou les services de la préfecture, notamment en cas de modification du trafic routier.\n\nEn attendant les conclusions de l’enquête, il est recommandé aux riverains de respecter les consignes de sécurité, de suivre les panneaux de signalisation éventuels et de signaler tout incident similaire aux numéros d’urgence habituels (le 15 pour les secours médicaux, le 17 pour la police). Le site internet de la mairie de Bron et le service d’information de la métropole de Lyon restent les sources officielles pour les mises à jour.\n\n## Informations pratiques\nEn cas d’urgence médicale, composer le 15. Pour signaler un problème de circulation ou obtenir des renseignements sur d’éventuelles déviations, le 17 reste le numéro à contacter. Les sites officiels de la ville de Bron et de la métropole de Lyon offrent également des informations actualisées sur les conditions de circulation et les mesures de sécurité en vigueur.",
+  "mots_cles": [
+    "accident",
+    "Bron",
+    "véhicule",
+    "blessure grave",
+    "secours"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2026-12-31T07:03:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bron_batiment.jpg/1280px-Bron_batiment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Romainberth",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bron_batiment.jpg",
+    "legende": "A Bron, Bâtiments de l'Avenue Franklin Roosevelt.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bron batiment.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Métropole de Lyon. Le véhicule était sur le toit : un blessé grave après un accident à Bron",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHQyeGZ0emhiUHo2SG5MV3d3ZGlqZ2VfNi1hcXR1eWtqU2hhTVVBbzBsQnFaZjdqNXFncWk5THplVTZNQ2lab3U4UjFFTjdSUWRtVnhnaExEc29wX2tPT0VZdmlva2FHV1doZzRlcjVyd2NTbEtpeDlmZzhtNDBwa1paUVE4clR0Nm90b1JOWlhsYng1U0FRVlFDUzJDcXBkT3lfRFc3NEpUblRTRHhIMUswdnNGT3FIaGhROG5hUjJwRE9peXc?oc=5"
+    },
+    {
+      "media": "Le Progrès : info et actu nationale et régionale - Rhône, Loire, Ain, Haute-Loire et Jura | Le Progrès",
+      "titre": "Métropole de Lyon. Le véhicule était sur le toit : un blessé grave après un accident à Bron",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/31/le-vehicule-etait-sur-le-toit-un-blesse-grave-apres-un-accident-a-bron"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

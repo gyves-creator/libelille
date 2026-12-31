@@ -70,5 +70,23 @@
     "titres_sources": [
       "\"Il faut qu'on retrouve une dynamique.\" : une tombola géante à Marseille a offert 65 000 euros de cadeaux pour relancer la fréquentation des magasins"
     ]
+  },
+  {
+    "titre": "Moins de 5 % des entreprises françaises assurées contre les cyberattaques",
+    "texte": "Selon une assurance spécialisée, moins de cinq pour cent des entreprises françaises sont assurées contre les cyberattaques. Thomas Renaud, directeur de Stoïk, estime que le niveau d’équipement reste en retard face à leurs homologues européens.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T07:05:14+00:00",
+    "titres_sources": [
+      "\"Moins de 5% des entreprises françaises sont couvertes\" par une assurance sur les cyberattaques, affirme une société spécialiste du secteur"
+    ]
+  },
+  {
+    "titre": "Plus de trois millions de signatures pour interdire les feux d'artifice privés",
+    "texte": "Une pétition lancée par un syndicat de police aurait recueilli plus de trois millions de signatures pour interdire les feux d’artifice privés lors du Nouvel An. Le mouvement, qui juge ces engins dangereux, réclame leur interdiction totale.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T07:05:14+00:00",
+    "titres_sources": [
+      "En Allemagne, une pétition pour interdire les feux d'artifice privés pendant le Nouvel An récolte plus de trois millions de signatures"
+    ]
   }
 ]

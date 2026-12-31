@@ -1,0 +1,38 @@
+{
+  "slug": "fermetures-de-services-municipaux-a-montpellier-le-1er-janvier-2027",
+  "titre": "Fermetures de services municipaux à Montpellier le 1er janvier 2027",
+  "chapeau": "La Ville et la Métropole de Montpellier ont indiqué que plusieurs équipements publics seront fermés le 1er janvier 2027, jour du Nouvel An. Les usagers sont invités à consulter les canaux officiels pour connaître la liste précise et les éventuelles alternatives.",
+  "corps": "## Annonces officielles\nDes services de la Ville et de la Métropole de Montpellier seront indisponibles le 1er janvier 2027, jour férié dédié aux célébrations du Nouvel An. L’information provient d’une communication officielle diffusée en fin de journée le 31 décembre 2026. Aucun détail quant aux établissements concernés n’a été communiqué dans le communiqué initial, la collectivité précisant que les informations complètes seront publiées sur son site internet et ses réseaux.\n\n## Types d’équipements habituellement concernés\nIl est d’usage que les administrations publiques, les bibliothèques municipales, les centres culturels ainsi que certains équipements sportifs ferment leurs portes lors des jours fériés nationaux. Les services de voirie, de collecte des déchets et les points d’accueil du public sont généralement suspendus ou fonctionnent en effectif réduit. Les transports en commun, notamment les lignes de bus et de tramway, continuent de circuler, mais des horaires allégés sont souvent appliqués. Ces pratiques, bien établies dans le cadre des jours de fête, permettent aux agents de bénéficier du repos tout en maintenant les services essentiels.\n\n## Conséquences pour les habitants\nL’interruption des services administratifs implique que les démarches nécessitant une présence physique, comme le retrait de documents officiels ou l’inscription à des activités, devront être reportées. Les usagers des bibliothèques et des centres de loisirs devront prévoir une visite différée. Les habitants souhaitant se déplacer en transports publics devront vérifier les horaires spécifiques du 1er janvier, afin d’éviter les désagréments liés à des passages moins fréquents.\n\n## Informations pratiques\nPour connaître la liste exacte des établissements fermés et les horaires modifiés, il est recommandé de consulter le site officiel de la Ville de Montpellier ou de la Métropole, ainsi que les panneaux d’information affichés dans les lieux publics. En cas de besoin urgent, le numéro d’accueil général de la mairie, disponible 24 h/24, reste joignable. Les résidents peuvent également suivre les mises à jour via les comptes officiels sur les réseaux sociaux, qui diffusent régulièrement les dernières précisions avant le jour J.",
+  "mots_cles": [
+    "Montpellier",
+    "fermeture",
+    "services municipaux",
+    "Nouvel An",
+    "déplacements"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2026-12-31T07:04:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/222_Montpellier_Place_de_la_Com%C3%A9die_L%27Op%C3%A9ra.JPG/1280px-222_Montpellier_Place_de_la_Com%C3%A9die_L%27Op%C3%A9ra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Henri MOREAU",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:222_Montpellier_Place_de_la_Com%C3%A9die_L%27Op%C3%A9ra.JPG",
+    "legende": "Montpellier: Place de ma Comédie, l'Opéra",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:222 Montpellier Place de la Comédie L'Opéra.JPG"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Quels équipements de la Ville et de la Métropole de Montpellier seront fermés le 1er janvier ?",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZVFwOWFNVWhHWVluUnM5X1ZyYWdHdU9SN3Zfc2YzVXNIRzFCRkJPQVdHdWpvZ29hVDlhcHotRWJRVi1pcmxkeEVBQTBDQlczVjVzcU5XdWJvM0VUOWNoMWYyWjREaVhSR3loYjlEczZTWk53QlpNdnp5d1NSRVVQd3pLUE0zU3lWUGE5SUFiM2RtMms5cGZNVGN6emVEZ05Kb2g2a2FhSUZqblJVMkdnaXlVNE14ZGI2MmN3cVNFc0xzbHNUQXZIQ0l1RFNyOWR5ek5lY0ZiUHRLTVRiWXZ4ekxVN0k?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Week-end du Jour de l'an à Montpellier : voici 7 idées pour enfin décoller du canapé du 1 au 3 janvier 2027, de l'enquête en ville au vol en hélicoptère",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3VXNUNPa2E0dHVZcWEyUksycDVnRi1HS3VCcjQ2WkJCWU5kV0hHUzVIdDl3ZHJQdFc2eDMyQkZvRnN0QVpiMWY5cThZSjlUSVhxNkUwMVdyWDFlR0Y2UldlQ2ZzN2dYNkxpbjZEOGMtQnBna0lwdjRBSHBBcXVZX1ZuQ3dnVEdoMW1IZkRIOWZtanNhcEdpYjlUaW5iaWlIclZNazFnbWktN3dlT09IaWV0eHlLb0Z2MEpOOWU5MEVKZzhPRTlFWHJld0JqZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

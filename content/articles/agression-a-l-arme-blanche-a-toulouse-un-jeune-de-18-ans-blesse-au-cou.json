@@ -1,0 +1,38 @@
+{
+  "slug": "agression-a-l-arme-blanche-a-toulouse-un-jeune-de-18-ans-blesse-au-cou",
+  "titre": "Agression à l'arme blanche à Toulouse : un jeune de 18 ans blessé au cou",
+  "chapeau": "Un homme de 18 ans a été poignardé au cou et à la joue mercredi soir à Toulouse. Il a été transporté d'urgence à l'hôpital où il suit les soins.",
+  "corps": "## Déroulement de l'incident\nMercredi soir, les services de secours ont été alertés d'une agression à l'arme blanche dans la ville de Toulouse. Selon les premiers constats, un jeune homme âgé de 18 ans a reçu des coups de couteau au niveau du cou et de la joue. Les secours sont intervenus rapidement, ont sécurisé les lieux et ont pris en charge la victime, qui a été évacuée vers un établissement hospitalier pour y recevoir les premiers soins.\n\n## Conséquences et suivi médical\nÀ son arrivée à l'hôpital, la victime a été prise en charge par le service d'urgence. Les blessures, localisées au cou et à la joue, ont nécessité des sutures et une observation médicale afin d’écarter tout risque de complications. Aucun autre blessé n’a été signalé dans le cadre de cet épisode. Les autorités locales ont ouvert une enquête afin de déterminer les circonstances exactes de l'agression et d'identifier les personnes impliquées. Aucun suspect n’a été nommé à ce jour, la présomption d’innocence restant applicable.\n\n## Réactions des autorités et conseils aux habitants\nLes services de police de Toulouse ont rappelé aux habitants l’importance de signaler tout comportement suspect ou toute altercation violente. En cas d’urgence, le numéro d’appel d’urgence 15 (SAMU) ou 17 (police) doit être utilisé. Les autorités recommandent également de rester vigilants, d’éviter les zones peu éclairées la nuit et de ne pas hésiter à contacter les forces de l’ordre si l’on est témoin d’un incident. Les habitants peuvent suivre l’évolution de l’enquête sur le site officiel de la préfecture de la Haute‑Garonne ou se rendre au commissariat le plus proche pour toute information supplémentaire.\n\n## Contexte général\nLes violences à l'arme blanche, bien que moins fréquentes que d’autres formes de délit, restent un sujet de préoccupation pour les services de sécurité publique. Les autorités locales poursuivent leurs actions de prévention, notamment par le renforcement de la présence policière dans les espaces publics et la sensibilisation de la population aux mesures de sécurité individuelle.",
+  "mots_cles": [
+    "agression",
+    "arme blanche",
+    "Toulouse",
+    "jeune adulte",
+    "urgence"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2026-12-31T07:03:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/H%C3%B4tel_du_Grand_Balcon_-_Toulouse.jpg/1280px-H%C3%B4tel_du_Grand_Balcon_-_Toulouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_du_Grand_Balcon_-_Toulouse.jpg",
+    "legende": "Hôtel du Grand Balcon seen from place du Capitole in Toulouse , Haute-Garonne , France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel du Grand Balcon - Toulouse.jpg"
+  },
+  "sources": [
+    {
+      "media": "ladepeche.fr",
+      "titre": "Des plaies au cou et à la joue : un jeune homme de 18 ans subit une agression à l'arme blanche ce mercredi soir à Toulouse",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT0VHTGxZaDVxbmJ5S3l1eTI1N21QdTFLWW15Zzg0cXJsLXFtMC1MaDBJUHBzRkp3a0g0ejB3OVg0S3ZqQ3ZycmFadjBrbUYtZzRrOE5PbU1ORTdTSzJhem9CQ3QyT2w4UFNsTld4bm9HZ3ZPUDRRc1dTNG5vRGRYeGt0WTB6RU9RRm56aFc4WTcyYkxrcDNRQXdnYVN3dWtkSFhNVm9VVHZDUzJpUDdzVlVScXh2SEp5dG5mdWtnRUN0bGt0ajdTTjZWOHJraFVzM2tNaTF1U0RlbVM2Y3Vrb0ZJckdWLVd3MnNMNkZpUFBPMXV2V3RFdjJCOG4?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Violente agression à l'arme blanche à Toulouse : touché à la joue et au cou, un jeune homme de 18 ans évacué à l'hôpital",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOR3hiZFFORWJNNjBCcE9OR2s4dkw3bTU5WXVUeDdoMnpMeHRhem81OUFuYklVN2FJT2hZbG5teXd4ekNoWnpJajhXSnpmUndvdnJ6WWxqbk9YeTZqSmMxYm4xcWRsTFlRY0Rvdi11M0FqVFFPaUdReF9sT2RHOTZzdkYxcm1ZOWVDZ2kzS1owMF9SRDFrX2JrY0xkWmVHVGRYU1AtamFCNXlYRHZadW9zTU56YUswbldha0JfRWpDU1A5ZVJodmRlcmxZazQxUFdtcE5sYnZSN2M1LVN6bUVIM0tZcXQtOFFFVmUyQi1vRXd5aHhmU1JVNE1Wc2dXSllDWlE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

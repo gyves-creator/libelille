@@ -1,0 +1,33 @@
+{
+  "slug": "sham-revisite-l-etranger-de-camus-a-la-ferme-de-montsouris-le-13-mars-2027",
+  "titre": "Sham revisite L’Étranger de Camus à la Ferme de Montsouris le 13 mars 2027",
+  "chapeau": "Une représentation artistique de l’œuvre de Albert Camus, intitulée « Sham remixe L’Étranger », se tiendra à la Ferme de Montsouris le 13 mars 2027. L’événement s’inscrit dans la programmation culturelle du site et s’adresse au public parisien.",
+  "corps": "## Un projet artistique original\nLe collectif ou l’artiste nommé Sham propose une réinterprétation de *L’Étranger*, roman majeur d’Albert Camus publié en 1942. Cette mise en scène, annoncée sous le titre « Sham remixe L’Étranger », vise à explorer le texte à travers une approche contemporaine, mêlant éventuellement musique, performance et narration. Aucun détail supplémentaire n’a été communiqué sur la forme exacte du spectacle, mais l’intitulé suggère une volonté de revisiter le récit existentialiste de Meursault sous un angle nouveau.\n\n## Le cadre de la Ferme de Montsouris\nSituée dans le 14ᵉ arrondissement de Paris, la Ferme de Montsouris est un espace culturel et associatif installé au cœur du parc du même nom. Depuis plusieurs années, elle accueille des concerts, des expositions et des projets interdisciplinaires, offrant aux habitants un lieu de rencontre artistique en plein air. L’organisation d’une performance liée à la littérature s’inscrit dans la tradition de la Ferme, qui privilégie les initiatives favorisant le dialogue entre les arts et le public.\n\n## Informations pratiques pour les habitants\nL’événement est prévu le 13 mars 2027 à la Ferme de Montsouris. Les modalités d’accès, les horaires précis ainsi que les conditions de participation (gratuité ou billetterie) n’ont pas encore été détaillées. Il est recommandé aux intéressés de consulter le site internet de la Ferme de Montsouris ou la page dédiée aux événements culturels de la ville de Paris pour obtenir les dernières informations. En cas de besoin, le service d’information culturelle de la mairie du 14ᵉ arrondissement peut être joint pour des précisions sur les éventuelles restrictions de circulation ou de stationnement le jour de la représentation.\n\n## Contexte culturel\n*L’Étranger* demeure une œuvre phare de la littérature française, étudiée dans les établissements scolaires et universitaires pour son exploration du thème de l’absurde et de l’indifférence du monde. La décision de le « remixer » témoigne d’une tendance actuelle à revisiter les classiques littéraires à travers des formats hybrides, afin de les rendre accessibles à un public plus large et de susciter de nouvelles lectures.\n\nLes habitants du quartier ainsi que les visiteurs de Paris sont donc invités à suivre les canaux officiels pour connaître les modalités d’accès à cette rencontre entre texte et performance, qui pourrait enrichir le paysage culturel local.",
+  "mots_cles": [
+    "Sham",
+    "L'Étranger",
+    "Ferme de Montsouris",
+    "culture parisienne",
+    "Camus"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2026-12-31T07:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ferme_de_Montsouris_2011-12-18.jpg/1280px-Ferme_de_Montsouris_2011-12-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Groume",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferme_de_Montsouris_2011-12-18.jpg",
+    "legende": "Derrière ce bâtiment muré, au 26 rue de la Tombe-Issoire, se cache la ferme de Montsouris, le dernier bâtiment de ferme important de Paris. Comme toutes les autres fermes, elle a bien sûr cessé de pro",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ferme de Montsouris 2011-12-18.jpg"
+  },
+  "sources": [
+    {
+      "media": "Unidivers",
+      "titre": "Sham remixe L’Étranger de Camus à la Ferme Montsouris Ferme Montsouris Paris – 13 mars 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGk1dVhLMVIxNXFqZVlyZ3dkUXpFWWdPQXNUakVJRlBwNWJXcmdPNGRsRTdfMU9ySXg2elB2aFo1YzE3cFRRMzl3N0hIQVlmdlNaVVlIeFE1RXJiX3hvOWswUUYteXN3RU5Ia0k0T3V2c2hLSFM0MHktUEVlRENOWm1PVXBGbXo1UmV5SFc0SWY4a0lBNVlmclNzX2ZoSVFMbFBITVM5N2wxbHZjNHk0UjluTkJlaVlFZldLbW4ya0EtZjdHWloxdEVBZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

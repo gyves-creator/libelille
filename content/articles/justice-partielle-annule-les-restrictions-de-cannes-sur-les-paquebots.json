@@ -1,0 +1,37 @@
+{
+  "slug": "justice-partielle-annule-les-restrictions-de-cannes-sur-les-paquebots",
+  "titre": "Justice partielle annule les restrictions de Cannes sur les paquebots",
+  "chapeau": "Le tribunal a partiellement infirmé les mesures prises par la municipalité de Cannes pour limiter l'arrivée des gros navires de croisière. Un arrêté municipal demeure toutefois en vigueur pour encadrer le débarquement des passagers.",
+  "corps": "## Décision de justice et mesures concernées\nLe jugement rendu par la juridiction compétente a annulé plusieurs des dispositions adoptées par la ville de Cannes dans le but de restreindre l'accueil des paquebots de grande capacité. La décision précise que la commune n’a fourni aucun élément probant justifiant la mise en place de ces restrictions. Malgré cette annulation partielle, la municipalité a maintenu un arrêté qui régit les modalités de débarquement des passagers, assurant ainsi un contrôle continu de l’accès au littoral.\n\n## Impact sur le trafic et le tourisme local\nL’annulation de certaines mesures pourrait entraîner une reprise du trafic des gros navires dans le port cannois, avec des répercussions directes sur la circulation routière et les services publics durant les périodes de forte affluence. L’arrêté restant en vigueur prévoit toutefois des dispositions visant à limiter les désagréments pour les riverains, notamment la gestion des flux de passagers et la coordination avec les forces de l’ordre. Les autorités municipales soulignent que ces mesures visent à concilier les exigences du tourisme de croisière avec la qualité de vie des habitants.\n\n## Cadre juridique et suite de l’enquête\nLa décision judiciaire s’inscrit dans le cadre d’une procédure engagée par la ville pour faire valider ses restrictions environnementales et sécuritaires. La justice a estimé que la charge de la preuve n’avait pas été apportée, ce qui a conduit à l’invalidation des mesures contestées. La municipalité a indiqué qu’elle poursuivra ses démarches afin de renforcer, dans le respect du droit, les dispositifs de régulation du port. Une enquête administrative pourrait être ouverte pour examiner d’autres aspects de la gestion du trafic maritime.\n\n## Informations pratiques pour les usagers\nLes usagers du port et les riverains souhaitant obtenir des précisions sur les nouvelles modalités de débarquement peuvent consulter le site officiel de la mairie de Cannes ou contacter le service d’information de la municipalité. Les informations relatives aux éventuelles déviations routières ou aux horaires d’arrivée des paquebots seront mises à jour en temps réel sur les canaux de communication de la ville.",
+  "mots_cles": [
+    "Cannes",
+    "croisières",
+    "justice",
+    "arrêté municipal"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2026-12-31T07:03:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cannes_%28France%29_-_50554383167.jpg/1280px-Cannes_%28France%29_-_50554383167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "sky_hlv",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cannes_(France)_-_50554383167.jpg",
+    "legende": "Aerial view",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cannes (France) - 50554383167.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« La commune ne produit aucun élément probant » : la justice retoque plusieurs mesures destinées à limiter l’accueil des gros paquebots de croisière à Cannes",
+      "url": "https://www.nicematin.com/societe/vie-locale/la-commune-ne-produit-aucun-element-probant-la-justice-retoque-plusieurs-mesures-destinees-a-limiter-l-accueil-des-gros-paquebots-de-croisiere-a-cannes-10783530"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« La commune ne produit aucun élément probant » : la justice retoque plusieurs mesures destinées à limiter l’accueil des gros paquebots de croisière à Cannes",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOd0NxOXl1dUlkT3Y0aXpiekZtQmdwMUdkdWYwUHlGVU54bDhhbXctM25pV3FPU1BEWG9zaERrNjhTdmI1TUZDNDZEVTRjUzVRZEkxbHlDYS13emxzb3djQkxEaFVGNHNGbWJ1VFZ4cGh2S2Rka01BUnVtTkZpV0llSEpvbVc4ZnRnUlpMbXFlaEphdFlwSG42dm00Wmdxdk5VSGkzSEhzVVJBb2dYem85VGNTREdEMTNla2otUzVFMW5nTTFXWnoyZXNUYmlic254VTJUQTV3SGJWS1gxN0stSG9fM1NkV2ZqVEdUSjVyeEgzeDFsTHdwanFGVV93UzJ3c0xwSFBkNnlweEdjQU9pNW0xWUQwY1lLSGQ4Wjk3aU5IRlNoOWtiQjBpMWFKQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
