@@ -142,5 +142,24 @@
     "titres_sources": [
       "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit"
     ]
+  },
+  {
+    "titre": "Suspension du site des permis de conduire après cyberattaque",
+    "texte": "Le site de traitement des permis de conduire serait suspendu préventivement après une intrusion détectée dans le système France Titres, a indiqué le ministre de l'Intérieur. Il a précisé qu'aucune fuite de données n'aurait été constatée.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T09:03:47+00:00",
+    "titres_sources": [
+      "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+      "Le site de traitement des permis de conduire suspendu après une suspicion de cyberattaque"
+    ]
+  },
+  {
+    "titre": "Accident d'autocar en Turquie fait 23 morts, Erdogan promet enquête",
+    "texte": "Un autocar transportant 45 passagers et trois membres d'équipage aurait été impliqué dans un accident en Turquie, faisant 23 victimes, selon les autorités. Le président Erdogan aurait annoncé qu'une enquête serait ouverte.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T09:03:47+00:00",
+    "titres_sources": [
+      "Un accident d'autocar fait 23 morts en Turquie, Erdogan promet une enquête"
+    ]
   }
 ]
