@@ -251,5 +251,23 @@
     "titres_sources": [
       "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude"
     ]
+  },
+  {
+    "titre": "Cinq minutes sur un vélo inversé perturbent la conduite",
+    "texte": "Selon une étude, cinq minutes passées sur un vélo à direction inversée pourraient temporairement altérer la capacité des cyclistes à manier un véhicule ordinaire. Dix minutes sur un vélo standard suffiraient à rétablir leurs repères.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T12:03:42+00:00",
+    "titres_sources": [
+      "Le vélo, ça ne s’oublie pas. Sauf après cinq minutes sur cet appareil"
+    ]
+  },
+  {
+    "titre": "Parcoursup indisponible, vol de données d'administrateurs",
+    "texte": "Le site Parcoursup est hors ligne après une cyberattaque qui a également visé le site de l’Assemblée nationale. Les enquêteurs ont identifié le vol d’identifiants et de clés d’authentification d’une soixantaine d’administrateurs et contributeurs.",
+    "rubrique": "tech",
+    "publie_le": "2026-12-31T12:03:42+00:00",
+    "titres_sources": [
+      "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemble nationale revendique un vol de données"
+    ]
   }
 ]
