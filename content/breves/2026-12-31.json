@@ -524,5 +524,23 @@
     "titres_sources": [
       "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen"
     ]
+  },
+  {
+    "titre": "«Révolte du café» : une satire en ligne contre la décrépitude urbaine en Russie",
+    "texte": "Des internautes russes diffusent des vidéos où ils filment leur tasse de café pour dénoncer le mauvais état des villes, sous couvert de critiques de la boisson. Ce phénomène, qualifié de «Révolte du café», constitue une forme de satire politique indirecte.",
+    "rubrique": "international",
+    "publie_le": "2026-12-31T18:33:41+00:00",
+    "titres_sources": [
+      "«Révolte du café» : en Russie, cette nouvelle tendance des internautes qui feignent de filmer leur gobelet pour dénoncer le délabrement urbain"
+    ]
+  },
+  {
+    "titre": "Endrick, prodige du Real Madrid, opérée d’une fracture du pied",
+    "texte": "Le jeune attaquant de 20 ans du Real Madrid, Endrick, subit une opération pour une fracture du pied. Son absence, dont la durée n’est pas précisée, pourrait compromettre un éventuel départ lors du mercato hivernal.",
+    "rubrique": "sport",
+    "publie_le": "2026-12-31T18:33:41+00:00",
+    "titres_sources": [
+      "Liga : le prodige du Real Madrid Endrick va être opéré d’une fracture du pied"
+    ]
   }
 ]
