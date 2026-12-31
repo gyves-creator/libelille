@@ -52,5 +52,23 @@
     "titres_sources": [
       "Des IA de plus en plus incontrôlables, des robots humanoïdes par milliers, des percées médicales majeures… Les 15 prédictions de Microsoft pour 2027"
     ]
+  },
+  {
+    "titre": "Publication anticipée du budget 2027 au Journal officiel",
+    "texte": "Le budget 2027 a été publié au Journal officiel, première diffusion à cette période depuis deux ans. En 2024 et 2025, le Parlement a dû recourir à une loi spéciale et les lois de finances n’ont été promulguées qu’en février 2025 et 2026.",
+    "rubrique": "politique",
+    "publie_le": "2026-12-31T06:33:43+00:00",
+    "titres_sources": [
+      "Le budget 2027 publié au Journal officiel, une première à cette date depuis deux ans"
+    ]
+  },
+  {
+    "titre": "Tombola XXL à Marseille pour relancer le commerce de centre‑ville",
+    "texte": "Des commerçants de Marseille ont lancé une tombola géante, offrant 65 000 euros de cadeaux pour relancer la fréquentation du centre‑ville, fortement touché depuis les pillages du 17 octobre. Les ventes de Noël n’ayant pas suffi, l’opération cherche à ramener les clients dans les boutiques.",
+    "rubrique": "economie",
+    "publie_le": "2026-12-31T06:33:43+00:00",
+    "titres_sources": [
+      "\"Il faut qu'on retrouve une dynamique.\" : une tombola géante à Marseille a offert 65 000 euros de cadeaux pour relancer la fréquentation des magasins"
+    ]
   }
 ]
