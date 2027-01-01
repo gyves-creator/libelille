@@ -1,0 +1,37 @@
+{
+  "slug": "election-presidentielle-2027-enjeux-nationaux-et-europeens",
+  "titre": "Élection présidentielle 2027 : enjeux nationaux et européens",
+  "chapeau": "À l'approche du premier tour de l'élection présidentielle de 2027, le débat public s'articule autour d'une possible rupture avec les partis traditionnels. Le scrutin est présenté comme décisif tant pour la trajectoire intérieure de la France que pour son rôle au sein de l'Union européenne.",
+  "corps": "## Un scrutin au cœur des préoccupations nationales\n\nLe calendrier électoral de 2027 figure parmi les vingt‑sept événements majeurs répertoriés pour l'année, aux côtés de la Coupe du monde de rugby et d'une éclipse solaire. Cette visibilité reflète l'ampleur de l'enjeu perçu par les observateurs : le vote présidentiel est considéré comme le moment où les électeurs pourraient opérer un changement de cap politique profond. Les discussions publiques évoquent notamment le rejet croissant des formations politiques historiques et l'émergence de projets de rupture, sans toutefois préciser les programmes ou les porte‑parole de ces mouvements.\n\n## Implications européennes et internationales\n\nOutre les conséquences internes, l'élection présidentielle de 2027 est décrite comme déterminante pour la place de la France en Europe. Le choix du chef de l'État pourrait influer sur la politique étrangère française, notamment dans le cadre des décisions collectives de l'Union européenne. Les analystes soulignent que la France, en tant que puissance centrale de l'UE, voit son rôle sur la scène internationale conditionné par le résultat du scrutin, même si aucun scénario concret n'est présenté.\n\n## Le contexte institutionnel du vote\n\nLe mandat présidentiel en France, d'une durée de cinq ans, repose sur un système de deux tours. Le premier tour rassemble l'ensemble des candidats inscrits, tandis que le second ne voit s'affronter que les deux premiers du premier tour, selon les règles établies par le Code électoral. Les modalités d'inscription sur les listes, les conditions de vote et les délais restent celles en vigueur depuis les réformes récentes, et les citoyens sont invités à consulter le site officiel du service public pour les détails pratiques.\n\n## Un environnement d'événements multiples\n\nL'année 2027 se caractérise par une concentration d'événements d'ampleur, dont la Coupe du monde de rugby et une éclipse solaire, qui partagent le calendrier avec le scrutin présidentiel. Cette coïncidence souligne la densité d'actualités susceptibles d'influencer la mobilisation citoyenne et la visibilité médiatique du vote. Aucun lien direct entre ces manifestations sportives ou astronomiques et le processus électoral n'est indiqué, mais la juxtaposition renforce la perception d'une année marquante pour la société française.\n\nEn définitive, l'élection présidentielle de 2027 apparaît comme le pivot d'une année riche en faits saillants, où les débats sur la direction politique intérieure se mêlent aux questionnements sur la stature de la France sur la scène européenne et mondiale.",
+  "mots_cles": [
+    "élection présidentielle 2027",
+    "France",
+    "Union européenne",
+    "politique française"
+  ],
+  "rubrique": "presidentielle",
+  "publie_le": "2027-01-01T10:03:35+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/6_pr%C3%A9sidents_de_la_R%C3%A9publique_Fran%C3%A7aise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Kefaire",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:6_pr%C3%A9sidents_de_la_R%C3%A9publique_Fran%C3%A7aise.jpg",
+    "legende": "Photomontage de portraits de six présidents de la République française au mitan du vingtième siècle. Origines des photographies, en partant du haut à gauche : Albert Lebrun (1871 - 1950), homme politi",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:6 présidents de la République Française.jpg"
+  },
+  "sources": [
+    {
+      "media": "France : News et actualité en continu - France 24",
+      "titre": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
+      "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon"
+    },
+    {
+      "media": "franceinfo- Politique",
+      "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+      "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

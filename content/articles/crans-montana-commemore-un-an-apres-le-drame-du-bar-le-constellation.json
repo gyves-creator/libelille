@@ -1,0 +1,48 @@
+{
+  "slug": "crans-montana-commemore-un-an-apres-le-drame-du-bar-le-constellation",
+  "titre": "Crans-Montana commémore un an après le drame du bar Le Constellation",
+  "chapeau": "À l’aube du Nouvel An, la station de ski de Crans-Montana a conjugué recueillement et hommage, un an après l’incendie du bar Le Constellation. La nuit du 31 décembre a été marquée par la présence des familles, des blessés et des habitants, avant une cérémonie officielle prévue le lendemain.",
+  "corps": "## Un réveillon entre larmes et recueillement\n\nDans la soirée du 31 décembre, la station alpine de Crans-Montana a vu s’affronter deux émotions fortes. D’une part, la volonté de célébrer la nouvelle année, d’autre part, le besoin de rendre hommage aux 41 personnes décédées et aux 115 blessées lors de l’incendie du bar Le Constellation, survenu un an plus tôt. Familles endeuillées, proches des victimes et habitants se sont rassemblés devant le lieu du drame, transformé en mémorial provisoire, pour partager un moment de silence et de souvenir. Cette mobilisation nocturne a donné à la Saint‑Sylvestre une tonalité plus sobre, loin des festivités habituelles.\n\n## Mise en place du mémorial et cérémonie officielle\n\nLa façade du bar, lieu de l’accident, a été recouverte d’un dispositif commémoratif temporaire, rappelant la gravité du drame et offrant un espace de recueillement. Le soir même, les participants ont allumé des bougies et déposé des fleurs, créant une atmosphère de recueillement partagé. Le lendemain, vendredi, les autorités locales ont organisé une cérémonie officielle pour honorer les victimes. Cette cérémonie, prévue dans le cadre de la saison hivernale, a été annoncée comme un moment de rassemblement national autour du souvenir des victimes.\n\n## Contexte et portée du souvenir\n\nLe Constellation était un bar très fréquenté par les touristes et les habitants de la station, symbole de la vie nocturne de Crans-Montana. L’incendie, qui a fait 41 morts et 115 blessés, a profondément marqué la communauté locale et la clientèle internationale de la station. Un an après, la décision d’allier célébration du Nouvel An et hommage reflète la volonté collective de ne pas oublier le drame tout en poursuivant les activités saisonnières qui caractérisent la région. La double dimension de la soirée – recueillement et festivité – illustre la résilience d’une communauté qui cherche à concilier mémoire et renouveau.",
+  "mots_cles": [
+    "Crans-Montana",
+    "incendie Le Constellation",
+    "Saint-Sylvestre",
+    "hommage",
+    "victimes"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-01T10:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Crans-Montana_vu_du_ciel.jpg/1280px-Crans-Montana_vu_du_ciel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raph75014",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crans-Montana_vu_du_ciel.jpg",
+    "legende": "Cette photo a été prise en août 2023 depuis un drone, offrant une vue panoramique sur Crans-Montana. On y voit les golfs et les montagnes environnantes sous un ciel dégagé.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Crans-Montana vu du ciel.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "REPORTAGE. \"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+      "media": "Le Figaro - International : Actualité internationale en direct",
+      "titre": "«On est tous unis par le même drame» : un an après l’incendie du bar Le Constellation, proches et blessés se sont recueillis dans la nuit à Crans-Montana",
+      "url": "https://www.lefigaro.fr/international/on-est-tous-unis-par-le-meme-drame-un-an-apres-l-incendie-du-bar-le-constellation-proches-et-blesses-se-sont-recueillis-dans-la-nuit-a-crans-montana-20270101"
+    },
+    {
+      "media": "News, actualité politique & économique en Europe - France 24",
+      "titre": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
+      "url": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement"
+    },
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

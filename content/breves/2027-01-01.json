@@ -180,5 +180,23 @@
     "titres_sources": [
       "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+"
     ]
+  },
+  {
+    "titre": "Le marché automobile français en hausse de 6,55 % en 2026",
+    "texte": "Les immatriculations de voitures neuves en France ont progressé de 6,55 % l'an dernier, un rebond tiré par la demande pour les véhicules électriques. Cette dynamique profite principalement aux constructeurs étrangers, sur fond de flambée des prix des carburants.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T10:06:07+00:00",
+    "titres_sources": [
+      "«Ce rebond profite davantage aux constructeurs étrangers» : en 2026, les ventes de voitures neuves ont progressé de 6,55 % en France"
+    ]
+  },
+  {
+    "titre": "Paris crée une cellule de crise sur les cyberattaques",
+    "texte": "Sébastien Lecornu présidera lundi une cellule interministérielle dédiée à la sécurité informatique. Il a également demandé à l'ANSSI de réévaluer rapidement la fiabilité du vote électronique avant les échéances électorales.",
+    "rubrique": "presidentielle",
+    "publie_le": "2027-01-01T10:06:07+00:00",
+    "titres_sources": [
+      "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin"
+    ]
   }
 ]
