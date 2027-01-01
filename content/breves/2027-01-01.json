@@ -451,5 +451,24 @@
     "titres_sources": [
       "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »"
     ]
+  },
+  {
+    "titre": "XV de France 2027 : Six Nations, test Angleterre, Coupe du monde",
+    "texte": "Après avoir conservé le titre du Tournoi des Six Nations, les Bleus s’apprêtent à affronter l’Angleterre à Twickenham le 11 septembre, avant de se rendre en Australie pour la Coupe du monde 2027, où ils visent leur premier sacre mondial.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T16:33:50+00:00",
+    "titres_sources": [
+      "XV de France : quels sont les dates et les adversaires des Bleus d’Antoine Dupont pour l’année 2027 ?",
+      "XV de France : l'Angleterre pour les Bleus en préparation du Mondial 2027"
+    ]
+  },
+  {
+    "titre": "L'UE suspend les importations de GNL russe dès vendredi",
+    "texte": "À compter de vendredi, l’Union européenne a mis fin à tout approvisionnement en gaz naturel liquéfié en provenance de Russie, une mesure destinée à priver le Kremlin de revenus provenant de son conflit en Ukraine.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T16:33:50+00:00",
+    "titres_sources": [
+      "UE : entrée en vigueur de l'interdiction d'importer du GNL russe"
+    ]
   }
 ]
