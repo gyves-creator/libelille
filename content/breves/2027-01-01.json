@@ -361,5 +361,23 @@
     "titres_sources": [
       "Premier League : «Je ne sais pas ce qu’il se passe», l’énigme Robinio Vaz, ancien attaquant de l’OM porté disparu à Hull City"
     ]
+  },
+  {
+    "titre": "Lyon : un service spécialisé pour les fausses couches à la Croix‑Rousse",
+    "texte": "Depuis juillet 2026, l’hôpital de la Croix‑Rousse à Lyon accueille les patientes ayant subi une interruption spontanée de grossesse dans un service dédié, évitant ainsi le passage aux urgences. Un suivi psychologique est proposé en ville.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T14:03:30+00:00",
+    "titres_sources": [
+      "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse"
+    ]
+  },
+  {
+    "titre": "Prélèvement à la source des cotisations plateformes reporté à juillet",
+    "texte": "Le prélèvement à la source des cotisations sociales, prévu initialement pour le 1ᵉʳ janvier, est suspendu. Les plateformes telles qu’Uber, Malt, Etsy et Airbnb ont indiqué qu’elles ne l’appliqueront qu’à partir de juillet.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T14:03:30+00:00",
+    "titres_sources": [
+      "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier"
+    ]
   }
 ]
