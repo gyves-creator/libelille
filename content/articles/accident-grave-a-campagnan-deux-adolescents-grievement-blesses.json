@@ -1,0 +1,38 @@
+{
+  "slug": "accident-grave-a-campagnan-deux-adolescents-grievement-blesses",
+  "titre": "Accident grave à Campagnan : deux adolescents grièvement blessés",
+  "chapeau": "Dans la nuit du réveillon de la Saint‑Sylvestre, un véhicule s’est écrasé contre un platane à Campagnan, à l’ouest de Montpellier. Les deux occupants, âgés de 17 et 18 ans, ont été transportés en urgence absolue à l’hôpital.",
+  "corps": "## Déroulement de l’accident\nDans la soirée du 31 décembre, une voiture a quitté la chaussée et a percuté violemment un platane planté le long de la voie routière de Campagnan, commune située à l’ouest de Montpellier. L’impact a été suffisamment fort pour entraîner des blessures graves aux deux jeunes hommes qui occupaient le véhicule, âgés respectivement de 17 et 18 ans.\n\n## Intervention des secours\nLes services de secours ont été alertés immédiatement et ont déclenché une prise en charge en urgence absolue. Les victimes ont été stabilisées sur place avant d’être transportées vers l’établissement hospitalier le plus proche pour y recevoir des soins intensifs. La police a ouvert une enquête afin de déterminer les circonstances exactes de la sortie de route, notamment les éventuelles causes techniques ou humaines.\n\n## Conséquences pour la circulation locale\nL’accident a entraîné la mise en sécurité du tronçon concerné, entraînant une interruption temporaire de la circulation. Les autorités locales ont indiqué que des déviations pouvaient être mises en place, mais les détails précis n’ont pas été communiqués. Les riverains sont invités à suivre les indications des agents de la police municipale et à privilégier les itinéraires alternatifs jusqu’à la reprise du trafic.\n\n## Informations pratiques\nEn cas d’urgence, le numéro national 112 demeure le contact à composer. Pour toute information complémentaire sur les éventuelles restrictions de circulation ou les démarches administratives liées à l’incident, les habitants peuvent consulter le site officiel de la mairie de Campagnan ou contacter le service d’information de la préfecture de l’Hérault.",
+  "mots_cles": [
+    "accident",
+    "Campagnan",
+    "urgence",
+    "circulation",
+    "police"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2027-01-01T12:03:30+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Campagnan_%284%29.jpg/1280px-Campagnan_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Archives départementales de l'Hérault (France) DAASI",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campagnan_(4).jpg",
+    "legende": "Campagnan",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Campagnan (4).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Violente sortie de route dans l'Hérault : deux jeunes hommes de 18 et 17 ans en urgence absolue après un choc contre un platane",
+      "url": "https://www.midilibre.fr/2027/01/01/violente-sortie-de-route-dans-lherault-deux-jeunes-hommes-de-18-et-17-ans-en-urgence-absolue-apres-un-choc-contre-un-platane-13727145.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Violente sortie de route dans l'Hérault : deux jeunes hommes de 18 et 17 ans en urgence absolue après un choc contre un platane",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNR2ZvcUkxWENTMnlZYU1kaG5XbXAyTGtrMTloYUlTLWRqM3pYSkdMZ2FJOUJpS1VfTHZadEFWU2U3TjM3VHIyMTBQUFctTVVXbHo4YmFkNzJLSHRGYW1zYlFJOHBFQjEzWElVei02LThpNnZhM01hSHVTbUpsNnBhcWJKUTBJSzFxMnN4V3IweDBYR0FWQmxsX2JXNDItV3VnTkJBdFlOZWdNQWFId1JyS3NOYlJsU1pDU0dheTNvazU5RXhqU3BpYTM3NExsZ0V5dm50NzRxdHJacTNIaXpzaTZHS2k4UnFMMVA4dFcyRXV3cDJKNjhhbG55ZWIwZ00yZ1Mw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
