@@ -1,0 +1,33 @@
+{
+  "slug": "tempete-eric-le-premier-ministre-appelle-a-la-plus-grande-prudence",
+  "titre": "Tempête Eric : le Premier ministre appelle à la plus grande prudence",
+  "chapeau": "Le Premier ministre Sébastien Lecornu a lancé une alerte nationale face à la tempête Eric, rappelant que \"la plus grande prudence s’impose\". Il invite les Français à rester vigilants, notamment lors des retours du réveillon du Nouvel An.",
+  "corps": "## Alerte du gouvernement\nLe chef du gouvernement a indiqué que la dépression nommée Eric, qui doit toucher le territoire français dans les premières heures du 1er janvier, s’accompagnera de vents violents et de précipitations importantes. Dans ce contexte, il a exhorté les citoyens à faire preuve d’une vigilance accrue, surtout pendant les déplacements nocturnes liés aux fêtes de fin d’année. L’avertissement s’inscrit dans le dispositif habituel de prévention météorologique, déclenché dès que les prévisions annoncent des conditions susceptibles de perturber la vie quotidienne.\n\n## Impact potentiel de la tempête Eric\nLes services météorologiques prévoient que la tempête pourra engendrer des rafales dépassant les seuils habituels pour la saison, ainsi que des pluies intenses pouvant entraîner des inondations locales. Les épisodes de ce type, bien que récurrents en hiver, sont souvent à l’origine de perturbations des réseaux de transport ferroviaire et routier, ainsi que de coupures d’électricité temporaires. Les autorités locales sont invitées à préparer leurs moyens d’intervention afin de limiter les conséquences sur la population.\n\n## Recommandations aux citoyens\nFace à ces prévisions, le Premier ministre a rappelé les consignes de sécurité classiques : éviter les déplacements non indispensables, sécuriser les objets susceptibles d’être emportés par le vent, et suivre les consignes émises par les services de secours et les collectivités locales. Il a également souligné l’importance de rester informé via les canaux officiels, notamment les sites internet gouvernementaux et les bulletins d’information diffusés par les médias publics. En cas d’urgence, les numéros d’appel d’urgence restent à la disposition du public.\n\nCes mesures visent à réduire les risques liés aux intempéries et à assurer la sécurité de tous pendant la période de transition entre l’année 2026 et 2027. La coopération entre les autorités et les citoyens demeure essentielle pour faire face efficacement à la tempête Eric.",
+  "mots_cles": [
+    "tempête Eric",
+    "vigilance",
+    "Nouvel An",
+    "Sébastien Lecornu",
+    "France"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-01T06:03:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Globe_terrestre_en_relief_-_trad._par_J._Corona_Bustamante_-_btv1b550104083_%282_of_3%29.jpg/1280px-Globe_terrestre_en_relief_-_trad._par_J._Corona_Bustamante_-_btv1b550104083_%282_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Corona, J. Bustamante (18..-18..). Traducteur",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Globe_terrestre_en_relief_-_trad._par_J._Corona_Bustamante_-_btv1b550104083_(2_of_3).jpg",
+    "legende": "Sujet : Monde Échelle(s) : [Echelle non déterminable] Couverture : Monde Langue : français Éditeur : L. Hachette (Paris)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Globe terrestre en relief - trad. par J. Corona Bustamante - btv1b550104083 (2 of 3).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

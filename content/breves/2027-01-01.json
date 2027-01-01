@@ -34,5 +34,23 @@
     "titres_sources": [
       "Chez Airbus, il ne fait pas bon parler de réchauffement climatique"
     ]
+  },
+  {
+    "titre": "Varoufakis propose la saisie d'actions tech pour un dividende citoyen",
+    "texte": "L'économiste Yanis Varoufakis suggère, dans une tribune, de placer les actions des géants du numérique dans un fonds public afin de verser un dividende universel aux citoyens. Cette mesure viserait à aller au-delà de la simple taxation des fortunes technologiques.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T06:03:56+00:00",
+    "titres_sources": [
+      "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »"
+    ]
+  },
+  {
+    "titre": "FIFA : nouvelles règles de transfert de footballeurs en vigueur",
+    "texte": "Les nouvelles dispositions encadrant les transferts internationaux de footballeurs seront appliquées vendredi, issues d'un accord entre la FIFA et les syndicats de joueurs. Elles conservent la valeur marchande des joueurs tout en renforçant leurs droits.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T06:03:56+00:00",
+    "titres_sources": [
+      "La réforme du système des transferts des footballeurs, véritable révolution ou simple avancée « cosmétique » ?"
+    ]
   }
 ]
