@@ -1,0 +1,33 @@
+{
+  "slug": "fermeture-des-parcs-et-cimetieres-de-strasbourg-a-cause-de-la-tempete-eric",
+  "titre": "Fermeture des parcs et cimetières de Strasbourg à cause de la tempête Éric",
+  "chapeau": "Les autorités municipales ont décrété la fermeture immédiate des espaces verts et des sites funéraires de la ville en raison de la tempête Éric. Cette mesure vise à protéger les habitants et à éviter tout incident lié aux conditions météorologiques défavorables.",
+  "corps": "## Mesures de sécurité prises par la ville\nFace à la progression de la tempête Éric, la mairie de Strasbourg a décidé de suspendre l’accès aux parcs publics ainsi qu’aux cimetières. L’interdiction concerne l’ensemble du territoire communal et s’applique tant aux résidents qu’aux visiteurs. Les équipes de la police municipale sont chargées de veiller au respect de ces consignes et d’assurer la sécurité des lieux pendant la durée de l’événement.\n\n## Conséquences pour les habitants\nLa fermeture des espaces verts prive les habitants de leurs lieux de promenade habituels, tandis que l’accès aux cimetières est limité aux seules démarches indispensables, sous contrôle. Les services de transport urbain continuent de fonctionner, mais des perturbations ponctuelles peuvent survenir sur les lignes traversant les zones les plus exposées au vent et aux précipitations. Les riverains sont invités à suivre les informations diffusées par les canaux officiels de la ville pour connaître les éventuelles modifications d’itinéraires ou de services.\n\n## Conseils pratiques et contacts utiles\nIl est recommandé aux habitants de rester à l’abri, d’éviter les déplacements non essentiels et de sécuriser les objets susceptibles d’être emportés par le vent. Pour toute question relative aux fermetures ou aux dérogations, la mairie met à disposition un numéro d’information dédié ainsi que son site internet, où les mises à jour sont publiées en temps réel. En cas d’urgence, le numéro national de secours reste accessible.\n\n## Contexte météorologique\nLa tempête Éric s’inscrit dans une série d’événements climatiques intenses observés en Europe au cours de la saison. Les autorités locales, conformément aux protocoles de gestion des risques, prennent des mesures préventives afin de limiter les dommages matériels et les accidents. La fermeture des parcs et des cimetières constitue une réponse courante face à des vents violents et à des précipitations abondantes, permettant de réduire les risques de chutes d’arbres, de glissades et d’autres incidents liés aux conditions météorologiques extrêmes.",
+  "mots_cles": [
+    "tempête Éric",
+    "Strasbourg",
+    "fermeture parcs",
+    "cimetières",
+    "sécurité"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2027-01-01T07:04:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2007%2C_Petite_France_%C3%A0_Strasbourg_3.jpg/1280px-2007%2C_Petite_France_%C3%A0_Strasbourg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:2007,_Petite_France_%C3%A0_Strasbourg_3.jpg",
+    "legende": "2007, Petite France à Strasbourg",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2007, Petite France à Strasbourg 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "jds.fr",
+      "titre": "Tempête Éric : fermeture des parcs et cimetières de Strasbourg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSE81cDV0R0tFSGVpODZCZVM4OWVEcUVra2ZjSkZad25ibUxZb2l5VDZYU0c4ZTBKa0J5dFE1QzgxZlFPOEFyUjlpVlpzbWlIdWhpemhxNHhxeUVxOF8wZWdWdWVYOXZJM0hVbHpYZkdSdTN1UlBodWwzUEl1YVFBMjY5Z3VjM0lzVVFsdVN5SG1nMU92NXFPMzhaVFpqWFZWMlExcEpDb3k?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

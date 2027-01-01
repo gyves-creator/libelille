@@ -1,0 +1,37 @@
+{
+  "slug": "christophe-b-accuse-d-une-nouvelle-tentative-de-meurtre-a-toulouse-risque-une-li",
+  "titre": "Christophe B., accusé d’une nouvelle tentative de meurtre à Toulouse, risque une libération provisoire",
+  "chapeau": "Un homme, déjà condamné pour le meurtre d’une prostituée à la gare Matabiau en 2007, est de nouveau mis en examen pour une tentative de meurtre après sa sortie de prison en 2024. Son procès est prévu, mais il pourrait être placé en liberté sous contrôle judiciaire en attendant la décision judiciaire.",
+  "corps": "## Un nouveau fait d\\'armes à la gare Matabiau\nLes faits se sont déroulés à la gare Matabiau, principal nœud ferroviaire de Toulouse, où un individu identifié comme Christophe B. aurait tenté de commettre un meurtre. Ce même individu, surnommé le « tueur du train », avait déjà été condamné pour le meurtre d’une prostituée dans la même gare en 2007. Après sa libération en 2024, il aurait, selon les autorités, perpétré une nouvelle tentative d’assassinat. Les circonstances exactes de l’incident ne sont pas détaillées dans les informations disponibles.\n\n## Procédure judiciaire et éventuelle mise en liberté\nLe suspect a été placé en garde à vue et une enquête a été ouverte. Le tribunal a fixé une date de jugement, mais il est indiqué que le prévenu pourrait être libéré sous contrôle judiciaire en attendant le procès. Cette possibilité de libération provisoire dépendra de la décision du juge d’instruction, qui évaluera notamment le risque de récidive et les garanties de présence du prévenu aux audiences.\n\n## Conséquences pour les habitants et les usagers\nAucun impact direct sur la circulation ou les services de transport n’a été signalé à ce jour. Les autorités locales restent toutefois vigilantes et ont renforcé la présence policière aux abords de la gare afin d’assurer la sécurité des voyageurs. Les usagers sont invités à signaler tout comportement suspect aux forces de l’ordre.\n\n## Informations pratiques\nEn cas d’urgence ou de besoin d’assistance, les habitants peuvent contacter le numéro d’urgence national (112) ou le commissariat de Toulouse. Les informations relatives à la procédure judiciaire et aux éventuelles mesures de sécurité seront communiquées par le site officiel de la préfecture de la Haute‑Garonne.",
+  "mots_cles": [
+    "Toulouse",
+    "gare Matabiau",
+    "tentative de meurtre",
+    "procès"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2027-01-01T07:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Gare_de_Toulouse-Matabiau_-_Facade_et_le_Parvis_Canal.jpg/1280px-Gare_de_Toulouse-Matabiau_-_Facade_et_le_Parvis_Canal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Toulouse-Matabiau_-_Facade_et_le_Parvis_Canal.jpg",
+    "legende": "Facade of the Gare de Toulouse-Matabiau by Marius Toudoire – 1903. The Canal forecourt covers the Canal du Midi since February 2020.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gare de Toulouse-Matabiau - Facade et le Parvis Canal.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+      "titre": "\"Le tueur du train\", accusé d'une nouvelle tentative de meurtre à Toulouse, pourrait être libéré dans l'attente de son procès",
+      "url": "https://www.ladepeche.fr/2027/01/01/le-tueur-du-train-accuse-dune-nouvelle-tentative-de-meurtre-a-toulouse-pourrait-etre-libere-dans-lattente-de-son-proces-13723832.php"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "\"Le tueur du train\", accusé d'une nouvelle tentative de meurtre à Toulouse, pourrait être libéré dans l'attente de son procès",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVkdacTZMQ2M4ODY5aXpWZmppZk0tb29pa2J4VzAzRlVYT0pzNE5KaGNJUmhLZXRXd0lUZjU3dEdFQ3Z6aVR6elJ5NXotNUFuZWRKM0cyMnA5YWVOSEFaai1OdS1HVUFuS090NFlxbW9UYmZacmcwV0U3Tm1ocXc3b1Q3QkpBa2VmdVJXOHV0U0VmM040Q3BkTER5QTZHazVJZEUxeWhJcmszNEh2cHFsYVA0eTR4SEdrWU55S1BVYVZsTjI0aDJ3QnRkVHE1dTdBSWtoakhBUVJIQlF4emtUX3RLRkd5YzJCcDF1TjFEOU9YZDNfQWh4SzR0Y0k?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

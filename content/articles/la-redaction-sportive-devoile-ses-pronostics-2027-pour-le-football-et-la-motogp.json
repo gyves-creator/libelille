@@ -1,0 +1,38 @@
+{
+  "slug": "la-redaction-sportive-devoile-ses-pronostics-2027-pour-le-football-et-la-motogp",
+  "titre": "La rédaction sportive dévoile ses pronostics 2027 pour le football et la MotoGP",
+  "chapeau": "Le service des sports a publié ce lundi une série de dix questions anticipant les performances de clubs et athlètes français en 2027. Parmi les hypothèses, l’OGC Nice en Coupe d’Europe, l’AS Monaco en Ligue des champions et Fabio Quartararo champion d’un Grand Prix.",
+  "corps": "## Un aperçu des prévisions sportives pour 2027\nLe service des sports a présenté, sous forme de questionnaire, ses attentes pour l’année à venir dans les disciplines majeures. Les dix interrogations couvrent le football, le cyclisme, la Formule 1, le rugby et la MotoGP, reflétant l’étendue des intérêts du public niçois. Chaque question est accompagnée d’une réponse hypothétique, sans engagement officiel, laissant place à la spéculation.\n\n## Football : Nice et Monaco sous les projecteurs\nParmi les scénarios avancés, l’OGC Nice serait qualifié pour une compétition européenne, ce qui marquerait une première depuis plusieurs saisons. L’article suggère également que l’AS Monaco atteindrait la phase de groupes de la Ligue des champions, un objectif ambitieux pour le club monégasque. Aucun détail n’est fourni quant aux critères de qualification ni aux échéances précises, la rédaction se limitant à une projection générale.\n\n## MotoGP et autres disciplines\nDans le domaine de la MotoGP, le pilote niçois Fabio Quartararo est présenté comme potentiel vainqueur d’un Grand Prix au cours de l’année. Le texte ne précise pas le circuit ni le calendrier, rappelant que la prévision reste conditionnelle. Les autres questions portent sur les performances du cyclisme français, les résultats du rugby national et les perspectives en Formule 1, toutes formulées de façon hypothétique.\n\n## Réaction et portée locale\nCette initiative de la rédaction vise à engager les lecteurs autour de débats sportifs et à mettre en avant les acteurs locaux, notamment l’OGC Nice, dont les supporters attendent avec intérêt toute avancée vers les compétitions européennes. Aucun engagement officiel n’est pris par les clubs ou les instances sportives mentionnées ; les pronostics constituent une simple projection journalistique. Les habitants de Nice et des environs sont invités à suivre les évolutions au fil de la saison et à consulter le site officiel du club pour les informations officielles concernant les qualifications et les matchs.\n\nPour toute question relative aux prévisions ou aux actualités sportives, la rédaction des sports reste joignable via la plateforme de contact du quotidien.",
+  "mots_cles": [
+    "OGC Nice",
+    "pronostics 2027",
+    "MotoGP",
+    "football européen",
+    "sport local"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2027-01-01T07:04:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Promenade_des_Anglais_in_Nice.jpg/1280px-Promenade_des_Anglais_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Staeiou",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_in_Nice.jpg",
+    "legende": "The Mediterranean beach and the Promenade des Anglais in Nice, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Promenade des Anglais in Nice.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "L’OGC Nice en Coupe d’Europe, l’AS Monaco en Ligue des champions, Fabio Quartararo vainqueur d’un GP… : la rédaction des sports se mouille pour 2027",
+      "url": "https://www.nicematin.com/sports/l-ogc-nice-en-coupe-d-europe-l-as-monaco-en-ligue-des-champions-fabio-quartararo-vainqueur-d-un-gp-la-redaction-des-sports-se-mouille-pour-2027-10784340"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "L’OGC Nice en Coupe d’Europe, l’AS Monaco en Ligue des champions, Fabio Quartararo vainqueur d’un GP… : la rédaction des sports se mouille pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQaEZFMVpOc0k1c3I2OEZWSjRfSW90bTFZajRTQjl2MTRCY2JkWjNfOEJwdVo1MjNLd0xzX1Q2SGVDUmNHX2NHMVRIYW80Ry1NQm55bHQzU0VwRk9VOVFnNTJJdzZLaHFJX1BsblNUWmV3RGFQUVlSUzFxMDg2RFNybEJlSzlRaDFCQTR4Ym1GakRJMVd3QWxTTVZpeDlkRGVhOWVwbGgwbUlmaWJVbURkTWx4STludE14am1GQ1VYUVBiVDB0THR1LUpKVmpqSjV2UXdLR2JkT0RoMDMwMldmUkZYNFRFNDFSZkgyNC05bEt4bkRac0VQdkVmM0tYSG9PQ00wNl85ajZEbTA1M29TRFR1RQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

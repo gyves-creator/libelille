@@ -70,5 +70,24 @@
     "titres_sources": [
       "A Montataire, dans l’Oise, plus de vingt blessés dont six graves après l’explosion d’un feu de joie pour le réveillon du Nouvel An"
     ]
+  },
+  {
+    "titre": "Présidence 2027 : enjeux politiques et calendrier d'événements majeurs",
+    "texte": "À l’approche de l’élection présidentielle de 2027, la France serait tentée par un virage majeur, susceptible d’influencer sa place dans l’Union européenne. Un agenda de vingt‑sept événements, dont la Coupe du monde de rugby et une éclipse solaire, a été publié pour marquer l’année.",
+    "rubrique": "presidentielle",
+    "publie_le": "2027-01-01T07:04:32+00:00",
+    "titres_sources": [
+      "En 2027, une élection présidentielle qui crispe la France et l'Europe",
+      "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027"
+    ]
+  },
+  {
+    "titre": "L’UE confrontée à l’essor de l'euroscepticisme avant les votes",
+    "texte": "Face à la montée de l'euroscepticisme, l’Union européenne aurait de plus en plus de difficultés à prendre des décisions politiques. Des élections prévues cette année dans sept États membres, où les partis populistes figureraient en tête des sondages, compliqueraient davantage la gouvernance communautaire.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T07:04:32+00:00",
+    "titres_sources": [
+      "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme"
+    ]
   }
 ]
