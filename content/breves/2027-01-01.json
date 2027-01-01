@@ -235,5 +235,23 @@
     "titres_sources": [
       "ENQUÊTE. Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance"
     ]
+  },
+  {
+    "titre": "Tom Pidcock termine deuxième du 5 km de la Saint‑Sylvestre",
+    "texte": "Le Britannique Tom Pidcock s’est classé deuxième du 5 km de la Saint‑Sylvestre, disputé le jeudi 31 décembre. Il a parcouru la distance en moins de quinze minutes, devançant un spécialiste de la course à pied.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T11:33:52+00:00",
+    "titres_sources": [
+      "Cyclisme : Tom Pidcock boucle 2026 en courant un 5 km en moins de 15 minutes"
+    ]
+  },
+  {
+    "titre": "Mercato du 1er janvier : PSG, Real et Tottenham ciblent trois jeunes",
+    "texte": "Le Paris Saint‑Germain envisagerait de recruter Amad Diallo, tandis que le Real Madrid s’intéresserait à la pépite JJ Gabriel. Tottenham serait également à l’affût de Marcus Thuram, selon les informations du vendredi 1er janvier.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T11:33:52+00:00",
+    "titres_sources": [
+      "Mercato : le PSG prospecte en Angleterre, le Real s’offre une pépite, Thuram dragué hors d’Italie… Les infos à retenir vendredi"
+    ]
   }
 ]
