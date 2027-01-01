@@ -217,5 +217,23 @@
     "titres_sources": [
       "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027"
     ]
+  },
+  {
+    "titre": "Loi sur la protection de l’enfance : risques de placement systématique",
+    "texte": "Le Parlement a adopté en décembre 2026 le projet de loi visant à renforcer la protection de l’enfance. Selon le médiateur près la cour d’appel de Paris, Luc Mounnière, le texte pourrait, faute de moyens d’investigation suffisants, conduire à des placements de fait, parfois injustifiés.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T11:03:36+00:00",
+    "titres_sources": [
+      "Adoption de la loi sur la protection de l’enfance : « Le placement n’est pas automatique en droit, il risque de le devenir en pratique »"
+    ]
+  },
+  {
+    "titre": "Aviation : enquête sur les contradictions entre croissance et décarbonation",
+    "texte": "Une enquête de Radio France a examiné les extensions d’aéroports, la hausse du trafic et les cabines de luxe, alors que l’industrie affirme vouloir décarboner. Les résultats indiquent que ces orientations freinent les engagements climatiques, générant des inquiétudes au sein du secteur.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T11:03:36+00:00",
+    "titres_sources": [
+      "ENQUÊTE. Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance"
+    ]
   }
 ]
