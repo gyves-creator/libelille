@@ -1,0 +1,20 @@
+[
+  {
+    "titre": "États‑Unis prévoient hausse des droits sur les voitures canadiennes, offre de 10 % aux producteurs investissant localement",
+    "texte": "Le gouvernement américain aurait annoncé une hausse des droits de douane sur les voitures canadiennes, dénoncée par Ottawa comme injustifiée. Un décret prévoirait un taux de 10 % pour les constructeurs qui initieraient, avant fin 2027, une augmentation ou création de capacités de production aux États‑Unis.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T05:03:46+00:00",
+    "titres_sources": [
+      "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »"
+    ]
+  },
+  {
+    "titre": "Gouvernement français convoque réunion de crise face à une série de cyberattaques sur les services publics",
+    "texte": "Le gouvernement aurait indiqué que des cyberattaques en série ciblent les services publics, menaçant la sécurité des données personnelles. Une réunion de crise serait prévue lundi, et certains services numériques seraient interrompus le temps de corriger les failles et d’empêcher la propagation de l’attaque.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T05:03:46+00:00",
+    "titres_sources": [
+      "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi"
+    ]
+  }
+]

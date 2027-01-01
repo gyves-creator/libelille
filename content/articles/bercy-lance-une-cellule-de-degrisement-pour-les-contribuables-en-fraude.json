@@ -1,0 +1,33 @@
+{
+  "slug": "bercy-lance-une-cellule-de-degrisement-pour-les-contribuables-en-fraude",
+  "titre": "Bercy lance une cellule de dégrisement pour les contribuables en fraude",
+  "chapeau": "À compter du 1er janvier, le ministère de l’Économie a mis en place une « cellule de dégrisement » destinée aux contribuables en situation irrégulière souhaitant régulariser leurs actifs cachés, notamment en cryptomonnaies. Le dispositif, présenté comme exceptionnel, vise à récupérer un milliard d’euros d’ici douze mois.",
+  "corps": "## Un dispositif inédit\nLe ministère de l’Économie, souvent désigné sous le nom de Bercy, a créé une structure spécifique baptisée « cellule de dégrisement ». Cette unité a pour vocation d’accueillir les contribuables qui, reconnaissant une situation d’irrégularité, décident de déclarer les biens non déclarés, qu’il s’agisse d’actifs traditionnels ou de crypto‑actifs. L’ouverture de la cellule est prévue pour le 1er janvier et s’adresse à toute personne physique ou morale en défaut de déclaration fiscale.\n\n## Objectifs financiers\nL’État a indiqué que le dispositif constitue une mesure exceptionnelle destinée à inciter la régularisation volontaire. L’objectif affiché est de récupérer, sur une période d’un an, un montant estimé à un milliard d’euros. Cette ambition s’inscrit dans le cadre plus large des efforts de lutte contre la fraude fiscale, où chaque euro déclaré supplémentaire contribue à réduire le déficit budgétaire.\n\n## Contexte de la lutte contre l’évasion fiscale\nLa mise en place de cette cellule intervient dans un contexte où les autorités fiscales françaises intensifient leurs contrôles, notamment sur les actifs numériques. Les cryptomonnaies, en raison de leur anonymat partiel et de la complexité de leur traçabilité, sont régulièrement pointées du doigt comme vecteurs potentiels d’évasion. Des dispositifs antérieurs, tels que les accords de coopération internationale et les renforcements de la législation sur les déclarations de comptes à l’étranger, ont déjà permis d’accroître les recettes fiscales. La « cellule de dégrisement » vient ainsi compléter ces mesures en offrant une voie de régularisation volontaire, sans sanction pénale immédiate, aux contribuables qui souhaitent se conformer.\n\n## Mise en œuvre et perspectives\nLes modalités pratiques de la cellule seront précisées par le ministère dans les semaines à venir. Les contribuables intéressés devront fournir une déclaration détaillée de leurs actifs cachés, incluant les portefeuilles de cryptomonnaies, et seront soumis à un calcul de l’impôt dû, augmentés éventuellement de pénalités réduites. Le dispositif, bien que limité dans le temps, pourrait être prolongé ou adapté en fonction des résultats obtenus au cours de la première année. Les autorités restent attentives à l’évolution du phénomène de fraude fiscale, notamment à l’émergence de nouvelles formes de dissimulation d’actifs, afin d’ajuster leurs outils de contrôle et de recouvrement.",
+  "mots_cles": [
+    "fraude fiscale",
+    "cryptomonnaies",
+    "cellule de dégrisement",
+    "Bercy",
+    "régularisation"
+  ],
+  "rubrique": "politique",
+  "publie_le": "2027-01-01T05:03:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacques Paquier",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+    "legende": "Richard Ferrand - Assemblée nationale",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Richard Ferrand - Assemblée nationale (32605283857).jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

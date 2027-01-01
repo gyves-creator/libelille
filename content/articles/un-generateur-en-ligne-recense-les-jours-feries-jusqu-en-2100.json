@@ -1,0 +1,32 @@
+{
+  "slug": "un-generateur-en-ligne-recense-les-jours-feries-jusqu-en-2100",
+  "titre": "Un générateur en ligne recense les jours fériés jusqu’en 2100",
+  "chapeau": "Un nouvel outil numérique permet d’obtenir la liste exhaustive des jours non travaillés pour l’année 2027 et les années suivantes, jusqu’en 2100. Il vise à faciliter l’organisation des ponts et la planification des activités professionnelles et personnelles.",
+  "corps": "## Un accès complet à l’ensemble des jours fériés\nLe service mis à disposition propose, grâce à un algorithme dédié, la consultation de tous les jours fériés reconnus en France pour l’année 2027, ainsi que pour chaque année ultérieure jusqu’au bout du XXIe siècle. L’outil indique explicitement quels sont les jours chômés, ce qui permet aux usagers de visualiser immédiatement les périodes où les entreprises, les administrations et les établissements scolaires sont fermés. Aucun chiffre précis n’est fourni dans les informations disponibles, mais la description indique que le générateur couvre l’ensemble du calendrier jusqu’en 2100.\n\n## Un dispositif utile pour la gestion des ponts\nDans la tradition française, les « ponts » – périodes où un jour férié tombe à proximité d’un week‑end – sont souvent exploités pour allonger les congés. Le générateur mentionné facilite la préparation de ces ruptures en donnant la possibilité de repérer rapidement les combinaisons de jours fériés et de week‑ends. Cette visibilité est particulièrement recherchée par les entreprises qui souhaitent anticiper les fermetures ou ajuster les plannings de production, ainsi que par les salariés désireux d’organiser leurs congés payés de façon optimale.\n\n## Contexte du système de jours fériés en France\nLe calendrier français comprend un ensemble de fêtes nationales et religieuses reconnues comme jours non travaillés, parmi lesquelles le 1er janvier (Nouvel An), le 1er mai (Fête du Travail) ou encore le 14 juillet (Fête nationale). En outre, des jours mobiles, tels que le lundi de Pâques ou le lundi de Pentecôte, varient chaque année en fonction du calendrier liturgique. Le dispositif numérique décrit s’inscrit dans la continuité des outils de planification déjà existants, en offrant une portée temporelle exceptionnelle qui dépasse largement la durée habituelle des services de référence.\n\n## Perspectives d’utilisation\nAu-delà de la simple consultation, le générateur peut servir de base à la création de calendriers personnalisés, d’applications mobiles ou de systèmes d’information interne. Les organisations publiques et privées peuvent ainsi automatiser la prise en compte des jours fériés dans leurs logiciels de gestion des ressources humaines ou de planification de projets. En l’absence de données supplémentaires, il reste à observer l’adoption concrète de cet outil par les différents acteurs économiques et sociaux.",
+  "mots_cles": [
+    "jours fériés",
+    "calendrier 2027",
+    "ponts",
+    "planification"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2027-01-01T05:03:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Paris_La_bourse_LL_postcard.jpg/1280px-Paris_La_bourse_LL_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_La_bourse_LL_postcard.jpg",
+    "legende": "Oude briefkaart van de beurs in Parijs",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris La bourse LL postcard.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
