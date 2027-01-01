@@ -1,0 +1,32 @@
+{
+  "slug": "un-deces-suspend-le-trafic-de-la-ligne-d-du-metro-lyonnais",
+  "titre": "Un décès suspend le trafic de la ligne D du métro lyonnais",
+  "chapeau": "Un accident mortel a entraîné l’interruption du service sur la ligne D du métro de Lyon. Les usagers sont invités à suivre les consignes de la société de transport et à consulter les alternatives proposées.",
+  "corps": "## Suspension du trafic sur la ligne D\nUn incident survenu dans le réseau souterrain lyonnais a conduit à la mort d’une personne et à la mise à l’arrêt du trafic sur la ligne D. Les services de la société de transport en commun (TCL) ont immédiatement suspendu les circulations entre plusieurs stations afin de sécuriser les lieux et d’assurer les opérations de secours. Aucun détail supplémentaire n’a été communiqué quant aux circonstances de l’accident ou à l’identité de la victime.\n\n## Conséquences pour les usagers\nL’interruption du service impacte les déplacements quotidiens de nombreux habitants du quartier desservi par la ligne D. En l’absence de trains, les voyageurs sont orientés vers les lignes de bus de substitution qui couvrent les tronçons concernés. Les informations relatives aux itinéraires alternatifs sont régulièrement mises à jour sur le site internet du TCL et sur les panneaux d’affichage des stations encore en service. Les usagers sont également encouragés à consulter les applications mobiles dédiées pour planifier leurs trajets.\n\n## Mesures prises par les autorités\nLes équipes d’intervention ont été dépêchées sur place pour gérer la situation et sécuriser le réseau. Une enquête a été ouverte afin de déterminer les causes de l’accident. Dans l’attente des conclusions, les autorités de transport prévoient de rétablir progressivement le trafic dès que les contrôles de sécurité le permettront. Les usagers sont priés de rester vigilants et de respecter les consignes du personnel présent dans les stations.\n\n## Informations pratiques\nPour toute question relative à la continuité du service ou aux itinéraires de remplacement, les voyageurs peuvent contacter le service d’information du TCL au numéro dédié ou consulter le site officiel du transport urbain de Lyon. Les mises à jour concernant la reprise du trafic sur la ligne D seront diffusées en temps réel via les canaux de communication habituels.",
+  "mots_cles": [
+    "métro Lyon",
+    "ligne D",
+    "accident",
+    "transport public"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2027-01-01T08:03:29+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Inauguration_de_la_ligne_B_du_m%C3%A9tro_de_Lyon_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fonds de la société des transports en commun lyonnais",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inauguration_de_la_ligne_B_du_m%C3%A9tro_de_Lyon_3.jpg",
+    "legende": "Inauguration de la ligne B du métro de Lyon après son prolongement jusqu'à la place Jean Macé le 9 septembre 1981 en présence de messieurs F. Collomb, Bataille et Soulier. Négatif, numérisé. Cote : 38",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Inauguration de la ligne B du métro de Lyon 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Metro Lyon : un mort, la ligne D interrompue à Lyon",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEZnQkdoTTFBUVgxMWZwZmJSZXdzSHQ2cER5SWVDcHYta09HWWxyVGl4aTdwRXFmWUFSelhuSXVWWkZSSHJ3cHhmQ1BwX0FNZ3VBTjNhX0Q1NkN1dzBzdmI2Q1B5VEpkWGtKQmNHZnczQ3BCOWxEQlZNSENoU3pBZA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

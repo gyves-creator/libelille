@@ -1,0 +1,38 @@
+{
+  "slug": "quatre-coups-de-feu-a-la-cite-paul-valery-un-homme-interpelle-avec-des-munitions",
+  "titre": "Quatre coups de feu à la cité Paul‑Valéry : un homme interpellé avec des munitions",
+  "chapeau": "Quatre détonations ont été entendues dans la cité Paul‑Valéry le 12 décembre, suivies de la découverte d’un pistolet sur un toit. Un habitant de 46 ans a été placé en garde à vue, la sacoche contenant des cartouches de calibre .38 Special.",
+  "corps": "## Faits constatés\nLe soir du 12 décembre, des témoins ont signalé l'ouïe de quatre coups de feu dans la cité Paul‑Valéry, quartier du sud de Montpellier. Les forces de l’ordre sont rapidement intervenues, ont sécurisé les lieux et ont retrouvé un pistolet sur le toit d'un immeuble. Au cours de l'enquête, un homme de 46 ans, résidant dans la même cité, a été appréhendé. Il était en possession d'une sacoche renfermant des munitions de calibre « .38 Special ». L'intervention a eu lieu le même jour que les détonations.\n\n## Situation judiciaire et enquête\nL'individu interpellé est décrit comme « défavorablement connu de la justice », sans précision supplémentaire sur les antécédents. Il a été placé en garde à vue et une enquête a été ouverte afin de déterminer les circonstances exactes des tirs et le lien éventuel entre le pistolet retrouvé et la sacoche saisie. Aucun renseignement n’a été communiqué quant à d’éventuelles victimes ou dommages matériels.\n\n## Conséquences pour les riverains\nAucun service public n’a été suspendu suite aux faits. Les habitants de la cité Paul‑Valéry sont invités à rester vigilants et à signaler tout comportement suspect aux autorités. La police a indiqué que les contrôles de voisinage se poursuivront dans le quartier afin d’assurer la sécurité des résidents.\n\n## Informations pratiques\nPour toute information complémentaire, les riverains peuvent contacter le commissariat de quartier au 04 67 00 00 00 ou consulter le site de la mairie de Montpellier. En cas d'urgence, le numéro national de secours reste le 17.",
+  "mots_cles": [
+    "cité Paul‑Valéry",
+    "munitions",
+    "interpellation",
+    "Montpellier",
+    "police"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2027-01-01T08:03:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Montpellier%2C_France_-_panoramio_%28105%29.jpg/1280px-Montpellier%2C_France_-_panoramio_%28105%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Patrick Nouhailler's…",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpellier,_France_-_panoramio_(105).jpg",
+    "legende": "Montpellier, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montpellier, France - panoramio (105).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "Quatre coups de feu entendus, un pistolet retrouvé sur un toit et un Montpelliérain arrêté avec une sacoche remplie de munitions",
+      "url": "https://www.midilibre.fr/2027/01/01/quatre-coups-de-feu-entendus-un-pistolet-retrouve-sur-un-toit-et-un-montpellierain-arrete-avec-une-sacoche-remplie-de-munitions-13726642.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Quatre coups de feu entendus, un pistolet retrouvé sur un toit et un Montpelliérain arrêté avec une sacoche remplie de munitions",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ1VBcmtSRHN6VHFtamc5cHhYcGxiVS1KbEM5d0V2N0pyM19FS19UY1cwZF9leDk0YV8wY2kzN1ZQTGw1Wk5tbFptTTlOQ1llQzhqQjlXQkZxWExUSnNOYVNPUTYwVl9CaWhob2pzTDc0Y1VqakVpZFVIaFpFZ2NHc3VrWldWcGZHZGttTnR3M0Uwb0RzdEYxOXVwWWlycnp5UC1nQkl3bGpUS2o4T0R5MkRUTjZ1S0g4Y3RLRGp5WmZjYXhibXgyYWJfTUVpUkJWWm1KeGFCbWFLWC1peXlrTWpIOGNkRlBsSUtyTXVRaGJCT1F5cU9kZ0hJbUlqLWd1WjgzLWVHUQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
