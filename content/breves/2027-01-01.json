@@ -198,5 +198,24 @@
     "titres_sources": [
       "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin"
     ]
+  },
+  {
+    "titre": "Wembanyama établit un record de points consécutifs avec les Spurs",
+    "texte": "Victor Wembanyama a inscrit 31 points, 13 rebonds et quatre contres, portant sa série à 19 matchs consécutifs avec au moins 25 points. Il a conduit les Spurs à une victoire 115-93 contre les Hornets jeudi, dernier match NBA de 2026.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T10:33:54+00:00",
+    "titres_sources": [
+      "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
+      "NBA : Wembanyama signe un record face aux Hornets"
+    ]
+  },
+  {
+    "titre": "Tableau de bord : IA produit les copies de maths 2026, humains corrigent 2027",
+    "texte": "Un tableau de bord recense les copies de maths IA en 2026, tandis que les correcteurs humains prévoient de nombreuses corrections en 2027. Un site répertorie les problèmes, souvent résolus avec l'IA, obligeant les mathématiciens à vérifier des preuves qu’ils ne maîtrisent pas toujours.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T10:33:54+00:00",
+    "titres_sources": [
+      "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027"
+    ]
   }
 ]
