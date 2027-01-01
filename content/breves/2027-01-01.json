@@ -271,5 +271,23 @@
     "titres_sources": [
       "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »"
     ]
+  },
+  {
+    "titre": "Interdiction à vie de la vente de cigarettes aux natifs de 2009 au Royaume-Uni",
+    "texte": "Le gouvernement britannique prévoit d’interdire à vie la vente de cigarettes aux personnes nées à partir de 2009. Même après leurs 18 ans, ils ne pourront plus acheter légalement du tabac, l’État visant la première génération sans fumer.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T12:33:28+00:00",
+    "titres_sources": [
+      "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur"
+    ]
+  },
+  {
+    "titre": "Les dix découvertes scientifiques majeures de 2026",
+    "texte": "Une sélection de dix avancées scientifiques de 2026 a été présentée, couvrant l’astronomie, l’archéologie, l’exploration lunaire et l’intelligence artificielle. Parmi les faits marquants figurent une étoile se déplaçant à 25 000 km/s, une main vieille de 67 800 ans et des algorithmes d’IA résolvant des problèmes mathématiques insolubles.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T12:33:28+00:00",
+    "titres_sources": [
+      "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026"
+    ]
   }
 ]
