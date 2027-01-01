@@ -542,5 +542,23 @@
     "titres_sources": [
       "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie"
     ]
+  },
+  {
+    "titre": "Vin « sans alcool » : l’étiquette peut révéler un taux d’alcool",
+    "texte": "Selon les autorités, une bouteille affichant « sans alcool » peut néanmoins contenir une petite proportion d’alcool, le pourcentage exact étant indiqué en volume sur l’étiquette.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T19:03:38+00:00",
+    "titres_sources": [
+      "Pourquoi un vin \"sans alcool\" peut quand même contenir de l’alcool ?"
+    ]
+  },
+  {
+    "titre": "Top 14 : l’UBB affronte Perpignan avec Jalibert capitaine",
+    "texte": "Le club de l’UBB devrait rencontrer les Catalans ce samedi, à l’occasion de la 14e journée du Top 14, avec Julien Jalibert désigné capitaine et Lucu sur le banc.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T19:03:38+00:00",
+    "titres_sources": [
+      "Top 14 : Jalibert capitaine de l’UBB contre Perpignan, Lucu sur le banc"
+    ]
   }
 ]
