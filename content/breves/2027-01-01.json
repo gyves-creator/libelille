@@ -433,5 +433,23 @@
     "titres_sources": [
       "Les jeux vidéo préférés des lecteurs du « Monde » en 2026"
     ]
+  },
+  {
+    "titre": "Lancement d’un quiz sur les faits marquants du sport 2026",
+    "texte": "Un quiz en ligne propose de tester ses connaissances sur les grands événements sportifs de 2026, du football à la lutte, en passant par le trail, le handball, le badminton et le rugby. Le dispositif vise à valoriser la diversité des pratiques sportives de l’année.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T16:03:46+00:00",
+    "titres_sources": [
+      "Quiz : avez-vous bien suivi l’année sportive 2026 ?"
+    ]
+  },
+  {
+    "titre": "Parents demandent des protections natives pour les mineurs en ligne",
+    "texte": "Un collectif de parents aurait publié une tribune dans Le Monde, réclamant que Meta, TikTok, Snapchat, YouTube et X appliquent des protections natives pour les mineurs. Ils demanderaient que l’Union européenne encadre ces mesures pour placer la sécurité des adolescents avant les profits.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T16:03:46+00:00",
+    "titres_sources": [
+      "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »"
+    ]
   }
 ]
