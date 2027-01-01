@@ -488,5 +488,23 @@
     "titres_sources": [
       "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\""
     ]
+  },
+  {
+    "titre": "Le suspect de l’assassinat de Menconi garde le silence",
+    "texte": "Le suspect, 57 ans, arrêté pour l’assassinat de Joseph Menconi, garde le silence en garde à vue. Connu de la justice mais sans antécédents de violences ou d’armes, les enquêteurs envisagent un différend commercial comme mobile.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T17:33:33+00:00",
+    "titres_sources": [
+      "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue"
+    ]
+  },
+  {
+    "titre": "Numerama dévoile ses 7 coups de cœur tech de 2026",
+    "texte": "Numerama a publié une sélection des sept meilleures innovations technologiques de 2026, allant du MacBook Neo aux agents d’intelligence artificielle. La liste s’accompagne d’un article dédié aux échecs marquants de l’année.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T17:33:33+00:00",
+    "titres_sources": [
+      "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026"
+    ]
   }
 ]
