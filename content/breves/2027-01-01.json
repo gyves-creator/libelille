@@ -162,5 +162,23 @@
     "titres_sources": [
       "Réduire le tabac en même temps que l’alcool, un duo gagnant"
     ]
+  },
+  {
+    "titre": "Économie française 2026 : croissance en berne et dette en hausse",
+    "texte": "Selon des infographies, l'économie française pourrait voir en 2026 une croissance ralentie, une inflation élevée et une dette accrue. Ces tensions seraient liées aux chocs extérieurs – détroit d’Ormuz, guerre en Ukraine, canicules – et à l'incertitude politique, affaiblissant l'activité.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T09:33:41+00:00",
+    "titres_sources": [
+      "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies"
+    ]
+  },
+  {
+    "titre": "Étudiants britanniques de retour dans Erasmus+ après six ans",
+    "texte": "Six ans après leur sortie, les étudiants britanniques pourraient réintégrer le programme Erasmus+, un retour attendu depuis le Brexit. Leur participation avait été freinée par l'absence de financements et les lourdes formalités administratives imposées après le retrait du Royaume‑Uni de l'UE.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T09:33:41+00:00",
+    "titres_sources": [
+      "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+"
+    ]
   }
 ]
