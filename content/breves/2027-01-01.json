@@ -470,5 +470,23 @@
     "titres_sources": [
       "UE : entrée en vigueur de l'interdiction d'importer du GNL russe"
     ]
+  },
+  {
+    "titre": "Cuba signale la fabrication de dizaines de drones à La Havane",
+    "texte": "Le capitaine Lazaro Hernandez Gomez, directeur de Granma, a indiqué que 20 à 30 drones aériens et 50 drones navaux étaient fabriqués dans des installations de La Havane récemment bombardées. Cette production, qualifiée de défensive, illustre la volonté cubaine de préserver ses capacités technologiques.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T17:03:34+00:00",
+    "titres_sources": [
+      "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane"
+    ]
+  },
+  {
+    "titre": "Paris interdit les rassemblements près des lycées et universités",
+    "texte": "La préfecture de police de Paris a décrété l’interdiction des rassemblements à proximité des lycées et des campus universitaires à compter de lundi. Cette mesure vise à prévenir les débordements et blocages qui pourraient perturber la rentrée scolaire.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T17:03:34+00:00",
+    "titres_sources": [
+      "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\""
+    ]
   }
 ]
