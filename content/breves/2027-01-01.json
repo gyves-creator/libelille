@@ -16,5 +16,23 @@
     "titres_sources": [
       "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi"
     ]
+  },
+  {
+    "titre": "Commission approuve le golf haut de gamme de Trump à Washington",
+    "texte": "Une commission publique aurait approuvé jeudi la transformation d’un parcours de golf municipal en un complexe haut de gamme porté par l’ancien président Donald Trump. Le projet, prévu à Washington, devra désormais suivre les procédures d’urbanisme habituelles.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T05:33:33+00:00",
+    "titres_sources": [
+      "Donald Trump obtient le feu vert d’une commission pour son projet de golf haut de gamme à Washington"
+    ]
+  },
+  {
+    "titre": "Airbus lance 'nos avions, nos vacances' et suscite des critiques",
+    "texte": "Airbus proposerait à ses salariés, pour l’été 2025, de partager leurs photos de vacances à bord d’un de ses avions, sous le slogan « nos avions, nos vacances ». L’intranet a toutefois recueilli de vives critiques, certains employés jugeant la démarche inadaptée aux préoccupations climatiques.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T05:33:33+00:00",
+    "titres_sources": [
+      "Chez Airbus, il ne fait pas bon parler de réchauffement climatique"
+    ]
   }
 ]
