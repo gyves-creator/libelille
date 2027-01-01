@@ -506,5 +506,23 @@
     "titres_sources": [
       "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026"
     ]
+  },
+  {
+    "titre": "Tempête Eric : rouge en Gironde et Landes, 400 000 foyers privés d’électricité",
+    "texte": "La tempête Eric a placé la Gironde et les Landes en vigilance rouge pluie‑inondation, et une soixantaine de départements sous alerte orange. À 15 h, Enedis a indiqué 400 000 foyers sans électricité, tandis que les autorités craignent des difficultés de déplacement pour les vacanciers en montagne.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T18:03:30+00:00",
+    "titres_sources": [
+      "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne"
+    ]
+  },
+  {
+    "titre": "Top 14 : Toulouse sans Dupont et Ramos se rend à Bayonne",
+    "texte": "Toulouse, privé de cadres comme Dupont et Ramos, aligne Gourgues et Cros en titularisation pour son déplacement à Bayonne. Les quadruples champions de France n’ont plus remporté de victoire au stade Jean‑Dauger depuis 2020, où ils joueront samedi.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T18:03:30+00:00",
+    "titres_sources": [
+      "Top 14 : Toulouse avec une équipe remaniée à Bayonne, Gourgues et Cros titulaires"
+    ]
   }
 ]
