@@ -596,5 +596,23 @@
     "titres_sources": [
       "TEMOIGNAGE. \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An"
     ]
+  },
+  {
+    "titre": "Interdiction de vente de tabac aux Britanniques nés après 2008",
+    "texte": "Une loi britannique, qui entrerait en vigueur le 1er janvier, empêcherait les personnes nées après 2008 d’acheter du tabac. Cette mesure, première en Europe, viserait à protéger toute une génération du tabagisme.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T20:33:46+00:00",
+    "titres_sources": [
+      "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac"
+    ]
+  },
+  {
+    "titre": "Le Royaume-Uni retire son personnel diplomatique d'Iran",
+    "texte": "Le ministère britannique des Affaires étrangères annoncerait, ce vendredi, le retrait de l’ensemble du personnel diplomatique du Royaume-Uni d’Iran. Cette décision, présentée comme une mesure de précaution, entraînerait la suspension des activités diplomatiques britanniques dans le pays.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T20:33:46+00:00",
+    "titres_sources": [
+      "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran"
+    ]
   }
 ]
