@@ -1,0 +1,37 @@
+{
+  "slug": "victor-wembanyama-bat-un-record-et-mene-les-spurs-face-aux-hornets",
+  "titre": "Victor Wembanyama bat un record et mène les Spurs face aux Hornets",
+  "chapeau": "Victor Wembanyama a inscrit 31 points, 13 rebonds et quatre contres lors du dernier match de la saison 2026, offrant aux San Antonio Spurs une victoire éclatante 115‑93 contre les Charlotte Hornets. Cette performance prolonge son record de 19 matchs consécutifs avec au moins 25 points, un nouveau jalon pour le club.",
+  "corps": "## Une performance record\nVictor Wembanyama, pivot français des San Antonio Spurs, a confirmé son statut de joueur clé en inscrivant 31 points contre les Charlotte Hornets. Au-delà du score, il a ajouté 13 rebonds et quatre contres, des statistiques qui témoignent d’une présence dominante sous les deux paniers. Cette performance s’inscrit dans une série de 19 matchs consécutifs où le joueur a dépassé la barre des 25 points, établissant ainsi un nouveau record pour les Spurs.\n\n## Une victoire décisive\nLe match, qui s’est déroulé le jeudi dernier et a clôturé la saison 2026, s’est soldé par un score de 115‑93 en faveur de San Antonio. La différence de 22 points reflète la supériorité des Spurs tout au long de la rencontre, notamment grâce à la contribution de Wembanyama. Les Hornets n’ont pas réussi à contenir l’efficacité offensive du pivot, qui a exploité chaque opportunité de tir et de jeu de pied.\n\n## Contexte et portée du record\nLe record de 19 matchs consécutifs avec au moins 25 points constitue une première pour le club de San Antonio. Il dépasse les performances antérieures des joueurs des Spurs et souligne la constance de Wembanyama au plus haut niveau de la NBA. Cette série de performances vient renforcer la réputation du joueur comme l’un des talents les plus prometteurs de la ligue, tout en offrant aux Spurs une base solide pour la prochaine saison.\n\n## Perspectives futures\nEn clôturant la saison sur une telle dynamique, les Spurs peuvent envisager la suite avec un moral renforcé et une identité de jeu clairement définie autour de leur pivot. La continuité de la forme de Wembanyama sera déterminante pour les ambitions du club, tant sur le plan de la compétition nationale qu’internationale. Les observateurs suivront de près la façon dont ce record influencera les stratégies de l’encadrement technique et les attentes des supporters pour les prochains matchs.",
+  "mots_cles": [
+    "Victor Wembanyama",
+    "Spurs",
+    "record",
+    "NBA"
+  ],
+  "rubrique": "sport",
+  "publie_le": "2027-01-01T15:03:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Victor_Wembanyama.jpg/1280px-Victor_Wembanyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thomas S",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama.jpg",
+    "legende": "Victor Wembanyama",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Victor Wembanyama.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Sports",
+      "titre": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
+      "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+      "media": "Le Figaro - Sports : Actualité sportive en direct",
+      "titre": "NBA : Wembanyama signe un record face aux Hornets",
+      "url": "https://www.lefigaro.fr/sports/basket/nba/nba-wembanyama-signe-un-record-face-aux-hornets-20270101"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

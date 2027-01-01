@@ -1,0 +1,33 @@
+{
+  "slug": "cyberattaque-du-site-municipal-de-bourges-le-site-indisponible-et-une-plainte-de",
+  "titre": "Cyberattaque du site municipal de Bourges : le site indisponible et une plainte déposée",
+  "chapeau": "Le site officiel de la ville de Bourges a été rendu inaccessible après une intrusion informatique survenue le 31 décembre. Les autorités municipales ont déposé une plainte, tandis que le groupe responsable se fait connaître sous le pseudonyme 0xRuby.",
+  "corps": "## Une interruption du service municipal\nDans la soirée du 31 décembre, le portail numérique de la municipalité de Bourges a cessé de fonctionner, rendant les informations publiques et les services en ligne inaccessibles. L’incident a été confirmé le lendemain, le site restant hors ligne au moment où les équipes techniques tentaient de rétablir l’accès.\n\n## Une revendication de responsabilité\nUn individu se faisant appeler 0xRuby a publiquement affirmé être à l’origine de cette intrusion, rappelant son implication dans des attaques antérieures ciblant notamment le site de l’Assemblée nationale et les plateformes dédiées aux élections législatives. Les services du parquet de Paris ont déjà identifié ce même acteur comme étant potentiellement lié à une série de piratages visant plusieurs sites gouvernementaux, bien que les investigations restent en cours.\n\n## La réponse de la municipalité\nFace à la gravité de l’incident, la ville de Bourges a officiellement déposé une plainte auprès des autorités compétentes. Cette démarche vise à déclencher des poursuites pénales et à obtenir l’assistance des services spécialisés en cybersécurité afin de restaurer le site et de renforcer les défenses contre de futures intrusions.\n\n## Un contexte de menaces numériques accrues\nLes attaques récentes contre des institutions publiques françaises s’inscrivent dans une tendance plus large de cybermenaces ciblant les infrastructures numériques de l’État. Les experts soulignent que la visibilité accrue des services en ligne, combinée à des vulnérabilités parfois insuffisamment corrigées, rend ces plateformes particulièrement attractives pour des acteurs cherchant à perturber le fonctionnement administratif ou à attirer l’attention médiatique. La situation de Bourges illustre ainsi les défis auxquels les collectivités locales doivent faire face pour sécuriser leurs systèmes d’information dans un environnement numérique en constante évolution.",
+  "mots_cles": [
+    "cyberattaque",
+    "Bourges",
+    "site municipal",
+    "0xRuby",
+    "plainté"
+  ],
+  "rubrique": "tech",
+  "publie_le": "2027-01-01T15:03:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bourges_-_Cath%C3%A9drale_Saint-%C3%89tienne_-_Ext%C3%A9rieur_-_05.jpg/1280px-Bourges_-_Cath%C3%A9drale_Saint-%C3%89tienne_-_Ext%C3%A9rieur_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benjamin Smith",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourges_-_Cath%C3%A9drale_Saint-%C3%89tienne_-_Ext%C3%A9rieur_-_05.jpg",
+    "legende": "Bourges (Cher, France) - Saint Stephen cathedral - View from Southeast",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bourges - Cathédrale Saint-Étienne - Extérieur - 05.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Tech / Web",
+      "titre": "Le site internet de la ville de Bourges victime d’une cyberattaque",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-la-ville-de-bourges-victime-d-une-cyberattaque_8352539.html#xtor=RSS-3-%5Binternet%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -397,5 +397,23 @@
     "titres_sources": [
       "« Grand-père Gel », le père Noël russe, fait pour la première fois une tournée en Afrique"
     ]
+  },
+  {
+    "titre": "Kisvarda, ville hongroise aux infrastructures inutilisées",
+    "texte": "Il semblerait que Kisvarda, ville hongroise symbole de la corruption sous Orban, possède une maison de retraite sans résidents, des écuries vides et une académie de tennis abandonnée. Ces structures, financées par des fonds publics et européens, seraient inutilisées, indiquant un détournement de l’argent public.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T15:03:41+00:00",
+    "titres_sources": [
+      "Kisvarda, en Hongrie, la ville devenue emblème de la corruption jusqu’à l’absurde des années Viktor Orban"
+    ]
+  },
+  {
+    "titre": "Déclassement français au cœur du débat de la campagne 2027",
+    "texte": "Il semblerait que la crainte du déclassement, évaluée à 8/10 dans un sondage, soit devenue un thème central du débat public et de la campagne présidentielle de 2027 en France. Certains observateurs invitent toutefois à vérifier la réalité de cette supposée impuissance de l’action publique.",
+    "rubrique": "presidentielle",
+    "publie_le": "2027-01-01T15:03:41+00:00",
+    "titres_sources": [
+      "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus"
+    ]
   }
 ]
