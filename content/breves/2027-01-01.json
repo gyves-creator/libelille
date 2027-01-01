@@ -343,5 +343,23 @@
     "titres_sources": [
       "L'entrée d'Israël au conseil d'administration de l'Unicef est \"extrêmement choquante\" et \"indécente\", alerte Médecins sans frontières"
     ]
+  },
+  {
+    "titre": "Bourges : la municipalité porterait plainte après le piratage de son site",
+    "texte": "La municipalité de Bourges aurait déposé une plainte suite au piratage de son site internet, toujours inaccessible vendredi. Le hacker, identifié sous le pseudonyme 0xRuby, se serait déjà attribué des attaques contre l’Assemblée nationale et les élections législatives, et revendique désormais cette intrusion.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T13:57:59+00:00",
+    "titres_sources": [
+      "La Ville de Bourges a porté plainte après le piratage de son site internet"
+    ]
+  },
+  {
+    "titre": "Enquête sur la disparition de Robinio Vaz, ancien attaquant de l’OM, à Hull City",
+    "texte": "Robinio Vaz, ancien attaquant de l’Olympique de Marseille, serait porté disparu à Hull City, où il évolue en prêt de l’AS Rome chez les Tigers. Son entraîneur aurait déclaré ignorer sa localisation, le joueur ne s’étant pas présenté à l’entraînement.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-01T13:57:59+00:00",
+    "titres_sources": [
+      "Premier League : «Je ne sais pas ce qu’il se passe», l’énigme Robinio Vaz, ancien attaquant de l’OM porté disparu à Hull City"
+    ]
   }
 ]
