@@ -125,5 +125,23 @@
     "titres_sources": [
       "Où étudier au Canada ? Notre classement 2027 des meilleures universités filière par filière"
     ]
+  },
+  {
+    "titre": "Remboursement moindre de médicaments jugés peu efficaces dès 2027",
+    "texte": "L’Assurance maladie annoncera un nouveau barème de prise en charge à compter de 2027, réduisant le remboursement des médicaments classés à efficacité modérée ou faible, dont Vogalène, Tiorfan et Spasfon. Les mutuelles devront compenser, ce qui pourrait leur coûter plus d’un milliard d’euros.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T08:33:42+00:00",
+    "titres_sources": [
+      "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027"
+    ]
+  },
+  {
+    "titre": "Treize morts à Gaza après frappes israéliennes",
+    "texte": "Treize personnes, dont deux enfants de 4 et 15 ans, ont été tuées à Gaza lors d’attaques aériennes et de tirs. L’armée israélienne a indiqué avoir mené deux frappes ciblant des terroristes, sans préciser les victimes.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T08:33:42+00:00",
+    "titres_sources": [
+      "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens"
+    ]
   }
 ]
