@@ -52,5 +52,23 @@
     "titres_sources": [
       "La réforme du système des transferts des footballeurs, véritable révolution ou simple avancée « cosmétique » ?"
     ]
+  },
+  {
+    "titre": "Des machines à pince d'arcade offrent désormais de la nourriture au Japon",
+    "texte": "Il serait indiqué que les salles d'arcade japonaises proposent des machines à pince permettant de gagner des produits alimentaires, les joueurs payant quelques centimes. Elle viserait à compenser la baisse du pouvoir d’achat qui pousse davantage de clients à fréquenter ces salles.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T06:33:48+00:00",
+    "titres_sources": [
+      "Au Japon, les machines à pince des salles d’arcade permettent désormais de gagner de la nourriture"
+    ]
+  },
+  {
+    "titre": "Explosion d'un feu de joie à Montataire fait plus de vingt blessés",
+    "texte": "Il serait rapporté qu'une explosion d'un feu de joie à Montataire (Oise) lors du réveillon a fait plus de vingt blessés, six graves. Une centaine de pompiers, une centaine de policiers, une compagnie de CRS et deux hélicoptères du Samu auraient été déployés.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T06:33:48+00:00",
+    "titres_sources": [
+      "A Montataire, dans l’Oise, plus de vingt blessés dont six graves après l’explosion d’un feu de joie pour le réveillon du Nouvel An"
+    ]
   }
 ]
