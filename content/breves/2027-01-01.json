@@ -578,5 +578,23 @@
     "titres_sources": [
       "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo"
     ]
+  },
+  {
+    "titre": "Cyberattaques sur sites publics français, un jeune hacker se revendique",
+    "texte": "Des sites de l’Assemblée nationale, du cadastre, du permis de conduire et de la ville de Bourges seraient visés par une cyberattaque d’envergure inhabituelle. Un jeune hacker aurait revendiqué ces intrusions, sans préciser ses motivations.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-01T20:03:32+00:00",
+    "titres_sources": [
+      "Cyberattaques contre les sites des services publics : qui est le pirate qui défie les autorités ?"
+    ]
+  },
+  {
+    "titre": "Destruction de trois logements à Jouy-en-Josas, 150 personnes",
+    "texte": "Une propriétaire aurait déclaré que le mobilier de trois appartements mitoyens aurait été jeté par les fenêtres en trois heures, alors que près de 150 personnes y séjournaient pour un réveillon payant à 20 euros. Elle qualifierait l’événement de « commercial organisé ».",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T20:03:32+00:00",
+    "titres_sources": [
+      "TEMOIGNAGE. \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An"
+    ]
   }
 ]
