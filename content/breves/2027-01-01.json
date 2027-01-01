@@ -614,5 +614,23 @@
     "titres_sources": [
       "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran"
     ]
+  },
+  {
+    "titre": "Washington : autorisation de nouveaux projets urbains après réunion de nuit",
+    "texte": "Une réunion de dernière minute, prolongée pendant la nuit du Nouvel An, aurait autorisé plusieurs projets d’urbanisme à Washington, inscrits dans la politique de grands travaux du président Donald Trump. Parmi eux figurent une salle de bal et un arc de triomphe.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T20:51:36+00:00",
+    "titres_sources": [
+      "Salle de bal, arc de triomphe, terrain de golf de luxe… Washington abîmée par l’obsession des « grands travaux » de Donald Trump"
+    ]
+  },
+  {
+    "titre": "Fin prévue du deuxième cessez-le-feu en Ukraine vendredi 22 h01 (Paris)",
+    "texte": "Le deuxième cessez-le-feu, entré en vigueur mercredi soir, devrait s’achever vendredi à 22 h 01, heure de Paris. Cette suspension fragile intervient alors que le conflit approche de son cinquième anniversaire.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T20:51:36+00:00",
+    "titres_sources": [
+      "EN DIRECT, guerre en Ukraine : la deuxième trêve doit prendre fin vendredi soir"
+    ]
   }
 ]
