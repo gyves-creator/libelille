@@ -325,5 +325,23 @@
     "titres_sources": [
       "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications"
     ]
+  },
+  {
+    "titre": "Un Cubain détenu à Eswatini après son expulsion des États‑Unis",
+    "texte": "Il semblerait que Roberto Mosquera, cubain expulsé des États‑Unis, soit incarcéré depuis quinze mois dans une prison de haute sécurité d’Eswatini. Selon ses dires, l’administration américaine le qualifierait à tort de meurtrier, ce qui complique sa situation juridique.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T13:33:31+00:00",
+    "titres_sources": [
+      "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini"
+    ]
+  },
+  {
+    "titre": "L’ONG critique l’entrée d’Israël au conseil de l’UNICEF",
+    "texte": "Il semblerait que Médecins Sans Frontières qualifie d’extrêmement choquante l’intégration d’Israël au conseil d’administration de l’UNICEF. L’organisation estime que cette nomination serait indécente au regard de la mission de protection de l’enfance de l’UNICEF.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T13:33:31+00:00",
+    "titres_sources": [
+      "L'entrée d'Israël au conseil d'administration de l'Unicef est \"extrêmement choquante\" et \"indécente\", alerte Médecins sans frontières"
+    ]
   }
 ]
