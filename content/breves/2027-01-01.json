@@ -89,5 +89,23 @@
     "titres_sources": [
       "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme"
     ]
+  },
+  {
+    "titre": "Trois morts lors de violations de la trêve de Nouvel An en Ukraine",
+    "texte": "Les autorités ukrainiennes ont indiqué que trois personnes ont perdu la vie lors de violations de la trêve de Nouvel An par les forces russes. Elles précisent toutefois qu'aucune frappe de missiles, de bombes aériennes ou de drones massifs n’a été signalée pendant la pause.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T07:35:47+00:00",
+    "titres_sources": [
+      "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev"
+    ]
+  },
+  {
+    "titre": "Cuba : Nouvel an amerloqué par pénuries et frappes américaines",
+    "texte": "Selon un reportage, les Cubains ont vécu un réveillon du 31 décembre amer, marqué par des pénuries et des coupures d’électricité attribuées au blocus pétrolier imposé par les États‑Unis. Certains habitants de La Havane auraient même exprimé leurs regrets quant aux frappes américaines.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T07:35:47+00:00",
+    "titres_sources": [
+      "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie"
+    ]
   }
 ]

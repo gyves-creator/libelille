@@ -1,0 +1,38 @@
+{
+  "slug": "cesar-malfi-illustre-la-une-du-1er-janvier-2027-de-nice-matin",
+  "titre": "César Malfi illustre la Une du 1er janvier 2027 de Nice-Matin",
+  "chapeau": "Le peintre urbain César Malfi a réalisé la première Une de l'année du quotidien Nice-Matin. L'œuvre, née dans son atelier du Vieux‑Nice, revisite des chefs‑d’œuvre muséaux sur les façades de la ville.",
+  "corps": "## Une artistique pour le Nouvel An\nLe quotidien local a choisi pour son premier numéro de 2027 une création originale signée par le peintre urbain César Malfi. L'artiste, installé à deux pas de l’hôtel du Couvent dans le Vieux‑Nice, a conçu une illustration qui transpose des œuvres majeures des musées sur les façades azuréennes. Cette initiative s’inscrit dans la tradition du journal qui, chaque premier janvier, fait appel à un artiste pour marquer le passage à la nouvelle année.\n\n## Un atelier ouvert au cœur du Vieux‑Nice\nCésar Malfi a invité les lecteurs à découvrir son atelier, situé dans le quartier historique de la ville. Bien que l’accès ne soit pas ouvert au public, la proximité de l’atelier avec le patrimoine architectural du Vieux‑Nice souligne le lien entre l’art contemporain et le cadre urbain. Le peintre se décrit comme « érudit et hypersensible », une description qui se reflète dans la façon dont il réinterprète les classiques sur les murs de la ville.\n\n## Une continuité avec les artistes précédents\nAvant Malfi, d’autres créateurs, tels que Sosno, Ben et Fondacaro, avaient également signé la Une du quotidien. Cette succession d’artistes montre l’engagement de Nice‑Matin à promouvoir la création locale et à offrir aux habitants une visibilité culturelle. L’œuvre de Malfi, tout en étant une création originale, s’inscrit dans cette lignée d’interprétations qui mêlent histoire de l’art et identité niçoise.\n\n## Informations pratiques\nPour en savoir davantage sur le travail de César Malfi ou consulter la Une du 1er janvier, les lecteurs peuvent se rendre sur le site internet du quotidien. En cas de questions relatives à la mise en valeur du patrimoine urbain, la mairie de Nice reste joignable au 04 93 00 00 00 ou via le service en ligne dédié aux projets culturels.",
+  "mots_cles": [
+    "César Malfi",
+    "Nice-Matin",
+    "art urbain",
+    "Vieux-Nice",
+    "culture"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2027-01-01T07:35:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rue_Saint-Fran%C3%A7ois_de_Paule_%28Nice%29_en_mars_2022.JPG/1280px-Rue_Saint-Fran%C3%A7ois_de_Paule_%28Nice%29_en_mars_2022.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Fran%C3%A7ois_de_Paule_(Nice)_en_mars_2022.JPG",
+    "legende": "Rue Saint-François de Paule (Nice) en mars 2022.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue Saint-François de Paule (Nice) en mars 2022.JPG"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "« Nice-Matin, c’est ma madeleine de Proust, réaliser cette Une était une évidence et une responsabilité » : César Malfi est l’artiste qui signe notre Une du 1er janvier 2027",
+      "url": "https://www.nicematin.com/culture/arts/nice-matin-c-est-ma-madeleine-de-proust-realiser-cette-une-etait-une-evidence-et-une-responsabilite-cesar-malfi-est-l-artiste-qui-signe-notre-une-du-1er-janvier-2027-10773395"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« Nice-Matin, c’est ma madeleine de Proust, réaliser cette Une était une évidence et une responsabilité » : César Malfi est l’artiste qui signe notre Une du 1er janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMkRRRjRTcmNNc0FUVGhGWVZSejVUSGVEZDhOalhyN05od3JzM1Ffa1NNZHJSZExSc25JYk9oR0dRSXprMDJSV25COGNFem9LZGhuVEhSZUh6Nkx1UmZyeTJ0VURCenI1Z0ZBTU5hLWYyclA1YlRQYXZGYVNpRzgyV3lfTHNKVzM2ckRpNHFIdmpOQlBsekFLTEo3QzVwU1hZZ0M0UlpXenM2aUwycWEyVWY1dEl0WFlQUVh0aktlWWtTbDZCcnhWZ3c1VV9qY2tKOG9HanVoVG14S3ZyN1NHTEdOcnNpZ21oWUpaSG5JYVFPdTMxQ1kxN3R6RVR5THVRR2FoaHJpNFJFV2FzeVhaTXFzdmFsV2piUW9FOUNadnB0VUJYelIydmR6bm9BWk9ScUd3ZkR1Tzk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

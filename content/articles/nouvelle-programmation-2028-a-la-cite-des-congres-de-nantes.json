@@ -1,0 +1,43 @@
+{
+  "slug": "nouvelle-programmation-2028-a-la-cite-des-congres-de-nantes",
+  "titre": "Nouvelle programmation 2028 à la Cité des Congrès de Nantes",
+  "chapeau": "La Cité des Congrès de Nantes a dévoilé plusieurs spectacles prévus en 2028, avec la participation d’artistes variés. Les billets sont déjà en vente, sans indication de perturbations de circulation ou de transports.",
+  "corps": "## Programmation 2028\nLa salle de spectacles de la Cité des Congrès a annoncé la venue de plusieurs artistes au cours de l’année 2028. Parmi les noms mentionnés figurent le comédien Yann Marguet, l’humoriste Yann Guillarme, le musicien Sebastian Marx, ainsi que le comédien Olivier de Benoist, dont la représentation est prévue le 20 mai 2028. D’autres artistes, dont la humoriste Nora Hamzawi et le comédien Akim Omiri, sont également inscrits au programme, leurs spectacles respectifs étant intitulés « Nouveau spectacle » et « Système ». Aucun détail supplémentaire sur les dates ou les horaires n’a été communiqué.\n\n## Informations pratiques\nLes billets pour l’ensemble des représentations sont disponibles via la billetterie officielle de la Cité des Congrès. Aucun changement de service de transport ou de déviation routière n’a été signalé à ce jour. Les habitants souhaitant assister aux spectacles sont invités à consulter le site internet du lieu pour connaître les modalités d’accès, les tarifs et les éventuelles mesures sanitaires en vigueur. En cas de besoin, le service d’information de la mairie de Nantes reste joignable pour toute question relative à la mobilité autour du site.\n\n## Contexte culturel\nLa Cité des Congrès de Nantes, implantée au cœur du quartier de la création, constitue l’un des principaux espaces culturels de la métropole. Elle accueille chaque année une diversité d’événements allant du théâtre à la musique, en passant par le stand‑up et les spectacles pour familles. La programmation annoncée pour 2028 s’inscrit dans la continuité de la volonté de la ville de proposer une offre artistique variée, accessible à un large public.\n\nLes résidents de Nantes sont ainsi invités à planifier leurs sorties en fonction des informations disponibles, tout en restant attentifs aux éventuelles mises à jour relatives aux conditions d’accès et aux transports.",
+  "mots_cles": [
+    "Cité des Congrès",
+    "spectacles",
+    "Nantes",
+    "programmation 2028",
+    "billetterie"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2027-01-01T07:35:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/La-cite-nantes.jpg/1280px-La-cite-nantes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "LisaRlld",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La-cite-nantes.jpg",
+    "legende": "La Cité des congrès de Nantes vue depuis la Rue Valmy.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La-cite-nantes.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sorties à Nantes",
+      "titre": "Yann Marguet, nouveau spectacle, à la Cité des Congrès de Nantes",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTZyLWVfN1h0VFZPMmNoYjFTdHplWUFkZUlpVzl3bktpZzNMcnB2d3lJeXpwM3A1R0dNV21rQU9BLWJoWWMwWGtRaHNhazNkd1EtYXZXdlRud2ZyZDgyVUtyLWJ5VFhYVDhpNHRMSkhHbFotNGgxQ2hzcWhWaUV2Zi10NktITmF1Z1Rwd0REZTFUTGxkSDV1aDB3Zw?oc=5"
+    },
+    {
+      "media": "Unidivers",
+      "titre": "OLIVIER DE BENOIST, Cité des Congrès de Nantes, Nantes – 20 mai 2028",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1RwNFBBbDZQemZGNDJ1LXpDSnpHX0hzUDFBdzlQdVhoRldNNFducF9Mb09FWlBua01SZjg1Qk5XNjNPUHdxVFd6M1VYZVl3bmgzVXRDWDFVYWJBaHpFNHMwUWFxVFA3czRQU25JV05aSjRyU2x6cS1wMjR3WnFpdnRGaGlrUC1TNnBKX1VWRlpqSkdOaFdubENfaHdzc0xEV2pvUQ?oc=5"
+    },
+    {
+      "media": "jds.fr",
+      "titre": "Nora Hamzawi à Nantes 2028 | Nouveau spectacle : billetterie",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzNkdXYyd05id3dFWWpnMHNhXzRudUM0d2FaN01McDQ3MVR6UTVRVzdsdGlNNzZuYmpfSGNlWmQ1b1FONkF2cVJwaS1ORTJ1bXhKbDluUW5vTFY1cjBnSDhHbkNxRjJvWGRsN1ZjMUNGcThOMGVyRjdUT0FfZnFhYW84bzFaS2hTNFcwYTFUT0dyZ3ptWFFF?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

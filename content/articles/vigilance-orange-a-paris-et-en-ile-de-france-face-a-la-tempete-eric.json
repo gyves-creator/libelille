@@ -1,0 +1,33 @@
+{
+  "slug": "vigilance-orange-a-paris-et-en-ile-de-france-face-a-la-tempete-eric",
+  "titre": "Vigilance orange à Paris et en Île-de-France face à la tempête Éric",
+  "chapeau": "Une vigilance orange a été décrétée pour Paris et l’Île-de-France en prévision de la tempête Éric, attendue ce vendredi. Les autorités appellent les habitants à se tenir informés et à prendre les précautions d’usage.",
+  "corps": "## Une alerte météo renforcée pour la capitale\nLa préfecture a placé la ville de Paris et l’ensemble du département d’Île-de-France sous vigilance orange à l’occasion de la tempête Éric, qui devrait toucher la région ce vendredi. Cette alerte, la deuxième du niveau de gravité, signale la probabilité de vents soutenus, de précipitations intenses et de perturbations possibles sur les réseaux de transport et les services publics.\n\n## Conséquences attendues et consignes aux riverains\nSous une vigilance orange, les services de secours et les collectivités locales se préparent à intervenir rapidement en cas d’incident. Les habitants sont invités à sécuriser les objets susceptibles d’être emportés par le vent, à éviter les déplacements non indispensables et à vérifier les bulletins d’information diffusés par les autorités. Les compagnies de transport public, notamment le réseau de métro, de RER et les lignes de bus, peuvent adapter leurs horaires ou suspendre certaines lignes si les conditions le justifient.\n\n## Points de contact et informations pratiques\nPour toute urgence liée aux intempéries, le numéro national d’appel d’urgence (112) reste le canal principal. Les services de la mairie de Paris mettent à disposition un site internet dédié aux alertes météo, où les citoyens peuvent suivre l’évolution de la situation et obtenir les consignes de sécurité. Les riverains des zones basses sont également incités à se tenir informés des éventuelles consignes d’évacuation ou de mise en sécurité des habitations.\n\n## Perspectives pour le week‑end\nLa vigilance orange restera en vigueur jusqu’à la fin de la journée de vendredi, sous réserve d’une évolution favorable des prévisions. Les prévisions météorologiques ultérieures préciseront si le niveau d’alerte sera maintenu ou revu à la baisse. En attendant, les autorités recommandent de rester vigilants, de suivre les consignes officielles et de préparer les mesures de précaution habituelles face à une tempête de cette ampleur.",
+  "mots_cles": [
+    "tempête Éric",
+    "vigilance orange",
+    "Paris",
+    "Île-de-France",
+    "prévisions météo"
+  ],
+  "rubrique": "paris",
+  "publie_le": "2027-01-01T07:33:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Paris-_View_of_River_Seine_from_The_Top_of_Eiffel_Tower_%28Ank_Kumar%29_07.jpg/1280px-Paris-_View_of_River_Seine_from_The_Top_of_Eiffel_Tower_%28Ank_Kumar%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris-_View_of_River_Seine_from_The_Top_of_Eiffel_Tower_(Ank_Kumar)_07.jpg",
+    "legende": "Paris- View of River Seine from The Top of Eifel Tower",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris- View of River Seine from The Top of Eiffel Tower (Ank Kumar) 07.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sortir à Paris",
+      "titre": "Tempête Éric : Paris et l'Île-de-France passent en vigilance orange, à quoi s'attendre ce vendredi",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQllONUJxa2N0bkh6XzloNVFRaXR2REVRb2lvR19nOENLTHE4NHFaU1lxLUdwMWNwSkhiRWc2TzdReHhHRlRIMkp0dTFFM19xWDZDNmxfMGVhSUNZcmZISUFoZUJNa1QxdFQ3LWxqSHE5cldmNTR4WmMwcDYyczVhT0NreVJxNkl2S05wZnFVSnVseC1MWkFMY1NGalJtb1gzSTBvRU83ZVQwTm1uTDY4ZHE4Y1BBdDB6MWc4bjFubm1qMGRUamRIZGpQYU43RVdaTjR1aW1SZWFNV21fQWNGZUtOcEtnSmszc25VSU1qNmY?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
