@@ -524,5 +524,23 @@
     "titres_sources": [
       "Top 14 : Toulouse avec une équipe remaniée à Bayonne, Gourgues et Cros titulaires"
     ]
+  },
+  {
+    "titre": "Avalanches meurtrières dans le Cachemire indien, 72 morts",
+    "texte": "Il semblerait que les avalanches survenues dans la vallée de Gurez aient fait au moins 72 victimes, la série la plus meurtrière en vingt ans. La région serait frappée depuis le 25 décembre par la pire tempête hivernale depuis un demi‑siècle.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T18:33:32+00:00",
+    "titres_sources": [
+      "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans"
+    ]
+  },
+  {
+    "titre": "Reprise du RER B au sud de Paris après deux semaines d'interruption",
+    "texte": "Il semblerait que le trafic du RER B reprenne samedi au sud de Paris après quatorze jours d'arrêt entre Antony et Le Guichet. Le directeur Yann Gérard aurait indiqué que le service serait rétabli à la normale dès le matin.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-01T18:33:32+00:00",
+    "titres_sources": [
+      "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie"
+    ]
   }
 ]
