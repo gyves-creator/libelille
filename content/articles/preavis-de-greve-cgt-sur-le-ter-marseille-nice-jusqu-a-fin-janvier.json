@@ -1,0 +1,33 @@
+{
+  "slug": "preavis-de-greve-cgt-sur-le-ter-marseille-nice-jusqu-a-fin-janvier",
+  "titre": "Préavis de grève CGT sur le TER Marseille‑Nice jusqu’à fin janvier",
+  "chapeau": "La CGT a déposé un préavis annonçant une possible grève du service TER reliant Marseille à Nice, valable jusqu’à la fin du mois de janvier. Les usagers sont invités à se tenir informés des évolutions et à consulter les canaux officiels pour connaître les éventuelles perturbations.",
+  "corps": "## Un préavis qui pourrait toucher le trafic ferroviaire régional\nLe syndicat CGT a soumis à la direction du réseau ferroviaire un préavis de grève couvrant la ligne TER qui assure la liaison entre Marseille et Nice. Le document indique que la période de préavis s’étend jusqu’à la fin du mois de janvier, sans préciser de date précise de mise en œuvre. En vertu du droit du travail français, ce type de préavis signifie que les parties sont en négociation et que l’arrêt du service reste une éventualité.\n\n## Conséquences attendues pour les usagers\nDans l’éventualité où le mouvement serait déclenché, les trains circulant entre les deux villes pourraient être partiellement ou totalement suspendus, voire remplacés par des services de bus de substitution. Les gares concernées, notamment Marseille Saint‑Charles et Nice Ville, pourraient connaître une affluence accrue aux guichets et aux points d’information. Les voyageurs sont donc priés de vérifier les horaires actualisés, de réserver leurs billets à l’avance et d’envisager des alternatives de transport, telles que les autocars interurbains ou le covoiturage.\n\n## Recommandations pratiques\nLes autorités ferroviaires recommandent aux usagers de consulter le site officiel de la SNCF ainsi que l’application mobile pour suivre les éventuelles modifications d’horaires. Un service d’information téléphonique est disponible au 36 35 (appel gratuit depuis la France) où les passagers peuvent obtenir des renseignements sur les itinéraires, les correspondances et les mesures d’accompagnement. Les sites internet des mairies de Marseille et de Nice publient également des informations locales en cas de perturbation du trafic.\n\n## Contexte du mouvement social dans les transports\nLe recours à un préavis de grève est une pratique courante dans le secteur des transports publics français, où les syndicats utilisent cet outil pour faire pression lors des négociations salariales ou sur les conditions de travail. Les précédentes mobilisations du secteur ferroviaire ont parfois entraîné des perturbations temporaires, mais les opérateurs s’efforcent généralement de limiter l’impact grâce à des solutions de remplacement. Les usagers de la région Provence‑Alpes‑Côte d’Azur sont donc habitués à suivre de près les annonces officielles afin d’ajuster leurs déplacements.\n\nEn l’absence de confirmation définitive d’une date d’arrêt, il convient de rester attentif aux communications de la SNCF et de la CGT. Les voyageurs souhaitant se déplacer entre Marseille et Nice pendant la période de préavis sont invités à planifier leurs trajets en tenant compte d’éventuels changements et à se référer aux canaux d’information officiels pour toute mise à jour.",
+  "mots_cles": [
+    "grève",
+    "TER",
+    "Marseille",
+    "Nice",
+    "CGT"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2027-01-01T09:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Marseille_-_Tramway_-_Foch_Boisson_%287670645818%29.jpg/1280px-Marseille_-_Tramway_-_Foch_Boisson_%287670645818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "IngolfBLN",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_Tramway_-_Foch_Boisson_(7670645818).jpg",
+    "legende": "Marseille - Tramway - Blancarde / Foch",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille - Tramway - Foch Boisson (7670645818).jpg"
+  },
+  "sources": [
+    {
+      "media": "stephanelarue.com",
+      "titre": "Grève TER Marseille-Nice : un préavis CGT courrait jusqu’à fin janvier",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUVJPaEpOQlVvSEhwVjhhb2NqWUZlS2xsdGJQemQ5SmpiN0hEak5UZk1pdmlsUktISnEzbHF0cnRjUVZqX2JRcGl1emZlSldtMVkyZ0FJUE5kOW4tYzdHUkNJZGctMUhEcVIxMTkwZTBJTVlEM0I3VlNKd2djQ2JabGM1SGIzaXNFM2cybWpPVTI5YU9ndVlGRE9xcw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

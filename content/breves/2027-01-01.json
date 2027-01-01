@@ -143,5 +143,24 @@
     "titres_sources": [
       "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens"
     ]
+  },
+  {
+    "titre": "Raúl Castro assure que Cuba surmontera les obstacles",
+    "texte": "L’ancien président cubain, 95 ans, a publié jeudi un message affirmant que le pays pouvait surmonter tous les obstacles après l’attaque américaine. Malgré son départ de la présidence en 2018, il reste une figure influente de la dynastie qui a dirigé l’île six décennies.",
+    "rubrique": "international",
+    "publie_le": "2027-01-01T09:03:44+00:00",
+    "titres_sources": [
+      "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+      "Cuba peut \"surmonter tous les obstacles\", affirme Raúl Castro dans sa première déclaration depuis l'attaque américaine"
+    ]
+  },
+  {
+    "titre": "Réduire simultanément tabac et alcool : un duo bénéfique",
+    "texte": "Le défi de janvier et le mouvement Dry January incitent à suspendre la consommation d’alcool pendant le mois. Les experts indiquent que profiter de cette pause pour diminuer également le tabac pourrait renforcer les bénéfices santé, le mélange des deux substances aggravant leur toxicité.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-01T09:03:44+00:00",
+    "titres_sources": [
+      "Réduire le tabac en même temps que l’alcool, un duo gagnant"
+    ]
   }
 ]
