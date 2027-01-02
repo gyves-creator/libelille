@@ -197,5 +197,23 @@
     "titres_sources": [
       "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient"
     ]
+  },
+  {
+    "titre": "Tempête Éric : rails bloqués, vols annulés, routes encombrées",
+    "texte": "La tempête Éric aurait renversé entre 500 et 700 arbres sur les voies ferrées le 1er janvier, provoquant la suspension de trains et l’annulation de vols. La SNCF aurait repris progressivement les lignes le 2 janvier, les routes et aéroports étant moins touchés.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-02T11:03:39+00:00",
+    "titres_sources": [
+      "Rails bloqués, vols annulés, routes encombrées : le bilan de la tempête Éric au lendemain du Nouvel An"
+    ]
+  },
+  {
+    "titre": "Jared Kushner, figure influente sans fonction officielle à la Maison-Blanche",
+    "texte": "Jared Kushner, gendre du président et désigné « envoyé spécial pour la paix », ne détiendrait aucun poste officiel à la Maison-Blanche mais serait devenu l’une des figures majeures de l’administration. Il mêlerait ses intérêts personnels et ceux de sa famille aux affaires américaines.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T11:03:39+00:00",
+    "titres_sources": [
+      "Jared Kushner, gendre du président américain et «envoyé spécial pour la paix» et les bonnes affaires"
+    ]
   }
 ]

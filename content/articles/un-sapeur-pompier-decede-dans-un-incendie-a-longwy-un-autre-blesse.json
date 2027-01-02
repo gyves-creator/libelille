@@ -1,0 +1,33 @@
+{
+  "slug": "un-sapeur-pompier-decede-dans-un-incendie-a-longwy-un-autre-blesse",
+  "titre": "Un sapeur-pompier décède dans un incendie à Longwy, un autre blessé",
+  "chapeau": "Un sapeur-pompier est décédé et un autre gravement blessé lors d’un incendie survenu à Longwy, en Meurthe-et-Moselle. Le ministre de l’Intérieur, Laurent Nuñez, a souligné les risques encourus par les sapeurs-pompiers et a exprimé la solidarité nationale.",
+  "corps": "## Les faits\nDans la commune de Longwy, située dans le département de Meurthe-et-Moselle, un incendie s’est déclaré dans un bâtiment le 2 janvier 2027. Les équipes de secours ont été dépêchées rapidement sur les lieux pour maîtriser le feu et porter assistance aux personnes présentes. Au cours de l’intervention, un sapeur-pompier a perdu la vie et un second a été grièvement blessé.\n\n## Conséquences humaines\nLe corps de l’agent décédé a été rapatrié vers la ville pour les obsèques, tandis que le blessé est actuellement hospitalisé dans un état critique. Les autorités locales ont ouvert une enquête afin de déterminer les causes exactes de l’incendie et d’évaluer les circonstances ayant conduit à ces pertes.\n\n## Réaction du gouvernement\nLe ministre de l’Intérieur, Laurent Nuñez, a déclaré que « la nation tout entière est à leurs côtés ». Il a rappelé que « Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens ». Ces propos ont été formulés lors d’une conférence de presse tenue le même jour, soulignant la reconnaissance de l’État envers les services de secours.\n\n## Contexte et enjeux\nLes sapeurs-pompiers français interviennent quotidiennement dans des situations à haut risque, que ce soit pour des incendies, des accidents de la route ou des inondations. Leur rôle, encadré par le ministère de l’Intérieur, implique une exposition permanente aux dangers, ce qui justifie les mesures de soutien et de protection mises en place. Le drame de Longwy s’inscrit ainsi dans la continuité des risques inhérents à la fonction, rappelant l’importance d’une formation continue et d’équipements adaptés pour limiter les pertes humaines.\n\nLes services de secours de Longwy ont exprimé leur profonde tristesse et ont annoncé la mise en place d’un dispositif de soutien psychologique pour les collègues affectés par cet événement.",
+  "mots_cles": [
+    "incendie",
+    "Longwy",
+    "sapeur-pompier",
+    "Meurthe-et-Moselle",
+    "Laurent Nuñez"
+  ],
+  "rubrique": "societe",
+  "publie_le": "2027-01-02T11:03:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Porte_de_France_en_automne.jpg/1280px-Porte_de_France_en_automne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Initsogan",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porte_de_France_en_automne.jpg",
+    "legende": "Remparts Vauban à Longwy. La Porte de France en automne.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Porte de France en automne.jpg"
+  },
+  "sources": [
+    {
+      "media": "Société : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+      "url": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
