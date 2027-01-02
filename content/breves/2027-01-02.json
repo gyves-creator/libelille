@@ -89,5 +89,23 @@
     "titres_sources": [
       "Alldritt avant La Rochelle-Pau : «Il faudra qu’on soit à 100 %, sinon on ne passera pas»"
     ]
+  },
+  {
+    "titre": "Israël en état d’urgence après une offensive contre Téhéran",
+    "texte": "Selon les autorités, Israël aurait décrété un nouvel état d’urgence suite à une offensive nocturne contre Téhéran dans la nuit du 1er au 2 janvier, opération soutenue par les États‑Unis. Cette action constituerait le premier grand défi du Premier ministre et pourrait renforcer son autorité.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T08:03:43+00:00",
+    "titres_sources": [
+      "Israël : face à l’Iran, la première guerre de Gadi Eisenkot"
+    ]
+  },
+  {
+    "titre": "Stade Toulousain sous pression avant le déplacement à Bayonne",
+    "texte": "Le Stade Toulousain, quadruple champion de France, aurait enregistré trois défaites consécutives à l’extérieur, renforçant la pression avant son match à Bayonne samedi soir. L’équipe ne s’est imposée à Bayonne qu’une seule fois depuis 2012, ce qui alimente les craintes d’une malédiction persistante.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T08:03:43+00:00",
+    "titres_sources": [
+      "Top 14 : «Les supporters prennent feu», le Stade Toulousain veut en finir avec sa malédiction à Jean-Dauger"
+    ]
   }
 ]
