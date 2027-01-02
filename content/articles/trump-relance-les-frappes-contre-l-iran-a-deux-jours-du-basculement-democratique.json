@@ -1,0 +1,33 @@
+{
+  "slug": "trump-relance-les-frappes-contre-l-iran-a-deux-jours-du-basculement-democratique",
+  "titre": "Trump relance les frappes contre l'Iran à deux jours du basculement démocratique du Congrès",
+  "chapeau": "Le président des États‑Unis a ordonné la reprise des bombardements contre l'Iran, moins de quarante‑huit heures avant que le Congrès ne tombe sous le contrôle d’une majorité démocrate. Cette action est présentée comme un geste de défi envers ses adversaires politiques.",
+  "corps": "## Une escalade militaire à l'approche du changement parlementaire\nLe 2 janvier 2027, le chef de l'exécutif américain a donné le feu vert pour la reprise des frappes aériennes contre des cibles iraniennes. Cette décision intervient à moins de deux jours du passage du Congrès sous une majorité démocrate, suite aux élections législatives de l'automne précédent. Le timing de l'opération est perçu comme une démonstration de force destinée à marquer l'opposition du président aux orientations que pourrait prendre le nouveau parlement.\n\n## Contexte des tensions américano‑iraniennes\nLes relations entre Washington et Téhéran sont depuis plusieurs décennies marquées par des épisodes de confrontation et de négociations intermittentes. Les frappes récentes s'inscrivent dans la continuité d'une politique de pression militaire visant à contenir le programme nucléaire iranien et à répondre à des attaques présumées contre des intérêts américains dans la région. Aucun nouveau détail sur les objectifs précis des bombardements n’a été communiqué, mais le recours à la force aérienne reste un outil récurrent de la stratégie américaine dans le Moyen‑Orient.\n\n## Implications politiques internes\nLe déclenchement des hostilités survient à un moment où le président fait face à une opposition parlementaire renforcée. La perspective d’un Congrès dominé par les démocrates implique, selon les observateurs, un possible revirement des politiques étrangères et une remise en cause des décisions prises par l'administration actuelle. En relançant les opérations militaires, le président semble chercher à affirmer son autorité avant la prise de fonction du nouveau parlement.\n\n## Réactions et perspectives\nAucun communiqué officiel n’a encore détaillé les raisons exactes de la reprise des bombardements, ni les objectifs à court terme. Les analystes militaires soulignent que le recours à la force à ce stade pourrait compliquer les négociations futures avec l'Iran et influencer les débats au sein du Congrès. La situation reste donc en évolution, et les prochains jours seront déterminants pour mesurer l'impact de cette décision sur la dynamique politique américaine et sur la stabilité de la région.",
+  "mots_cles": [
+    "Donald Trump",
+    "Iran",
+    "Congrès américain",
+    "guerre",
+    "politique"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-02T05:03:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Donald_Trump_swearing_in_ceremony.jpg/1280px-Donald_Trump_swearing_in_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The White House",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+    "legende": "President Donald Trump being sworn in on January 20, 2017 at the U.S. Capitol building in Washington, D.C. Melania Trump wears a sky-blue cashmere Ralph Lauren ensemble. He holds his left hand on two ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Donald Trump swearing in ceremony.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - International : Actualité internationale en direct",
+      "titre": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+      "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
