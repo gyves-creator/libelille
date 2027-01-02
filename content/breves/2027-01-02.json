@@ -143,5 +143,23 @@
     "titres_sources": [
       "NBA : une huitième victoire consécutive pour les Spurs, fin de série pour Wembanyama"
     ]
+  },
+  {
+    "titre": "Tempête Eric : plus de 500 arbres sur les voies, trafic SNCF perturbé",
+    "texte": "La SNCF aurait signalé que la tempête Eric a fait tomber plus de 500 arbres sur les rails, provoquant d’importantes interruptions du trafic samedi. Le service aurait repris progressivement depuis.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-02T09:33:41+00:00",
+    "titres_sources": [
+      "Tempête Eric : plus de 500 arbres tombés sur les rails, les trains encore perturbés samedi"
+    ]
+  },
+  {
+    "titre": "Wembanyama loue la progression des équipes NBA cette saison",
+    "texte": "Victor Wembanyama aurait déclaré apprécier affronter les Français, les percevant différemment des autres joueurs. Il aurait ajouté que la qualité des équipes en NBA a progressé cette saison, après la victoire des Spurs 120-101 contre les Wizards.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T09:33:41+00:00",
+    "titres_sources": [
+      "NBA : «J’aime jouer contre les Français, je les vois différemment des autres joueurs», estime Wembanyama"
+    ]
   }
 ]
