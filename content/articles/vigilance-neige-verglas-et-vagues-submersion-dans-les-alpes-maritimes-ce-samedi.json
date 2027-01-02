@@ -1,0 +1,38 @@
+{
+  "slug": "vigilance-neige-verglas-et-vagues-submersion-dans-les-alpes-maritimes-ce-samedi",
+  "titre": "Vigilance neige‑verglas et vagues‑submersion dans les Alpes‑Maritimes ce samedi",
+  "chapeau": "Les autorités départementales ont placé les Alpes‑Maritimes en vigilance pour neige‑verglas, vagues‑submersion et vents violents ce samedi. La mesure reste en vigueur jusqu’à minuit, avec un risque de submersion maritime dans certaines zones côtières.",
+  "corps": "## Une vigilance généralisée pour le week‑end\nLe samedi, le préfet des Alpes‑Maritimes a décrété une vigilance orage neige‑verglas, prolongée jusqu’à minuit. Cette alerte s’accompagne d’un phénomène de vagues‑submersion, signe que les conditions météorologiques sont particulièrement défavorables tant sur le littoral que dans les zones d’altitude. Les services de la préfecture ont indiqué que les prévisions annoncent des rafales de vent fortes, susceptibles d’accentuer les risques d’accidents de la route et de chutes de neige ou de verglas sur les chaussées.\n\n## Conséquences attendues pour les habitants\nDans le cadre de cette vigilance, les habitants des communes côtières sont invités à surveiller les bulletins d’alerte maritime, notamment les avis de submersion qui peuvent affecter les berges et les zones basses. Les automobilistes doivent anticiper des conditions glissantes, surtout sur les axes montagneux où le verglas peut se former rapidement. Les transports publics, bien que n’ayant pas encore annoncé de modifications, restent susceptibles d’être perturbés en cas d’aggravation du vent ou de la neige. Les services de secours sont mobilisés pour intervenir rapidement en cas d’incident.\n\n## Recommandations pratiques\nLes autorités recommandent aux riverains de limiter leurs déplacements non essentiels et de se munir d’équipements adaptés (chaînes, pneus hiver) lorsqu’ils s’aventurent sur les routes. Il est conseillé de suivre les informations diffusées par les services de la préfecture, les sites institutionnels et les panneaux d’information routière. En cas d’urgence, le numéro d’appel d’urgence européen 112 reste disponible. Les habitants peuvent également consulter le site internet de la préfecture des Alpes‑Maritimes pour obtenir les dernières mises à jour et les consignes de sécurité spécifiques à chaque secteur.\n\n## Contexte météorologique\nLa vigilance actuelle s’inscrit dans le cadre de la tempête Eric, un système dépressionnaire qui parcourt la Méditerranée du Nord. Les épisodes de neige‑verglas et de vagues‑submersion sont fréquents lors de ce type de perturbation, surtout lorsqu’une forte différence de température entre la mer et les reliefs alpins crée des conditions propices aux précipitations mixtes et aux vents violents. Les Alpes‑Maritimes, département à la fois côtier et montagneux, est régulièrement exposé à ce double risque, d’où la mise en place d’une alerte globale pour protéger la population et les infrastructures.",
+  "mots_cles": [
+    "vigilance météo",
+    "neige-verglas",
+    "vagues submersion",
+    "tempête Eric",
+    "Alpes-Maritimes"
+  ],
+  "rubrique": "nice",
+  "publie_le": "2027-01-02T07:03:54+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nice_Promenade_des_Anglais_FRANCE-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lspigon",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_Promenade_des_Anglais_FRANCE-cropped.jpg",
+    "legende": "The Promenade des Anglais in Nice,",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nice Promenade des Anglais FRANCE-cropped.jpg"
+  },
+  "sources": [
+    {
+      "media": "Derniers articles",
+      "titre": "Tempête Eric : les Alpes-maritimes placés en vigilance neige-verglas et vagues-submersion, de fortes rafales de vent attendues ce samedi 2 janvier",
+      "url": "https://www.nicematin.com/meteo/alerte-meteo/tempete-eric-les-alpes-maritimes-places-en-vigilance-neige-verglas-et-vagues-submersion-de-fortes-rafales-de-vent-attendues-ce-samedi-2-janvier-10784845"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "Tempête Eric : les Alpes-maritimes placés en vigilance neige-verglas et vagues-submersion, de fortes rafales de vent attendues ce samedi 2 janvier",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbFhUOUNyVnVlWS1VOUdkR3M4R0JzLTRmZVpwRWl2ekh3bGVZYVZiTGpXbU9Xb0dHOFVCLXUzV2FGLVlTUjM5cFhuU0NKWXJsSHVkZ1d2MkxkTHoyeC13a19iSEJNeFRqazNTTmh3NWNOYzFfbExFbmZMYUhOMnA0bUZ0cmp0azZWWkdjUzNhVmhmZEQzTVRvZlNRZzd1N1F2X2ppX1ZfNXNwSFc1X0VDOEh3V0VmZERseTZSSmdJdS1tRHg0VnV4VjdwQWVoZlRYV3hkS3ZOdFU3QVFkTG9oWE4xUWxtY0lPTHRmZUw1Sy12bUVzeWxKVjNBY2lfY2ozRTl0VlJNYktPSk5LSld3LW1JM2h1ZFZ5T2RRRVd2UzRqNkk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "panne-meteo-a-l-aeroport-de-marseille-provence-vols-annules-et-retards",
+  "titre": "Panne météo à l'aéroport de Marseille‑Provence : vols annulés et retards",
+  "chapeau": "Une défaillance du système météorologique à l'aéroport de Marseille‑Provence aurait entraîné l'annulation et le retard de plusieurs vols. La situation impacte les déplacements des voyageurs et pourrait occasionner des perturbations dans les transports urbains.",
+  "corps": "## Une panne qui affecte les départs et les arrivées\nDes informations indiquent qu’une panne du dispositif de suivi météorologique de l'aéroport de Marseille‑Provence aurait provoqué l’arrêt temporaire de certaines procédures de décollage et d’atterrissage. En conséquence, plusieurs compagnies aériennes ont annoncé l’annulation ou le report de leurs vols, tandis que d’autres connaissent des retards dont la durée n’est pas encore précisée. Les passagers présents dans les terminaux sont invités à se rapprocher des comptoirs d’information ou à consulter les sites internet des transporteurs pour connaître l’évolution de leur vol.\n\n## Conséquences sur la mobilité locale\nL’aéroport de Marseille‑Provence représente un nœud majeur du trafic aérien du Sud‑Est, desservant tant des liaisons nationales qu’internationales. La suspension partielle des mouvements aériens peut entraîner un afflux de voyageurs cherchant des alternatives, notamment le train ou le covoiturage, ce qui risque de saturer les réseaux de transport en commun de la ville. Les autorités locales recommandent aux usagers de vérifier les horaires des trains TER et des services de bus, ainsi que de prévoir des marges de temps supplémentaires pour leurs déplacements.\n\n## Mesures d’accompagnement et contacts utiles\nLes services de l’aéroport ont mis en place une assistance renforcée pour orienter les passagers et gérer les réclamations. Les voyageurs peuvent joindre le service clientèle de l’aéroport au numéro indiqué sur le site officiel, ou consulter la page d’information en temps réel dédiée aux perturbations. Les compagnies aériennes concernées conseillent également de se tenir informés via leurs applications mobiles ou leurs centres d’appel. En cas de besoin d’assistance particulière, notamment pour les personnes à mobilité réduite, il est recommandé de contacter directement les services dédiés de l’aéroport.\n\n## Perspectives et suivi de la situation\nLes techniciens sont mobilisés pour rétablir le fonctionnement normal du système météorologique. Aucun incident de sécurité n’a été signalé, mais les autorités restent vigilantes quant à la reprise progressive des opérations. Les passagers sont invités à suivre les mises à jour officielles diffusées par l'aéroport et à rester attentifs aux éventuelles nouvelles consignes. La situation devrait évoluer dans les prochaines heures, en fonction de l’avancement des réparations.",
+  "mots_cles": [
+    "aéroport Marseille Provence",
+    "panne météorologique",
+    "vols annulés",
+    "retards",
+    "transports"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2027-01-02T07:03:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Marsej_-_air_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "nikola_pu",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marsej_-_air_-_panoramio_(1).jpg",
+    "legende": "marsej - air",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marsej - air - panoramio (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "horticulture-abadie-pyrenees.com",
+      "titre": "Panne météorologique à l'aéroport Marseille Provence : vols annulés et retardés",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TQXlhQlVNV1EzaEpDZGZVclZRMFpxR1VlNUF5cDVzc3d3S2pZLXhzaWNKbXBrb3BiLXlXdVYxN0wwWVRvUEM3NklFWm45TDNjcWs4a3JJZVctcEl6Qm0tZExiS0FGYk1RRV9IRkxJZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

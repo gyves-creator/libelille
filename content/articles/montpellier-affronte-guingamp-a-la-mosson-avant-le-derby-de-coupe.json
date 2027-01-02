@@ -1,0 +1,37 @@
+{
+  "slug": "montpellier-affronte-guingamp-a-la-mosson-avant-le-derby-de-coupe",
+  "titre": "Montpellier affronte Guingamp à la Mosson avant le derby de Coupe",
+  "chapeau": "Le Montpellier Hérault Sport Club accueille Guingamp ce samedi 2 janvier à la Mosson, marquant le lancement de la seconde moitié de la saison. La rencontre précède de près le derby de Coupe de France prévu contre Nîmes.",
+  "corps": "## Un match décisif à la Mosson\nLe club de football de Montpellier ouvre la deuxième partie de son championnat le samedi 2 janvier, face à Guingamp. La rencontre se déroule sur le terrain de la Mosson, stade qui accueille régulièrement les rencontres de la ligue 1. Les supporters locaux sont invités à assister à ce duel qui intervient à une semaine du duel de Coupe de France contre Nîmes, un affrontement très attendu par les habitants de la ville.\n\n## Enjeux pour le club et la communauté\nLe technicien du MHSC, ZoumaÂna Camara, a rappelé aux joueurs la nécessité de retrouver une intensité élevée pour répondre aux exigences du calendrier. Cette consigne vise à préparer l’équipe à la fois pour le match contre Guingamp et pour le prochain défi en coupe, où le club affrontera le Nîmes Olympique, un rival régional. La performance de ce week‑end pourra donc influencer la dynamique du groupe avant le derby.\n\n## Impact local et informations pratiques\nLes habitants du quartier de la Mosson sont informés que le stade sera accessible aux supporters dès l’ouverture des portes, conformément aux horaires habituels. Les usagers des transports en commun sont invités à consulter les services de la ville pour connaître les éventuelles modifications d’horaires ou de lignes le jour du match. Pour toute question relative à la sécurité ou aux accès, il est possible de contacter les services municipaux ou le service d’information du club.\n\n## Perspectives à court terme\nAprès le match contre Guingamp, le MHSC se prépare à affronter Nîmes en Coupe de France, un rendez‑vous qui suscite un fort engouement dans la région. Les supporters sont ainsi appelés à soutenir leur équipe lors de ces deux rencontres rapprochées, qui pourraient déterminer le ton de la suite de la saison. Les informations officielles concernant les billets, les mesures de sécurité et les éventuelles restrictions seront communiquées par le club et les autorités locales.",
+  "mots_cles": [
+    "Montpellier",
+    "Guingamp",
+    "Coupe de France",
+    "La Mosson"
+  ],
+  "rubrique": "montpellier",
+  "publie_le": "2027-01-02T07:04:13+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rue_Collot%2C_Montpellier_2.jpg/1280px-Rue_Collot%2C_Montpellier_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "TCY",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Collot,_Montpellier_2.jpg",
+    "legende": "Rue Collot à Montpellier",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue Collot, Montpellier 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actualités et infos de Montpellier et sa région - À la une",
+      "titre": "MHSC – Guingamp : \"Il nous a dit de remettre beaucoup d’intensité\" : Zoumana Camara attend un autre visage de Montpellier",
+      "url": "https://www.midilibre.fr/2027/01/02/mhsc-guingamp-il-nous-a-dit-de-remettre-beaucoup-dintensite-zoumana-camara-attend-un-autre-visage-de-montpellier-13727336.php"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "MHSC – Guingamp : \"Il nous a dit de remettre beaucoup d’intensité\" : Zoumana Camara attend un autre visage de Montpellier",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaXk1LXNwS0h4UUFxLVQ2TG1aYzd6dVV1Nk9sSHVadVpiZlNoS3VValhQeDFoSGpjYXRrdVdIWUpxcnVlbU9XbDhkZzZTNDJicmp2V3dOdWhRSDc4dG83cE1oY2QtR0dZRmhiQXMxYUNrMlRTTnJOVXlvTHotZWx6MUlwcWtpVGVJZUxqN3VEd2VOVnB1X0c3bFA3d25VTDZvc1ZuSi1SY0hDbjZFLVJCbFY3eG9LZ2xQM3Nlb0lBbkpQMWF6SXRiQW4xZ2NDQWh0dF83RnllLWZhMnBmRzVTeGxsbkp3XzlDRkR3alZqRk1CUG8?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

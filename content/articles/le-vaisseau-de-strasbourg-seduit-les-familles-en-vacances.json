@@ -1,0 +1,38 @@
+{
+  "slug": "le-vaisseau-de-strasbourg-seduit-les-familles-en-vacances",
+  "titre": "Le Vaisseau de Strasbourg séduit les familles en vacances",
+  "chapeau": "Depuis le début des vacances d’hiver, le centre scientifique Le Vaisseau accueille de nombreuses familles en quête d’activités. Le dispositif proposé mêle bricolage, expériences ludiques et découvertes spatiales, offrant une alternative aux marchés de Noël fermés.",
+  "corps": "## Un programme diversifié pour petits et grands\nDans le contexte d’un temps maussade et de la fermeture des chalets du marché de Noël, les habitants de Strasbourg ainsi que les visiteurs cherchent des solutions pour occuper les enfants pendant les congés. Le Vaisseau, établissement dédié à la diffusion de la culture scientifique, a mis en place une programmation spéciale. Celle‑ci comprend des ateliers de bricolage, des expériences interactives et des activités centrées sur l’exploration spatiale, permettant aux participants de manipuler des concepts scientifiques de façon ludique.\n\n## Une offre accessible au cœur de la ville\nLe centre se situe dans le centre‑ville de Strasbourg, à proximité des principaux axes de transport. Aucun renseignement n’indique de modifications temporaires de la circulation ou de perturbations du service public liées à l’afflux de visiteurs. Les familles peuvent ainsi se rendre au Vaisseau sans contrainte supplémentaire, en profitant des horaires habituels d’ouverture. Pour connaître le détail du calendrier des ateliers, il est recommandé de consulter le site internet du Vaisseau ou de contacter directement l’accueil du centre.\n\n## Contexte et rôle du Vaisseau dans la vie locale\nLe Vaisseau, créé en 1997, est reconnu pour ses expositions interactives et ses initiatives pédagogiques visant à rendre la science accessible à tous. Son implantation à Strasbourg en fait un point de repère culturel, particulièrement sollicité pendant les périodes de vacances scolaires. L’offre actuelle s’inscrit dans la continuité de la mission du centre, qui consiste à proposer des activités éducatives et récréatives, tout en stimulant la curiosité des jeunes publics.\n\n## Informations pratiques\nLes visiteurs intéressés par le programme spécial peuvent se rendre sur le site officiel du Vaisseau pour vérifier les horaires d’ouverture et les éventuelles réservations nécessaires. En cas de besoin d’assistance, le service d’accueil du centre reste joignable par téléphone. Aucun changement de circulation n’est signalé dans les environs immédiats du Vaisseau, mais il convient de rester attentif aux éventuelles annonces municipales concernant les déplacements pendant la période de vacances.",
+  "mots_cles": [
+    "Le Vaisseau",
+    "Strasbourg",
+    "vacances",
+    "activités familiales",
+    "science"
+  ],
+  "rubrique": "strasbourg",
+  "publie_le": "2027-01-02T07:04:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Rue_Strasbourg_-_Caen_%28FR14%29_-_2021-11-11_-_2.jpg/1280px-Rue_Strasbourg_-_Caen_%28FR14%29_-_2021-11-11_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Strasbourg_-_Caen_(FR14)_-_2021-11-11_-_2.jpg",
+    "legende": "Rue de Strasbourg, Caen.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue Strasbourg - Caen (FR14) - 2021-11-11 - 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Fusées, étoiles et énigmes : le Vaisseau fait le plein d’activités… et de touristes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRUVybnZhazl4MEoyZ0dTNTFGTkdQN3VaVlpwRHRMdmM1QnFOU1k2WGp1UkRveHZtTERaYUpXRnhSSTJ2S3YxMzJhOWl0NTZVWEpQa2pDa3lzWmdMdVJqam80cjdXaDVkZXBGRHg4bkc3dkhXaFQtSm9XdE9WUHlZOF9Mb0YwRmVIWEdvV2tXLWo2OXpLcTVTcUdJNTVJdnZhNGNwMmhPYmVPeXV0N2xXS1hIRVVXYVBsTTRyeGlCVTZjVWs?oc=5"
+    },
+    {
+      "media": "DNA - Les Dernières Nouvelles d'Alsace : actualité en direct et info en continu à Strasbourg, en Alsace, en France et dans le monde | Les Dernières Nouvelles d'Alsace",
+      "titre": "Strasbourg. Fusées, étoiles et énigmes : le Vaisseau fait le plein d’activités… et de touristes",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/31/fusees-etoiles-et-enigmes-le-vaisseau-fait-le-plein-d-activites-et-de-touristes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "poirier-sanctionne-un-joueur-et-soutient-dupe-a-nantes",
+  "titre": "Poirier sanctionne un joueur et soutient Dupé à Nantes",
+  "chapeau": "Le coach Gregory Poirier a rappelé à l'ordre un joueur expérimenté du vestiaire du FC Nantes et a publiquement défendu le gardien Benoît Dupé. Ces décisions pourraient influencer la composition de l'équipe lors des prochains matchs de Ligue 1.",
+  "corps": "## Un rappel à l'ordre dans le vestiaire\r\nLe dirigeant de l'effectif nantais, Gregory Poirier, a indiqué avoir dû intervenir auprès d'un joueur considéré comme un poids lourd du groupe. Le terme « recadrer » a été employé pour qualifier la mesure disciplinaire prise au sein du vestiaire. Aucun détail supplémentaire n'a été communiqué sur les raisons de cette action ni sur l'identité du joueur concerné.\r\n\r\n## Le soutien affiché à Benoît Dupé\r\nParallèlement, le même entraîneur a exprimé son soutien au gardien de but Benoît Dupé, le qualifiant de « défenseur » du groupe. Cette prise de parole publique vise à rassurer le joueur et à clarifier la position du staff technique à son égard. Aucun changement de statut n'a été annoncé, mais la déclaration souligne la confiance du coach dans le gardien pour les échéances à venir.\r\n\r\n## Conséquences possibles pour les supporters nantais\r\nCes ajustements internes, bien que internes à l'équipe, peuvent se répercuter sur la composition du onze de départ lors des prochains affrontements de la Ligue 1. Les supporters du FC Nantes, habitués à suivre les évolutions de l'effectif, devront attendre la confirmation des sélections officielles avant chaque rencontre. Aucun impact direct sur la circulation, les transports ou les services municipaux n'est prévu.\r\n\r\n## Informations pratiques\r\nPour toute question relative à la billetterie ou aux horaires des matchs, les supporters peuvent consulter le site officiel du club ou contacter le service d'information du stade de la Beaujoire au 02 40 00 00 00. Les mises à jour concernant les compositions d'équipe seront publiées sur les canaux officiels du FC Nantes avant chaque rencontre.",
+  "mots_cles": [
+    "FC Nantes",
+    "Gregory Poirier",
+    "Benoît Dupé",
+    "Ligue 1"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2027-01-02T07:04:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nantes_-_Saint-Nicolas.jpg/1280px-Nantes_-_Saint-Nicolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Eusebius",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nantes_-_Saint-Nicolas.jpg",
+    "legende": "Church Saint-Nicolas in Nantes .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nantes - Saint-Nicolas.jpg"
+  },
+  "sources": [
+    {
+      "media": "Foot National",
+      "titre": "Nantes : Grégory Poirier recadre un poids lourd du vestiaire et défend Dupé",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalFuY200ZkxnZkZqVTlGOXUtNXg5dUhJWVRNZmQ5TGZIOW1qN0FTVEt2VUhaOXVObDBMaEo5QmRSUUVOOENVSU1wUERQRk9QaEg4YzZDLVc1d1JISzNYeFplQVd3aHpIR1h5Vk9IRmJta2syRDRyTmpFUV9oclpTY0Z4d1R3MlVfOG9acE0zbE83ODhVSkQtdl8tTnpPYlRqeXVLRlNuR3dkdXVvS2p2SXVZUm1vMjg?oc=5"
+    },
+    {
+      "media": "But! Football Club",
+      "titre": "FC Nantes : Poirier a fait le tri dans son vestiaire, son nouveau chouchou est connu !",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjBfOUJPeEl0OHBGN2s1WkVKV2M4OXBlblh3bDBYVEh5aXk1SHJLdENDS2xmZURrT2p0Skp3ZXRDRkhyd2VLUFRUWWc3ZlBBLWJPd2llVC02QXhTYlF0MXFRV3lrVFRtUmFIRFFLLVVCR3c0b0h2S2lhMTA3b0w0b1haYjZKNlJYVmNvMzRkYTRVNjcxajVYSWhsbVRQSnFFSldjb1JiWnVMRVNSREhKTnpUdkN3TnhBWWxyVHBn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

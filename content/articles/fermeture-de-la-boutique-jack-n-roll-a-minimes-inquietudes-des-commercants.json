@@ -1,0 +1,38 @@
+{
+  "slug": "fermeture-de-la-boutique-jack-n-roll-a-minimes-inquietudes-des-commercants",
+  "titre": "Fermeture de la boutique Jack'n Roll à Minimes, inquiétudes des commerçants",
+  "chapeau": "La boutique Jack'n Roll a fermé ses portes dans le quartier des Minimes à Toulouse, suscitant l'inquiétude des commerçants voisins. Cette disparition laisse place à une vitrine vide qui, selon les acteurs du secteur, pourrait affecter la dynamique commerciale du secteur.",
+  "corps": "## Une fermeture qui interpelle le tissu commercial local\n\nDans le quartier des Minimes, à Toulouse, la boutique Jack'n Roll a cessé son activité. La fermeture, annoncée au début du mois de janvier 2027, a immédiatement été remarquée par les commerçants du secteur, qui redoutent une perte d'attractivité pour la rue. Les témoignages recueillis indiquent que la présence d'une échoppe occupée contribue à la fréquentation des commerces de proximité, et qu'une vitrine vide peut décourager les passants.\n\n## Réactions des commerçants voisins\n\nLes commerçants adjacents ont exprimé leurs préoccupations quant aux répercussions possibles sur leurs propres activités. L'un d'eux a souligné que la disparition d'un commerce crée un « trou » dans le paysage commercial, affectant la perception globale du quartier. Bien que aucune donnée chiffrée ne soit fournie, il est généralement admis que la continuité des enseignes contribue à la vitalité économique d'un quartier résidentiel.\n\n## Conséquences potentielles pour les habitants\n\nPour les résidents des Minimes, la fermeture d’une boutique de proximité signifie moins d’options d’achat à proximité immédiate. Les habitants devront se déplacer davantage pour accéder à des services similaires, ce qui peut entraîner une modification des habitudes de consommation et un allongement des trajets quotidiens. Aucun service public n’a indiqué de mesures spécifiques à mettre en place pour compenser cette perte.\n\n## Perspectives d’avenir\n\nAucun communiqué officiel n’a encore précisé les raisons de la fermeture ni les projets futurs pour le local vacant. Les autorités municipales n’ont pas annoncé de plan de relocalisation ou de soutien particulier aux commerçants affectés. En attendant, les acteurs du quartier restent vigilants et surveillent l’évolution de la situation, espérant qu’un nouveau locataire pourra rapidement occuper les lieux et restaurer l’équilibre commercial du secteur.\n\nEn l'absence d'information supplémentaire, les commerçants et les habitants sont invités à se tenir informés via les canaux habituels de la mairie de Toulouse ou du service commerce local.",
+  "mots_cles": [
+    "Toulouse",
+    "Minimes",
+    "fermeture boutique",
+    "commerçants",
+    "dynamique commerciale"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2027-01-02T07:03:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Capitole_Toulouse_-_Salle_Henri-Martin.jpg/1280px-Capitole_Toulouse_-_Salle_Henri-Martin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitole_Toulouse_-_Salle_Henri-Martin.jpg",
+    "legende": "Henri Martin Hall, a long corridor leading to the Salle des Illustres .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Capitole Toulouse - Salle Henri-Martin.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Jack'n Roll ferme à Toulouse : les commerçants des Minimes s'inquiètent",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZVVnNUlTX3JtM0dtMFBGekpiRDFIbWNyQmVLazc1MVpnSGNrenJOWkRDc3RaYnlndU5LNzNzaHNRUGFMUWc0bkxKRTRocmZUM2szdkl0ek9zcHNza25mRVBHUXR0bUdIYlF5X2QwZ01JVnR4UWk1RVJXdUJ1d09fN1ZEWkstdkNkMU9JMzJNTWpXUHhIeEh5TElLZGI?oc=5"
+    },
+    {
+      "media": "ladepeche.fr",
+      "titre": "REPORTAGE. La boutique Jack'n Roll a fermé aux Minimes à Toulouse, les commerçants voisins inquiets : \"Une échoppe vide, ça fait mal au cœur\"",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNEdyUWRlUkRTZTVMRkVYdWJOT2FuY2lBby04Uk1ZdTBoYVZ2RTlRRVYwY0NXZ1ZwLVJIQmhaclpBRVJtamNEMUdHU1lCSVFMdmEwczRLOEQ4RWhwWWdGWmVnQURnSnhxdXV4dXlsQl9nNUlwRTZKaTItbFR3dnpQZC1PNkcyQUlrWVlSc044d1VWcXo0aTlxdjVjWUNhYmVPNDFOX2gyOWdwVzJHSFZabFJ1eEZOUnpqVkVXOElFbm5fcVZaUjdRR1ZEN2Q0MGJreUk3Vml0aGJQZ1VGcmJiMGlTdWxaZkt1MjNPeWhPMW40MkNpREt6Q3VIRUlWb2JtaEhueFNERUJqdDRJQ0xDMA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
