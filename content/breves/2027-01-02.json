@@ -269,5 +269,23 @@
     "titres_sources": [
       "Au sein de l’empire Castel, les différentes branches de la famille se déchirent désormais"
     ]
+  },
+  {
+    "titre": "Une IA aide à prouver une généralisation de l'hypothèse de Riemann",
+    "texte": "Le mathématicien Levent Alpöge a déclaré, le 20 novembre 2026, avoir démontré une généralisation de l’hypothèse de Riemann avec l’assistance du chatbot Claude. La validation devra encore passer par l’examen des pairs et des vérificateurs automatiques.",
+    "rubrique": "tech",
+    "publie_le": "2027-01-02T12:33:31+00:00",
+    "titres_sources": [
+      "« Nous savons désormais qu’elle est vraie » : l’IA a aidé à prouver l’hypothèse de Riemann, le graal des maths, mais il faut encore réussir à l’expliquer"
+    ]
+  },
+  {
+    "titre": "Nouvel An 2026 : sécurité renforcée, violences en baisse",
+    "texte": "Le ministère de l’Intérieur a indiqué que la nuit du réveillon 2026 a été moins agitée que celle de 2025, grâce à un dispositif de sécurité très renforcé. Environ 93 000 policiers et gendarmes ont été déployés.",
+    "rubrique": "societe",
+    "publie_le": "2027-01-02T12:33:31+00:00",
+    "titres_sources": [
+      "Nouvel An 2026 : un dispositif sécuritaire « très renforcé » et une nuit « moins agitée » qu’en 2025"
+    ]
   }
 ]
