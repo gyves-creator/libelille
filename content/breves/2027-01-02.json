@@ -125,5 +125,23 @@
     "titres_sources": [
       "Premier League : Leeds enchaîne et prend provisoirement la 4e place"
     ]
+  },
+  {
+    "titre": "Les marques chinoises de smartphones perdent du terrain en Europe",
+    "texte": "Selon les fabricants, la hausse des prix des puces mémoire, alimentée par la demande croissante des centres de données IA, ferait reculer leurs parts de marché en Europe. Xiaomi, Oppo et d’autres marques chinoises verraient ainsi leur présence s’éroder.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-02T09:03:37+00:00",
+    "titres_sources": [
+      "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe"
+    ]
+  },
+  {
+    "titre": "Les Spurs enregistrent une huitième victoire consécutive",
+    "texte": "Les San Antonio Spurs, emmenés par Victor Wembanyama, auraient battu les Washington Wizards 120-101, marquant ainsi leur huitième succès de suite cette saison. Cette performance prolongerait leur série victorieuse, renforçant leur position au classement.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T09:03:37+00:00",
+    "titres_sources": [
+      "NBA : une huitième victoire consécutive pour les Spurs, fin de série pour Wembanyama"
+    ]
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "slug": "william-harhouz-evoque-ses-doutes-apres-le-match-contre-lyon",
+  "titre": "William Harhouz évoque ses doutes après le match contre Lyon",
+  "chapeau": "Le joueur de Le Mans FC, William Harhouz, a confié s'être interrogé longuement suite à la rencontre avec Lyon. Son interview, publiée le 2 janvier 2027, fait état d'un moment de remise en question.",
+  "corps": "## Un entretien révélateur\nDans une interview diffusée le 2 janvier 2027, William Harhouz, membre du collectif offensif de Le Mans FC, a exprimé le poids des questionnements qui l'ont accompagné après le duel contre l'équipe de Lyon. Il a déclaré s'être « posé énormément de questions » et a décrit ce laps de temps comme une période de doutes avant de retrouver une certaine clarté. Aucun détail supplémentaire n’a été fourni quant aux circonstances précises du match ni aux réponses apportées à ces interrogations.\n\n## Contexte sportif\nLe Mans Football Club évolue dans le paysage du football français, tandis que Lyon désigne généralement l'Olympique Lyonnais, club de première division. Les confrontations entre équipes de niveaux différents sont fréquentes lors de compétitions nationales ou de phases de coupe, générant souvent des moments d’introspection pour les joueurs. L’interview de Harhouz s’inscrit ainsi dans la tradition des témoignages d’athlètes qui, après une performance ou un résultat, analysent leurs ressentis pour préparer les prochains défis.\n\n## Répercussions pour les supporters locaux\nBien que les propos de Harhouz ne modifient pas directement l’organisation des matchs ni les déplacements des supporters, ils offrent aux habitants de la région une perspective intime sur la vie d’un joueur confronté aux exigences du haut niveau. Aucun changement de programme de transport ou d’accès aux stades n’a été annoncé à la suite de ces déclarations.\n\n## Informations pratiques\nPour suivre les prochains rendez-vous de Le Mans FC ou obtenir des précisions sur les horaires des matchs, les supporters peuvent consulter le site officiel du club ou contacter le service d’information de la mairie de Le Mans. En cas de besoin, le numéro d’accueil du club est disponible sur la page de contact du site internet.",
+  "mots_cles": [
+    "William Harhouz",
+    "Le Mans FC",
+    "Lyon",
+    "interview",
+    "doutes"
+  ],
+  "rubrique": "lyon",
+  "publie_le": "2027-01-02T09:03:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Le_Mans_FC_League_Performance.png/1280px-Le_Mans_FC_League_Performance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sviraman",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Mans_FC_League_Performance.png",
+    "legende": "Historical chart of end-season table rankings of Le Mans FC and its predecessors in the football league system of France. Data sources: wiki, RSSSF, fff.fr, statfootballclubfrance.fr, pari-et-gagne.co",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Le Mans FC League Performance.png"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Mayenne - Le Mans FC - Lyon. « Je me suis posé énormément de questions » : après la lumière, William Harhouz raconte le temps des doutes",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRmp5UTFqSWhGcTkwRmJxd2VtSHlyUWpUcWRHcl9RZHdDdTE5bmpVejFQdktVenRNV1ZEeFU0bllaMkhkLUNrZG1yaWhkUUw2UnVWYldTaEx5dTBDUUhaS18talIwTEhwbm03QVVmYnZ6UWZqaVh2am9xMDFyXzdaR2dEdVJTNVk0MjRqOXRZaXZjNF91WmFoWG4xZ0RYd1RZclkyNEtSX0dWYTdHdklBOUNBMERVMkNXNEt5d21ob2lCVDM0c3lqdnYxb2V3M0t1c1RWRGg0Y1R1bkkyRDI0aUdlQlJtZkZaV0NkendaLTM5NlQ0ZWI0M2VPdUJ1QjJSZGNoZHdTOE9pZm9wTGh0WQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Le Mans FC - Lyon. « Je me suis posé énormément de questions » : après la lumière, William Harhouz raconte le temps des doutes",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORHdjazYyVGtpTlhUYXhMN3czaC1vV3NiLVFSaF9GUGRFY2RWT3NyMEdFbmdNY005OUR6aGhjcnRpQkZDVUVUdUM5M0RyQTlKOW5WYlpRUWxUODdnVGl1MVV0aWpzekttUkxrNzdTV3BHRjdzRjd5c1pNU0E2MDZVS001d3RUR3daWE11MmpfemxvcjZWRnBrY01tNFpUQ0dyLXBHZF9fcHRra3BEeXJJYWFSUzA5OHphWVFhVDhsMjhfWkNFMDVzOG9iUUtFbVQzSl9yMVlsbWlQWHk0XzAxQmNrNmFaZWRyRV9vbzhtSVBiV3R1bjNMQ2dJMzRrQnY3LUx1S0pjQU1fc1lyOHhMU1Q5Vi00Z1ZxcHNNSWV3djZJcDlxTHFxR1NwS3RyWVlT?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
