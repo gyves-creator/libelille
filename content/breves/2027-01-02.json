@@ -107,5 +107,23 @@
     "titres_sources": [
       "Top 14 : «Les supporters prennent feu», le Stade Toulousain veut en finir avec sa malédiction à Jean-Dauger"
     ]
+  },
+  {
+    "titre": "Trump affirme que les USA ont frappé le guide suprême iranien",
+    "texte": "Le président américain aurait indiqué que des frappes conjointes avec Israël visaient le guide suprême iranien, Mojtaba Khamenei, sans préciser si le dirigeant aurait été tué. Cette information n’a pas été confirmée par d’autres sources.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T08:33:39+00:00",
+    "titres_sources": [
+      "DIRECT. Guerre au Moyen-Orient : les Etats-Unis ont ciblé le Guide suprême iranien, Mojtaba Khamenei, selon Donald Trump"
+    ]
+  },
+  {
+    "titre": "Leeds United prend la 4e place après une victoire 3-1 contre Everton",
+    "texte": "Le Leeds United aurait battu Everton 3-1, ce qui le placerait provisoirement en quatrième position du classement à l’issue de la 19e journée. Ce résultat le situe derrière les trois premiers du championnat.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T08:33:39+00:00",
+    "titres_sources": [
+      "Premier League : Leeds enchaîne et prend provisoirement la 4e place"
+    ]
   }
 ]
