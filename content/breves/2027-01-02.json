@@ -287,5 +287,24 @@
     "titres_sources": [
       "Nouvel An 2026 : un dispositif sécuritaire « très renforcé » et une nuit « moins agitée » qu’en 2025"
     ]
+  },
+  {
+    "titre": "Biathlon : la France s’offre la deuxième place du relais à Pokljuka",
+    "texte": "Émilien Claude, Gaëtan Paturel, Oscar Lombardot et Éric Perrot ont terminé deuxièmes du relais 4×7,5 km du circuit de Pokljuka, derrière les Tchèques. Le quatuor français a manqué la victoire de quelques secondes, assurant ainsi son podium en Coupe du monde.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T12:46:06+00:00",
+    "titres_sources": [
+      "Biathlon : les Français deuxièmes du relais de Pokljuka derrière les Tchèques",
+      "Derrière de surprenants Tchèques, les biathlètes Français prennent la deuxième place du relais lors de la Coupe du monde en Slovénie"
+    ]
+  },
+  {
+    "titre": "Iran frappé par une offensive aérienne américaine et israélienne",
+    "texte": "Dans la nuit du 1er au 2 janvier, les États‑Unis et Israël auraient mené une vaste attaque aérienne contre l’Iran, touchant une dizaine de sites militaires et nucléaires. Les autorités iraniennes annoncent des explosions violentes et font état de dizaines de morts.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T12:46:06+00:00",
+    "titres_sources": [
+      "L'Iran visé par des frappes massives américaines et israéliennes, plusieurs hauts responsables tués"
+    ]
   }
 ]
