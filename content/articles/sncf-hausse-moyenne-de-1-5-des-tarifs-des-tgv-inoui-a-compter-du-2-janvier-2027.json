@@ -1,0 +1,33 @@
+{
+  "slug": "sncf-hausse-moyenne-de-1-5-des-tarifs-des-tgv-inoui-a-compter-du-2-janvier-2027",
+  "titre": "SNCF : hausse moyenne de 1,5 % des tarifs des TGV Inoui à compter du 2 janvier 2027",
+  "chapeau": "La SNCF a annoncé une augmentation moyenne de 1,5 % des prix de ses trains Inoui, prise d’effet le 2 janvier 2027. Cette révision s’inscrit dans le cadre habituel de l’ajustement annuel des tarifs ferroviaires.",
+  "corps": "## Nouvelle grille tarifaire\nLa société nationale des chemins de fer français a publié les nouvelles conditions tarifaires qui seront appliquées aux TGV de la gamme Inoui dès le 2 janvier 2027. L’ajustement, exprimé en pourcentage moyen, s’élève à 1,5 % et concerne l’ensemble des billets vendus pour ces services à grande vitesse. Aucun détail n’a été fourni quant à la répartition de cette hausse selon les classes de voyage, les itinéraires ou les périodes de réservation.\n\n## Contexte et implications\nLes révisions tarifaires de la SNCF sont généralement annoncées plusieurs semaines avant leur entrée en vigueur, afin de permettre aux voyageurs d’anticiper leurs projets de déplacement. Cette pratique s’inscrit dans une dynamique de suivi des coûts d’exploitation, notamment la hausse du prix de l’énergie, des frais de maintenance et des investissements liés à la modernisation du réseau. Une augmentation moyenne de 1,5 % se situe dans la fourchette des variations observées lors des précédentes actualisations, qui ont parfois oscillé entre 0,5 % et 3 % selon les années.\n\nSur le plan économique, la hausse des tarifs peut influencer la demande de voyages en train, surtout pour les trajets interrégionaux où la concurrence avec l’avion ou le covoiturage reste forte. Toutefois, la politique tarifaire de la SNCF vise à maintenir l’attractivité du rail en combinant des offres promotionnelles, des cartes de réduction et des services additionnels. Les usagers disposant de titres d’abonnement ou de cartes de fidélité pourront bénéficier de conditions spécifiques, bien que les modalités exactes n’aient pas été précisées dans l’annonce.\n\nEnfin, la mise en œuvre de ce nouveau barème coïncide avec d’autres mesures annoncées par la société ferroviaire, telles que le déploiement de nouveaux rames et l’optimisation des horaires. Ces initiatives visent à soutenir la compétitivité du transport ferroviaire face aux enjeux de mobilité durable et de réduction des émissions de CO₂. La hausse de 1,5 % demeure donc un élément parmi plusieurs actions destinées à assurer la viabilité financière du réseau tout en répondant aux attentes des voyageurs.",
+  "mots_cles": [
+    "SNCF",
+    "tarifs",
+    "TGV",
+    "Inoui",
+    "hausse"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2027-01-02T06:03:35+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Romain_Poulles%2C_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg/1280px-Romain_Poulles%2C_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jwh",
+    "licence": "CC BY-SA 3.0 lu",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/lu/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Romain_Poulles,_%C3%89conomie_circulaire_et_nouvelles_formes_de_consommation.jpg",
+    "legende": "De Romain Poulles, President vum Luxembourg EcoInnovation Cluster , bei senger Interventioun an der Conférence-débat: «Économie circulaire et nouvelles formes de consommation. Stratégies européennes e",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Romain Poulles, Économie circulaire et nouvelles formes de consommation.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
