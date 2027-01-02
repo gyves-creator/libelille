@@ -233,5 +233,23 @@
     "titres_sources": [
       "\"Il a tout ce qu'il faut pour réussir\" : Hugo Yimga-Moukouri, nouveau grand espoir du basket français ?"
     ]
+  },
+  {
+    "titre": "L'Iran rejette les accusations de Trump d'attaques chimiques aux USA",
+    "texte": "Le président américain Donald Trump a affirmé que l'Iran préparerait des assassinats et des attaques à l'arme chimique sur le territoire des États‑Unis. Les Gardiens de la Révolution ont publié un communiqué niant ces allégations, les qualifiant de mensonges nouveaux des États‑Unis.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T11:33:41+00:00",
+    "titres_sources": [
+      "Accusé par Donald Trump de projeter des assassinats et des attaques sur le sol américain avec des armes chimiques sur le sol américain, l'Iran dément"
+    ]
+  },
+  {
+    "titre": "Marcos Alonso reprend un slogan franquiste pour ses vœux du Nouvel An",
+    "texte": "Le latéral du Celta Vigo, international espagnol Marcos Alonso, a formulé ses vœux de la nouvelle année en reprenant un slogan associé à la dictature franquiste. Cette démarche a suscité des critiques, rappelant la sensibilité autour des références historiques en Espagne.",
+    "rubrique": "sport",
+    "publie_le": "2027-01-02T11:33:41+00:00",
+    "titres_sources": [
+      "Liga : un international espagnol reprend un slogan franquiste pour ses vœux de la nouvelle année"
+    ]
   }
 ]
