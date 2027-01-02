@@ -1,0 +1,38 @@
+{
+  "slug": "etats-unis-et-israel-bombardent-l-iran-teheran-riposte-contre-le-golfe",
+  "titre": "États‑Unis et Israël bombardent l’Iran, Téhéran riposte contre le Golfe",
+  "chapeau": "Les États‑Unis, sous la présidence de Donald Trump, et Israël ont mené dans la nuit du 2 janvier 2027 une série de frappes aériennes massives contre l’Iran. En réponse, les autorités iraniennes ont lancé des missiles et des drones vers Israël et plusieurs États du Golfe où sont implantées des bases américaines.",
+  "corps": "## Bombardements conjoints\nDans la nuit du 2 janvier 2027, les forces armées américaines et israéliennes ont coordonné une opération aérienne d’envergure contre le territoire iranien. Le président Donald Trump a publié un communiqué dans lequel il a qualifié l’action d’« attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Les frappes ont visé des installations stratégiques iraniennes, sans que les rapports ne précisent le nombre exact de missiles ou d’avions engagés.\n\n## Riposte iranienne\nLes autorités de Téhéran ont immédiatement réagi en lançant des tirs de missiles et de drones vers plusieurs cibles situées dans la région. Selon les informations disponibles, les projectiles ont été dirigés contre Israël ainsi que contre les Émirats arabes unis, le Koweït, Bahreïn et l’Arabie saoudite, pays qui abritent des bases militaires américaines. Cette riposte s’inscrit dans le cadre d’une escalade qui s’est intensifiée depuis le déclenchement du conflit le 28 février 2026, soit près d’un an auparavant.\n\n## Contexte de l’escalade\nLe conflit au Moyen‑Orient, déclenché à la fin du mois de février 2026, a vu s’enchaîner une série d’affrontements entre les forces régionales et les puissances occidentales. Les frappes du 2 janvier représentent la première utilisation conjointe d’une capacité de frappe aérienne aussi large depuis le début des hostilités. L’objectif affiché par les États‑Unis et Israël était de neutraliser des capacités jugées menaçantes pour leurs intérêts, tandis que la riposte iranienne vise à démontrer la capacité de l’Iran à projeter sa puissance au-delà de ses frontières.\n\n## Conséquences immédiates\nLes deux parties n’ont pas communiqué de bilan officiel concernant les pertes humaines ou matérielles. Aucun des États ciblés n’a immédiatement déclaré de contre‑offensive supplémentaire, mais la situation reste très volatile. Les observateurs notent que la diffusion d’informations contradictoires et le manque de données vérifiables rendent difficile l’évaluation précise de l’impact de ces opérations sur le cours du conflit.",
+  "mots_cles": [
+    "États‑Unis",
+    "Israël",
+    "Iran",
+    "guerre du Moyen‑Orient",
+    "missiles"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-02T10:03:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Iranian_Tiles_1.JPG/1280px-Iranian_Tiles_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "مانفی",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iranian_Tiles_1.JPG",
+    "legende": "Tiles of Sheikh Lotfollah Mosque .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Iranian Tiles 1.JPG"
+  },
+  "sources": [
+    {
+      "media": "International : Toute l’actualité sur Le Monde.fr.",
+      "titre": "EN DIRECT, Iran : Israël confirme avoir visé le Guide suprême, Mojtaba Khamenei, et cherche à savoir s’il est mort ; le conflit s’étend dans toute la région après les bombardements israélo-américains",
+      "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html"
+    },
+    {
+      "media": "franceinfo- Monde",
+      "titre": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

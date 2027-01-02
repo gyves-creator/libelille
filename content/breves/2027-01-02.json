@@ -161,5 +161,23 @@
     "titres_sources": [
       "NBA : «J’aime jouer contre les Français, je les vois différemment des autres joueurs», estime Wembanyama"
     ]
+  },
+  {
+    "titre": "L'Europe face à la montée des cyberattaques alimentées par l'IA",
+    "texte": "Des experts signalent une recrudescence des piratages ciblant banques et transports, renforcés par l'intelligence artificielle. L'Union européenne chercherait à élaborer des réponses face à la pression conjointe des géants technologiques américains et chinois.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-02T10:03:44+00:00",
+    "titres_sources": [
+      "Piratages des banques et des transports dopés à l’IA, cybersécurité : 2027 sera-t-elle vraiment l’année de tous les dangers ?"
+    ]
+  },
+  {
+    "titre": "IA, singularité et enjeux boursiers au cœur des débats 2027",
+    "texte": "Des analystes estiment que l'intelligence artificielle pourrait atteindre la singularité, rendant la régulation et les questions boursières prioritaires. Cette perspective alimente les discussions sur les risques et les opportunités du numérique en 2027.",
+    "rubrique": "economie",
+    "publie_le": "2027-01-02T10:03:44+00:00",
+    "titres_sources": [
+      "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027"
+    ]
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "slug": "tempete-eric-350-000-foyers-prives-d-electricite-et-plusieurs-perturbations",
+  "titre": "Tempête Eric : 350 000 foyers privés d'électricité et plusieurs perturbations",
+  "chapeau": "La tempête Eric a plongé 350 000 foyers français dans le noir ce samedi matin, selon le gestionnaire du réseau électrique. Cinq personnes ont été blessées et les déplacements sont fortement perturbés, avec routes bloquées et trains annulés ou retardés.",
+  "corps": "## Impact sur le réseau électrique\nLa tempête Eric, qui s’est abattue sur la France en ce début d’année, a provoé la coupure du courant pour trois cent cinquante mille foyers. Le gestionnaire du réseau, Enedis, a indiqué que les travaux de remise en service étaient en cours, mais que la remise en tension complète resterait difficile tant que les intempéries persisteraient. Les dommages signalés concernent notamment des lignes aériennes abattues et des postes de transformation endommagés, ce qui explique la persistance des coupures.\n\n## Conséquences sur les déplacements\nLes conditions météorologiques ont entraîné la fermeture ou l’interdiction de circulation sur plusieurs axes routiers, rendant les déplacements dangereux et ralentissant les interventions d’urgence. Le secteur ferroviaire a également été touché : plusieurs services ont été annulés ou retardés, les autorités ferroviaires précisant que la sécurité des voyageurs prime sur la continuité du trafic.\n\n## Bilan humain\nCinq personnes ont été blessées dans le cadre des intempéries, selon les services de secours. Les circonstances exactes de ces blessures n’ont pas été détaillées, mais elles sont liées aux effets de la tempête, notamment aux chutes d’arbres et aux débris sur les voies publiques.\n\n## Contexte et perspectives\nLes tempêtes d’automne et d’hiver sont récurrentes en Europe, et les épisodes violents comme celui d’Eric soulignent la vulnérabilité du réseau électrique face à des phénomènes climatiques intenses. Les autorités locales et nationales surveillent la situation et prévoient d’éventuelles mesures d’urgence, notamment le déploiement de équipes de réparation supplémentaires et la mise en place de solutions d’alimentation provisoire pour les foyers les plus affectés. La remise en service totale dépendra de l’évolution du temps et de la rapidité des interventions techniques.",
+  "mots_cles": [
+    "tempête Eric",
+    "coupure d'électricité",
+    "Enedis",
+    "perturbations transport"
+  ],
+  "rubrique": "economie",
+  "publie_le": "2027-01-02T10:03:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ENEDIS_travaux_sur_ligne_02.jpg/1280px-ENEDIS_travaux_sur_ligne_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Classiccardinal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ENEDIS_travaux_sur_ligne_02.jpg",
+    "legende": "Travaux sous tension HTA sur une ligne.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:ENEDIS travaux sur ligne 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Figaro - Economie - Actualité économique et financière, conseils en gestion de patrimoine",
+      "titre": "EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis",
+      "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
