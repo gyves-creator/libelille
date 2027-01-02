@@ -179,5 +179,23 @@
     "titres_sources": [
       "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027"
     ]
+  },
+  {
+    "titre": "Explosions à Riyad et attaque de l’ambassade américaine à Bagdad",
+    "texte": "Des explosions ont retenti au centre de Riyad, suivies d’une riposte de l’Iran aux frappes récentes d’Israël et des États‑Unis. Par ailleurs, des drones ont touché l’ambassade américaine à Bagdad et un ressortissant indien a succombé aux débris d’un missile intercepté à Dubaï.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T10:33:36+00:00",
+    "titres_sources": [
+      "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines"
+    ]
+  },
+  {
+    "titre": "Air France suspend ses vols vers le Moyen-Orient",
+    "texte": "Air France a suspendu tous ses vols au départ et à destination de plusieurs pays du Moyen-Orient. Les récentes frappes israéliennes et américaines ont entraîné la fermeture de l’espace aérien régional, provoquant des dizaines d’annulations et de déroutements.",
+    "rubrique": "international",
+    "publie_le": "2027-01-02T10:33:36+00:00",
+    "titres_sources": [
+      "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient"
+    ]
   }
 ]
