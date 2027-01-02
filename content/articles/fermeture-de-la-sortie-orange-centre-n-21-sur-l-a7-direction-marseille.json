@@ -1,0 +1,33 @@
+{
+  "slug": "fermeture-de-la-sortie-orange-centre-n-21-sur-l-a7-direction-marseille",
+  "titre": "Fermeture de la sortie Orange-Centre n°21 sur l'A7 direction Marseille",
+  "chapeau": "L'entrée et la sortie n°21 de l'A7, située à Orange-Centre, sont fermées à la circulation en direction de Marseille. Cette interruption du trafic impose aux usagers de suivre les itinéraires de déviation indiqués par les autorités.",
+  "corps": "## Une fermeture qui impacte les déplacements\nLa sortie et l'entrée n°21 de l'autoroute A7, localisée à Orange-Centre, sont actuellement inaccessibles aux véhicules se dirigeant vers Marseille. Cette mesure, annoncée tôt ce matin, concerne les deux sens de circulation, mais la mention précise la direction Marseille. Aucun détail supplémentaire n’a été fourni quant aux raisons techniques ou aux prévisions de réouverture.\n\n## Conséquences pour les automobilistes\nL'A7 constitue l'artère principale reliant le nord de la France à la côte méditerranéenne, et la section concernée voit chaque jour un trafic dense, notamment aux heures de pointe. La fermeture de la sortie n°21 oblige donc les conducteurs à emprunter les itinéraires de contournement balisés le long de la voie. Les panneaux de signalisation installés sur place indiquent les détours possibles, souvent en direction des sorties adjacentes ou via les routes départementales locales. Les usagers sont invités à consulter les informations en temps réel diffusées par les services de la voirie afin d’ajuster leurs trajets.\n\n## Recommandations pratiques\nEn l'absence d'indications précises sur la durée de l'intervention, il est recommandé aux automobilistes de planifier leurs déplacements en tenant compte d'un allongement potentiel du temps de trajet. Les services d'assistance routière restent mobilisés pour orienter les conducteurs et assurer la fluidité du trafic sur les voies de substitution. Pour toute question ou mise à jour, les usagers peuvent contacter le centre d'information routière de la préfecture ou consulter le site officiel de la direction départementale des territoires.\n\n## Contexte général\nL'autoroute A7, souvent surnommée « la Autoroute du Soleil », relie Lyon à Marseille en traversant plusieurs zones urbaines et rurales. Sa fréquentation élevée en fait un axe stratégique pour les déplacements quotidiens ainsi que pour le transport de marchandises. Les fermetures temporaires, lorsqu'elles surviennent, sont généralement liées à des travaux d'entretien, à des accidents ou à des incidents techniques, et sont gérées afin de minimiser les perturbations.\n\nLes usagers sont donc priés de rester vigilants, de suivre les consignes affichées sur le réseau et de vérifier régulièrement les bulletins d'information pour connaître l'évolution de la situation.",
+  "mots_cles": [
+    "A7",
+    "Orange-Centre",
+    "fermeture",
+    "déviation",
+    "trafic"
+  ],
+  "rubrique": "marseille",
+  "publie_le": "2027-01-02T07:33:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Marseille_-_Tramway_-_Avenue_du_Mar%C3%A9chal-Foch_%287670650950%29.jpg/1280px-Marseille_-_Tramway_-_Avenue_du_Mar%C3%A9chal-Foch_%287670650950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "IngolfBLN",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_Tramway_-_Avenue_du_Mar%C3%A9chal-Foch_(7670650950).jpg",
+    "legende": "Marseille - Tramway - Blancarde / Foch",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marseille - Tramway - Avenue du Maréchal-Foch (7670650950).jpg"
+  },
+  "sources": [
+    {
+      "media": "Radio VINCI Autoroutes",
+      "titre": "A7 sortie/entrée Orange-Centre n°21 fermées direction Marseille",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObmV5V1YweXQtMFNrZ25PcXpKTmpiUGtTeFpDc1JoV3lhbFR0Tk9oNUdfT3FtVGMwUUNSTEhocm1Vb1BSRk9hYUF2V25IOFpJeE1SdjVobzZVSHh4M0tsanEtVV8taFlxcnpjTjV2b19wTWE5eUpKbnR1VTNxOFFEajltRVF4eC1VT212WFNQcHh2TTFSU29acUJrdnRYdl9QNTRCdFcxcGFfZjRHbHdlRDQ0WE5xZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

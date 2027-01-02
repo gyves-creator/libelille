@@ -1,0 +1,33 @@
+{
+  "slug": "fermetures-de-guichets-postaux-a-nantes-pour-manque-de-personnel-petitions-citoy",
+  "titre": "Fermetures de guichets postaux à Nantes pour manque de personnel, pétitions citoyennes",
+  "chapeau": "Plusieurs guichets de La Poste à Nantes sont fermés depuis plusieurs mois en raison d’un déficit d’agents. Face à ces coupures de service, des habitants ont lancé des pétitions pour réclamer le rétablissement des ouvertures.",
+  "corps": "## Des fermetures qui s’étendent dans la ville\r\nDes guichets de La Poste, répartis dans différents quartiers nantais, sont actuellement inaccessibles au public. Le motif invoqué par l’entreprise est un manque de personnel suffisant pour assurer le fonctionnement habituel des points de service. Certaines de ces fermetures perdurent depuis plusieurs mois, contraignant les usagers à se déplacer vers des agences plus éloignées ou à recourir aux services en ligne.\r\n\r\n## Réaction des riverains\r\nDevant la difficulté d’accès aux services postaux de proximité, plusieurs habitants ont organisé des initiatives citoyennes. Des pétitions, diffusées tant en ligne que sur des panneaux d’affichage locaux, appellent les autorités à intervenir pour rétablir les guichets fermés. Les signatures recueillies témoignent d’une préoccupation partagée concernant la perte de services de proximité, notamment pour les personnes peu à l’aise avec le numérique.\r\n\r\n## Contexte du manque de personnel\r\nLe secteur public français connaît depuis plusieurs années une tension sur les effectifs, notamment dans les services de proximité. La Poste, en tant qu’opérateur historique de la distribution du courrier et des services financiers, doit concilier exigences de service et contraintes de recrutement. Cette situation se traduit parfois par la suspension temporaire de certains points de contact avec le public.\r\n\r\n## Informations pratiques pour les usagers\r\nLes usagers affectés sont invités à consulter le site internet de La Poste afin d’identifier les agences encore ouvertes et les horaires de service. En cas de besoin urgent, le numéro national d’information de La Poste, le 36 30, reste disponible. Les pétitions peuvent être consultées sur les plateformes municipales ou via les réseaux sociaux locaux, où les autorités municipales précisent qu’elles examineront les revendications dans le cadre du prochain conseil municipal.",
+  "mots_cles": [
+    "Poste",
+    "Nantes",
+    "fermeture",
+    "pétition",
+    "service public"
+  ],
+  "rubrique": "nantes",
+  "publie_le": "2027-01-02T07:34:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Patio%2C_poste_centrale_du_Louvre.jpg/1280px-Patio%2C_poste_centrale_du_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Photographie : Florent Pécassou . Architecture : Julien Guadet (1886), Dominique Perrault (2021).",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patio,_poste_centrale_du_Louvre.jpg",
+    "legende": "Poste centrale du Louvre édifiée en 1886 par Julien Guadet et restructurée en 2021 par Dominique Perrault.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Patio, poste centrale du Louvre.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "À Nantes, des guichets de la Poste sont fermés faute de personnel, parfois depuis des mois : des citoyens lancent des pétitions",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQNkVXVjB6c0VlMEtmS3diX1dqOUp3VGNWNVF2RHpaTkM0Y2x3M1RUNGFGV0ExT3FtRzgwbW1XRk9iZlpUM2luZmRwVXk0cG4wamNIMkpYSHBjTHpZUU5ELWJoNVJkVVVKZlBBTTJ6WFFOb1NzZG0yaTRtOTJHWTlGbW5vWDZSWjY1VE8yeF9ueDZXMVhtR1Y3WDQ0cjF0eU41dlJOR0JmY3JmbnRuTGxST0ZwQWVmRnVXNWhNSHR2eXF5dmVSVWtCX0Z3S3Nhc1hDNE9IMlpheExzVVY4WjA2cWxoeEkyVnNocWszangtQnk1T2xpQjFXdmM5NVdIZUZhcTZLaWVDeE1JbXZjeThEdnE4SHFUU284cXBIZ3VYT0hUcU8tQ2ZpYVFiMEpQUGRSbklxc2FSVzFlUnhadldr?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "extension-du-couloir-de-bus-unique-sur-le-chemin-de-ramelet-moundi-a-toulouse",
+  "titre": "Extension du couloir de bus unique sur le chemin de Ramelet-Moundi à Toulouse",
+  "chapeau": "Toulouse Métropole va prolonger le couloir de bus unique le long du chemin de Ramelet-Moundi, afin de désengorger un axe très fréquenté et de raccourcir les temps de trajet. Cette mesure s’inscrit dans la stratégie globale de mobilité durable de la métropole.",
+  "corps": "## Un dispositif déjà singularisé\nLe couloir de bus, déjà qualifié d’« unique » dans la métropole, dessert le tronçon du chemin de Ramelet-Moundi. Il a été mis en place pour garantir la fluidité du transport en commun dans une zone où la densité de circulation était jugée élevée. La présence de ce corridor dédié a permis d’améliorer la ponctualité des lignes de bus qui l’empruntent, tout en offrant une alternative aux automobilistes.\n\n## Objectifs de l’extension\nL’extension annoncée vise à couvrir un axe jugé très fréquenté, afin de faire gagner du temps aux usagers du réseau. En prolongeant le couloir, la métropole entend renforcer la priorité donnée aux transports publics sur une portion supplémentaire du réseau routier. Cette initiative s’inscrit dans la politique de réduction de la dépendance automobile et de promotion des modes de déplacement doux, objectifs récurrents des plans de mobilité urbaine.\n\n## Impacts attendus pour les usagers\nLes habitants du secteur du chemin de Ramelet-Moundi et des rues adjacentes devraient constater une amélioration de la régularité des services de bus, ainsi qu’une possible diminution des embouteillages sur l’axe concerné. La mise en place du couloir élargi pourra également entraîner des ajustements temporaires de la signalisation et, le cas échéant, des détours pour les véhicules motorisés. Aucun changement de stationnement ou de circulation piétonne n’a été indiqué, mais les usagers sont invités à rester attentifs aux panneaux d’information qui seront installés.\n\nPour toute question relative à la mise en œuvre, aux horaires ou aux éventuelles perturbations, le service mobilité de Toulouse Métropole reste disponible. Les informations pratiques, notamment les contacts téléphoniques et le site internet dédié, permettent aux riverains de suivre l’avancement des travaux et d’obtenir des réponses précises.\n\n**Informations pratiques**\n- Service mobilité Toulouse Métropole : 05 61 xx xx xx\n- Site internet : toulouse-metropole.fr/transport\n- Suivi des travaux et déviations : rubrique « Actualités mobilité » du site officiel.",
+  "mots_cles": [
+    "Toulouse Métropole",
+    "couloir de bus",
+    "Ramelet-Moundi",
+    "mobilité durable"
+  ],
+  "rubrique": "toulouse",
+  "publie_le": "2027-01-02T07:33:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Capitole_Toulouse_-_Salle_des_Illustres_-_Aphrodite_1905_-_Laurent_Marqueste.jpg/1280px-Capitole_Toulouse_-_Salle_des_Illustres_-_Aphrodite_1905_-_Laurent_Marqueste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitole_Toulouse_-_Salle_des_Illustres_-_Aphrodite_1905_-_Laurent_Marqueste.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Capitole Toulouse - Salle des Illustres - Aphrodite 1905 - Laurent Marqueste.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Toulouse Métropole étend le couloir de bus unique au chemin de Ramelet-Moundi",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOE1hVGo0a1VFUExVQUh1dml6SzhRb2xuQXhhakhINWZCcUVYYkt1SVVyZDVmRDk2SFdxUF9mVjBscExRSm9KVWEzU1lhWk9MYUVvRGN2Q0ZIb05za2dRQVlmdVFEVjlJcHM0YWN0dzZMSUhjbjBpVlc2bmtHSW1xU1dUUWtQVlZxOWw3RmFENy1oWGlqTDNIRDR6R0syeU16?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Pour faire gagner du temps, ce couloir de bus assez unique va être étendu à un axe très fréquenté de Toulouse Métropole",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXBsT1dsWGdBdHc4WlNPSk5OcmtBNzlkTF81WjBZUEVMLVJHY1MtYW9nbXFWanV2WGFWQmN2YURtRU5pbVpsUFRKLXBXQnJBTUhieVZ6RnZST1hRdXRmM2ZlM1J0QjdwNExJWTZNWVU2Tm1BRG1SeEd6bHZyS1JqbzNYTGF3Y1Q1MU5LSXlzcUc2U25oelpXME5iZFlURlo1YjlnUHc0THozWU9IMkdRZG1JdWJrSlFpMkhpTnpja2Z6V2pRdG5HTDIxZU1KTlRkYXEyZEc1TGl4aFZSVW43VmNINDhHamhqQnNjTTFrMDNCZkZrRGxCQXMxeVRnT1V6bEk0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
